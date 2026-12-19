@@ -1,0 +1,9 @@
+# Extracted game assets are NOT committed (copyright; see README).
+assets/**
+!assets/README.md
+!assets/textures/verify_subset/**
+code/ghidra_project/**
+work/
+*.obb
+*.apk
+__pycache__/

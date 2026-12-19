@@ -1,0 +1,20 @@
+# AmazingSpiderMan2ReverseEng — progress log
+# Format: [UTC timestamp] milestone/step — action — outcome
+2026-12-19 17:28 ENV      checked disk (8.0 GB free), tools (git/python3/java/curl present; no gh/quickbms/dotnet), network (github/pypi/dlvr.sh reachable)
+2026-12-19 17:28 TOKENS   verified 2 user-supplied PATs against api.github.com: token#1 VALID (login=nawaf-al-hussain, repo+admin scopes — over-scoped, flagged to user), token#2 INVALID (401 Bad credentials). Tokens used transiently only; never written to disk or logs.
+2026-12-19 17:29 REPO     created private repo nawaf-al-hussain/AmazingSpiderMan2ReverseEng via POST /user/repos (private=true, no auto-init)
+2026-12-19 17:30 ACQUIRE  resolved dlvr.sh page -> POST /api/files/UXq_YWZuEF6g/download -> Spider-Man-2-1.2.8d-arm64-v8a-APKVision.apk
+2026-12-19 17:30 ACQUIRE  downloaded 691,027,887 bytes; SHA-256 eed53446f2b802e960b8386a288293cc5ab2b5dc08b96306dd9d6e4c07e637ad; stored ZIP
+2026-12-19 17:31 RECON    unzip: APK embeds BOTH OBBs in assets/cache/ (main.12032 1,236,510,228 B; patch.12723 98,576,965 B); lib/{armeabi-v7a,arm64-v8a} present; NO assets/bin/Data -> NOT Unity
+2026-12-19 17:31 RECON    extracted APK (sans OBBs) -> work/asm2_apk; extracted OBBs -> work/asm2_obb
+2026-12-19 17:31 VERIFY   pyaxmlparser: package=com.gameloft.android.ANMP.GloftASHM versionName=1.2.8d versionCode=12723 label="Spider-Man 2" minSdk=23 targetSdk=33
+2026-12-19 17:32 VERIFY   OBB magic: both files start 0D F0 AD 8B (obfuscated ZIP signature confirmed)
+2026-12-19 17:33 OBB      first-record hand-decode: 16-bit fields ^0xC242 (ver=10 flags=0 method=0), name "accid___.ttf" (XOR 0xCD), data starts 00 01 00 00 + "OS/2" table -> TrueType stored verbatim
+2026-12-19 17:34 OBB      v1 unpacker (next-sig extents) extracted 2,652 patch records; anomaly: automat.pak 0 bytes, 2,025 records flagged method=8, declared usize ~54.8 MB on all -> fields stale/meaningless
+2026-12-19 17:35 OBB      study: automat.pak payload begins 0D F0 AD 8B (nested archive lookalike); crc-hunt for declared-extent end: NO sigs within 64 KB of declared end; declared csize/usize = stale original CDN pak sizes (meshes.pak 410,266,809 etc.)
+2026-12-19 17:36 OBB      survey2 VERDICT: FLAT sequential model — 2,652 (patch) / 4,751 (main) records tile file byte-exactly (patch: 136,465+98,440,500=98,576,965; main: 254,403+1,236,255,825=1,236,510,228). .pak records = 0-byte stubs, contents flattened. method flag stale (plaintext XML flagged 8). crc slot decodes under no simple scheme -> unused for extraction.
+2026-12-19 17:37 VERIFY   magic checks: .and=ZIP(313/378 patch)+bare legacy PVR(337/905 main), .xxx=FWS SWF, .tga valid, .ttf loads (PIL truetype), .glsl plaintext ("// Do not modify this file directly, plz check *.gx*")
+2026-12-19 17:38 EXTRACT  unpack_obb.py final: patch -> work/asm2_patch_out (2,652 records, 98,440,500 B); main -> work/asm2_main_out (4,751 records, 1,236,255,825 B)
+2026-12-19 17:39 ASSETS   audio located: audio.bin = plain ZIP 241,212,422 B, 5,516 members (5,445 .mpc Musepack, 57 .vxn/2 .vxa/1 .fxb/1 .vxvs Gameloft VX, 4 .wav, 1 .xml) - soundpack/MUSIC/... names
+2026-12-19 17:40 DOCS     wrote docs/APK_RECON.md + docs/OBB_FORMAT.md + scripts/{unpack_obb.py,unpack_obb.bms,survey_obb.py,survey2_obb.py,study_obb.py,study2_obb.py}
+2026-12-19 17:40 PUSH     milestone recon+obb: commit "recon+obb: acquire APK, identify Gameloft engine, unpack obfuscated OBBs" -> origin main
