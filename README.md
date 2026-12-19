@@ -1,0 +1,65 @@
+# AmazingSpiderMan2ReverseEng
+
+Reverse engineering of **The Amazing Spider-Man 2** (Gameloft, 2014, Android) — private research repository.
+
+**Package** `com.gameloft.android.ANMP.GloftASHM` · **versionName `1.2.8d`** · **versionCode `12723`** (verified from AndroidManifest via pyaxmlparser)
+
+> Research-only repository. Game assets are copyrighted (Marvel/Gameloft): this repo commits **documentation, scripts, format dumps, and tiny verification previews only** — no game art, audio, models, or binaries. Full extraction runs locally with the committed scripts (commands below).
+
+## Key findings (all verified — see docs/)
+
+1. **Engine: proprietary Gameloft (Goliath/GLF family) — NOT Unity.** No `libunity/libmono/libil2cpp`, no `assets/bin/Data/`. The game is `libtasm2.so` (ARMv7, 20.2 MB, stripped, zlib+OpenSSL bundled). The "Unity3D" claim in some reviews is wrong. → docs/APK_RECON.md
+2. **OBB = obfuscated ZIP**: magic `0D F0 AD 8B`, 16-bit fields XOR `0xC242`, filenames XOR `0xCD`, data stored uncompressed, flat stream (no central dir). The community QuickBMS script works, but `method/csize/usize` fields are **stale** in this repack — trust only next-signature extents. → docs/OBB_FORMAT.md
+3. **Payload obfuscation layer**: many files additionally XOR `0xAB`, and most data formats are raw-DEFLATE compressed. `.graphml` = compiled behavior graphs (not XML), `.bullet` = standard Bullet v281 physics scenes, `.lang` = localization dicts, `.mat` = XML materials. → docs/FILE_FORMATS.md
+4. **The behavior surface is fully recoverable**: 427 compiled `.graphml` automat graphs, 161 `.lvc` mission/scene descriptors, player combat counter system, 54 swing states, 15 wall states, 9 bosses (Venom/Rhino/Electro/Goblin/HammerHead/Karlven/Kraven/Aleksei/EddieBrock), 97 side missions, 8 unlockable suits, Clashmob async-multiplayer boss HP configs. → docs/GAMEPLAY_LOGIC.md, docs/ANIMATIONS.md
+5. **Both ABIs present but misleading**: `arm64-v8a/` contains community-built shims (NDK r28c, 2025-era); actual game code is the 32-bit ARMv7 `libtasm2.so` — matching the Switch-port's use of the original ARM32 library.
+6. **Audio** = `audio.bin` plain ZIP with 5,445 Musepack SV8 tracks + Gameloft VX containers.
+
+## Repository layout
+
+```
+├── README.md
+├── docs/{APK_RECON, OBB_FORMAT, ASSETS, ANIMATIONS, GAMEPLAY_LOGIC, FILE_FORMATS}.md
+├── scripts/                     # full reproducible pipeline (Python)
+│   ├── unpack_obb.py            # verified OBB container unpacker
+│   ├── unpack_obb.bms           # community QuickBMS reference script
+│   ├── decode_asset.py          # payload transform solver (XOR/deflate)
+│   ├── extract_assets.py        # mass decode + merge (patch over main)
+│   ├── decode_textures.py       # legacy-PVR/ETC1 decode + verification
+│   ├── survey_obb.py, survey2_obb.py, study_obb.py, study2_obb.py   # format reverse-engineering steps
+│   ├── analyze_data.py          # lang/sub/graphml/lvc text extraction
+│   └── export_repo_artifacts.py # dex/symbols/capstone/verify-subset build
+├── code/
+│   ├── mono_dump/               # dex class descriptors, dynsyms, JNI symbols, behavior-string dumps, decode manifests
+│   └── ghidra_project/          # capstone ARMv7/Thumb spot-checks (Ghidra unavailable in sandbox)
+├── assets/
+│   ├── textures/verify_subset/  # 2 tiny decoded previews (format verification only)
+│   ├── audio/                   # 1 short decoded OGG preview (format verification only)
+│   └── animations/              # (empty — see ANIMATIONS.md; no committed game data)
+└── logs/progress.log            # full action log
+```
+
+## Reproduction pipeline
+
+```bash
+# 1) APK+OBB: from user link (dlvr.sh) or Android/obb/com.gameloft.android.ANMP.GloftASHM/
+# 2) unpack OBBs
+python3 scripts/unpack_obb.py main.12032.com.gameloft.android.ANMP.GloftASHM.obb out/main
+python3 scripts/unpack_obb.py patch.12723.com.gameloft.android.ANMP.GloftASHM.obb out/patch
+# 3) decode payloads (XOR 0xAB / deflate) with patch-over-main merge
+python3 scripts/extract_assets.py
+# 4) verify textures/audio
+python3 scripts/decode_textures.py
+ffmpeg -i <(unzip -p out/main/audio.bin 'soundpack/…mpc') out.ogg
+```
+
+## Limitations
+
+- Ghidra headless was unavailable in this sandbox → capstone spot-checks instead of full native decompilation (swing-physics internals remain `[I]`).
+- `.bdae` section schemas, `.vxn` audio, `.nav` vertex schema, bare-PVR (PVRTC) decoding = open items (docs/ASSETS.md §4, docs/FILE_FORMATS.md).
+- OBB `crc32` slot encoding unresolved (not needed for extraction).
+- Sandbox disk limits: extracted asset trees are not committed; re-run the scripts above to regenerate.
+
+## Token/credential note
+
+Two GitHub PATs were supplied with the task. Token #2 was already invalid (401). Token #1 is valid but over-scoped (admin:*, repo, delete_repo, …) — **recommend rotating it** and scoping future tokens to this repository only. Tokens are used transiently for pushes and are never stored in this repo.

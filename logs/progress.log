@@ -18,3 +18,14 @@
 2026-12-19 17:39 ASSETS   audio located: audio.bin = plain ZIP 241,212,422 B, 5,516 members (5,445 .mpc Musepack, 57 .vxn/2 .vxa/1 .fxb/1 .vxvs Gameloft VX, 4 .wav, 1 .xml) - soundpack/MUSIC/... names
 2026-12-19 17:40 DOCS     wrote docs/APK_RECON.md + docs/OBB_FORMAT.md + scripts/{unpack_obb.py,unpack_obb.bms,survey_obb.py,survey2_obb.py,study_obb.py,study2_obb.py}
 2026-12-19 17:40 PUSH     milestone recon+obb: commit "recon+obb: acquire APK, identify Gameloft engine, unpack obfuscated OBBs" -> origin main
+2026-12-19 17:45 CODE      dex inventory: 9,982 unique class descriptors across classes.dex×4 -> code/mono_dump/dex_class_descriptors.txt
+2026-12-19 17:45 CODE      libtasm2.so: 839 exports -> libtasm2_dynsyms.txt; 92 JNI bridges -> libtasm2_jni_symbols.txt (GLSocial FB/VK/Kakao/Renren + GLF)
+2026-12-19 17:46 CODE      CRACK: payload layer = XOR 0xAB (+/- raw DEFLATE); graphml/sub/lang/lvc/bullet/mat/csv/nav all decode (BULLETf_v281, VAND, TCID, XML materials, boss HP CSVs)
+2026-12-19 17:47 CODE      capstone ARMv7/Thumb spot-check of 3 JNI exports -> code/ghidra_project/capstone_spotcheck.md (Ghidra unavailable in sandbox)
+2026-12-19 17:48 ASSETS    mass decode 4,750 merged entries; census: .sub 1440 inflate^AB, .graphml 425 inflate^AB, .bullet 84 inflate, .mat 84 inflate^AB, .lang 15 inflate...
+2026-12-19 17:49 ASSETS    textures: legacy PVR v2 (hdr 0x34); .and zips = rgb.pvr ETC1 (ptype 0x80000) + half-res alpha.pvr; bare Iphone5 PVR = PVRTC-family (not decoded); ETC1 atlas decoded -> VISUAL CHECK PASS (Spider-Man pose atlas)
+2026-12-19 17:50 ASSETS    audio: audio.bin = plain ZIP 5,516 members (5,445 Musepack SV8 + VX containers + ADPCM wavs); ffmpeg decodes MPC -> assets/audio preview OGG
+2026-12-19 17:51 ASSETS    verify subset committed: assets/textures/verify_subset (2 previews), assets/audio (1 OGG) - NO bulk game data in git (copyright subset policy)
+2026-12-19 17:52 ANIM      player state surface: MC.graphml combat counters/dock/wall states + 54 swing_* + 15 wall_* engine strings; spiderman_anim.bdae 13.85MB bank (size field exact, 2,183 sections [I])
+2026-12-19 17:53 DOCS      wrote docs/{GAMEPLAY_LOGIC, ANIMATIONS, ASSETS, FILE_FORMATS}.md + README.md
+2026-12-19 17:54 PUSH      milestones code+assets+animations+docs: commit "code+assets+animations: decode payload layer, map behavior graphs, docs" -> origin main

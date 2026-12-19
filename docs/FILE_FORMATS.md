@@ -1,0 +1,67 @@
+# FILE FORMATS — reference (TASM2 Android, v1.2.8d)
+
+Consolidated format reference. Evidence per section; `[I]` = inference.
+
+## 1. OBB container (obfuscated ZIP) — verified
+
+- Signature `0D F0 AD 8B` replaces `PK\x03\x04`; no central directory; flat `[header][name][data]` stream to EOF.
+- 16-bit header fields XOR `0xC242`; filenames XOR `0xCD`; payloads **stored** (uncompressed).
+- Full layout, worked example, tiling proof, and the stale `method/csize/usize` trap: **docs/OBB_FORMAT.md**.
+- Open item: u32 at header +14 (crc slot) — no decode found.
+
+## 2. Payload-level obfuscation (per file, mixed) — verified
+
+| Scheme | Where seen | Detection |
+|---|---|---|
+| XOR `0xAB` (single byte) | `.bdae` (95), `.and` (180), `.glsl` (68), `.lvc` (4), `.bin` (5), `GameOptions.json`, `version.txt`(partially), `.conf`, `.bar`, `.dat` | de-XOR reveals `BRES`/`PK`/`<`/`{` magic or text |
+| XOR `0xAB` + raw DEFLATE | `.graphml` (425), `.sub` (1,440), `.csv`, `.mat`, `.nav` (10), `.xml` (78), `.lvc` (154), `.bin` (40), `.json` (14) | inflate after de-XOR |
+| raw DEFLATE (no XOR) | `.lang` (15), `.bullet` (84), `.nav` (99), `.lvc` (3), `.xml` (1) | inflate directly |
+| stored plaintext | ZIPs, PVRs, TGA, TTF/OTF, SWF, some `.xml/.json/.glsl` | magic bytes |
+
+Rule used by `scripts/decode_asset.py`: try {plain, xor0xAB} × {raw inflate, zlib inflate, stored}, pick the candidate that validates by magic/printable ratio.
+
+## 3. Texture: legacy PVR v2 + ETC1 split — verified
+
+Two `.and` variants:
+1. **ZIP atlas** (plain or XOR-0xAB zip): members `SPLIT` (marker), `rgb.pvr`, `alpha.pvr`.
+   - Legacy PVR header (52 B): `u32 hdrSize=0x34, height, width, mipMapCount, pfFlags=0x36, pixelType` — `rgb.pvr`: `ptype=0x80000`, data == w×h/2 → **ETC1 RGB**; `alpha.pvr`: `ptype=0x20000`, half-res (w/2×h/2), 0.5 B/px → **ETC1 alpha**. Combined = RGBA8888 (verified visually).
+2. **Bare PVR** (`Iphone5_*`): `pfFlags=0x12, ptype=0x400000`, 1 B/px — **[I]** PVRTC-family (iOS leftovers); not decoded (no PVRTC decoder available).
+
+## 4. Model/rig/anim: `.bdae` ("BRES" binary resource) — partially mapped
+
+Header (verified byte-level): `BRES` | u16 `0xFFFE` | u16 0 | u32 `0x40` | u32 file size (exact match on all inspected) | u32 section count | section offset pairs. Examples: `AlphaTest.bdae` size 0x0A40 == 2,624; `spiderman_anim.bdae` size 0xD35CA0 == 13,851,808, count `0x887` (2,183 sections — **[I]** clips). Section chunk schemas not reversed (open item); engine string `"BDAE File"` is the loader tag.
+
+## 5. Behavior graphs: `.graphml` (compiled automat) — partially mapped
+
+XOR-0xAB + raw deflate → binary: `(u32 len, name)` records (`unnamed0…`, `Exit`, state names), typed payloads (u32/i32/floats), cross-references to other `.graphml` and clip names. Not XML despite the extension. Vocabulary dump: `code/mono_dump/graphml_behavior_strings.txt`.
+
+## 6. Physics: `.bullet` — verified as standard Bullet serialization
+
+Raw deflate → `BULLETf_v281` + chunk tags (`SHAP`, `ARAY`, …). Compatible with Bullet's `.bullet` serializer (version 281) **[I]** reader side.
+
+## 7. Navmesh `.nav` (`VAND`), level `.lvc` (`TCID…`), subtitles `.sub`, materials `.mat` (XML)
+
+- `.nav`: inflate → magic `VAND`, vertex/index tables (floats visible); schema open.
+- `.lvc`: inflate → `TCID…` scene descriptor with string tables (mission state wiring); schema open.
+- `.sub`: inflate → `[u32][u32 namelen][name][offset table][text blob]`; text per language code suffix (EN/AR/BR/CN/…).
+- `.mat`: inflate → plain XML materials with per-material physics (friction/restitution) and shader references.
+
+## 8. Audio — verified
+
+- `audio.bin` = plain ZIP, 241,212,422 B, 5,516 members.
+- `.mpc` = Musepack **SV8** (ffprobe: `musepack8, 32000 Hz, stereo`) — 5,445 music/SFX tracks.
+- `.wav` = MS ADPCM 8 kHz mono (ambience).
+- `.vxn/.vxa/.fxb/.vxvs` = Gameloft VX audio containers — open format item.
+
+## 9. UI: `.xxx` SWF — verified
+
+Macromedia Flash `FWS` v11/15 — Gameloft's Scaleform-style UI screens (`Iphone5_Shop.xxx`, `D7.xxx`, `ComboFire.xxx`).
+
+## 10. Shaders `.glsl` — verified plaintext
+
+GLSL sources; header comment `// Do not modify this file directly, plz check *.gx*` (gx = Gameloft shader generator source) — `[I]` gx files are the dev-side source, glsl are generated output.
+
+## 11. Java/native
+
+- `classes.dex` ×4 — GLF bootstrap + SDKs; 9,982 class descriptors (`code/mono_dump/dex_class_descriptors.txt`).
+- `libtasm2.so` — stripped ARMv7 ELF, zlib + OpenSSL bundled; 839 exports (`code/mono_dump/libtasm2_dynsyms.txt`).

@@ -1,0 +1,27 @@
+.sub	{'inflate^0xAB': 1440}
+.bdae	{'xor0xAB+stored': 95, 'plain+stored': 1068}
+.and	{'plain+stored': 725, 'xor0xAB+stored': 180}
+.graphml	{'inflate^0xAB': 425, 'inflate^0x00': 2}
+.lvc	{'inflate^0x00': 3, 'inflate^0xAB': 154, 'xor0xAB+stored': 4}
+.glsl	{'plain+stored': 44, 'xor0xAB+stored': 68}
+.nav	{'inflate^0xAB': 10, 'inflate^0x00': 99}
+.bullet	{'inflate^0x00': 84}
+.mat	{'inflate^0xAB': 84}
+.xml	{'inflate^0xAB': 78, 'inflate^0x00': 1, 'xor0xAB+stored': 3, 'plain+stored': 1}
+.bin	{'inflate^0xAB': 40, 'inflate^0x00': 3, 'xor0xAB+stored': 5, 'plain+stored': 5}
+.xxx	{'plain+stored': 34, 'xor0xAB+stored': 1}
+.json	{'plain+stored': 5, 'inflate^0x00': 2, 'inflate^0xAB': 14, 'xor0xAB+stored': 1}
+.ttf	{'plain+stored': 16}
+.lang	{'inflate^0x00': 15}
+.pak	{'plain+stored': 14}
+.csv	{'inflate^0xAB': 10}
+.tga	{'plain+stored': 6}
+.otf	{'plain+stored': 3}
+.dat	{'xor0xAB+stored': 1}
+.conf	{'xor0xAB+stored': 1}
+.config	{'plain+stored': 1}
+.docc	{'inflate^0x00': 1}
+.soc	{'inflate^0x00': 1}
+.in	{'plain+stored': 1}
+.bar	{'xor0xAB+stored': 1}
+.txt	{'plain+stored': 1}
