@@ -71,6 +71,16 @@
   .clip .dur{margin-left:auto;font-size:10px;opacity:.7}
   #empty{margin:auto;text-align:center;color:var(--txt2);padding:20px;font-size:13px;line-height:1.7}
   #empty b{color:var(--txt)}
+  /* experimental cross-model */
+  .xwrap{border-top:1px solid var(--line)}
+  #xHead:hover{color:var(--txt)}
+  #xSrc{margin:0 12px 6px;width:calc(100% - 24px);background:var(--bg3);border:1px solid var(--line);color:var(--txt);border-radius:8px;padding:7px 8px;font-size:12px;outline:none}
+  #xSrc:disabled{opacity:.45}
+  .xbadge{margin:0 12px 6px;font-family:var(--mono);font-size:11px;border-radius:8px;padding:4px 8px}
+  .xbadge.good{background:rgba(62,207,111,.15);color:var(--ok)}
+  .xbadge.mid{background:rgba(255,176,32,.15);color:#ffb020}
+  .xbadge.bad{background:rgba(226,54,54,.18);color:var(--acc2)}
+  .xnote{margin:0 12px 8px;color:var(--txt2);font-size:10.5px;line-height:1.5}
   ::-webkit-scrollbar{width:9px;height:9px}
   ::-webkit-scrollbar-thumb{background:var(--bg3);border-radius:5px}
   ::-webkit-scrollbar-thumb:hover{background:#2f2f3a}
@@ -125,6 +135,15 @@
       <span>speed</span><input id="speed" type="range" min="0.1" max="3" step="0.05" value="1"><span id="spdV" style="font-family:var(--mono)">1.0×</span>
       <label><input id="loop" type="checkbox" checked> loop</label>
     </div>
+    <div class="xwrap">
+      <div class="secT" id="xHead" style="display:flex;align-items:center;gap:6px;cursor:pointer;user-select:none"><span id="xChevron">▸</span>🧪 Experimental: cross-model animation</div>
+      <div id="xBody" style="display:none;padding-bottom:4px">
+        <div class="rowline" style="padding-bottom:6px"><label><input id="xCross" type="checkbox"> play another model's animations on this model</label></div>
+        <select id="xSrc" disabled><option value="">— enable above, then pick a source —</option></select>
+        <div id="xBind" class="xbadge" hidden></div>
+        <div class="xnote">Retargets clips onto the current rig by bone name — all rigs share the Bip001 skeleton, so e.g. Black Cat's <span style="font-family:var(--mono)">walk_loop</span> can drive Spider-Man. Unmatched tracks (extra fingers, twists, helper bones) are skipped. Different proportions → expect some sliding or clipping.</div>
+      </div>
+    </div>
     <div class="secT">Animations <span id="animCnt" style="text-transform:none"></span></div>
     <input id="clipSearch" type="search" placeholder="Filter clips…" autocomplete="off">
     <div id="clips"><div id="empty">Select a model from the list.<br>Models with <b>-animations.gltf</b> expose their skeletal clips here — click one to play it.</div></div>
@@ -160,7 +179,7 @@ controls.enableDamping = true; controls.dampingFactor = .08;
 scene.add(new THREE.HemisphereLight(0xbfc8ff, 0x33302e, 1.1));
 const d1 = new THREE.DirectionalLight(0xffffff, 2.2); d1.position.set(3, 6, 4); scene.add(d1);
 const d2 = new THREE.DirectionalLight(0x88aaff, .8); d2.position.set(-4, 2, -5); scene.add(d2);
-let grid = null, skelHelper = null, modelRoot = null, mixer = null, clipActions = [];
+let grid = null, skelHelper = null, modelRoot = null, mixer = null, clipActions = [], ownClips = [];
 let current = {entry:null, part:-1, activeClip:-1, playing:false, speed:1, loop:true};
 
 function resize(){
@@ -219,12 +238,15 @@ async function loadPart(entry, gi){
     modelRoot = gltf.scene; scene.add(modelRoot);
     mixer = new THREE.AnimationMixer(modelRoot);
     clipActions = gltf.animations.map(c => mixer.clipAction(c));
+    ownClips = gltf.animations;
     fitCamera();
     buildClipList(g.anims, gltf.animations);
     current.entry = entry; current.part = gi;
     applyToggles();
     hideOv();
-    if (g.anims.length && clipActions.length) playClip(0);
+    if (g.anims.length && clipActions.length) {
+      if (xState.on && xState.srcEntry) xPlayClip(0); else playClip(0);
+    }
     updateHash(entry, gi);
   } catch(e){ showError('Failed to load '+g.path+' — '+e.message); }
 }
@@ -244,7 +266,7 @@ async function loadStatic(entry){
       modelRoot = col.scene;
     }
     scene.add(modelRoot);
-    fitCamera(); buildClipList([], []); current.entry = entry; current.part = -1;
+    fitCamera(); buildClipList([], []); ownClips = []; current.entry = entry; current.part = -1;
     applyToggles(); hideOv(); updateHash(entry, -1);
   } catch(e){ showError('Failed to load static model — '+e.message); }
 }
@@ -257,7 +279,7 @@ function playClip(i){
   a.reset().setEffectiveTimeScale(1).setEffectiveWeight(1)
     .setLoop(current.loop ? THREE.LoopRepeat : THREE.LoopOnce).fadeIn(.2).play();
   a.clampWhenFinished = !current.loop;
-  current.activeClip = i; current.playing = true; setPlayBtn(true);
+  current.activeClip = i; current.playing = true; current.xAction = null; setPlayBtn(true);
   markClips();
   mixer.timeScale = current.speed;
 }
@@ -269,16 +291,17 @@ function setPlayBtn(playing){
 $('bPlay').onclick = () => {
   if (!mixer || !clipActions.length) return;
   if (current.playing) { mixer.timeScale = 0; current.playing = false; setPlayBtn(false); }
-  else { if (current.activeClip < 0) { playClip(0); return; } mixer.timeScale = current.speed; current.playing = true; setPlayBtn(true); }
+  else {
+    if (current.activeClip < 0) { (xState.on && xState.clips) ? xPlayClip(0) : playClip(0); return; }
+    mixer.timeScale = current.speed; current.playing = true; setPlayBtn(true);
+  }
 };
 $('bStop').onclick = () => { if (mixer) { mixer.stopAllAction(); current.playing = false; setPlayBtn(false); markClips(); } };
 $('speed').oninput = e => { current.speed = +e.target.value; $('spdV').textContent = current.speed.toFixed(1)+'×'; if (mixer && current.playing) mixer.timeScale = current.speed; };
 $('loop').onchange = e => {
   current.loop = e.target.checked;
-  if (current.activeClip >= 0 && clipActions[current.activeClip]) {
-    const a = clipActions[current.activeClip];
-    a.setLoop(current.loop ? THREE.LoopRepeat : THREE.LoopOnce); a.clampWhenFinished = !current.loop;
-  }
+  const act = xState.on && current.xAction ? current.xAction : clipActions[current.activeClip];
+  if (act) { act.setLoop(current.loop ? THREE.LoopRepeat : THREE.LoopOnce); act.clampWhenFinished = !current.loop; }
 };
 
 /* ---------- UI build ---------- */
@@ -332,16 +355,16 @@ $('partSel').onchange = e => {
   const v = e.target.value;
   if (v === 'static') loadStatic(current.entry); else loadPart(current.entry, +v);
 };
-function buildClipList(names, clips){
+function buildClipList(names, clips, external = false){
   const box = $('clips'); box.innerHTML = '';
-  $('animCnt').textContent = names.length ? `(${names.length})` : '';
+  $('animCnt').textContent = names.length ? `(${names.length})` + (external ? ` · from ${xState.srcEntry.name}` : '') : '';
   if (!names.length) { box.innerHTML = '<div id="empty">This part has no animation clips.</div>'; return; }
   names.forEach((nm, i) => {
     const el = document.createElement('div');
     el.className = 'clip'; el.dataset.i = i;
     const dur = clips && clips[i] ? clips[i].duration : null;
     el.innerHTML = `<span>${nm}</span><span class="dur">${dur ? dur.toFixed(2)+'s' : ''}</span>`;
-    el.onclick = () => playClip(i);
+    el.onclick = () => external ? xPlayClip(i) : playClip(i);
     box.appendChild(el);
   });
 }
@@ -380,9 +403,114 @@ function showError(msg){ ovMsg.textContent = msg; ovBar.style.width = '0'; ov.qu
 $('btnSidebar').onclick = () => { $('sidebar').classList.toggle('open'); $('anims').classList.remove('open'); };
 $('btnAnims').onclick = () => { $('anims').classList.toggle('open'); $('sidebar').classList.remove('open'); };
 
+/* ---------- experimental: cross-model retarget ---------- */
+const xState = {on:false, srcEntry:null, clips:null, cache:new Map()};
+const xNorm = s => s.toLowerCase().replace(/[^a-z0-9]/g, '');
+// biped variants: source bone -> target synonym (normalized). Forearms in some
+// rigs are called ForeTwist on others; extend as needed.
+const xSyn = new Map([
+  ['bip001lforearm', 'bip001lforetwist'], ['bip001rforearm', 'bip001rforetwist'],
+  ['bip001lforearm1', 'bip001lforetwist1'], ['bip001rforearm1', 'bip001rforetwist1'],
+  ['bip001lcalf1', 'bip001lcalf'], ['bip001rcalf1', 'bip001rcalf'],
+]);
+function dstNameIndex(){
+  const map = new Map();
+  modelRoot && modelRoot.traverse(n => { if (n.name) map.set(xNorm(n.name), n.name); });
+  return map;
+}
+function retargetClip(srcClip){
+  const dst = dstNameIndex();
+  const kept = []; let bound = 0;
+  for (const tr of srcClip.tracks){
+    const m = tr.name.match(/^(.*)\.(position|quaternion|scale)$/);
+    if (!m) continue;
+    const nn = xNorm(m[1]);
+    const key = dst.has(nn) ? nn : (xSyn.has(nn) && dst.has(xSyn.get(nn)) ? xSyn.get(nn) : null);
+    if (key){
+      const t2 = tr.clone();
+      t2.name = dst.get(key) + '.' + m[2];
+      kept.push(t2); bound++;
+    }
+  }
+  return {clip: new THREE.AnimationClip(`${srcClip.name} ⟶ ${current.entry.name}`, srcClip.duration, kept), bound, total: srcClip.tracks.length};
+}
+async function xLoadSource(entry){
+  if (xState.cache.has(entry.dir)) return xState.cache.get(entry.dir);
+  showOv('Loading animations from ' + entry.name + '…');
+  const g = await loadGLTF(entry.dir + '/' + entry.gltfs[0].path);
+  hideOv();
+  const data = {clips: g.animations, names: entry.gltfs[0].anims};
+  xState.cache.set(entry.dir, data);
+  disposeTree(g.scene); // discard source mesh — we only keep the clips
+  return data;
+}
+function showBind(b, total){
+  const el = $('xBind'); el.hidden = false;
+  const pct = total ? Math.round(b/total*100) : 0;
+  el.textContent = `${b}/${total} tracks bound (${pct}%)`;
+  el.className = 'xbadge ' + (pct >= 80 ? 'good' : pct >= 40 ? 'mid' : 'bad');
+}
+async function xPlayClip(i){
+  if (!mixer || !modelRoot || !xState.clips || !xState.clips[i]) return;
+  const {clip, bound, total} = retargetClip(xState.clips[i]);
+  mixer.stopAllAction();
+  const a = mixer.clipAction(clip);
+  a.reset().setEffectiveWeight(1)
+    .setLoop(current.loop ? THREE.LoopRepeat : THREE.LoopOnce).fadeIn(.2).play();
+  a.clampWhenFinished = !current.loop;
+  current.activeClip = i; current.playing = true; current.xAction = a; setPlayBtn(true);
+  mixer.timeScale = current.speed;
+  markClips();
+  showBind(bound, total);
+}
+function buildXSrcOptions(){
+  const s = $('xSrc'); s.innerHTML = '<option value="">— pick source model —</option>';
+  MAN.categories.forEach(c => {
+    const items = MAN.models.filter(m => m.category === c.name && m.gltfs.length && m.gltfs[0].anims.length);
+    if (!items.length) return;
+    const og = document.createElement('optgroup'); og.label = c.name;
+    items.forEach(m => {
+      const o = document.createElement('option');
+      o.value = m.name; o.textContent = `${m.name} (${m.gltfs[0].anims.length} clips)`;
+      og.appendChild(o);
+    });
+    s.appendChild(og);
+  });
+}
+$('xHead').onclick = () => {
+  const b = $('xBody'); const open = b.style.display !== 'none';
+  b.style.display = open ? 'none' : '';
+  $('xChevron').textContent = open ? '▸' : '▾';
+};
+$('xCross').onchange = e => {
+  xState.on = e.target.checked;
+  $('xSrc').disabled = !xState.on;
+  if (!xState.on){
+    xState.clips = null; $('xBind').hidden = true; $('xSrc').value = '';
+    // restore the model's own clip list
+    if (current.entry && current.part >= 0 && current.entry.gltfs[current.part])
+      buildClipList(current.entry.gltfs[current.part].anims, ownClips);
+    else if (current.entry) buildClipList([], []);
+    if (mixer && ownClips.length) playClip(0);
+  }
+};
+$('xSrc').onchange = async e => {
+  const nm = e.target.value; if (!nm || !xState.on) return;
+  const entry = MAN.models.find(m => m.name === nm);
+  if (!entry) return;
+  xState.srcEntry = entry;
+  try {
+    const data = await xLoadSource(entry);
+    xState.clips = data.clips;
+    buildClipList(data.names, data.clips, true);
+    if (data.clips.length) xPlayClip(0);
+  } catch(err){ showError('Failed to load source animations — ' + err.message); }
+};
+
 /* ---------- hash deep link ---------- */
 function updateHash(entry, gi){
-  const h = '#model=' + encodeURIComponent(entry.name) + (gi >= 0 && entry.gltfs[gi] && gi > 0 ? '&part=' + gi : '');
+  let h = '#model=' + encodeURIComponent(entry.name) + (gi >= 0 && entry.gltfs[gi] && gi > 0 ? '&part=' + gi : '');
+  if (xState.on && xState.srcEntry) h += '&src=' + encodeURIComponent(xState.srcEntry.name);
   history.replaceState(null, '', h);
 }
 async function fromHash(){
@@ -391,6 +519,12 @@ async function fromHash(){
   if (!nm || !MAN) return false;
   const e = MAN.models.find(m => m.name.toLowerCase() === nm.toLowerCase());
   if (!e) return false;
+  const srcName = h.get('src');
+  if (srcName){
+    xState.on = true; $('xCross').checked = true; $('xSrc').disabled = false;
+    xState.srcEntry = MAN.models.find(m => m.name === srcName) || null;
+    if (xState.srcEntry) $('xSrc').value = srcName;
+  }
   selectModel(e);
   const p = h.get('part');
   if (p !== null && +p > 0 && e.gltfs[+p]) loadPart(e, +p);
@@ -405,9 +539,20 @@ async function fromHash(){
     MAN = await (await fetch('models.json')).json();
     $('stats').textContent = `${MAN.stats.models} models · ${MAN.stats.totalAnimations.toLocaleString()} animation clips · ${MAN.stats.gltfModels} rigged`;
     buildTree();
+    buildXSrcOptions();
     if (!(await fromHash())) {
       // default: Spider-Man
       selectModel(MAN.models.find(m => m.name === 'Spider-Man'));
+    }
+    // deep-linked cross-model mode: wait for target rig, then load source clips
+    if (xState.on && xState.srcEntry){
+      for (let i = 0; i < 100 && !mixer; i++) await new Promise(r => setTimeout(r, 100));
+      if (mixer){
+        const data = await xLoadSource(xState.srcEntry);
+        xState.clips = data.clips;
+        buildClipList(data.names, data.clips, true);
+        if (data.clips.length) xPlayClip(0);
+      }
     }
   } catch(e){ showError('Could not load models.json — '+e.message); }
 })();

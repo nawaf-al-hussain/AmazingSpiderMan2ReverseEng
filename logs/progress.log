@@ -52,3 +52,4 @@
 2026-12-21 16:33:27 BUNDLE: RESTORE COMPLETE
 2026-12-21 16:34:07 BUNDLE: log merged into logs/progress.log
 2026-12-21 16:39:11 BUNDLE: lod_data.bin split into 3 parts for the 100MB GitHub cap (rejoin script committed alongside)
+2026-12-21 18:04:50 FEATURE: experimental cross-model animation mode (name-based retargeting, source picker, bind badge)
