@@ -1,0 +1,5 @@
+newmtl money-bag_1_-_Default
+Kd 1 1 1
+Ks 0 0 0
+illum 1
+map_Kd prop_moneybag.png

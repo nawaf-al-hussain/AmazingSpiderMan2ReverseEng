@@ -1,0 +1,53 @@
+newmtl vfx_combat_ground_fight_normalattack02_b3tob4_3_-_Defaultfds
+Kd 0.992157 0.584314 0.270588
+Ks 0 0 0
+illum 1
+map_Kd a6903.png
+
+newmtl vfx_combat_ground_fight_normalattack02_b3tob4_3_-_Defaultfdsfds
+Kd 1 1 1
+Ks 0 0 0
+illum 1
+map_Kd a6903.png
+
+newmtl vfx_combat_ground_fight_normalattack02_b3tob4_3_-_Defaultfdsfdsfds
+Kd 1 0.866667 0.733333
+Ks 0 0 0
+illum 1
+map_Kd a6903.png
+
+newmtl vfx_combat_ground_fight_normalattack02_b3tob4_4_-_Default
+Kd 1 1 1
+Ks 0 0 0
+illum 1
+map_Kd a6903.png
+
+newmtl vfx_combat_ground_fight_normalattack02_b3tob4_4_-_Default1
+Kd 1 1 1
+Ks 0 0 0
+illum 1
+map_Kd ../a6913.png
+
+newmtl vfx_combat_ground_fight_normalattack02_b3tob4_4_-_Defaultfds
+Kd 1 1 1
+Ks 0 0 0
+illum 1
+map_Kd ../a6913.png
+
+newmtl vfx_combat_ground_fight_normalattack02_b3tob4_5_-_Default
+Kd 1 0.294118 0
+Ks 0 0 0
+illum 1
+map_Kd a6903.png
+
+newmtl vfx_combat_ground_fight_normalattack02_b3tob4_5_-_Defaultb
+Kd 1 0.294118 0
+Ks 0 0 0
+illum 1
+map_Kd a6903.png
+
+newmtl vfx_combat_ground_fight_normalattack02_b3tob4_5_-_Defaultdsar
+Kd 1 0.67451 0.388235
+Ks 0 0 0
+illum 1
+map_Kd a6903.png

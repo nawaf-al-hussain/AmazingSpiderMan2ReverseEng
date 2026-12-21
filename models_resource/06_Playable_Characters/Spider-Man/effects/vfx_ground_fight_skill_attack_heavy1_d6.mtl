@@ -1,0 +1,11 @@
+newmtl vfx_ground_fight_skill_attack_heavy1_d6_2_-_De4523277
+Kd 1 1 1
+Ks 0 0 0
+illum 1
+map_Kd a6042.png
+
+newmtl vfx_ground_fight_skill_attack_heavy1_d6_2_-_Defau7851
+Kd 1 1 1
+Ks 0 0 0
+illum 1
+map_Kd a6262.png

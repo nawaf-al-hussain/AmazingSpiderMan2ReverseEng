@@ -1,0 +1,11 @@
+newmtl vfx_greengoblin_device_red__
+Kd 0.921569 0.160784 0.00392156
+Ks 0 0 0
+illum 1
+map_Kd a6911.png
+
+newmtl vfx_greengoblin_device_red__1
+Kd 0.988235 0.341176 0.0588235
+Ks 0 0 0
+illum 1
+map_Kd a6542.png

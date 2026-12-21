@@ -1,0 +1,17 @@
+newmtl mat_a6185
+Kd 1 1 1
+Ks 0 0 0
+illum 1
+map_Kd a6185.png
+
+newmtl mat_a6186
+Kd 1 1 1
+Ks 0 0 0
+illum 1
+map_Kd a6186.png
+
+newmtl mat_a6189
+Kd 1 1 1
+Ks 0 0 0
+illum 1
+map_Kd a6189.png

@@ -1,0 +1,5 @@
+newmtl vfx_kraven_blade_light_5
+Kd 1 1 1
+Ks 0 0 0
+illum 1
+map_Kd a6509.png

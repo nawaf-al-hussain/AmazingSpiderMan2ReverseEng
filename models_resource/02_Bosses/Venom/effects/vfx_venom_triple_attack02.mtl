@@ -1,0 +1,23 @@
+newmtl vfx_venom_triple_attack02_4555788
+Kd 1 1 1
+Ks 0 0 0
+illum 1
+map_Kd a6479.png
+
+newmtl vfx_venom_triple_attack02_555
+Kd 1 1 1
+Ks 0 0 0
+illum 1
+map_Kd a6916.png
+
+newmtl vfx_venom_triple_attack02_62778
+Kd 1 1 1
+Ks 0 0 0
+illum 1
+map_Kd ../a6482.png
+
+newmtl vfx_venom_triple_attack02_62778577
+Kd 1 1 1
+Ks 0 0 0
+illum 1
+map_Kd ../a6482.png

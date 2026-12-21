@@ -1,0 +1,23 @@
+newmtl goblin-halo_1_-_Default
+Kd 1 1 1
+Ks 0 0 0
+illum 1
+map_Kd ../k037_prop_merger_001.png
+
+newmtl goblin-halo_8_-_Defaul
+Kd 0.0470588 1 0
+Ks 0 0 0
+illum 1
+map_Kd ../a6187.png
+
+newmtl goblin-halo_8_-_Default
+Kd 0.4 1 0
+Ks 0 0 0
+illum 1
+map_Kd ../a6186.png
+
+newmtl goblin-halo_8_-_Default121
+Kd 0.670588 0.980392 0.27451
+Ks 0 0 0
+illum 1
+map_Kd ../a6452.png

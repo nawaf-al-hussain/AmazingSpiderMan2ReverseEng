@@ -1,0 +1,17 @@
+newmtl air-boom-break_7_-_Def11
+Kd 1 1 1
+Ks 0 0 0
+illum 1
+map_Kd ../a6482.png
+
+newmtl air-boom-break_7_-_Def1123
+Kd 1 1 1
+Ks 0 0 0
+illum 1
+map_Kd a6103.png
+
+newmtl air-boom-break_7_-_Def11237
+Kd 1 1 1
+Ks 0 0 0
+illum 1
+map_Kd a6103.png

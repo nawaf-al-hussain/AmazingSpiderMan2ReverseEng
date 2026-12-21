@@ -1,0 +1,11 @@
+newmtl vfx_ground_fight_basic_attack_c2_3_-_Default
+Kd 1 1 1
+Ks 0 0 0
+illum 1
+map_Kd a6119.png
+
+newmtl vfx_ground_fight_basic_attack_c2_3_-_Default77
+Kd 1 1 1
+Ks 0 0 0
+illum 1
+map_Kd a6133.png

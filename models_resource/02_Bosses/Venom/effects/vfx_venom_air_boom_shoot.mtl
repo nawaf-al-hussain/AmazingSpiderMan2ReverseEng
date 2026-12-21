@@ -1,0 +1,23 @@
+newmtl vfx_venom_air_boom_shoot_2_-_Defaul8
+Kd 1 1 1
+Ks 0 0 0
+illum 1
+map_Kd a6215.png
+
+newmtl vfx_venom_air_boom_shoot_2_-_Default7
+Kd 1 1 1
+Ks 0 0 0
+illum 1
+map_Kd a6913.png
+
+newmtl vfx_venom_air_boom_shoot_2_-_Default78
+Kd 1 1 1
+Ks 0 0 0
+illum 1
+map_Kd a6913.png
+
+newmtl vfx_venom_air_boom_shoot_Material_15
+Kd 1 1 1
+Ks 0 0 0
+illum 1
+map_Kd a6215.png

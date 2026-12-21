@@ -1,0 +1,17 @@
+newmtl vfx_electric_baton_strong_0
+Kd 1 1 1
+Ks 0 0 0
+illum 1
+map_Kd a6186.png
+
+newmtl vfx_electric_baton_strong_1_-_Default
+Kd 1 1 1
+Ks 0 0 0
+illum 1
+map_Kd a6186.png
+
+newmtl vfx_electric_baton_strong_mat
+Kd 1 1 1
+Ks 0 0 0
+illum 1
+map_Kd a6542.png

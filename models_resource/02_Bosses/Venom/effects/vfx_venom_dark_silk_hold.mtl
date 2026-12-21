@@ -1,0 +1,35 @@
+newmtl vfx_venom_dark_silk_hold_5678
+Kd 1 1 1
+Ks 0 0 0
+illum 1
+map_Kd a6459.png
+
+newmtl vfx_venom_dark_silk_hold_5688111
+Kd 1 1 1
+Ks 0 0 0
+illum 1
+map_Kd a6474.png
+
+newmtl vfx_venom_dark_silk_hold_568888
+Kd 1 1 1
+Ks 0 0 0
+illum 1
+map_Kd a6458.png
+
+newmtl vfx_venom_dark_silk_hold_56899
+Kd 1 1 1
+Ks 0 0 0
+illum 1
+map_Kd a6459.png
+
+newmtl vfx_venom_dark_silk_hold_8888
+Kd 1 1 1
+Ks 0 0 0
+illum 1
+map_Kd a6473.png
+
+newmtl vfx_venom_dark_silk_hold_88989
+Kd 1 1 1
+Ks 0 0 0
+illum 1
+map_Kd a6459.png

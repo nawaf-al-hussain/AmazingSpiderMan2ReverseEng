@@ -1,0 +1,17 @@
+newmtl vfx_ground_fight_skill_attack_float1_f6_0_-_Default
+Kd 1 0.972549 0.686275
+Ks 0 0 0
+illum 1
+map_Kd a6909.png
+
+newmtl vfx_ground_fight_skill_attack_float1_f6_1
+Kd 1 0.980392 0.803922
+Ks 0 0 0
+illum 1
+map_Kd a6909.png
+
+newmtl vfx_ground_fight_skill_attack_float1_f6_mat
+Kd 1 0.92549 0.572549
+Ks 0 0 0
+illum 1
+map_Kd a6908.png

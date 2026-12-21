@@ -1,0 +1,17 @@
+newmtl vfx_goblin_plane_laser_3
+Kd 1 1 1
+Ks 0 0 0
+illum 1
+map_Kd a6523.png
+
+newmtl vfx_goblin_plane_laser_4
+Kd 1 1 1
+Ks 0 0 0
+illum 1
+map_Kd a6522.png
+
+newmtl vfx_goblin_plane_laser_mat
+Kd 1 0.996078 0.694118
+Ks 0 0 0
+illum 1
+map_Kd a6521.png

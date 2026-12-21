@@ -1,0 +1,17 @@
+newmtl vfx_venom_combat_darkweb_hit_2_-_Default
+Kd 1 1 1
+Ks 0 0 0
+illum 1
+map_Kd a6911.png
+
+newmtl vfx_venom_combat_darkweb_hit_4_-_Default
+Kd 1 1 1
+Ks 0 0 0
+illum 1
+map_Kd a6479.png
+
+newmtl vfx_venom_combat_darkweb_hit_mat
+Kd 1 1 1
+Ks 0 0 0
+illum 1
+map_Kd a6902.png

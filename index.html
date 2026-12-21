@@ -1,0 +1,416 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TASM2 Mobile — Model &amp; Animation Viewer</title>
+<style>
+  :root{
+    --bg:#0c0c0e; --bg2:#141418; --bg3:#1c1c22; --line:#2a2a33;
+    --txt:#e8e8ec; --txt2:#9a9aa6; --acc:#e23636; --acc2:#ff6b6b;
+    --ok:#3ecf6f; --mono:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html,body{height:100%}
+  body{background:var(--bg);color:var(--txt);font:14px/1.45 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;overflow:hidden}
+  #app{display:grid;grid-template-rows:48px 1fr;grid-template-columns:280px 1fr 300px;height:100%}
+  /* header */
+  header{grid-column:1/4;display:flex;align-items:center;gap:12px;padding:0 14px;background:var(--bg2);border-bottom:1px solid var(--line)}
+  header .logo{font-weight:800;letter-spacing:.4px;font-size:15px}
+  header .logo b{color:var(--acc)}
+  header .stats{color:var(--txt2);font-size:12px}
+  header .gh{margin-left:auto;color:var(--txt2);font-size:12px;text-decoration:none;border:1px solid var(--line);border-radius:8px;padding:5px 10px}
+  header .gh:hover{color:var(--txt);border-color:var(--acc)}
+  #btnSidebar,#btnAnims{display:none;background:none;border:1px solid var(--line);color:var(--txt);border-radius:8px;padding:5px 9px;cursor:pointer;font-size:14px}
+  /* sidebar */
+  #sidebar{background:var(--bg2);border-right:1px solid var(--line);display:flex;flex-direction:column;min-height:0}
+  .searchWrap{padding:10px;border-bottom:1px solid var(--line)}
+  #search{width:100%;background:var(--bg3);border:1px solid var(--line);color:var(--txt);border-radius:8px;padding:8px 10px;font-size:13px;outline:none}
+  #search:focus{border-color:var(--acc)}
+  #tree{flex:1;overflow-y:auto;padding:6px 6px 16px}
+  .catHead{display:flex;justify-content:space-between;align-items:center;padding:8px 10px 4px;color:var(--txt2);font-size:11px;text-transform:uppercase;letter-spacing:.8px;cursor:pointer;user-select:none}
+  .catHead:hover{color:var(--txt)}
+  .catHead .cnt{font-size:10px;background:var(--bg3);border-radius:8px;padding:1px 7px}
+  .model{padding:7px 10px;border-radius:8px;cursor:pointer;display:flex;align-items:center;gap:8px}
+  .model:hover{background:var(--bg3)}
+  .model.active{background:var(--acc);color:#fff}
+  .model .nm{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-size:13px}
+  .model .bd{font-size:10px;color:var(--txt2);background:var(--bg3);border-radius:8px;padding:1px 6px;font-family:var(--mono)}
+  .model.active .bd{background:rgba(0,0,0,.25);color:#fff}
+  /* viewport */
+  #stage{position:relative;min-width:0;min-height:0;background:radial-gradient(1200px 700px at 50% 30%,#17171d 0%,var(--bg) 70%)}
+  #gl{width:100%;height:100%;display:block;touch-action:none}
+  #toolbar{position:absolute;top:10px;left:10px;display:flex;gap:6px;flex-wrap:wrap;max-width:calc(100% - 20px)}
+  .tbtn{background:rgba(20,20,24,.85);border:1px solid var(--line);color:var(--txt2);border-radius:8px;padding:6px 10px;font-size:12px;cursor:pointer;backdrop-filter:blur(4px)}
+  .tbtn:hover{color:var(--txt)}
+  .tbtn.on{color:#fff;border-color:var(--acc);background:rgba(226,54,54,.25)}
+  #hud{position:absolute;left:12px;bottom:10px;color:var(--txt2);font-size:11px;font-family:var(--mono);pointer-events:none;max-width:70%}
+  #overlay{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;background:rgba(12,12,14,.82);backdrop-filter:blur(3px);z-index:5}
+  #overlay .spin{width:38px;height:38px;border-radius:50%;border:3px solid var(--line);border-top-color:var(--acc);animation:sp 1s linear infinite}
+  @keyframes sp{to{transform:rotate(360deg)}}
+  #overlay .msg{color:var(--txt2);font-size:13px;max-width:80%;text-align:center}
+  #overlay .bar{width:min(300px,60vw);height:5px;background:var(--bg3);border-radius:3px;overflow:hidden}
+  #overlay .bar i{display:block;height:100%;width:0;background:var(--acc);transition:width .2s}
+  /* animation panel */
+  #anims{background:var(--bg2);border-left:1px solid var(--line);display:flex;flex-direction:column;min-height:0}
+  .secT{padding:10px 12px 6px;color:var(--txt2);font-size:11px;text-transform:uppercase;letter-spacing:.8px}
+  #partSel{margin:0 12px 8px;width:calc(100% - 24px);background:var(--bg3);border:1px solid var(--line);color:var(--txt);border-radius:8px;padding:7px 8px;font-size:12px;outline:none}
+  .ctrls{display:flex;flex-wrap:wrap;gap:6px;padding:0 12px 8px}
+  .cbtn{flex:1 1 auto;background:var(--bg3);border:1px solid var(--line);color:var(--txt);border-radius:8px;padding:7px 10px;font-size:12px;cursor:pointer;white-space:nowrap}
+  .cbtn:hover{border-color:var(--acc)}
+  .cbtn.primary{background:var(--acc);border-color:var(--acc);color:#fff;font-weight:700}
+  .cbtn.primary.paused{background:var(--bg3);color:var(--txt);border-color:var(--line);font-weight:400}
+  .rowline{display:flex;align-items:center;gap:10px;padding:0 12px 8px;color:var(--txt2);font-size:12px}
+  .rowline input[type=range]{flex:1;accent-color:var(--acc)}
+  .rowline label{display:flex;align-items:center;gap:5px;cursor:pointer;user-select:none}
+  #clipSearch{margin:0 12px 8px;width:calc(100% - 24px);background:var(--bg3);border:1px solid var(--line);color:var(--txt);border-radius:8px;padding:7px 10px;font-size:12px;outline:none}
+  #clips{flex:1;overflow-y:auto;padding:0 6px 14px}
+  .clip{padding:6px 10px;border-radius:8px;cursor:pointer;font-family:var(--mono);font-size:12px;color:var(--txt2);display:flex;gap:8px;align-items:center}
+  .clip:hover{background:var(--bg3);color:var(--txt)}
+  .clip.active{background:var(--acc);color:#fff}
+  .clip .dur{margin-left:auto;font-size:10px;opacity:.7}
+  #empty{margin:auto;text-align:center;color:var(--txt2);padding:20px;font-size:13px;line-height:1.7}
+  #empty b{color:var(--txt)}
+  ::-webkit-scrollbar{width:9px;height:9px}
+  ::-webkit-scrollbar-thumb{background:var(--bg3);border-radius:5px}
+  ::-webkit-scrollbar-thumb:hover{background:#2f2f3a}
+  /* responsive */
+  @media (max-width:960px){
+    #app{grid-template-columns:1fr;grid-template-rows:48px 1fr}
+    #sidebar{position:fixed;z-index:30;top:48px;bottom:0;width:min(320px,85vw);transform:translateX(-105%);transition:transform .25s;box-shadow:0 0 40px #000}
+    #sidebar.open{transform:none}
+    #anims{position:fixed;z-index:30;right:0;top:48px;bottom:0;width:min(340px,88vw);transform:translateX(105%);transition:transform .25s;box-shadow:0 0 40px #000}
+    #anims.open{transform:none}
+    #btnSidebar,#btnAnims{display:inline-block}
+    header .stats{display:none}
+  }
+</style>
+</head>
+<body>
+<div id="app">
+  <header>
+    <button id="btnSidebar" title="Models">☰</button>
+    <div class="logo">TASM2 <b>Mobile</b> Viewer</div>
+    <div class="stats" id="stats"></div>
+    <button id="btnAnims" title="Animations">🎬</button>
+    <a class="gh" href="https://github.com/nawaf-al-hussain/AmazingSpiderMan2ReverseEng" target="_blank" rel="noopener">repo ↗</a>
+  </header>
+
+  <aside id="sidebar">
+    <div class="searchWrap"><input id="search" type="search" placeholder="Search 73 models…" autocomplete="off"></div>
+    <div id="tree"></div>
+  </aside>
+
+  <main id="stage">
+    <canvas id="gl"></canvas>
+    <div id="toolbar">
+      <button class="tbtn" id="bWire">wireframe</button>
+      <button class="tbtn" id="bSkel">skeleton</button>
+      <button class="tbtn on" id="bGrid">grid</button>
+      <button class="tbtn" id="bRot">auto-rotate</button>
+      <button class="tbtn" id="bReset">reset view</button>
+    </div>
+    <div id="hud"></div>
+    <div id="overlay"><div class="spin"></div><div class="msg" id="ovMsg">Loading library…</div><div class="bar"><i id="ovBar"></i></div></div>
+  </main>
+
+  <aside id="anims">
+    <div class="secT">Part</div>
+    <select id="partSel"></select>
+    <div class="ctrls">
+      <button class="cbtn primary" id="bPlay">▶ Play</button>
+      <button class="cbtn" id="bStop">■ Stop</button>
+    </div>
+    <div class="rowline">
+      <span>speed</span><input id="speed" type="range" min="0.1" max="3" step="0.05" value="1"><span id="spdV" style="font-family:var(--mono)">1.0×</span>
+      <label><input id="loop" type="checkbox" checked> loop</label>
+    </div>
+    <div class="secT">Animations <span id="animCnt" style="text-transform:none"></span></div>
+    <input id="clipSearch" type="search" placeholder="Filter clips…" autocomplete="off">
+    <div id="clips"><div id="empty">Select a model from the list.<br>Models with <b>-animations.gltf</b> expose their skeletal clips here — click one to play it.</div></div>
+  </aside>
+</div>
+
+<script type="importmap">
+{"imports":{
+  "three":"https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js",
+  "three/addons/":"https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"
+}}
+</script>
+<script type="module">
+import * as THREE from 'three';
+import {OrbitControls} from 'three/addons/controls/OrbitControls.js';
+import {GLTFLoader} from 'three/addons/loaders/GLTFLoader.js';
+import {OBJLoader} from 'three/addons/loaders/OBJLoader.js';
+import {MTLLoader} from 'three/addons/loaders/MTLLoader.js';
+import {ColladaLoader} from 'three/addons/loaders/ColladaLoader.js';
+
+const $ = id => document.getElementById(id);
+const ov = $('overlay'), ovMsg = $('ovMsg'), ovBar = $('ovBar');
+
+/* ---------- three.js scene ---------- */
+const canvas = $('gl');
+const renderer = new THREE.WebGLRenderer({canvas, antialias:true});
+renderer.setPixelRatio(Math.min(devicePixelRatio, 2));
+renderer.outputColorSpace = THREE.SRGBColorSpace;
+const scene = new THREE.Scene();
+const camera = new THREE.PerspectiveCamera(50, 1, 0.01, 5000);
+const controls = new OrbitControls(camera, canvas);
+controls.enableDamping = true; controls.dampingFactor = .08;
+scene.add(new THREE.HemisphereLight(0xbfc8ff, 0x33302e, 1.1));
+const d1 = new THREE.DirectionalLight(0xffffff, 2.2); d1.position.set(3, 6, 4); scene.add(d1);
+const d2 = new THREE.DirectionalLight(0x88aaff, .8); d2.position.set(-4, 2, -5); scene.add(d2);
+let grid = null, skelHelper = null, modelRoot = null, mixer = null, clipActions = [];
+let current = {entry:null, part:-1, activeClip:-1, playing:false, speed:1, loop:true};
+
+function resize(){
+  const w = $('stage').clientWidth, h = $('stage').clientHeight;
+  renderer.setSize(w, h, false); camera.aspect = w/h; camera.updateProjectionMatrix();
+}
+addEventListener('resize', resize);
+
+const clock = new THREE.Clock();
+renderer.setAnimationLoop(() => { mixer && mixer.update(clock.getDelta()); controls.update(); renderer.render(scene, camera); });
+
+function disposeTree(o){
+  o.traverse(n => {
+    if (n.geometry) n.geometry.dispose();
+    const ms = Array.isArray(n.material) ? n.material : (n.material ? [n.material] : []);
+    ms.forEach(m => { for (const k in m) { const v = m[k]; if (v && v.isTexture) v.dispose(); } m.dispose(); });
+  });
+}
+function clearModel(){
+  if (mixer) { mixer.stopAllAction(); mixer = null; }
+  clipActions = [];
+  if (skelHelper) { scene.remove(skelHelper); skelHelper = null; }
+  if (grid) { scene.remove(grid); grid.geometry.dispose(); grid.material.dispose(); grid = null; }
+  if (modelRoot) { scene.remove(modelRoot); disposeTree(modelRoot); modelRoot = null; }
+  current.activeClip = -1; current.playing = false; setPlayBtn(false);
+}
+function fitCamera(){
+  const box = new THREE.Box3().setFromObject(modelRoot);
+  const c = box.getCenter(new THREE.Vector3()), s = box.getSize(new THREE.Vector3());
+  const r = Math.max(s.x, s.y, s.z) * .5 || 1;
+  camera.position.copy(c).add(new THREE.Vector3(r*2.2, r*1.4, r*2.6));
+  controls.target.copy(c);
+  camera.near = r/100; camera.far = r*100; camera.updateProjectionMatrix();
+  grid = new THREE.GridHelper(Math.ceil(r*4), 24, 0x3a3a44, 0x232329);
+  grid.position.y = box.min.y;
+  if ($('bGrid').classList.contains('on')) scene.add(grid);
+}
+
+/* ---------- loaders ---------- */
+const gltfLoader = new GLTFLoader();
+const objLoader = new OBJLoader();
+const daeLoader = new ColladaLoader();
+
+function loadGLTF(url){
+  return new Promise((res, rej) => gltfLoader.load(url, g => res(g), ev => {
+    if (ev.total) { const p = Math.round(ev.loaded/ev.total*100); ovBar.style.width = p+'%'; ovMsg.textContent = 'Downloading '+p+'%'; }
+  }, rej));
+}
+async function loadPart(entry, gi){
+  const g = entry.gltfs[gi];
+  if (!g) return loadStatic(entry);
+  showOv('Loading '+g.path);
+  try {
+    const gltf = await loadGLTF(entry.dir + '/' + g.path);
+    clearModel();
+    modelRoot = gltf.scene; scene.add(modelRoot);
+    mixer = new THREE.AnimationMixer(modelRoot);
+    clipActions = gltf.animations.map(c => mixer.clipAction(c));
+    fitCamera();
+    buildClipList(g.anims, gltf.animations);
+    current.entry = entry; current.part = gi;
+    applyToggles();
+    hideOv();
+    if (g.anims.length && clipActions.length) playClip(0);
+    updateHash(entry, gi);
+  } catch(e){ showError('Failed to load '+g.path+' — '+e.message); }
+}
+async function loadStatic(entry){
+  showOv('Loading '+ (entry.dae || entry.obj));
+  try {
+    clearModel();
+    if (entry.obj) {
+      if (entry.mtl) {
+        const mtl = await new MTLLoader().setPath(entry.dir + '/').loadAsync(entry.mtl);
+        mtl.preload(); objLoader.setMaterials(mtl);
+      }
+      const obj = await objLoader.setPath(entry.dir + '/').loadAsync(entry.obj);
+      modelRoot = obj;
+    } else {
+      const col = await daeLoader.loadAsync(entry.dir + '/' + entry.dae);
+      modelRoot = col.scene;
+    }
+    scene.add(modelRoot);
+    fitCamera(); buildClipList([], []); current.entry = entry; current.part = -1;
+    applyToggles(); hideOv(); updateHash(entry, -1);
+  } catch(e){ showError('Failed to load static model — '+e.message); }
+}
+
+/* ---------- playback ---------- */
+function playClip(i){
+  if (!mixer || !clipActions[i]) return;
+  clipActions.forEach(a => a.fadeOut(.15));
+  const a = clipActions[i];
+  a.reset().setEffectiveTimeScale(1).setEffectiveWeight(1)
+    .setLoop(current.loop ? THREE.LoopRepeat : THREE.LoopOnce).fadeIn(.2).play();
+  a.clampWhenFinished = !current.loop;
+  current.activeClip = i; current.playing = true; setPlayBtn(true);
+  markClips();
+  mixer.timeScale = current.speed;
+}
+function setPlayBtn(playing){
+  const b = $('bPlay');
+  b.textContent = playing ? '⏸ Pause' : '▶ Play';
+  b.classList.toggle('paused', !playing);
+}
+$('bPlay').onclick = () => {
+  if (!mixer || !clipActions.length) return;
+  if (current.playing) { mixer.timeScale = 0; current.playing = false; setPlayBtn(false); }
+  else { if (current.activeClip < 0) { playClip(0); return; } mixer.timeScale = current.speed; current.playing = true; setPlayBtn(true); }
+};
+$('bStop').onclick = () => { if (mixer) { mixer.stopAllAction(); current.playing = false; setPlayBtn(false); markClips(); } };
+$('speed').oninput = e => { current.speed = +e.target.value; $('spdV').textContent = current.speed.toFixed(1)+'×'; if (mixer && current.playing) mixer.timeScale = current.speed; };
+$('loop').onchange = e => {
+  current.loop = e.target.checked;
+  if (current.activeClip >= 0 && clipActions[current.activeClip]) {
+    const a = clipActions[current.activeClip];
+    a.setLoop(current.loop ? THREE.LoopRepeat : THREE.LoopOnce); a.clampWhenFinished = !current.loop;
+  }
+};
+
+/* ---------- UI build ---------- */
+let MAN = null;
+const catEls = new Map();
+function buildTree(){
+  const tree = $('tree'); tree.innerHTML = '';
+  const q = $('search').value.trim().toLowerCase();
+  MAN.categories.forEach(c => {
+    const items = MAN.models.filter(m => m.category === c.name &&
+      (!q || m.name.toLowerCase().includes(q) || c.name.toLowerCase().includes(q)));
+    if (!items.length) return;
+    const head = document.createElement('div');
+    head.className = 'catHead';
+    head.innerHTML = `<span>${c.name}</span><span class="cnt">${items.length}</span>`;
+    const wrap = document.createElement('div');
+    const open = !q;
+    wrap.style.display = open ? '' : 'none';
+    head.onclick = () => wrap.style.display = wrap.style.display ? '' : 'none';
+    items.forEach(m => {
+      const clips = m.gltfs.length ? m.gltfs[0].anims.length : 0;
+      const el = document.createElement('div');
+      el.className = 'model'; el.dataset.name = m.name;
+      el.innerHTML = `<span class="nm">${m.name}</span><span class="bd">${clips ? clips+' anim' : (m.dae ? 'dae' : 'obj')}</span>`;
+      el.onclick = () => selectModel(m);
+      wrap.appendChild(el);
+    });
+    tree.appendChild(head); tree.appendChild(wrap);
+    catEls.set(c.name, head);
+  });
+}
+function selectModel(m){
+  document.querySelectorAll('.model').forEach(e => e.classList.toggle('active', e.dataset.name === m.name));
+  if (innerWidth <= 960) $('sidebar').classList.remove('open');
+  // part selector
+  const ps = $('partSel'); ps.innerHTML = '';
+  m.gltfs.forEach((g, i) => {
+    const o = document.createElement('option');
+    const label = g.path.includes('/') ? g.path.split('/').pop().replace('-animations.gltf','') : 'Main model';
+    o.value = i; o.textContent = label + (g.anims.length ? ` · ${g.anims.length} anim` : ' · static');
+    ps.appendChild(o);
+  });
+  if (m.dae || m.obj) {
+    const o = document.createElement('option');
+    o.value = 'static'; o.textContent = (m.obj ? 'OBJ' : 'DAE') + ' (static)';
+    ps.appendChild(o);
+  }
+  if (m.gltfs.length) loadPart(m, 0); else loadStatic(m);
+}
+$('partSel').onchange = e => {
+  const v = e.target.value;
+  if (v === 'static') loadStatic(current.entry); else loadPart(current.entry, +v);
+};
+function buildClipList(names, clips){
+  const box = $('clips'); box.innerHTML = '';
+  $('animCnt').textContent = names.length ? `(${names.length})` : '';
+  if (!names.length) { box.innerHTML = '<div id="empty">This part has no animation clips.</div>'; return; }
+  names.forEach((nm, i) => {
+    const el = document.createElement('div');
+    el.className = 'clip'; el.dataset.i = i;
+    const dur = clips && clips[i] ? clips[i].duration : null;
+    el.innerHTML = `<span>${nm}</span><span class="dur">${dur ? dur.toFixed(2)+'s' : ''}</span>`;
+    el.onclick = () => playClip(i);
+    box.appendChild(el);
+  });
+}
+function markClips(){
+  document.querySelectorAll('.clip').forEach(e => e.classList.toggle('active', +e.dataset.i === current.activeClip));
+}
+$('clipSearch').oninput = e => {
+  const q = e.target.value.toLowerCase();
+  document.querySelectorAll('.clip').forEach(el => el.style.display = el.textContent.toLowerCase().includes(q) ? '' : 'none');
+};
+$('search').oninput = buildTree;
+
+/* ---------- toolbar toggles ---------- */
+function applyToggles(){
+  const wire = $('bWire').classList.contains('on');
+  modelRoot && modelRoot.traverse(n => {
+    const ms = Array.isArray(n.material) ? n.material : (n.material ? [n.material] : []);
+    ms.forEach(m => { if ('wireframe' in m) m.wireframe = wire; });
+  });
+  if (skelHelper) { scene.remove(skelHelper); skelHelper = null; }
+  if ($('bSkel').classList.contains('on') && modelRoot) { skelHelper = new THREE.SkeletonHelper(modelRoot); scene.add(skelHelper); }
+}
+function tgl(btn){ $(btn).classList.toggle('on'); modelRoot && applyToggles(); }
+$('bWire').onclick = () => tgl('bWire');
+$('bSkel').onclick = () => tgl('bSkel');
+$('bGrid').onclick = () => { $('bGrid').classList.toggle('on'); grid && (grid.visible = $('bGrid').classList.contains('on')); };
+$('bRot').onclick = () => { $('bRot').classList.toggle('on'); controls.autoRotate = $('bRot').classList.contains('on'); controls.autoRotateSpeed = 2; };
+$('bReset').onclick = () => modelRoot && fitCamera();
+
+/* ---------- overlay ---------- */
+function showOv(msg){ ov.style.display = 'flex'; ovMsg.textContent = msg; ovBar.style.width = '0'; }
+function hideOv(){ ov.style.display = 'none'; }
+function showError(msg){ ovMsg.textContent = msg; ovBar.style.width = '0'; ov.querySelector('.spin').style.display = 'none'; setTimeout(hideOv, 4000); }
+
+/* ---------- mobile drawers ---------- */
+$('btnSidebar').onclick = () => { $('sidebar').classList.toggle('open'); $('anims').classList.remove('open'); };
+$('btnAnims').onclick = () => { $('anims').classList.toggle('open'); $('sidebar').classList.remove('open'); };
+
+/* ---------- hash deep link ---------- */
+function updateHash(entry, gi){
+  const h = '#model=' + encodeURIComponent(entry.name) + (gi >= 0 && entry.gltfs[gi] && gi > 0 ? '&part=' + gi : '');
+  history.replaceState(null, '', h);
+}
+async function fromHash(){
+  const h = new URLSearchParams(location.hash.slice(1));
+  const nm = h.get('model');
+  if (!nm || !MAN) return false;
+  const e = MAN.models.find(m => m.name.toLowerCase() === nm.toLowerCase());
+  if (!e) return false;
+  selectModel(e);
+  const p = h.get('part');
+  if (p !== null && +p > 0 && e.gltfs[+p]) loadPart(e, +p);
+  return true;
+}
+
+/* ---------- boot ---------- */
+(async () => {
+  resize();
+  try {
+    showOv('Loading manifest…');
+    MAN = await (await fetch('models.json')).json();
+    $('stats').textContent = `${MAN.stats.models} models · ${MAN.stats.totalAnimations.toLocaleString()} animation clips · ${MAN.stats.gltfModels} rigged`;
+    buildTree();
+    if (!(await fromHash())) {
+      // default: Spider-Man
+      selectModel(MAN.models.find(m => m.name === 'Spider-Man'));
+    }
+  } catch(e){ showError('Could not load models.json — '+e.message); }
+})();
+</script>
+</body>
+</html>

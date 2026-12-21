@@ -1,0 +1,17 @@
+newmtl vfx_kraven_blade_scratch_5
+Kd 1 1 1
+Ks 0 0 0
+illum 1
+map_Kd a6914.png
+
+newmtl vfx_kraven_blade_scratch_8_-_Default
+Kd 1 1 1
+Ks 0 0 0
+illum 1
+map_Kd a6914.png
+
+newmtl vfx_kraven_blade_scratch_mat
+Kd 1 1 1
+Ks 0 0 0
+illum 1
+map_Kd a6914.png
