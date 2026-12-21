@@ -1,0 +1,17 @@
+newmtl vfx_ground_fight_hold_web_weball_1_-_Default
+Kd 0.819608 0.823529 0.807843
+Ks 0 0 0
+illum 1
+map_Kd a6907.png
+
+newmtl vfx_ground_fight_hold_web_weball_2
+Kd 0.745098 0.737255 0.658824
+Ks 0 0 0
+illum 1
+map_Kd a6907.png
+
+newmtl vfx_ground_fight_hold_web_weball_23
+Kd 0.811765 0.815686 0.784314
+Ks 0 0 0
+illum 1
+map_Kd a6907.png

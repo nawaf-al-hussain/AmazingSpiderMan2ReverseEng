@@ -1,0 +1,47 @@
+newmtl vfx_ground_fight_finishmove01_a1toa2_0_-_Default
+Kd 1 1 1
+Ks 0 0 0
+illum 1
+map_Kd a6911.png
+
+newmtl vfx_ground_fight_finishmove01_a1toa2_1_-_Default
+Kd 1 1 0.898039
+Ks 0 0 0
+illum 1
+map_Kd a6903.png
+
+newmtl vfx_ground_fight_finishmove01_a1toa2_2_-_Default
+Kd 1 0.964706 0.85098
+Ks 0 0 0
+illum 1
+map_Kd a6906.png
+
+newmtl vfx_ground_fight_finishmove01_a1toa2_4_-_Defaultfd
+Kd 1 0.905882 0.615686
+Ks 0 0 0
+illum 1
+map_Kd a6042.png
+
+newmtl vfx_ground_fight_finishmove01_a1toa2_4_-_Dfdsefault
+Kd 1 0.996078 0.909804
+Ks 0 0 0
+illum 1
+map_Kd a6585.png
+
+newmtl vfx_ground_fight_finishmove01_a1toa2_8_-_Default
+Kd 0.996078 0.882353 0.435294
+Ks 0 0 0
+illum 1
+map_Kd a6906.png
+
+newmtl vfx_ground_fight_finishmove01_a1toa2_9_-_Default
+Kd 1 1 1
+Ks 0 0 0
+illum 1
+map_Kd a6911.png
+
+newmtl vfx_ground_fight_finishmove01_a1toa2_mat
+Kd 1 0.937255 0.784314
+Ks 0 0 0
+illum 1
+map_Kd a6585.png

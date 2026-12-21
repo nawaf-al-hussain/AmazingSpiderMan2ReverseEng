@@ -1,0 +1,23 @@
+newmtl vfx_ground_fight_skill_attack_speed1_d4_2_-_Def1
+Kd 1 1 1
+Ks 0 0 0
+illum 1
+map_Kd a6262.png
+
+newmtl vfx_ground_fight_skill_attack_speed1_d4_2_-_Def55
+Kd 1 1 1
+Ks 0 0 0
+illum 1
+map_Kd a6042.png
+
+newmtl vfx_ground_fight_skill_attack_speed1_d4_2_-_Default
+Kd 1 1 1
+Ks 0 0 0
+illum 1
+map_Kd a6262.png
+
+newmtl vfx_ground_fight_skill_attack_speed1_d4_2_-_Default11
+Kd 1 1 1
+Ks 0 0 0
+illum 1
+map_Kd a6042.png

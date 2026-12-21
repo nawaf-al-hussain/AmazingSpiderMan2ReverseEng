@@ -1,0 +1,28 @@
+newmtl vfx_ground_fight_ha01_shield_enemy_hit_0_-_Default
+Kd 1 1 1
+Ks 0 0 0
+illum 1
+
+newmtl vfx_ground_fight_ha01_shield_enemy_hit_1_-_Default
+Kd 1 1 1
+Ks 0 0 0
+illum 1
+map_Kd a6411.png
+
+newmtl vfx_ground_fight_ha01_shield_enemy_hit_2_-_Default
+Kd 1 0.996078 0.917647
+Ks 0 0 0
+illum 1
+map_Kd a6908.png
+
+newmtl vfx_ground_fight_ha01_shield_enemy_hit_3_-_Default
+Kd 1 1 1
+Ks 0 0 0
+illum 1
+map_Kd a6908.png
+
+newmtl vfx_ground_fight_ha01_shield_enemy_hit_5
+Kd 1 0.988235 0.85098
+Ks 0 0 0
+illum 1
+map_Kd a6416.png

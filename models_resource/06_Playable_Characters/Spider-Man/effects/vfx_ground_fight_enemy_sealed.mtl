@@ -1,0 +1,17 @@
+newmtl vfx_ground_fight_enemy_sealed_1
+Kd 1 1 1
+Ks 0 0 0
+illum 1
+map_Kd a6907.png
+
+newmtl vfx_ground_fight_enemy_sealed_2
+Kd 1 1 1
+Ks 0 0 0
+illum 1
+map_Kd ../a6910.png
+
+newmtl vfx_ground_fight_enemy_sealed_mat
+Kd 1 1 1
+Ks 0 0 0
+illum 1
+map_Kd a6907.png

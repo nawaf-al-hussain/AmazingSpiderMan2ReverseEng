@@ -1,0 +1,17 @@
+newmtl vfx_ground_fight_skill_attack_range2_e5_2
+Kd 1 1 1
+Ks 0 0 0
+illum 1
+map_Kd a6909.png
+
+newmtl vfx_ground_fight_skill_attack_range2_e5_22
+Kd 1 1 1
+Ks 0 0 0
+illum 1
+map_Kd a6909.png
+
+newmtl vfx_ground_fight_skill_attack_range2_e5_228
+Kd 1 1 1
+Ks 0 0 0
+illum 1
+map_Kd a6909.png

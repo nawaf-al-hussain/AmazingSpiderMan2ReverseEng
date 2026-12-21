@@ -1,0 +1,35 @@
+newmtl vfx_ground_fight_hold_web_weball_hand_1
+Kd 0.694118 0.690196 0.67451
+Ks 0 0 0
+illum 1
+map_Kd ../a6913.png
+
+newmtl vfx_ground_fight_hold_web_weball_hand_2
+Kd 0.878431 0.870588 0.847059
+Ks 0 0 0
+illum 1
+map_Kd ../a6913.png
+
+newmtl vfx_ground_fight_hold_web_weball_hand_3
+Kd 0.878431 0.870588 0.847059
+Ks 0 0 0
+illum 1
+map_Kd ../a6913.png
+
+newmtl vfx_ground_fight_hold_web_weball_hand_4
+Kd 0.929412 0.929412 0.92549
+Ks 0 0 0
+illum 1
+map_Kd ../a6913.png
+
+newmtl vfx_ground_fight_hold_web_weball_hand_9_-_Default
+Kd 1 1 1
+Ks 0 0 0
+illum 1
+map_Kd ../a6913.png
+
+newmtl vfx_ground_fight_hold_web_weball_hand_mat
+Kd 0.682353 0.658824 0.592157
+Ks 0 0 0
+illum 1
+map_Kd ../a6913.png
