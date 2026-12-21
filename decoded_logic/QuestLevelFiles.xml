@@ -1,0 +1,135 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<attributes>
+  <group name="FileList">
+    <string name="DummyQuest"                                 value=""/>
+    <string name="CollectionMission001MysteryItem"            value="level_01_CollectionMission001MysteryItem"/>
+	<string name="CollectionMission002DestoyBox"              value="level_01_CollectionMission002DestoyBox"/>
+	<string name="CollectionMission003CollectDailyBugle"      value="level_01_CollectionMission003CollectDailyBugle"/>
+	<string name="CollectionMission004CollectionRihino"       value="level_01_CollectionMission004CollectionRihino"/>
+	<string name="CollectionMission005CollectionPumpkin"      value="level_01_CollectionMission005CollectionPumpkin"/>
+	<string name="CollectionMission006DamageElecBox"      	  value="level_01_CollectionMission006DamageElecBox"/>
+	<string name="CollectionMission007BlackCatPhoto"          value="level_01_CollectionMission007BlackCatPhoto"/>
+	<string name="CollectionMission008Venom"      			  value="level_01_CollectionMission008Venom"/>
+	<string name="CollectionMission009Screwball"      		  value="level_01_CollectionMission009Screwball"/>
+
+	<string name="KeyCollectionMission001MechanicalPart"      value="level_01_KeyCollectionMission001MechanicalPart"/>
+	
+    <string name="MainMission001"                             value="level_01_MainMission001"/>
+    <string name="MainMission002"                             value="level_01_MainMission002"/>
+	<string name="MainMission003"                             value="level_01_MainMission003"/>
+	<string name="MainMission004"                             value="level_01_MainMission004"/>
+	<string name="MainMission005"                             value="level_01_MainMission005"/>
+	<string name="MainMission006"                             value="level_01_MainMission006"/>
+	<string name="MainMission007"                             value="level_01_MainMission007"/>
+	<string name="MainMission008"                             value="level_01_MainMission008"/>
+	<string name="MainMission009"                             value="level_01_MainMission009"/>
+    <string name="SideMission001Collection"                   value="level_01_SideMission001Collection"/>
+    <string name="SideMission002DamageElectricity"            value="level_01_SideMission002DamageElectricity"/>
+    <string name="SideMission003MysteryPerson"                value="level_01_SideMission003MysteryPerson"/>
+	<string name="SideMission004AttemptedRobbery"             value="level_01_SideMission004AttemptedRobbery"/>
+    <string name="SideMission005ChaseFight"                   value="level_01_SideMission005ChaseFight"/>
+	<string name="SideMission006Accident"                     value="level_01_SideMission006Accident"/>
+    <string name="SideMission007ElectricBox"                  value="level_01_SideMission007ElectricBox"/>
+	<string name="SideMission008ElectricBox"                  value="level_01_SideMission008ElectricBox"/>
+	<string name="SideMission009ElectricBox"                  value="level_01_SideMission009ElectricBox"/>
+	<string name="SideMission010ElectricBox"                  value="level_01_SideMission010ElectricBox"/>
+	<string name="SideMission011ElectricBox"                  value="level_01_SideMission011ElectricBox"/>
+	<string name="SideMission012LimitAidNpc"                  value="level_01_SideMission012LimitAidNpc"/>
+	<string name="SideMission013LimitAidCop"                  value="level_01_SideMission013LimitAidCop"/>
+	<string name="SideMission014DefBomb"                      value="level_01_SideMission014DefBomb"/>
+	<string name="SideMission015EddieBrock2"                  value="level_01_SideMission015EddieBrock2"/>
+	<string name="SideMission016Racing"                       value="level_01_SideMission016Racing"/>
+	<string name="SideMission017Aleksei_Robbery"              value="level_01_SideMission017Aleksei_Robbery"/>
+	<string name="SideMission018MadFlyEnemies"                value="level_01_SideMission018MadFlyEnemies"/>
+	<string name="SideMission019EddieBrock"                   value="level_01_SideMission019EddieBrock"/>
+	<string name="SideMission020OscorpAttackedTalk"           value="level_01_SideMission020OscorpAttackedTalk"/>
+	<string name="SideMission021OscorpAttackedSkillRequired"  value="level_01_SideMission021OscorpAttackedSkillRequired"/>
+	<string name="SideMission022GangWar"                      value="level_01_SideMission022GangWar"/>
+	<string name="SideMission023BankRobbery"                  value="level_01_SideMission023BankRobbery"/>
+	<string name="SideMission024BankRobbery"                  value="level_01_SideMission024BankRobbery"/>
+	<string name="SideMission025BankRobbery"                  value="level_01_SideMission025BankRobbery"/>
+	<string name="SideMission027AnswerPhone"                  value="level_01_SideMission027AnswerPhone"/>	
+	<string name="SideMission026GangFight"       	          value="level_01_SideMission026GangFight"/>
+	<string name="SideMission028OscorpAttackedFight"          value="level_01_SideMission028OscorpAttackedFight"/>
+	<string name="SideMission029OscorpAttackedRescue"         value="level_01_SideMission029OscorpAttackedRescue"/>
+	
+	
+	<string name="SideMission030GangDeal"                     value="level_01_SideMission030GangDeal"/>
+	<string name="SideMission031ConvoyMotorcade"              value="level_01_SideMission031ConvoyMotorcade"/>
+	<string name="SideMission032Ambush"                       value="level_01_SideMission032Ambush"/>
+	<string name="SideMission033MenkenDead"                   value="level_01_SideMission033MenkenDead"/>
+	<string name="SideMission034SearchBlackCat"               value="level_01_SideMission034SearchBlackCat"/>
+	<string name="SideMission035VenomWave"                    value="level_01_SideMission035VenomWave"/>
+	<string name="SideMission036UndercoverTutorial"           value="level_01_SideMission036UndercoverTutorial"/>
+	<string name="SideMission037AmbushUpgrade"                value="level_01_SideMission037AmbushUpgrade"/>
+	<string name="SideMission038AmbushAdvance"                value="level_01_SideMission038AmbushAdvance"/>
+	<string name="SideMission039AmbushLast"                   value="level_01_SideMission039AmbushLast"/>
+	
+	<string name="SideMission040EddieBrock3"                  value="level_01_SideMission040EddieBrock3"/>
+	<string name="SideMission041BlackcatHelp"                 value="level_01_SideMission041BlackcatHelp"/>
+	<string name="SideMission042Struggle"                     value="level_01_SideMission042Struggle"/>
+	<string name="SideMission043BlackCat001"                  value="level_01_SideMission043BlackCat001"/>
+	<string name="SideMission044BlackCatMail001"              value="level_01_SideMission044BlackCatMail001"/>
+	<string name="SideMission045BlackCatSlime"                value="level_01_SideMission045BlackCatSlime"/>	
+	<string name="SideMission046BlackCatDefeatWave002"        value="level_01_SideMission046BlackCatDefeatWave002"/>	
+	<string name="SideMission047DefeatWave"                   value="level_01_SideMission047DefeatWave"/>	
+	<string name="SideMission048BlackCatAppear"               value="level_01_SideMission048BlackCatAppear"/>	
+	<string name="SideMission049SaveHostage"                  value="level_01_SideMission049SaveHostage"/>	
+	
+	
+
+	<string name="SideMission050FlyingmachinesAttack"         value="level_01_SideMission050FlyingmachinesAttack"/>
+	<string name="SideMission051Iso8investigation" 			  value="level_01_SideMission051Iso8investigation"/>
+	<string name="SideMission052CollectIso8Clues" 		      value="level_01_SideMission052CollectIso8Clues"/>
+	<string name="SideMission053CollectIso8Clues2" 		      value="level_01_SideMission053CollectIso8Clues2"/>
+	<string name="SideMission054CollectIso8Clues3" 		      value="level_01_SideMission054CollectIso8Clues3"/>
+	<string name="SideMission055CollectIso8Clues4" 		      value="level_01_SideMission055CollectIso8Clues4"/>
+	<string name="SideMission056CluesofEddie1"	 		      value="level_01_SideMission056CluesofEddie1"/>
+	<string name="SideMission057CluesofEddie2"	 		      value="level_01_SideMission057CluesofEddie2"/>
+	<string name="SideMission058CluesofEddie3"	 		      value="level_01_SideMission058CluesofEddie3"/>
+	<string name="SideMission059CluesofEddie4"	 		      value="level_01_SideMission059CluesofEddie4"/>
+	<string name="SideMission060CluesofEddie5"	 		      value="level_01_SideMission060CluesofEddie5"/>
+	<string name="SideMission061CluesofEddie6"	 		      value="level_01_SideMission061CluesofEddie6"/>
+	<string name="SideMission062CluesofEddie7"	 		      value="level_01_SideMission062CluesofEddie7"/>
+	<string name="SideMission063CluesofEddie8"	 		      value="level_01_SideMission063CluesofEddie8"/>
+	<string name="SideMission064CluesofEddie9"	 		      value="level_01_SideMission064CluesofEddie9"/>
+	<string name="SideMission065CluesofEddie10"	 		      value="level_01_SideMission065CluesofEddie10"/>
+
+	<string name="SideMission066InfectedGangsters"	 	      value="level_01_SideMission066InfectedGangsters"/>
+	<string name="SideMission067InfectedGangsters2"	 	      value="level_01_SideMission067InfectedGangsters2"/>
+	<string name="SideMission068InfectedGangsters3"	 	      value="level_01_SideMission068InfectedGangsters3"/>
+	<string name="SideMission069InfectedGangsters4"	 	      value="level_01_SideMission069InfectedGangsters4"/>
+	<string name="SideMission070InfectedGangsters5"	 	      value="level_01_SideMission070InfectedGangsters5"/>
+
+	<string name="SideMission071MenkenCrime"		 	      value="level_01_SideMission071MenkenCrime"/>
+	<string name="SideMission072Terminal1"		 		      value="level_01_SideMission072Terminal1"/>
+	<string name="SideMission073Terminal2"		 		      value="level_01_SideMission073Terminal2"/>
+	<string name="SideMission074Terminal3"		 		      value="level_01_SideMission074Terminal3"/>
+	<string name="SideMission075Code1Collect"		 		  value="level_01_SideMission075Code1Collect"/>
+	<string name="SideMission076Code2oscorpVSpolice"		  value="level_01_SideMission076Code2oscorpVSpolice"/>
+	<string name="SideMission077Code3SaveScientist"		 	  value="level_01_SideMission077Code3SaveScientist"/>
+	<string name="SideMission078Code4Suitman"		 		  value="level_01_SideMission078Code4Suitman"/>
+	<string name="SideMission079FakeCode1OscorpVSPolice"	  value="level_01_SideMission079FakeCode1OscorpVSPolice"/>
+	<string name="SideMission080FakeCode2Collect"		 	  value="level_01_SideMission080FakeCode2Collect"/>
+	<string name="SideMission081FakeCode3SaveScientist2"	  value="level_01_SideMission081FakeCode3SaveScientist2"/>
+	<string name="SideMission082SaveNPCfromCar"	  			  value="level_01_SideMission082SaveNPCfromCar"/>
+	<string name="SideMission083SaveNPCfromElectricity1"	  value="level_01_SideMission083SaveNPCfromElectricity1"/>
+	<string name="SideMission084SaveNPCfromElectricity2"	  value="level_01_SideMission084SaveNPCfromElectricity2"/>
+	<string name="SideMission085EnemyAndBomb"	 			  value="level_01_SideMission085EnemyAndBomb"/>
+	<string name="SideMission086TakePhotoForEvidence"  		  value="level_01_SideMission086TakePhotoForEvidence"/>
+	<string name="SideMission087ShopTutorial"  		  		  value="level_01_SideMission087ShopTutorial"/>
+	<string name="SideMission090AnswerPhoneSecond"		 	  value="level_01_SideMission090AnswerPhoneSecond"/>
+	<string name="SideMission091AnswerPhoneThird"		 	  value="level_01_SideMission091AnswerPhoneThird"/>	
+	<string name="SideMission092AnswerPhoneFouth"		 	  value="level_01_SideMission092AnswerPhoneFouth"/>	
+	<string name="SideMission093AnswerPhoneFifth"		 	  value="level_01_SideMission093AnswerPhoneFifth"/>		
+
+	<string name="SideMission094BlackCatSlime02"		 	  value="level_01_SideMission094BlackCatSlime02"/>
+	<string name="SideMission095BlackCatSlime03"		 	  value="level_01_SideMission095BlackCatSlime03"/>	
+	<string name="SideMission096BlackCatSlime04"		 	  value="level_01_SideMission096BlackCatSlime04"/>	
+	<string name="SideMission097BlackCatSlime05"		 	  value="level_01_SideMission097BlackCatSlime05"/>		
+ 	<string name="SideMission098TakePhoto"		 			  value="level_01_SideMission098TakePhoto"/>	
+ 	<string name="SideMission100BlackCatFinalTalk"		 	  value="level_01_SideMission100BlackCatFinalTalk"/>	
+	
+  </group> 
+</attributes>
+

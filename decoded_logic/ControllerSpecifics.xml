@@ -1,0 +1,795 @@
+<controller>
+<!-----------------------BuyFullGame --------------------------------->
+	<menu name="_BuyFullGame.BuyFullGame">
+		<option type="button" count=2>		
+			<button name="BuyFullGame.btnBuyGameOnly"	up="BuyFullGame.btnCancel"	    down="BuyFullGame.btnCancel"        left=""	right="" 		frOn="focus_in" frOff="focus_out"	frPress=15	frRelease=21/>
+			<button name="BuyFullGame.btnCancel"        up="BuyFullGame.btnBuyGameOnly"	down="BuyFullGame.btnBuyGameOnly"	left=""	right="" 		frOn="focus_in" frOff="focus_out"	frPress=15	frRelease=21/>			
+		</option>
+		<option type="defaultHL" value="BuyFullGame.btnBuyGameOnly" />			
+	</menu>
+	<menu name="_BuyFullGame.ConfirmBox_1">
+		<option type="button" count=1>		
+			<button name="ConfirmBox_1.bar.btnOk"	up=""	    down=""        left=""	right="" 		frOn="focus_in" frOff="focus_out"	frPress=15	frRelease=21/>
+			
+		</option>
+		<option type="defaultHL" value="ConfirmBox_1.bar.btnOk" />			
+	</menu>	
+<!-----------------------Pop ----------------------------------------->
+	<menu name="_Pop.ConfirmBoxYNL">
+		<option type="button" count=3>		
+			<button name="ConfirmBoxYNL.bar.btn0"	up=""	down=""	left=""							right="ConfirmBoxYNL.bar.btn1" 		frOn="focus_in" frOff="focus_out"	frPress=15	frRelease=21/>
+			<button name="ConfirmBoxYNL.bar.btn1"   up=""	down=""	left="ConfirmBoxYNL.bar.btn0"	right="ConfirmBoxYNL.bar.btn2" 		frOn="focus_in" frOff="focus_out"	frPress=15	frRelease=21/>
+			<button name="ConfirmBoxYNL.bar.btn2"	up=""	down=""	left="ConfirmBoxYNL.bar.btn1"	right="" 							frOn="focus_in" frOff="focus_out"	frPress=15	frRelease=21/>
+		</option>
+		<option type="defaultHL" value="ConfirmBoxYNL.bar.btn0" />
+	</menu>
+	
+	<menu name="_Pop.ConfirmBoxSYS">
+		<option type="button" count=3>		
+			<button name="ConfirmBoxSYS.bar.btn0"	up=""	down=""	left=""							right="ConfirmBoxSYS.bar.btn1" 		frOn="focus_in" frOff="focus_out"	frPress=15	frRelease=21/>
+			<button name="ConfirmBoxSYS.bar.btn1"   up=""	down=""	left="ConfirmBoxSYS.bar.btn0"	right="ConfirmBoxSYS.bar.btn2" 		frOn="focus_in" frOff="focus_out"	frPress=15	frRelease=21/>
+			<button name="ConfirmBoxSYS.bar.btn2"	up=""	down=""	left="ConfirmBoxSYS.bar.btn1"	right="" 							frOn="focus_in" frOff="focus_out"	frPress=15	frRelease=21/>
+		</option>
+		<option type="defaultHL" value="ConfirmBoxSYS.bar.btn0" />
+	</menu>
+
+	<menu name="_Pop.ConflictPop_1">
+		<option type="button" count=2>
+			<button name="ConflictPop_1.bar1.btn1"   up=""	down=""	left="ConflictPop_1.bar2.btn1"	right="ConflictPop_1.bar2.btn1" 	frOn="focus_in" frOff="focus_out"	frPress=15	frRelease=21/>
+			<button name="ConflictPop_1.bar2.btn1"	up=""	down=""	left="ConflictPop_1.bar1.btn1"	right="ConflictPop_1.bar1.btn1"		frOn="focus_in" frOff="focus_out"	frPress=15	frRelease=21/>
+		</option>
+		<option type="defaultHL" value="ConflictPop_1.bar1.btn1" />
+	</menu>	
+	
+	<menu name="_Pop.Warning_0">
+		<option type="button" count=1>
+			<button name="Warning_0.Warning.btnCustM"   up=""	down=""	left=""	right="" 	frOn="focus_in" frOff="focus_out"	frPress=15	frRelease=21/>			
+		</option>
+		<option type="defaultHL" value="Warning_0.Warning.btnCustM" />
+	</menu>		
+<!------------------- In game ------------------------------------>
+	<menu name="_Ingame.Missionfailed">
+		<option type="button" count=5>
+			<button name="Missionfailed.Missionfailedbar.btnRetry" up="Missionfailed.Missionfailedbar.icon_0" down="" left="" right="" frOn="focus_in" frOff="focus_out"	frPress=15	frRelease=21/>
+			<button name="Missionfailed.Missionfailedbar.icon_0"   up="" down="Missionfailed.Missionfailedbar.btnRetry" left="" 									   right="Missionfailed.Missionfailedbar.icon_1" frOn="point" frOff="normal"	frPress=15	frRelease=21/>
+			<button name="Missionfailed.Missionfailedbar.icon_1"   up="" down="Missionfailed.Missionfailedbar.btnRetry" left="Missionfailed.Missionfailedbar.icon_0" right="Missionfailed.Missionfailedbar.icon_2" frOn="point" frOff="normal"	frPress=15	frRelease=21/>
+			<button name="Missionfailed.Missionfailedbar.icon_2"   up="" down="Missionfailed.Missionfailedbar.btnRetry" left="Missionfailed.Missionfailedbar.icon_1" right="" 									 frOn="point" frOff="normal"	frPress=15	frRelease=21/>
+			<button name="Missionfailed.Missionfailedbar.btnX"     up="" down="" 										  left="" right="" frOn="focus_in" frOff="focus_out"	frPress=15	frRelease=21/>
+		</option>
+		<option type="defaultHL" value="Missionfailed.Missionfailedbar.btnRetry" />
+		<option type="exitButton" value="Missionfailed.Missionfailedbar.btnX"/>
+	</menu>
+	<menu name="_Ingame.Revive">
+		<option type="button" count=2>
+			<button name="Revive.Revivebar.btnUseRevive" up="" down="" left="" right="" frOn="focus_in" frOff="focus_out" frPress=15 frRelease=21/>
+			<button name="Revive.Revivebar.btnX" up="" down="" left="" right="" frOn="focus_in" frOff="focus_out" frPress=15 frRelease=21/>
+		</option>
+		<option type="defaultHL" value="Revive.Revivebar.btnUseRevive" />
+		<option type="exitButton" value="Revive.Revivebar.btnX"/>
+	</menu>
+	<menu name="_Ingame.ClashmobTips">
+		<option type="button" count=2>
+			<button name="ClashmobTips.ClashmobTips_bar.btnGo" up="" down="" left="" right="" frOn="focus_in" frOff="focus_out" frPress=15 frRelease=21/>
+			<button name="ClashmobTips.ClashmobTips_bar.btnX" up="" down="" left="" right="" frOn="focus_in" frOff="focus_out" frPress=15 frRelease=21/>
+		</option>
+		<option type="defaultHL" value="ClashmobTips.ClashmobTips_bar.btnGo" />
+		<option type="exitButton" value="ClashmobTips.ClashmobTips_bar.btnX"/>
+	</menu>
+	<menu name="_Ingame.Reward">
+		<option type="button" count=1>
+			<button name="Reward.Reward_bar.btnClaim" up="" down="" left="" right="" frOn="focus_in" frOff="focus_out"	frPress=15 frRelease=21/>
+		</option>
+		<option type="defaultHL" value="Reward.Reward_bar.btnClaim" />
+	</menu>
+	<menu name="_Ingame.ConfirmBox">
+		<option type="button" count=2>
+			<button name="ConfirmBox.bar.btnOk" up="" down="" left="" right="ConfirmBox.bar.btnCancel" frOn="focus_in" frOff="focus_out" frPress=15 frRelease=21/>
+			<button name="ConfirmBox.bar.btnCancel" up="" down="" left="ConfirmBox.bar.btnOk" right="" frOn="focus_in" frOff="focus_out" frPress=15 frRelease=21/>
+		</option>
+		<option type="defaultHL" value="ConfirmBox.bar.btnOk" />
+	</menu>
+	<menu name="_Ingame.Message">
+		<option type="button" count=2>
+			<button name="Message.bar.btnAccept.btnAccept/Message.bar.btnAccept2.btnAccept" up="" down="" left="" right="Message.bar.btnIgnore.btnIgnore" frOn="focus_in" frOff="focus_out" frPress=15 frRelease=21/>
+			<button name="Message.bar.btnIgnore.btnIgnore" up="" down="" left="Message.bar.btnAccept.btnAccept/Message.bar.btnAccept2.btnAccept" right="" frOn="focus_in" frOff="focus_out" frPress=15 frRelease=21/>
+		</option>
+		<option type="defaultHL" value="Message.bar.btnAccept.btnAccept/Message.bar.btnAccept2.btnAccept" />
+	</menu>
+	<menu name="_Ingame.SideMissionMail">
+		<option type="button" count=1>
+			<button name="SideMissionMail.bar.btnAccept.btnAccept/SideMissionMail.bar.btnAccept2.btnAccept" up="" down="" left="" right="" frOn="focus_in" frOff="focus_out" frPress=15 frRelease=21/>
+		</option>
+		<option type="defaultHL"  value="SideMissionMail.bar.btnAccept.btnAccept/SideMissionMail.bar.btnAccept2.btnAccept" />
+	</menu>
+	<menu name="_Ingame.PurchasePop">
+		<option type="button" count=2>
+			<button name="PurchasePop.Reward_bar.btnYes" up="" down="" left="" right="PurchasePop.Reward_bar.btnNo" frOn="focus_in" frOff="focus_out" frPress=15 frRelease=21/>
+			<button name="PurchasePop.Reward_bar.btnNo" up="" down="" left="PurchasePop.Reward_bar.btnYes" right="" frOn="focus_in" frOff="focus_out" frPress=15 frRelease=21/>
+		</option>
+		<option type="defaultHL"  value="PurchasePop.Reward_bar.btnYes" />
+	</menu>
+	<menu name="_Ingame.Photo0">
+		<option type="button" count=5>
+			<button name="Photo0.btnShare" 				   up=""  				down="Photo0.btnDelete/Photo0.btnSave" left="" 								  right="shareBoth.btnGoogle"   frOn="focus_in" frOff="focus_out" frPress=15 frRelease=21/>
+			<button name="Photo0.btnDelete/Photo0.btnSave" up="Photo0.btnShare" down="" 							   left="" 								  right="Photo0.btnSave" 		frOn="focus_in" frOff="focus_out" frPress=15 frRelease=21/>
+			<button name="Photo0.btnSave" 				   up="Photo0.btnShare" down="" 							   left="Photo0.btnDelete/Photo0.btnSave" right="" 						frOn="focus_in" frOff="focus_out" frPress=15 frRelease=21/>
+			<button name="shareBoth.btnGoogle" 			   up="" 				down="Photo0.btnDelete/Photo0.btnSave" left="Photo0.btnShare" 				  right="shareBoth.btnFacebook" frOn="focus_in" frOff="focus_out" frPress=15 frRelease=21/>
+			<button name="shareBoth.btnFacebook" 	       up="" 				down="Photo0.btnDelete/Photo0.btnSave" left="shareBoth.btnGoogle"             right="" 						frOn="focus_in" frOff="focus_out" frPress=15 frRelease=21/>
+		</option>
+		<option type="defaultHL"  value="Photo0.btnShare" />
+	</menu>
+<!------------------- Daily Goals ------------------------------------>		
+	<menu name="_DailyGoals.MainmenuPop">
+		<option type="button" count=1>		
+			<button name="MainmenuPop.bar.btnOk" 			up=""		down=""				left=""			right="" 				frOn="focus_in" frOff="focus_out"	frPress=15	frRelease=21/>
+		</option>
+		<option type="defaultHL" value="MainmenuPop.bar.btnOk" />
+	</menu>
+	
+	<menu name="_DailyGoals.Daily_Goals">
+		<option type="button" count=2>		
+			<button name="Daily_Goals.btnX" 								up=""		down=""		left=""			right="" 		frOn="focus_in" frOff="focus_out"	frPress=15	frRelease=21/>
+			<button name="Daily_Goals.btnResume/Daily_Goals.btnActivate"	up=""		down=""		left=""			right="" 		frOn="focus_in" frOff="focus_out"	frPress=15	frRelease=21/>			
+		</option>
+		<option type="defaultHL"  value="Daily_Goals.btnResume/Daily_Goals.btnActivate"/>
+		<option type="exitButton" value="Daily_Goals.btnX"/>
+	</menu>
+<!------------------- Events ------------------------------------>			
+	<menu name="_Events.Events">
+		<option type="button" count=3>		
+			<button name="Events.btnX" 								up=""									down=""									left=""			right="" 		frOn="focus_in" frOff="focus_out"	frPress=15	frRelease=21/>
+			<button name="Events.btnGoals/Events.btnGoals_AR/Events.btnArena/Events.btnArena_AR" 			up=""	down="Events.btnArena/Events.btnArena_AR/Events.btnGoals/Events.btnGoals_AR" 	left=""			right="" 		frOn="focus_in" frOff="focus_out"	frPress=15	frRelease=21/>			
+			<button name="Events.btnArena/Events.btnArena_AR/Events.btnGoals/Events.btnGoals_AR" 			up="Events.btnGoals/Events.btnGoals_AR/Events.btnArena/Events.btnArena_AR"	down="" 	left=""			right="" 		frOn="focus_in" frOff="focus_out"	frPress=15	frRelease=21/>
+			
+		</option>
+		<option type="defaultHL" value="Events.btnGoals/Events.btnGoals_AR/Events.btnArena/Events.btnArena_AR"/>
+		<option type="exitButton" value="Events.btnX"/>		
+	</menu>	
+<!------------------- Events ------------------------------------>			
+	<menu name="_Igm.Info">
+		<option type="button" count=2>		
+			<button name="Info.bg.btnYes" 			up=""		down=""				left=""							right="Info.bg.btnNo" 		frOn="focus_in" frOff="focus_out"	frPress=15	frRelease=21/>
+			<button name="Info.bg.btnNo" 			up=""		down=""				left="Info.bg.btnYes"			right="" 					frOn="focus_in" frOff="focus_out"	frPress=15	frRelease=21/>
+		</option>
+		<option type="defaultHL" value="Info.bg.btnNo" />
+	</menu>
+	<!--need check Igm has Hud Score -->
+	<menu name="_Igm.HudScore">
+		<option type="button" count=1>		
+			<button name="HudScore.btnAdd_Ball" 	up=""		down=""		left=""		right="" 	frOn="focus_in" frOff="focus_out"	frPress=15	frRelease=21/>
+		</option>
+		<option type="defaultHL" value="HudScore.btnAdd_Ball" />
+	</menu>
+	
+	<menu name="_Igm.igm">
+		<option type="button" count=9>			
+			<button name="igm.btnIgmBack"					up=""			        down=""					left=""						right="igm.btnMe"		frOn="focus_in" frOff="focus_out"	frPress=15	frRelease=21/>
+			<button name="igm.btnMe"						up=""			        down=""					left="igm.btnIgmBack"		right="igm.btnMainMenu/igm.btnOption"	frOn="focus_in" frOff="focus_out"	frPress=15	frRelease=21/>
+			<button name="igm.btnMainMenu/igm.btnOption" 	up="igm.btnStar"		down=""	left="igm.btnMe"		right="igm.btnOption/igm.btnMainMenu" 	frOn="focus_in" frOff="focus_out"	frPress=15	frRelease=21/>			
+			<button name="igm.btnOption/igm.btnMainMenu" 	up="igm.btnStar"		down=""	left="igm.btnMainMenu/igm.btnOption"		right=""		 		frOn="focus_in" frOff="focus_out"	frPress=15	frRelease=21/>			
+			<button name="igm.btnStar" 						up="igm.btnSocial"		down="igm.btnMainMenu/igm.btnOption"	left=""		right="" 				frOn="focus_in" frOff="focus_out"	frPress=15	frRelease=21/>
+			<button name="igm.btnSocial" 					up="igm.btnSkill"		down="igm.btnStar"		left=""						right="" 				frOn="focus_in" frOff="focus_out"	frPress=15	frRelease=21/>
+			<button name="igm.btnSkill" 					up="igm.btnLab"			down="igm.btnSocial"	left=""						right="" 				frOn="focus_in" frOff="focus_out"	frPress=15	frRelease=21/>
+			<button name="igm.btnLab" 						up="igm.btnEvents"		down="igm.btnSkill"		left=""						right=""			 	frOn="focus_in" frOff="focus_out"	frPress=15	frRelease=21/>
+			<button name="igm.btnEvents" 					up=""					down="igm.btnLab"		left=""						right="" 				frOn="focus_in" frOff="focus_out"	frPress=15	frRelease=21/>
+		</option>
+		<option type="defaultHL" value="igm.btnMainMenu/igm.btnOption" />		
+	</menu>
+	
+	<menu name="_Igm.igmUnlock">
+		<option type="button" count=5>
+			<button name="igm.btnIgmBack"		up=""		        down=""					left=""						right="igm.btnBuyFullGame"	frOn="focus_in" frOff="focus_out"	frPress=15	frRelease=21/>
+			<button name="igm.btnBuyFullGame"	up=""			    down=""					left="igm.btnIgmBack"		right="igm.btnMainMenu"	frOn="focus_in" frOff="focus_out"	frPress=15	frRelease=21/>			
+			<button name="igm.btnMainMenu" 		up="igm.btnStar"	down=""					left="igm.btnBuyFullGame"	right="igm.btnOption" 	frOn="focus_in" frOff="focus_out"	frPress=15	frRelease=21/>			
+			<button name="igm.btnOption" 		up="igm.btnStar"	down=""					left="igm.btnMainMenu"		right=""		 		frOn="focus_in" frOff="focus_out"	frPress=15	frRelease=21/>
+			<button name="igm.btnStar" 			up=""				down="igm.btnMainMenu"	left=""						right="" 				frOn="focus_in" frOff="focus_out"	frPress=15	frRelease=21/>
+		</option>
+		<option type="defaultHL" value="igm.btnMainMenu" />	
+	</menu>
+
+	<menu name="_Igm.Spider_man_pop">
+		<option type="button" count=5>						
+			<button name="Spider_man_pop.Gift.btnX" 		up=""								down=""									left=""	right="" 	    frOn="focus_in" frOff="focus_out"	frPress=15	frRelease=21/>
+			<button name="Spider_man_pop.Gift.btnNews"		up=""								down="Spider_man_pop.Gift.btnForum"		left=""	right="" 		frOn="focus_in" frOff="focus_out"	frPress=15	frRelease=21/>
+			<button name="Spider_man_pop.Gift.btnForum"		up="Spider_man_pop.Gift.btnNews"	down="Spider_man_pop.Gift.btnSupport"	left=""	right="" 		frOn="focus_in" frOff="focus_out"	frPress=15	frRelease=21/>
+			<button name="Spider_man_pop.Gift.btnSupport"	up="Spider_man_pop.Gift.btnForum"	down="Spider_man_pop.Gift.btnFree"		left=""	right="" 		frOn="focus_in" frOff="focus_out"	frPress=15	frRelease=21/>
+			<button name="Spider_man_pop.Gift.btnFree"		up="Spider_man_pop.Gift.btnSupport"	down=""									left=""	right="" 		frOn="focus_in" frOff="focus_out"	frPress=15	frRelease=21/>			
+		</option>
+		<option type="defaultHL" value="Spider_man_pop.Gift.btnNews" />
+		<option type="exitButton" value="Spider_man_pop.Gift.btnX" />
+	</menu>	
+	
+	<menu name="_Igm.IapBar2">
+		<option type="button" count=2>		
+			<button name="IapBar2.IapBar2_Ani.btnRetry" 	up=""									down="IapBar2.IapBar2_Ani.btnAbandon"		left=""		right="" 	frOn="focus_in" frOff="focus_out"	frPress=15	frRelease=21/>
+			<button name="IapBar2.IapBar2_Ani.btnAbandon" 	up="IapBar2.IapBar2_Ani.btnRetry"		down=""										left=""		right="" 	frOn="focus_in" frOff="focus_out"	frPress=15	frRelease=21/>
+		</option>
+		<option type="defaultHL" value="IapBar2.IapBar2_Ani.btnRetry" />
+	</menu>
+	
+	<menu name="_Igm.IapBar3">
+		<option type="button" count=1>		
+			<button name="IapBar3.IapBar3_Ani.btnGo" 	up=""		down=""		left=""		right="" 	frOn="focus_in" frOff="focus_out"	frPress=15	frRelease=21/>
+		</option>
+		<option type="defaultHL" value="IapBar3.IapBar3_Ani.btnGo" />
+	</menu>
+	<!------Mising<menu name="_Igm.Collectibles"></menu>------>
+<!------------------- Leaderboard ------------------------------------>	
+	<menu name="_LeaderBoard.LeaderBoard">
+		<option type="button"	count=7		ItemBarCount=8 ItemCanShow=6>					
+		<button name="LeaderBoard.ItemBar.btnDay_1"				              			  up="LeaderBoard.btnGGS" down="btnAdd"					frOn="focus_in" frOff="focus_out"	frPress=15	frRelease=21/>
+		<button prename="LeaderBoard.ItemBar.ItemBar.Item_"	name="btnAdd" ItemBar="1" up="LeaderBoard.ItemBar.btnDay_1"  down="LeaderBoard.Top_Items.btnMore"       frOn="focus_in" frOff="focus_out"	frPress=15	frRelease=21/>
+		<button name="LeaderBoard.Top_Items.btnMore"    					  			  up="btnAdd"   					 down="LeaderBoard.btnPlay" 	        frOn="focus_in" frOff="focus_out"	frPress=15	frRelease=21/>		
+		<button name="LeaderBoard.btnPlay" 			    					  			  up="LeaderBoard.Top_Items.btnMore" down="" 	                            frOn="focus_in" frOff="focus_out"	frPress=15	frRelease=21/>
+		<button name="LeaderBoard.btnX" 	            					  			  up=""								 down=""								frOn="focus_in" frOff="focus_out"	frPress=15	frRelease=21/>
+		<button name="LeaderBoard.Add.btnAdd_Ball" 	      		              			  up=""								 down=""								frOn="focus_in" frOff="focus_out"	frPress=15	frRelease=21/>
+		<button name="LeaderBoard.btnGGS"					  			  up=""								 down="LeaderBoard.ItemBar.btnDay_1"	frOn="focus_in" frOff="focus_out"	frPress=15	frRelease=21/>		
+		</option>
+		<option type="defaultHL" value="LeaderBoard.btnPlay" />
+		<option type="exitButton" value="LeaderBoard.btnX" />
+		<option type="addButton" value="LeaderBoard.Add.btnAdd_Ball" />
+	</menu>	
+	
+	<menu name="_LeaderBoard.Rewards">
+		<option type="button" count=1>		
+			<button name="Rewards.Rewards_bar.btnX" 	up=""		down=""		left=""		right="" 	frOn="focus_in" frOff="focus_out"	frPress=15	frRelease=21/>
+		</option>
+		<option type="defaultHL" value="Rewards.Rewards_bar.btnX" />
+		<option type="exitButton" value="Rewards.Rewards_bar.btnX" />
+	</menu>
+	
+	<menu name="_LeaderBoard.Reward">
+		<option type="button" count=2>		
+			<button name="Reward.Reward_bar.btnX" 		up=""									down="Reward.Reward_bar.btnAccept"		left=""		right="" 	frOn="focus_in" frOff="focus_out"	frPress=15	frRelease=21/>
+			<button name="Reward.Reward_bar.btnAccept" 	up="Reward.Reward_bar.btnX"				down=""									left=""		right="" 	frOn="focus_in" frOff="focus_out"	frPress=15	frRelease=21/>
+		</option>
+		<option type="defaultHL" value="Reward.Reward_bar.btnAccept" />
+		<option type="exitButton" value="Reward.Reward_bar.btnX" />
+	</menu>
+	
+	<menu name="_LeaderBoard.Recommend">
+		<option type="button" count=4>		
+			<button name="Recommend.btnGo" 																up="Recommend.Recommendbar1.Recommendbar2.RecommendAni.btnRecommend"		down=""																		left=""		right="" 	frOn="focus_in" frOff="focus_out"	frPress=15	frRelease=21/>
+			<button name="Recommend.Recommendbar1.Recommendbar2.RecommendAni.btnRecommend" 				up="Recommend.Recommendbar1.Recommendbar1.RecommendAni.btnRecommend"		down="Recommend.btnGo"														left=""		right="" 	frOn="focus_in" frOff="focus_out"	frPress=15	frRelease=21/>
+			<button name="Recommend.Recommendbar1.Recommendbar1.RecommendAni.btnRecommend" 				up="Recommend.Recommendbar1.Recommendbar0.RecommendAni.btnRecommend"		down="Recommend.Recommendbar1.Recommendbar2.RecommendAni.btnRecommend"		left=""		right="" 	frOn="focus_in" frOff="focus_out"	frPress=15	frRelease=21/>
+			<button name="Recommend.Recommendbar1.Recommendbar0.RecommendAni.btnRecommend" 				up=""																		down="Recommend.Recommendbar1.Recommendbar1.RecommendAni.btnRecommend"		left=""		right="" 	frOn="focus_in" frOff="focus_out"	frPress=15	frRelease=21/>
+		</option>
+		<option type="defaultHL" value="Recommend.btnGo" />
+	</menu>
+	
+	<menu name="_LeaderBoard.LeaderBoard.Message">
+		<option type="button" count=2>		
+			<button name="LeaderBoard.Message.bar.btnOk" 		up=""				down=""		left=""										right="LeaderBoard.Message.bar.btnCancel" 	frOn="focus_in" frOff="focus_out"	frPress=15	frRelease=21/>
+			<button name="LeaderBoard.Message.bar.btnCancel" 	up=""				down=""		left="LeaderBoard.Message.bar.btnOk"		right="" 									frOn="focus_in" frOff="focus_out"	frPress=15	frRelease=21/>
+		</option>
+		<option type="defaultHL" value="LeaderBoard.Message.bar.btnOk" />
+	</menu>
+	
+	<menu name="_LeaderBoard.LeaderBoard.ConfirmBox">
+		<option type="button" count=1>		
+			<button name="LeaderBoard.ConfirmBox.bar.btnOk" 	up=""		down=""		left="" 	right="" 	frOn="focus_in" frOff="focus_out"	frPress=15	frRelease=21/>
+		</option>
+		<option type="defaultHL" value="LeaderBoard.ConfirmBox.bar.btnOk" />
+	</menu>
+	
+	<menu name="_LeaderBoard.LeaderBoard.Matchmaking">
+		<option type="button" count=2>		
+			<button name="LeaderBoard.Matchmaking.Matchmaking1.btnX" 	up=""												down="LeaderBoard.Matchmaking.Matchmaking1.btnGo"		left="" 	right="" 	frOn="focus_in" frOff="focus_out"	frPress=15	frRelease=21/>
+			<button name="LeaderBoard.Matchmaking.Matchmaking1.btnGo" 	up="LeaderBoard.Matchmaking.Matchmaking1.btnX"		down=""													left="" 	right="" 	frOn="focus_in" frOff="focus_out"	frPress=15	frRelease=21/>
+		</option>
+		<option type="defaultHL" value="LeaderBoard.ConfirmBox.bar.btnOk" />
+		<option type="exitButton" value="LeaderBoard.Matchmaking.Matchmaking1.btnX" />		
+	</menu>
+	
+	<menu name="_LeaderBoard.PurchasePop">
+		<option type="button" count=2>		
+			<button name="PurchasePop.Reward_bar.btnYes" 	up=""				down=""		left=""										right="PurchasePop.Reward_bar.btnNo" 	frOn="focus_in" frOff="focus_out"	frPress=15	frRelease=21/>
+			<button name="PurchasePop.Reward_bar.btnNo" 	up=""				down=""		left="PurchasePop.Reward_bar.btnYes"		right="" 								frOn="focus_in" frOff="focus_out"	frPress=15	frRelease=21/>
+		</option>
+		<option type="defaultHL" value="PurchasePop.Reward_bar.btnYes" />
+	</menu>	
+	
+	<menu name="_LeaderBoard.Warning">
+		<option type="button" count=2>		
+			<button name="Warning.Warning.btnCustM" up=""				down=""		left=""								right="Warning.Warning.btnOk" 			frOn="focus_in" frOff="focus_out"	frPress=15	frRelease=21/>
+			<button name="Warning.Warning.btnOk" 	up=""				down=""		left="Warning.Warning.btnCustM"		right="" 								frOn="focus_in" frOff="focus_out"	frPress=15	frRelease=21/>
+		</option>
+		<option type="defaultHL" value="Warning.Warning.btnCustM" />
+	</menu>		
+<!------------------- Main Menu ------------------------------------>
+	<menu name="_MainMenu.mainmenu">
+		<option type="button" count=8>						
+			<button name="mainmenu.btnPlay" 			up="mainmenu.btnmainmenu"		down="mainmenu.btnUnlockGameB"		left="mainmenu.Events.btnEvents"		right="" 						frOn="focus_in" frOff="focus_out"	frPress=15	frRelease=21/>
+			<button name="mainmenu.btnmainmenu"			up=""							down="mainmenu.btnPlay"				left="mainmenu.btnGooglePlus"		right="" 						frOn="focus_in" frOff="focus_out"	frPress=15	frRelease=21/>
+			<button name="mainmenu.btnGooglePlus"		up=""							down="mainmenu.Events.btnEvents"	left=""								right="mainmenu.btnmainmenu" 	frOn="focus_in" frOff="focus_out"	frPress=15	frRelease=21/>			
+			<button name="mainmenu.Events.btnEvents"	up="mainmenu.btnGooglePlus"		down="mainmenu.Events.btnShop"		left=""								right="mainmenu.btnPlay" 		frOn="focus_in" frOff="focus_out"	frPress=15	frRelease=21/>
+			<button name="mainmenu.Events.btnShop"		up="mainmenu.Events.btnEvents"	down="mainmenu.Events.btnFriends"	left=""								right="mainmenu.btnPlay" 		frOn="focus_in" frOff="focus_out"	frPress=15	frRelease=21/>
+			<button name="mainmenu.Events.btnFriends"	up="mainmenu.Events.btnShop"	down="mainmenu.btnMe"				left=""								right="mainmenu.btnPlay" 		frOn="focus_in" frOff="focus_out"	frPress=15	frRelease=21/>
+			<button name="mainmenu.btnMe"				up="mainmenu.Events.btnFriends"	down=""								left=""								right="mainmenu.btnPlay" 		frOn="focus_in" frOff="focus_out"	frPress=15	frRelease=21/>			
+			<button name="mainmenu.btnUnlockGameB"		up="mainmenu.btnPlay"	        down=""								left=""								right="" 						frOn="focus_in" frOff="focus_out"	frPress=15	frRelease=21/>
+		</option>
+		<option type="defaultHL" value="mainmenu.btnPlay" />
+	</menu>	
+
+	<menu name="_MainMenu.Spider_man_pop">
+		<option type="button" count=5>						
+			<button name="Spider_man_pop.Gift.btnX" 		up=""								down=""									left=""	right="" 	    frOn="focus_in" frOff="focus_out"	frPress=15	frRelease=21/>
+			<button name="Spider_man_pop.Gift.btnNews"		up=""								down="Spider_man_pop.Gift.btnForum"		left=""	right="" 		frOn="focus_in" frOff="focus_out"	frPress=15	frRelease=21/>
+			<button name="Spider_man_pop.Gift.btnForum"		up="Spider_man_pop.Gift.btnNews"	down="Spider_man_pop.Gift.btnSupport"	left=""	right="" 		frOn="focus_in" frOff="focus_out"	frPress=15	frRelease=21/>
+			<button name="Spider_man_pop.Gift.btnSupport"	up="Spider_man_pop.Gift.btnForum"	down="Spider_man_pop.Gift.btnFree"		left=""	right="" 		frOn="focus_in" frOff="focus_out"	frPress=15	frRelease=21/>
+			<button name="Spider_man_pop.Gift.btnFree"		up="Spider_man_pop.Gift.btnSupport"	down=""									left=""	right="" 		frOn="focus_in" frOff="focus_out"	frPress=15	frRelease=21/>			
+		</option>
+		<option type="defaultHL" value="Spider_man_pop.Gift.btnNews" />
+		<option type="exitButton" value="Spider_man_pop.Gift.btnX" />
+	</menu>	
+	
+	<menu name="_MainMenu.Daily_Awards">
+		<option type="button" count=1>		
+			<button name="Daily_Awards.btnClaim" 				up=""		down=""				left=""			right="" 				frOn="focus_in" frOff="focus_out"	frPress=15	frRelease=21/>
+		</option>
+		<option type="defaultHL" value="Daily_Awards.btnClaim" />
+	</menu>
+	
+	<menu name="_MainMenu.MainmenuPop">
+		<option type="button" count=1>		
+			<button name="MainmenuPop.bar.btnOk"		up=""				down=""		left=""					right="" 		frOn="focus_in" frOff="focus_out"	frPress=15	frRelease=21/>
+		</option>
+		<option type="defaultHL" value="MainmenuPop.bar.btnOk" />
+	</menu>
+	
+	<menu name="_MainMenu.Info">
+		<option type="button" count=2>		
+			<button name="Info.bg.btnYes" 			up=""		down=""				left=""							right="Info.bg.btnNo" 		frOn="focus_in" frOff="focus_out"	frPress=15	frRelease=21/>
+			<button name="Info.bg.btnNo" 			up=""		down=""				left="Info.bg.btnYes"			right="" 					frOn="focus_in" frOff="focus_out"	frPress=15	frRelease=21/>
+		</option>
+		<option type="defaultHL" value="Info.bg.btnNo" />
+	</menu>	
+	
+	<menu name="_MainMenu.Language">
+		<option type="button" count=15>
+			<button name="EN"			up=""				down="BR"		left="TC" 	right="FR"					frOn="focus_out" 	frOff="focus_in"	frPress=15	frRelease=21/>
+			<button name="FR"			up=""				down="JP"		left="EN" 	right="IT"					frOn="" 	frOff=""	frPress=	frRelease=/>
+			<button name="IT"			up=""				down="KR"		left="FR" 	right="DE"					frOn="" 	frOff=""	frPress=	frRelease=/>
+			<button name="DE"			up=""				down="CN"		left="IT" 	right="SP"					frOn="" 	frOff=""	frPress=	frRelease=/>
+			<button name="SP"			up=""				down="RU"		left="DE" 	right="BR"					frOn="" 	frOff=""	frPress=	frRelease=/>
+			<button name="BR"			up="EN"				down="TR"		left="SP" 	right="JP"					frOn="" 	frOff=""	frPress=	frRelease=/>
+			<button name="JP"			up="FR"				down="TH"		left="BR" 	right="KR"					frOn="" 	frOff=""	frPress=	frRelease=/>
+			<button name="KR"			up="IT"				down="AR"		left="JP"	right="CN"		 			frOn="" 	frOff=""	frPress=	frRelease=/>
+			<button name="CN"			up="DE"				down="ID"		left="KR" 	right="RU"					frOn="" 	frOff=""	frPress=	frRelease=/>
+			<button name="RU"			up="SP"				down="TC"		left="CN" 	right="TR"					frOn="" 	frOff=""	frPress=	frRelease=/>
+			<button name="TR"			up="BR"				down=""			left="RU" 	right="TH"					frOn="" 	frOff=""	frPress=	frRelease=/>
+			<button name="TH"			up="JP"				down=""			left="TR" 	right="AR"					frOn="" 	frOff=""	frPress=	frRelease=/>
+			<button name="AR"			up="KR"				down=""			left="TH" 	right="ID"					frOn="" 	frOff=""	frPress=	frRelease=/>
+			<button name="ID"			up="CN"				down=""		    left="AR" 	right="TC"					frOn="" 	frOff=""	frPress=	frRelease=/>
+			<button name="TC"			up="RU"				down=""			left="ID" 	right="EN"					frOn="" 	frOff=""	frPress=	frRelease=/>
+		</option>
+		<option type="defaultHL" value="EN" />
+	</menu>
+
+	<menu name="_MainMenu.DemoExpired">
+		<option type="button" count=2>		
+			<button name="DemoExpired.Revivebar.btnUnlockGame" 		up=""		down=""	left=""										right="DemoExpired.Revivebar.btnCancel" frOn="focus_in" frOff="focus_out"	frPress=15	frRelease=21/>
+			<button name="DemoExpired.Revivebar.btnCancel" 			up=""		down="" left="DemoExpired.Revivebar.btnUnlockGame"	right="" 								frOn="focus_in" frOff="focus_out"	frPress=15	frRelease=21/>
+		</option>
+		<option type="defaultHL" value="DemoExpired.Revivebar.btnUnlockGame" />
+	</menu>	
+<!------------------- Option ------------------------------------>	
+	<menu name="_Option.Help">
+		<option type="button" count=3>
+			<button name="Help.btnX"           up="" down="" left="" right=""   		    frOn="focus_in" frOff="focus_out"	frPress=15	frRelease=21/>
+			<button name="Help.btnParentsInfo" up="Help.btnController" down="" left="" right="" frOn="focus_in" frOff="focus_out"	frPress=15	frRelease=21/>
+			<button name="Help.btnController" up="" down="Help.btnParentsInfo" left="" right="" frOn="focus_in" frOff="focus_out"	frPress=15	frRelease=21/>
+		</option>		
+		<option type="exitButton" value="Help.btnX" />
+		<option type="defaultHL" value="Help.btnParentsInfo" />
+	</menu>
+	
+	<menu name="_Option.Enter">
+		<option type="button" count=2>		
+			<button name="Enter.bg.btnRedeem" 			up="Enter.bg.btnX"		down=""							left=""			right="" 				frOn="focus_in" frOff="focus_out"	frPress=15	frRelease=21/>
+			<button name="Enter.bg.btnX"				up=""					down="Enter.bg.btnRedeem"		left=""			right="" 				frOn="focus_in" frOff="focus_out"	frPress=15	frRelease=21/>
+		</option>
+		<option type="defaultHL" value="Enter.bg.btnRedeem" />
+		<option type="exitButton" value="Enter.bg.btnX" />
+	</menu>
+	
+	<menu name="_Option.Info">
+		<option type="button" count=2>		
+			<button name="Info.bg.btnYes" 			up=""		down=""		left=""						right="Info.bg.btnNo" 		frOn="focus_in" frOff="focus_out"	frPress=15	frRelease=21/>
+			<button name="Info.bg.btnNo"			up=""		down=""		left="Info.bg.btnYes"		right="" 					frOn="focus_in" frOff="focus_out"	frPress=15	frRelease=21/>
+		</option>
+		<option type="defaultHL" value="Info.bg.btnNo" />
+	</menu>
+	
+	<menu name="_Option.Language">
+		<option type="button" count=16>		
+			<button name="Language.LanguageBar.btnX" 	up=""	down=""		left=""    right=""						frOn="focus_out" frOff="focus_in"	frPress=15	frRelease=21/>
+			<button name="EN"			up=""				down="BR"		left="TC" 	right="FR"					frOn="focus_out" 	frOff="focus_in"	frPress=15	frRelease=21/>
+			<button name="FR"			up=""				down="JP"		left="EN" 	right="IT"					frOn="" 	frOff=""	frPress=	frRelease=/>
+			<button name="IT"			up=""				down="KR"		left="FR" 	right="DE"					frOn="" 	frOff=""	frPress=	frRelease=/>
+			<button name="DE"			up=""				down="CN"		left="IT" 	right="SP"					frOn="" 	frOff=""	frPress=	frRelease=/>
+			<button name="SP"			up=""				down="RU"		left="DE" 	right="BR"					frOn="" 	frOff=""	frPress=	frRelease=/>
+			<button name="BR"			up="EN"				down="TR"		left="SP" 	right="JP"					frOn="" 	frOff=""	frPress=	frRelease=/>
+			<button name="JP"			up="FR"				down="TH"		left="BR" 	right="KR"					frOn="" 	frOff=""	frPress=	frRelease=/>
+			<button name="KR"			up="IT"				down="AR"		left="JP"	right="CN"		 			frOn="" 	frOff=""	frPress=	frRelease=/>
+			<button name="CN"			up="DE"				down="ID"		left="KR" 	right="RU"					frOn="" 	frOff=""	frPress=	frRelease=/>
+			<button name="RU"			up="SP"				down="TC"		left="CN" 	right="TR"					frOn="" 	frOff=""	frPress=	frRelease=/>
+			<button name="TR"			up="BR"				down=""			left="RU" 	right="TH"					frOn="" 	frOff=""	frPress=	frRelease=/>
+			<button name="TH"			up="JP"				down=""			left="TR" 	right="AR"					frOn="" 	frOff=""	frPress=	frRelease=/>
+			<button name="AR"			up="KR"				down=""			left="TH" 	right="ID"					frOn="" 	frOff=""	frPress=	frRelease=/>
+			<button name="ID"			up="CN"				down=""		    left="AR" 	right="TC"					frOn="" 	frOff=""	frPress=	frRelease=/>
+			<button name="TC"			up="RU"				down=""			left="ID" 	right="EN"					frOn="" 	frOff=""	frPress=	frRelease=/>
+		</option>
+		<option type="defaultHL" value="EN" />
+		<option type="exitButton" value="Language.LanguageBar.btnX" />
+	</menu>
+	
+	<menu name="_Option.OpitonAbout">
+		<option type="button" count=1>		
+			<button name="OpitonAbout.btnX" 				up=""		down=""				left=""			right="" 				frOn="focus_in" frOff="focus_out"	frPress=15	frRelease=21/>
+		</option>
+		<option type="defaultHL" value="OpitonAbout.btnX" />
+		<option type="exitButton" value="OpitonAbout.btnX" />
+	</menu>
+
+	<menu name="_Option.Warning1">
+		<option type="button" count=1>		
+			<button name="Warning1.Warning.btnOk" 				up=""		down=""				left=""			right="" 				frOn="focus_in" frOff="focus_out"	frPress=15	frRelease=21/>
+		</option>
+		<option type="defaultHL" value="Warning1.Warning.btnOk"/>
+	</menu>
+	
+	<menu name="_Option.Warning_Pub">
+		<option type="button" count=1>		
+			<button name="Warning_Pub.Warning.btnOk" 				up=""		down=""				left=""			right="" 				frOn="focus_in" frOff="focus_out"	frPress=15	frRelease=21/>
+		</option>
+		<option type="defaultHL" value="Warning_Pub.Warning.btnOk"/>
+	</menu>
+	
+	<menu name="_Option.ConfirmBox">
+		<option type="button" count=1>		
+			<button name="ConfirmBox.bar.btnOk" 			up=""		down=""				left=""			right="" 				frOn="focus_in" frOff="focus_out"	frPress=15	frRelease=21/>
+		</option>
+		<option type="defaultHL" value="ConfirmBox.bar.btnOk" />
+	</menu>
+	
+	<menu name="_Option.GfxPop">
+		<option type="button" count=3>		
+			<button name="GfxPop.bar.btnOk" 									up="GfxPop.bar.Adjust_Gfx.btnMinus/GfxPop.bar.Adjust_Gfx.btnAdd"		down=""						left=""			right="" 																	frOn="focus_in" frOff="focus_out"	frPress=15	frRelease=21/>
+			<button name="GfxPop.bar.Adjust_Gfx.btnMinus/GfxPop.bar.Adjust_Gfx.btnAdd" 	up=""		down="GfxPop.bar.btnOk"		left="GfxPop.bar.Adjust_Gfx.btnMinus/GfxPop.bar.Adjust_Gfx.btnAdd"			right="GfxPop.bar.Adjust_Gfx.btnAdd/GfxPop.bar.Adjust_Gfx.btnMinus" 				frOn="focus_in" frOff="focus_out"	frPress=15	frRelease=21/>
+			<button name="GfxPop.bar.Adjust_Gfx.btnAdd/GfxPop.bar.Adjust_Gfx.btnMinus" 	up=""		down="GfxPop.bar.btnOk"		left="GfxPop.bar.Adjust_Gfx.btnMinus/GfxPop.bar.Adjust_Gfx.btnAdd"			right="GfxPop.bar.Adjust_Gfx.btnAdd/GfxPop.bar.Adjust_Gfx.btnMinus" 				frOn="focus_in" frOff="focus_out"	frPress=15	frRelease=21/>
+		</option>
+		<option type="defaultHL" value="GfxPop.bar.btnOk" />
+	</menu>
+	
+	<menu name="_Option.connectivity">
+		<option type="button" count=4>
+			<button name="connectivity.btnX" 								  			  up=""														down=""  																left=""  right="" 			frOn="focus_in" frOff="focus_out"	frPress=15	frRelease=21/>
+			<button name="connectivity.Bar_0.btnON/connectivity.Bar_0.btnOff" 			  up=""														down="connectivity.Btfacebook.btnFacebook/connectivity.btnlogout"		left=""	 right="" 			frOn="focus_in" frOff="focus_out"	frPress=15	frRelease=21/>
+			<button name="connectivity.Btfacebook.btnFacebook/connectivity.btnlogout" 	  up="connectivity.Bar_0.btnON/connectivity.Bar_0.btnOff"	down="connectivity.BtGoogle.btnGoogle/connectivity.btnlogoutGoogle"		left=""	 right="" 			frOn="focus_in" frOff="focus_out"	frPress=15	frRelease=21/>
+			<button name="connectivity.BtGoogle.btnGoogle/connectivity.btnlogoutGoogle" 			  up="connectivity.Btfacebook.btnFacebook/connectivity.btnlogout"		down=""											left=""	 right="" 			frOn="focus_in" frOff="focus_out"	frPress=15	frRelease=21/>		
+		</option>
+		<option type="defaultHL" value="connectivity.Bar_0.btnON/connectivity.Bar_0.btnOff" />
+		<option type="exitButton" value="connectivity.btnX" />
+	</menu>
+	
+	<menu name="_Option.Option_1">
+		<option type="button" count=19>		
+			<button name="Option_1.btnX" 									up=""											down=""												left=""				right="" 													frOn="focus_in" frOff="focus_out"	frPress=15	frRelease=21/>
+			<button name="Option_1.OptionMute.btnON/Option_1.OptionMute.btnOff" 						up=""				down="Option_1.btnCustM"					        left="Option_1.Adjust_0.AdjustBar_0.btnAdd"													right="" 							frOn="focus_in" frOff="focus_out"	frPress=15	frRelease=21/>			
+			<button name="Option_1.Adjust_0.AdjustBar_0.btnMinus" 			up=""								            down="Option_1.Adjust_1.AdjustBar_1.btnMinus"		left=""													right="Option_1.Adjust_0.AdjustBar_0.btnAdd" 				frOn="focus_in" frOff="focus_out"	frPress=15	frRelease=21/>
+			<button name="Option_1.Adjust_0.AdjustBar_0.btnAdd" 			up=""								            down="Option_1.Adjust_1.AdjustBar_1.btnAdd"			left="Option_1.Adjust_0.AdjustBar_0.btnMinus"			right="Option_1.OptionMute.btnON/Option_1.OptionMute.btnOff" 							frOn="focus_in" frOff="focus_out"	frPress=15	frRelease=21/>
+			<button name="Option_1.Adjust_1.AdjustBar_1.btnMinus" 			up="Option_1.Adjust_0.AdjustBar_0.btnMinus"		down="Option_1.Adjust_2.AdjustBar_2.btnMinus"		left=""													right="Option_1.Adjust_1.AdjustBar_1.btnAdd" 				frOn="focus_in" frOff="focus_out"	frPress=15	frRelease=21/>
+			<button name="Option_1.Adjust_1.AdjustBar_1.btnAdd" 			up="Option_1.Adjust_0.AdjustBar_0.btnAdd"		down="Option_1.Adjust_2.AdjustBar_2.btnAdd"			left="Option_1.Adjust_1.AdjustBar_1.btnMinus"			right="" 													frOn="focus_in" frOff="focus_out"	frPress=15	frRelease=21/>
+			<button name="Option_1.Adjust_2.AdjustBar_2.btnMinus" 			up="Option_1.Adjust_1.AdjustBar_1.btnMinus"		down="Option_1.Adjust_3.AdjustBar_3.btnMinus"		left=""													right="Option_1.Adjust_2.AdjustBar_2.btnAdd" 				frOn="focus_in" frOff="focus_out"	frPress=15	frRelease=21/>
+			<button name="Option_1.Adjust_2.AdjustBar_2.btnAdd" 			up="Option_1.Adjust_1.AdjustBar_1.btnAdd"		down="Option_1.Adjust_3.AdjustBar_3.btnAdd"		    left="Option_1.Adjust_2.AdjustBar_2.btnMinus"			right="Option_1.btnCustM" 									frOn="focus_in" frOff="focus_out"	frPress=15	frRelease=21/>
+			<button name="Option_1.Adjust_3.AdjustBar_3.btnMinus" 			up="Option_1.Adjust_2.AdjustBar_2.btnMinus"		down="Option_1.btnexcalmatory"						left=""													right="Option_1.Adjust_3.AdjustBar_3.btnAdd" 				frOn="focus_in" frOff="focus_out"	frPress=15	frRelease=21/>
+			<button name="Option_1.Adjust_3.AdjustBar_3.btnAdd" 			up="Option_1.Adjust_2.AdjustBar_2.btnAdd"		down="Option_1.btnHelp"							    left="Option_1.Adjust_3.AdjustBar_3.btnMinus"			right="Option_1.btnTrophy" 									frOn="focus_in" frOff="focus_out"	frPress=15	frRelease=21/>
+			<button name="Option_1.btnOption" 								up="Option_1.Adjust_3.AdjustBar_3.btnMinus"		down=""												left=""													right="Option_1.btnexcalmatory" 						    frOn="focus_in" frOff="focus_out"	frPress=15	frRelease=21/>
+			<button name="Option_1.btnexcalmatory" 							up="Option_1.Adjust_3.AdjustBar_3.btnMinus"		down=""												left="Option_1.btnOption"								right="Option_1.btnHelp" 							     	frOn="focus_in" frOff="focus_out"	frPress=15	frRelease=21/>
+			<button name="Option_1.btnHelp" 								up="Option_1.Adjust_3.AdjustBar_3.btnAdd"		down=""												left="Option_1.btnexcalmatory"						    right="Option_1.btnTerms" 							  		frOn="focus_in" frOff="focus_out"	frPress=15	frRelease=21/>
+			<button name="Option_1.btnTerms" 								up="Option_1.btnTrophy"							down=""												left="Option_1.btnHelp"									right="Option_1.btnPrivacy" 								frOn="focus_in" frOff="focus_out"	frPress=15	frRelease=21/>
+			<button name="Option_1.btnPrivacy" 								up="Option_1.btnTrophy"							down=""							  					left="Option_1.btnTerms"								right="" 													frOn="focus_in" frOff="focus_out"	frPress=15	frRelease=21/>
+			<button name="Option_1.btnTrophy" 								up="Option_1.btnCustM"							down="Option_1.btnTerms"							left="Option_1.Adjust_3.AdjustBar_3.btnAdd"				right="" 													frOn="focus_in" frOff="focus_out"	frPress=15	frRelease=21/>
+			<button name="Option_1.btnCustM" 								up="Option_1.OptionMute.btnON/Option_1.OptionMute.btnOff"				down="Option_1.btnTrophy"							left="Option_1.Adjust_2.AdjustBar_2.btnAdd"				right="Option_1.btnAbout" 									frOn="focus_in" frOff="focus_out"	frPress=15	frRelease=21/>			
+			<button name="Option_1.btnAbout" 								up="Option_1.OptionMute.btnON/Option_1.OptionMute.btnOff"				down="Option_1.btnTrophy"							left="Option_1.btnCustM"								right="" 													frOn="focus_in" frOff="focus_out"	frPress=15	frRelease=21/>
+			<button name="Option_1.redeembar.btnCustom"		hide=1			up=""											down=""												left=""				right="" 													frOn="focus_in" frOff="focus_out"	frPress=15	frRelease=21/>			
+		</option>
+		<option type="defaultHL" value="Option_1.OptionMute.btnON/Option_1.OptionMute.btnOff" />
+		<option type="exitButton" value="Option_1.btnX" />
+	</menu>
+	
+	<menu name="_Option.Option">
+		<option type="button" count=18>	
+			<button name="Option.btnX" 									up=""										down=""											left=""												right="" 										frOn="focus_in" frOff="focus_out"	frPress=15	frRelease=21/>
+			<button name="Option.Adjust.OptionMute.btnON/Option.Adjust.OptionMute.btnOff" up=""						down="Option.Adjust.AdjustBar_0.btnMinus"		left=""			right="Option.btBar2.btnReset" 														frOn="focus_in" frOff="focus_out"	frPress=15	frRelease=21/>			
+			<button name="Option.Adjust.AdjustBar_0.btnMinus" 			up="Option.Adjust.OptionMute.btnON/Option.Adjust.OptionMute.btnOff"							        down="Option.Adjust.AdjustBar_1.btnMinus"		left=""										right="Option.Adjust.AdjustBar_0.btnAdd" 		frOn="focus_in" frOff="focus_out"	frPress=15	frRelease=21/>
+			<button name="Option.Adjust.AdjustBar_0.btnAdd" 			up="Option.Adjust.OptionMute.btnON/Option.Adjust.OptionMute.btnOff"							            down="Option.Adjust.AdjustBar_1.btnAdd"			left="Option.Adjust.AdjustBar_0.btnMinus"			right="Option.btBar2.btnTrophy" 			frOn="focus_in" frOff="focus_out"	frPress=15	frRelease=21/>
+			<button name="Option.Adjust.AdjustBar_1.btnMinus" 			up="Option.Adjust.AdjustBar_0.btnMinus"		down="Option.Adjust.AdjustBar_2.btnMinus"		left=""												right="Option.Adjust.AdjustBar_1.btnAdd" 		frOn="focus_in" frOff="focus_out"	frPress=15	frRelease=21/>
+			<button name="Option.Adjust.AdjustBar_1.btnAdd" 			up="Option.Adjust.AdjustBar_0.btnAdd"		down="Option.Adjust.AdjustBar_2.btnAdd"			left="Option.Adjust.AdjustBar_1.btnMinus"			right="Option.btBar2.btnLanguage" 				frOn="focus_in" frOff="focus_out"	frPress=15	frRelease=21/>
+			<button name="Option.Adjust.AdjustBar_2.btnMinus" 			up="Option.Adjust.AdjustBar_1.btnMinus"		down="Option.btnexcalmatory"					left=""												right="Option.Adjust.AdjustBar_2.btnAdd" 		frOn="focus_in" frOff="focus_out"	frPress=15	frRelease=21/>
+			<button name="Option.Adjust.AdjustBar_2.btnAdd" 			up="Option.Adjust.AdjustBar_1.btnAdd"		down="Option.btnHelp"							left="Option.Adjust.AdjustBar_2.btnMinus"			right="Option.btnAbout" 						frOn="focus_in" frOff="focus_out"	frPress=15	frRelease=21/>
+			<button name="Option.btnOption" 							up="Option.Adjust.AdjustBar_2.btnMinus"	    down=""											left=""											right="Option.btnexcalmatory" 						frOn="focus_in" frOff="focus_out"	frPress=15	frRelease=21/>
+			<button name="Option.btnexcalmatory" 						up="Option.Adjust.AdjustBar_2.btnMinus"	    down=""											left="Option.btnOption"							right="Option.btnGfx" 								frOn="focus_in" frOff="focus_out"	frPress=15	frRelease=21/>
+			<button name="Option.btnGfx" 								up="Option.Adjust.AdjustBar_2.btnAdd"		down=""											left="Option.btnexcalmatory"					right="Option.btnHelp" 								frOn="focus_in" frOff="focus_out"	frPress=15	frRelease=21/>
+			<button name="Option.btnHelp" 						    	up="Option.Adjust.AdjustBar_2.btnAdd"		down=""											left="Option.btnGfx"						    right="Option.btnTerms" 							frOn="focus_in" frOff="focus_out"	frPress=15	frRelease=21/>
+			<button name="Option.btnTerms" 						    	up="Option.btnAbout"						down=""											left="Option.btnHelp"							right="Option.btnPrivacy" 					    	frOn="focus_in" frOff="focus_out"	frPress=15	frRelease=21/>
+			<button name="Option.btnPrivacy" 							up="Option.btnAbout"						down=""							  				left="Option.btnTerms"							right="" 											frOn="focus_in" frOff="focus_out"	frPress=15	frRelease=21/>
+			<button name="Option.btBar2.btnReset" 						up=""										down="Option.btBar2.btnTrophy"					left="Option.Adjust.OptionMute.btnON/Option.Adjust.OptionMute.btnOff"	right="" 					frOn="focus_in" frOff="focus_out"	frPress=15	frRelease=21/>
+			<button name="Option.btBar2.btnTrophy" 						up="Option.btBar2.btnReset"					down="Option.btBar2.btnLanguage"				left="Option.Adjust.AdjustBar_0.btnAdd"			right="" 											frOn="focus_in" frOff="focus_out"	frPress=15	frRelease=21/>
+			<button name="Option.btBar2.btnLanguage" 					up="Option.btBar2.btnTrophy"				down="Option.btnAbout"							left="Option.Adjust.AdjustBar_1.btnAdd"			right="" 											frOn="focus_in" frOff="focus_out"	frPress=15	frRelease=21/>
+			<button name="Option.btnAbout" 								up="Option.btBar2.btnLanguage"				down="Option.btnTerms"							left="Option.Adjust.AdjustBar_2.btnAdd"			right="" 											frOn="focus_in" frOff="focus_out"	frPress=15	frRelease=21/>			
+		</option>
+		<option type="defaultHL" value="Option.Adjust.OptionMute.btnON/Option.Adjust.OptionMute.btnOff" />
+		<option type="exitButton" value="Option.btnX" />
+	</menu>
+	
+	<menu name="_Option.Option.Adjust.AdjustBar_0">
+		<option type="button" count=18>		
+			<button name="Option.btnX" 									up=""										down="Option.Adjust.AdjustBar_0.btnMinus"		left=""												right="" 										frOn="focus_in" frOff="focus_out"	frPress=15	frRelease=21/>
+			<button name="Option.Adjust.AdjustBar_0.btnMinus" 			up="Option_1.btnX"							down="Option.Adjust.AdjustBar_1.btnMinus"		left=""												right="Option.Adjust.AdjustBar_0.btnAdd" 		frOn="focus_in" frOff="focus_out"	frPress=15	frRelease=21/>
+			<button name="Option.Adjust.AdjustBar_0.btnAdd" 			up="Option_1.btnX"							down="Option.Adjust.AdjustBar_1.btnAdd"			left="Option.Adjust.AdjustBar_0.btnMinus"			right="Option.GyroscopeBar.btnEnter" 			frOn="focus_in" frOff="focus_out"	frPress=15	frRelease=21/>
+			<button name="Option.Adjust.AdjustBar_1.btnMinus" 			up="Option.Adjust.AdjustBar_0.btnMinus"		down="Option.Adjust.AdjustBar_2.btnMinus"		left=""												right="Option.Adjust.AdjustBar_1.btnAdd" 		frOn="focus_in" frOff="focus_out"	frPress=15	frRelease=21/>
+			<button name="Option.Adjust.AdjustBar_1.btnAdd" 			up="Option.Adjust.AdjustBar_0.btnAdd"		down="Option.Adjust.AdjustBar_2.btnAdd"			left="Option.Adjust.AdjustBar_1.btnMinus"			right="Option.GyroscopeBar.btnEnter" 			frOn="focus_in" frOff="focus_out"	frPress=15	frRelease=21/>
+			<button name="Option.Adjust.AdjustBar_2.btnMinus" 			up="Option.Adjust.AdjustBar_1.btnMinus"		down="Option.Adjust.btnReset"					left=""												right="Option.Adjust.AdjustBar_2.btnAdd" 		frOn="focus_in" frOff="focus_out"	frPress=15	frRelease=21/>
+			<button name="Option.Adjust.AdjustBar_2.btnAdd" 			up="Option.Adjust.AdjustBar_1.btnAdd"		down="Option.Adjust.btnReset"					left="Option.Adjust.AdjustBar_2.btnMinus"			right="Option.btnTrophy" 						frOn="focus_in" frOff="focus_out"	frPress=15	frRelease=21/>
+			<button name="Option.Adjust.btnReset" 						up="Option.Adjust.AdjustBar_2.btnMinus"		down="Option.btnOption"							left=""												right="Option.btnAbout" 						frOn="focus_in" frOff="focus_out"	frPress=15	frRelease=21/>
+			<button name="Option.GyroscopeBar.btnEnter" 				up="Option_1.btnX"							down="Option.btnTrophy"							left="Option.Adjust.AdjustBar_0.btnAdd"				right="" 										frOn="focus_in" frOff="focus_out"	frPress=15	frRelease=21/>
+			<button name="Option.btnTrophy" 							up="Option.GyroscopeBar.btnEnter"			down="Option.btnAbout"							left="Option.Adjust.AdjustBar_0.btnAdd"				right="Option.btnLanguage" 						frOn="focus_in" frOff="focus_out"	frPress=15	frRelease=21/>
+			<button name="Option.btnLanguage" 							up="Option.GyroscopeBar.btnEnter"			down="Option.btnForums"							left="Option.btnTrophy"								right="" 										frOn="focus_in" frOff="focus_out"	frPress=15	frRelease=21/>
+			<button name="Option.btnAbout" 								up="Option.btnTrophy"						down="Option.btnTerms"							left="Option.Adjust.AdjustBar_0.btnAdd"				right="Option.btnForums" 						frOn="focus_in" frOff="focus_out"	frPress=15	frRelease=21/>
+			<button name="Option.btnForums" 							up="Option.btnLanguage"						down="Option.btnPrivacy"						left="Option.btnAbout"								right="" 										frOn="focus_in" frOff="focus_out"	frPress=15	frRelease=21/>
+			<button name="Option.btnOption" 							up="Option.Adjust.btnReset"					down=""											left=""												right="Option.btnexcalmatory" 					frOn="focus_in" frOff="focus_out"	frPress=15	frRelease=21/>
+			<button name="Option.btnexcalmatory" 						up="Option.Adjust.btnReset"					down=""											left="Option.btnOption"								right="Option.btnHelp" 							frOn="focus_in" frOff="focus_out"	frPress=15	frRelease=21/>
+			<button name="Option.btnHelp" 								up="Option.Adjust.btnReset"					down=""											left="Option.btnexcalmatory"						right="Option.btnTerms" 						frOn="focus_in" frOff="focus_out"	frPress=15	frRelease=21/>
+			<button name="Option.btnTerms" 								up="Option.btnAbout"						down=""											left="Option.btnHelp"								right="Option.btnPrivacy" 						frOn="focus_in" frOff="focus_out"	frPress=15	frRelease=21/>
+			<button name="Option.btnPrivacy" 							up="Option.btnForums"						down=""											left="Option.btnTerms"								right="" 										frOn="focus_in" frOff="focus_out"	frPress=15	frRelease=21/>
+		</option>
+		<option type="defaultHL" value="Option.Adjust.AdjustBar_0.btnMinus" />
+		<option type="exitButton" value="Option.btnX" />
+	</menu>
+<!------------------- Result ------------------------------------>	
+	<menu name="_Result.Result2">
+		<option type="button" count=2>		
+			<button name="Result2.btnShare" 			up=""		down=""		left=""						right="Result2.btnOk" 				frOn="focus_in" frOff="focus_out"	frPress=15	frRelease=21/>
+			<button name="Result2.btnOk"				up=""		down=""		left="Result2.btnShare"		right="" 							frOn="focus_in" frOff="focus_out"	frPress=15	frRelease=21/>
+		</option>
+		<option type="defaultHL" value="Result2.btnOk" />
+	</menu>
+	
+	<menu name="_Result.Result">
+		<option type="button" count=2>		
+			<button name="Result.btnUnlockGame/Result.btnShare"		up=""		down=""		left=""			right="Result.btnOk/Result.btnCancel" 		frOn="focus_in" frOff="focus_out"	frPress=15	frRelease=21/>
+			<button name="Result.btnOk/Result.btnCancel"			up=""		down=""		left="Result.btnUnlockGame/Result.btnShare"		right=""	frOn="focus_in" frOff="focus_out"	frPress=15	frRelease=21/>
+		</option>
+		<option type="defaultHL" value="Result.btnOk/Result.btnCancel" />
+	</menu>
+
+	<menu name="_Result.Result.shareBoth">
+		<option type="button" count=2>		
+			<button name="Result.shareBoth.btnGoogle"		up=""		down=""		left=""			right="Result.shareBoth.btnFacebook" 		frOn="focus_in" frOff="focus_out"	frPress=15	frRelease=21/>
+			<button name="Result.shareBoth.btnFacebook"		up=""		down=""		left="Result.shareBoth.btnGoogle"		right=""			frOn="focus_in" frOff="focus_out"	frPress=15	frRelease=21/>
+		</option>
+		<option type="defaultHL" value="Result.shareBoth.btnGoogle" />
+	</menu>	
+
+	<menu name="_Result.Result2.shareBoth">
+		<option type="button" count=2>		
+			<button name="Result2.shareBoth.btnGoogle"		up=""		down=""		left=""			right="Result2.shareBoth.btnFacebook" 	frOn="focus_in" frOff="focus_out"	frPress=15	frRelease=21/>
+			<button name="Result2.shareBoth.btnFacebook"	up=""		down=""		left="Result2.shareBoth.btnGoogle"		right=""		frOn="focus_in" frOff="focus_out"	frPress=15	frRelease=21/>
+		</option>
+		<option type="defaultHL" value="Result2.shareBoth.btnGoogle" />
+	</menu>	
+<!------------------- Shop ------------------------------------>	
+	<menu name="_Shop.Shop">
+		<option type="tabButton" count=2>		
+			<button name="Shop.bt_Suits"  		 up="" down="" left="" 				 right="Shop.bt_Items"  frOn="focus_in" frOff="focus_out"	frPress=15	frRelease=21/>
+			<button name="Shop.bt_Items"  		 up="" down="" left="Shop.bt_Suits"	 right="" 				frOn="focus_in" frOff="focus_out"	frPress=15	frRelease=21/>			
+		</option>
+		<option type="button" count=8>
+			<button name="Shop.ItemBar_Suits.btnBuyAll/Shop.btnRestore"                         up="" down="" left="Shop.btnRestore/Shop.ItemBar_Suits.btnBuyAll"       right=""        frOn="focus_in" frOff="focus_out"	frPress=15	frRelease=21/>
+			<button prename="Shop.ItemBar_Suits.ItemBar.Item_" name="btnCash/btnGet_now/btnUnEquip/btnEquip"  up="" down="Shop.ItemBar_Suits.btnBuyAll/Shop.btnRestore" left=""       right=""        								frOn="focus_in" frOff="focus_out"	frPress=15	frRelease=21/>
+			<button prename="Shop.ItemBar_Items.ItemBar.Item_" name="btnbuyG/btnbuy/btnUse"                   up="" down="" left="btnUse/btnbuy/btnbuyG" right="btnbuy/btnUse/btnbuyG"  							frOn="focus_in" frOff="focus_out"	frPress=15	frRelease=21/>
+    		<button prename="Shop.ItemBar_Items.ItemBar.Item_" name="btnUse/btnbuy/btnbuyG"                   up="" down="" left="btnUse/btnbuy/btnbuyG" right="btnbuy/btnUse/btnbuyG"  							frOn="focus_in" frOff="focus_out"	frPress=15	frRelease=21/>
+			<button prename="Shop.ItemBar_Items.ItemBar.Item_" name="btnbuy/btnUse/btnbuyG"                   up="" down="" left="btnUse/btnbuy/btnbuyG" right="btnbuy/btnUse/btnbuyG"  							frOn="focus_in" frOff="focus_out"	frPress=15	frRelease=21/>			
+			<button name="Shop.btnRestore/Shop.ItemBar_Suits.btnBuyAll"                         			  up="" down="" left=""       right="Shop.ItemBar_Suits.btnBuyAll/Shop.btnRestore"        frOn="focus_in" frOff="focus_out"	frPress=15	frRelease=21/>			
+			<button name="Shop.blackBar.btnAdd"                                                               up="" down="" left=""       right=""        															frOn="focus_in" frOff="focus_out"	frPress=15	frRelease=21/>
+			<button name="Shop.btnX"                                                                          up="" down="" left=""       right=""        															frOn="focus_in" frOff="focus_out"	frPress=15	frRelease=21/>
+			
+		</option>		
+		<option type="defaultHL" value="btnCash/btnGet_now/btnUnEquip/btnEquip" />
+		<option type="addButton" value="Shop.blackBar.btnAdd" />
+		<option type="exitButton" value="Shop.btnX" />
+	</menu>
+	
+	<menu name="_Shop.ConfirmBox_1">
+		<option type="button" count=1>		
+			<button name="ConfirmBox_1.bar.btnOk" 			up=""		down=""				left=""			right="" 				frOn="focus_in" frOff="focus_out"	frPress=15	frRelease=21/>
+		</option>
+		<option type="defaultHL" value="ConfirmBox_1.bar.btnOk" />
+	</menu>
+	
+	<menu name="_Shop.ConfirmBox">
+		<option type="button" count=2>		
+			<button name="ConfirmBox.bar.btnOk" 				up=""		down=""				left=""								right="ConfirmBox.bar.btnCancel" 		frOn="focus_in" frOff="focus_out"	frPress=15	frRelease=21/>
+			<button name="ConfirmBox.bar.btnCancel" 			up=""		down=""				left="ConfirmBox.bar.btnOk"			right="" 								frOn="focus_in" frOff="focus_out"	frPress=15	frRelease=21/>
+		</option>
+		<option type="defaultHL" value="ConfirmBox.bar.btnOk" />
+	</menu>
+	
+	<!--Mising<menu name="_Result.Shop">	</menu>	-->
+<!------------------- Skill Tree ------------------------------------>		
+	<menu name="_SkillTree.ConfirmBox">
+		<option type="button" count=2>		
+			<button name="ConfirmBox.bar.btnOk" 				up=""		down=""				left=""								right="ConfirmBox.bar.btnCancel" 		frOn="focus_in" frOff="focus_out"	frPress=15	frRelease=21/>
+			<button name="ConfirmBox.bar.btnCancel" 			up=""		down=""				left="ConfirmBox.bar.btnOk"			right="" 								frOn="focus_in" frOff="focus_out"	frPress=15	frRelease=21/>
+		</option>
+		<option type="defaultHL" value="ConfirmBox.bar.btnOk" />
+	</menu>
+
+	<menu name="_SkillTree.Skill_tree.Skill_Bar">
+		<option type="button" count=3 SkillTreeMaxBlue=12 SkillTreeMaxGreen=12 SkillTreeMaxPurple=5 SkillTreeMaxRed=14>		
+			<button name="Skill_tree.Note.btnUpgrade" frOn="focus_out" frOff="focus_in" frPress=21	frRelease=15/>
+			<button name="Skill_tree.btnX" frPress=15	frRelease=21/>
+			<button name="Skill_tree.Add.btnAdd" frPress=15	frRelease=21/>		
+		</option>
+		<option type="skill" parent="Skill_Bar" defaulSkill="Red_Item_8">		
+			<skill 	name="Red_Item_8" right="Blue_Item_9" left="Green_Item_8" down="Red_Item_10"/>
+			<skill 	name="Blue_Item_9" right="Green_Item_9" left="Red_Item_8"/>
+			<skill 	name="Green_Item_9" right="Red_Item_10" left="Blue_Item_9"/>
+			<skill 	name="Red_Item_10" right="Blue_Item_8" left="Green_Item_9" up="Red_Item_8"/>
+			<skill 	name="Blue_Item_8" right="Green_Item_8" left="Red_Item_10"/>
+			<skill 	name="Green_Item_8" right="Red_Item_8" left="Blue_Item_8"/>
+		</option>
+		<option type="defaultHL" value="Skill_tree.Note.btnUpgrade"/>
+		<option type="exitButton" value="Skill_tree.btnX"/>
+		<option type="addButton" value="Skill_tree.Add.btnAdd"/>
+	</menu>	
+<!------------------- Social ------------------------------------>		
+	<menu name="_Social.Reward">
+		<option type="button" count=1>		
+			<button name="Reward.Reward_bar.btnClaim" up="" down="" left="" right=""	frOn="focus_in" frOff="focus_out"	frPress=15	frRelease=21/>
+		</option>
+		<option type="defaultHL" value="Reward.Reward_bar.btnClaim" />
+	</menu>
+	
+	<menu name="_Social.ConfirmBox_1">
+		<option type="button" count=1>		
+			<button name="ConfirmBox_1.bar.btnOk" 			up=""		down=""				left=""			right="" 				frOn="focus_in" frOff="focus_out"	frPress=15	frRelease=21/>
+		</option>
+		<option type="defaultHL" value="ConfirmBox_1.bar.btnOk" />
+	</menu>
+	
+	<menu name="_Social.LogIn">
+		<option type="button" count=1>		
+			<button name="LogIn.bar.btnX" 			up=""		down=""				left=""			right="" 				frOn="focus_in" frOff="focus_out"	frPress=15	frRelease=21/>
+		</option>
+		<option type="defaultHL" value="LogIn.bar.btnX" />
+	</menu>
+	
+	<menu name="_Social.Icon_Gift">
+		<option type="button" count=5>
+			<button name="Icon_Gift.Gift.ItemBar.Item_0.Gift_ItemIcon" up="" down="Icon_Gift.Gift.btnSend" left="" 					  		  				  right="Icon_Gift.Gift.ItemBar.Item_1.Gift_ItemIcon" frOn="animation" frOff="normal"	    frPress=15	frRelease=21/>
+			<button name="Icon_Gift.Gift.ItemBar.Item_1.Gift_ItemIcon" up="" down="Icon_Gift.Gift.btnSend" left="Icon_Gift.Gift.ItemBar.Item_0.Gift_ItemIcon" right="Icon_Gift.Gift.ItemBar.Item_2.Gift_ItemIcon" frOn="animation" frOff="normal"	    frPress=15	frRelease=21/>
+			<button name="Icon_Gift.Gift.ItemBar.Item_2.Gift_ItemIcon" up="" down="Icon_Gift.Gift.btnSend" left="Icon_Gift.Gift.ItemBar.Item_1.Gift_ItemIcon" right="" 											  frOn="animation" frOff="normal"	    frPress=15	frRelease=21/>			
+			<button name="Icon_Gift.Gift.btnSend" 		 			   up="Icon_Gift.Gift.ItemBar.Item_0.Gift_ItemIcon"		down=""				left=""			right="" 							              frOn="focus_in"  frOff="focus_out"	frPress=15	frRelease=21/>
+			<button name="Icon_Gift.Gift.btnX" 			 			   up=""		down=""				left=""			right="" 																				  frOn="focus_in"  frOff="focus_out"	frPress=15	frRelease=21/>			
+		</option>
+		<option type="defaultHL"  value="Icon_Gift.Gift.ItemBar.Item_0.Gift_ItemIcon" />
+		<option type="exitButton" value="Icon_Gift.Gift.btnX" />
+	</menu>	
+		
+	<menu name="_Social.Info">
+		<option type="button" count=2>		
+			<button name="Info.bg.btnYes" 			up=""		down=""				left=""							right="Info.bg.btnNo" 		frOn="focus_in" frOff="focus_out"	frPress=15	frRelease=21/>
+			<button name="Info.bg.btnNo" 			up=""		down=""				left="Info.bg.btnYes"			right="" 					frOn="focus_in" frOff="focus_out"	frPress=15	frRelease=21/>
+		</option>
+		<option type="defaultHL" value="Info.bg.btnNo" />
+	</menu>
+	
+	<menu name="_Social.friendInfo">
+		<option type="button" count=1>		
+			<button name="friendInfo.bar.btnX" 			up=""		down=""				left=""			right="" 				frOn="focus_in" frOff="focus_out"	frPress=15	frRelease=21/>
+		</option>
+		<option type="defaultHL" value="friendInfo.bar.btnX" />
+	</menu>
+	
+	<menu name="_Social.Message">
+		<option type="button" count=3>		
+			<button name="Message.bar.btnBack" 			up=""						down=""							left=""							right="" 							frOn="focus_in" frOff="focus_out"	frPress=15	frRelease=21/>
+			<button name="Message.bar.btnAccept" 		up="Message.bar.btnBack"	down="Message.bar.btnAccept"	left=""							right="Message.bar.btnDelete" 		frOn="focus_in" frOff="focus_out"	frPress=15	frRelease=21/>
+			<button name="Message.bar.btnDelete" 		up="Message.bar.btnBack"	down=""							left="Message.bar.btnAccept"	right="" 							frOn="focus_in" frOff="focus_out"	frPress=15	frRelease=21/>
+		</option>
+		<option type="defaultHL" value="Info.bg.btnNo" />
+	</menu>
+	
+	<menu name="_Social.MailBox">
+		<option type="button" count=3>		
+			<button name="MailBox.btnX" 			up=""		down=""				left=""			right="" 								   	  frOn="focus_in" frOff="focus_out"	frPress=15	frRelease=21/>
+			<button prename="MailBox.MailBox_ItemBar.ItemBar.Item_" name="btnAccept_1"   up="" down="" left=""    			right="btnDecline"    frOn="focus_in" frOff="focus_out"	frPress=15	frRelease=21/>
+    		<button prename="MailBox.MailBox_ItemBar.ItemBar.Item_" name="btnDecline"    up="" down="" left="btnAccept_1"   right=""  	          frOn="focus_in" frOff="focus_out"	frPress=15	frRelease=21/>			
+		</option>
+		<option type="exitButton" value="MailBox.btnX"/>
+		<option type="defaultHL"  value="btnAccept_1" />
+	</menu>
+
+	<menu name="_Social.More_friends">
+		<option type="button" count=5 ItemBarCount=8>		
+			<button name="More_friends.Bar.title.btnX" 									up=""	down=""			left=""							right="" 							frOn="focus_in" frOff="focus_out"	frPress=15	frRelease=21/>			
+			<button name="More_friends.btnInvite_all" 							up="btnInvite"	down=""	left=""	    right="" 							frOn="focus_in" frOff="focus_out"	frPress=15	frRelease=21/>
+			<button prename="More_friends.Bar.More_Friends_box.ItemBar.Item_" name = "btnInvite" ItemBar=1				down="More_friends.btnInvite_all"   	frOn="focus_in" frOff="focus_out"	frPress=15	frRelease=21/>
+		</option>
+		<option type="defaultHL" value="More_friends.btnInvite_all" />
+		<option type="exitButton" value="More_friends.Bar.title.btnX" />
+	</menu>
+
+	<menu name="_Social.LeaderBoard">
+		<option type="button" count=6 ItemBarCount=8>		
+			<button name="LeaderBoard.btnX" 							up=""	down=""			left=""								right="" 													frOn="focus_in" frOff="focus_out"	frPress=15	frRelease=21/>
+			<button name="LeaderBoard.btnAddFriend_Pub" 				up=""	down="btnGift"	left=""								right="LeaderBoard.btnMail_Pub" 							frOn="focus_in" frOff="focus_out"	frPress=15	frRelease=21/>
+			<button name="LeaderBoard.btnMail_Pub" 						up=""	down="btnGift"	left="LeaderBoard.btnAddFriend_Pub"	right="LeaderBoard.BtGoogle/LeaderBoard.btnlogoutGoogle"	frOn="focus_in" frOff="focus_out"	frPress=15	frRelease=21/>
+			<button name="LeaderBoard.BtGoogle/LeaderBoard.btnlogoutGoogle"up=""	down="btnGift"	left="LeaderBoard.btnMail_Pub"	    right="LeaderBoard.btnFacebook/LeaderBoard.btnlogout" 	frOn="focus_in" frOff="focus_out"	frPress=15	frRelease=21/>
+			<button name="LeaderBoard.btnFacebook/LeaderBoard.btnlogout"up=""	down="btnGift"	left="LeaderBoard.BtGoogle/LeaderBoard.btnlogoutGoogle"	    right="" 							frOn="focus_in" frOff="focus_out"	frPress=15	frRelease=21/>
+			<button prename="LeaderBoard.LeaderBoard_ItemBar.ItemBar.Item" name = "btnGift" ItemBar=1				up="LeaderBoard.btnAddFriend_Pub"   										frOn="focus_in" frOff="focus_out"	frPress=15	frRelease=21/>
+		</option>
+		<option type="defaultHL" value="LeaderBoard.btnAddFriend_Pub" />	
+		<option type="exitButton" value="LeaderBoard.btnX" />		
+	</menu>
+	
+	<menu name="_Social.InviteBothSNS">
+		<option type="button" count=2>		
+			<button name="InviteBothSNS.bar.btnGoogle"		up=""		down=""		left=""			right="InviteBothSNS.bar.btnFacebook" 		frOn="focus_in" frOff="focus_out"	frPress=15	frRelease=21/>
+			<button name="InviteBothSNS.bar.btnFacebook"	up=""		down=""		left="InviteBothSNS.bar.btnGoogle"		right=""			frOn="focus_in" frOff="focus_out"	frPress=15	frRelease=21/>
+		</option>
+		<option type="defaultHL" value="InviteBothSNS.bar.btnGoogle" />
+	</menu>	
+<!------------------- Trophy ------------------------------------>		
+	<menu name="_Trophy.Trophy">
+		<option type="button"	count=2		TrophyItemCount=6	TrophyItemBarCount=8>					
+			<button name="Trophy.btnGGS"	up="" down=""	frOn="focus_in" frOff="focus_out"	frPress=15	frRelease=21/>		
+			<button name="Trophy.btnX"		frPress=15	frRelease=21/>			
+		</option>
+		<option type="exitButton" value="Trophy.btnX" />
+	</menu>		
+		
+<!------------------- BuyCoin --------------------------------------->	
+	<menu name="_BuyCoin.ConfirmBox">
+		<option type="button" count=1>		
+			<button name="ConfirmBox.bar.btnOk" 			up=""		down=""				left=""			right="" 				frOn="focus_in" frOff="focus_out"	frPress=15	frRelease=21/>
+		</option>
+		<option type="defaultHL" value="ConfirmBox.bar.btnOk" />
+	</menu>
+	
+	<menu name="_BuyCoin.Spider_Package">
+		<option type="button" count=2 ItemBarCount=6 ColumnCount=3>		
+			<button name="Spider_Package.btnX"	                                    frOn="focus_in" frOff="focus_out"	frPress=15	frRelease=21/>
+			<button prename="Spider_Package.Bar.Item_" name = "btnCash" ItemBar=1	frOn="focus_in" frOff="focus_out"	frPress=15	frRelease=21/>
+		</option>		
+		<option type="defaultHL" value="btnCash" />
+		<option type="exitButton" value="Spider_Package.btnX" />
+	</menu>		
+	
+<!------------------- Collectible ------------------------------------>	
+	<menu name="_Collectibles.ConfirmBox">
+		<option type="button" count=1>		
+			<button name="ConfirmBox.bar.btnOk" 			up=""		down=""				left=""			right="" 				frOn="focus_in" frOff="focus_out"	frPress=15	frRelease=21/>
+		</option>
+		<option type="defaultHL" value="ConfirmBox.bar.btnOk" />
+	</menu>	
+	
+	<menu name="_Collectibles.Reward">
+		<option type="button" count=2>		
+			<button name="Reward.Reward_bar.btnX" 				up=""							down="Reward.Reward_bar.btnClaim"		left=""			right="" 		frOn="focus_in" frOff="focus_out"	frPress=15	frRelease=21/>
+			<button name="Reward.Reward_bar.btnClaim" 			up="Reward.Reward_bar.btnX"		down=""									left=""			right="" 		frOn="focus_in" frOff="focus_out"	frPress=15	frRelease=21/>
+		</option>
+		<option type="defaultHL" value="Reward.Reward_bar.btnClaim" />
+		<option type="exitButton" value="Reward.Reward_bar.btnX" />
+	</menu>	
+	
+	<menu name="_Collectibles.Collectibles">
+		<option type="button" count=1 ItemBarCount=14 ColumnCount=2>
+			<button name="Collectibles.btnX" frOn="focus_in" frOff="focus_out"	frPress=15	frRelease=21/>
+		</option>
+		<option type="exitButton" value="Collectibles.btnX" />
+	</menu>
+</controller>

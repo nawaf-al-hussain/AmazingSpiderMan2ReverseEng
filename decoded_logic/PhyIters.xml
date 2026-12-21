@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<attributes>
+  <group name="Iter_MC">
+    <int name="Move" value="4" range="[1, 8]"/>
+    <int name="Penetration" value="2" range="[0, 4]"/>
+    <int name="DownPenetration" value="1" range="[0, 4]"/>
+    <float name="StepHeight" value="32.0" range="[0, 40]"/>
+    <bool name="UseShapeConvexTest" value="true"/>
+  </group>
+  <group name="Iter_BulletWeapon">
+    <int name="Move" value="1" range="[1, 8]"/>
+    <int name="Penetration" value="0" range="[0, 4]"/>
+    <int name="DownPenetration" value="0" range="[0, 4]"/>
+    <float name="StepHeight" value="0.0" range="[0, 40]"/>
+    <bool name="UseShapeConvexTest" value="true"/>
+  </group>
+  <group name="Iter_Vehicle">
+    <int name="Move" value="2" range="[1, 8]"/>
+    <int name="Penetration" value="0" range="[0, 4]"/>
+    <int name="DownPenetration" value="0" range="[0, 4]"/>
+    <float name="StepHeight" value="32.0" range="[0, 40]"/>
+    <bool name="UseShapeConvexTest" value="true"/>
+  </group>
+  <group name="Iter_Pedestrian">
+    <int name="Move" value="2" range="[1, 8]"/>
+    <int name="Penetration" value="0" range="[0, 4]"/>
+    <int name="DownPenetration" value="1" range="[0, 4]"/>
+    <float name="StepHeight" value="32.0" range="[0, 40]"/>
+    <bool name="UseShapeConvexTest" value="true"/>
+  </group>
+  <group name="Iter_Default">
+    <int name="Move" value="2" range="[1, 8]"/>
+    <int name="Penetration" value="1" range="[0, 4]"/>
+    <int name="DownPenetration" value="0" range="[0, 4]"/>
+    <float name="StepHeight" value="32.0" range="[0, 40]"/>
+    <bool name="UseShapeConvexTest" value="true"/>
+  </group>
+</attributes>

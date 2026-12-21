@@ -1,0 +1,418 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<attributes>
+  <group name="Default">
+    <float name="Height" value="20.000000"/>
+    <float name="RadiusMin" value="160.000000"/>
+    <float name="RadiusMax" value="260.000000"/>
+    <float name="StrafeLimit" value="165"/>
+    <float name="RotSpeed" value="1.75" range="[0.0, 5.0]"/>
+    <float name="ManualRotSpeed" value="22" range="[1, 50]"/>
+    <vector3d name="Offset_Idle" value="40, 0, 0"/>
+    <vector3d name="Offset_Moving" value="50, 0, 0"/>
+    <float name="OffsetInterpTime" value="1.0"/>
+    <float name="Pitch" value="0" range="[-80, 80]"/>
+    <float name="FOVMin" value="45" range="[20, 120]"/>
+    <float name="FOVMax" value="50" range="[20, 120]"/>
+    <float name="FallPitchTime" value="1.5" range="[0.0, 5.0]"/>
+  </group>
+
+  <group name="TakePhoto">
+    <float name="FOVMin" value="20" range="[20, 120]"/>
+    <float name="FOVMax" value="100" range="[20, 120]"/>
+    <float name="FOVZoomRate" value="0.03" range="[20, 120]"/>
+    <float name="ManualRotSpeed" value="22" range="[1, 50]"/>
+  </group>
+
+  <group name="MCLandOnWall">
+    <float name="Height" value="0.000000"/>
+    <float name="RadiusMin" value="245.000000"/>
+    <float name="RadiusMax" value="245.000000"/>
+    <float name="StrafeLimit" value="80"/>
+    <float name="RotSpeed" value="2.0" range="[0.0, 5.0]"/>
+    <vector3d name="Offset_Idle" value="0, 0, 0"/>
+    <vector3d name="Offset_Moving" value="0, 0, 0"/>
+    <float name="OffsetInterpTime" value="1.5"/>
+    <float name="Pitch" value="-20" range="[-80, 80]"/>
+    <float name="FOVMin" value="45" range="[20, 120]"/>
+    <float name="FOVMax" value="60" range="[20, 120]"/>
+    <float name="ManualRotSpeed" value="22" range="[1, 50]"/>
+  </group>
+
+  <group name="Climbing">
+    <float name="Height" value="0.000000"/>
+    <float name="RadiusMin" value="180.000000"/>
+    <float name="RadiusMax" value="220.000000"/>
+    <float name="StrafeLimit" value="80"/>
+    <float name="RotSpeed" value="2.0" range="[0.0, 5.0]"/>
+    <vector3d name="Offset_Idle" value="10, 25, -85"/>
+    <vector3d name="Offset_Moving" value="10, 25, 0"/>
+    <float name="OffsetInterpTime" value="1.5"/>
+    <float name="Pitch" value="-20" range="[-80, 80]"/>
+    <float name="PitchMove" value="-20" range="[-80, 80]"/>
+    <float name="FOVMin" value="68" range="[20, 120]"/>
+    <float name="FOVMax" value="68" range="[20, 120]"/>
+    <float name="ManualRotSpeed" value="22" range="[1, 50]"/>
+  </group>
+
+  <group name="InTheAir">
+    <float name="Height" value="25.000000"/>
+    <float name="RadiusMin" value="250.000000"/>
+    <float name="RadiusMax" value="280.000000"/>
+    <float name="StrafeLimit" value="10"/>
+    <float name="RotSpeed" value="2.0" range="[0.0, 5.0]"/>
+    <float name="ManualRotSpeed" value="22" range="[1, 50]"/>
+    <vector3d name="Offset_Idle" value="0, 0, 0"/>
+    <vector3d name="Offset_Moving" value="0, 0, 0"/>
+    <float name="OffsetInterpTime" value="1.5"/>
+    <float name="Pitch" value="-10" range="[-80, 80]"/>
+    <float name="RollLimit" value="10" range="[0, 45]"/>
+    <float name="FOVMin" value="75" range="[20, 120]"/>
+    <float name="FOVMax" value="80" range="[20, 120]"/>
+    <float name="SwingPitchHi" value="70" range="[0, 80]"/>
+    <float name="SwingInterpTime" value="2.2" range="[0, 5]"/>
+  </group>
+
+  <group name="Falling">
+    <float name="Height" value="20.000000"/>
+    <float name="RadiusMin" value="360.000000"/>
+    <float name="RadiusMax" value="390.000000"/>
+    <float name="StrafeLimit" value="1"/>
+    <vector3d name="Offset_Idle" value="40, 0, 0"/>
+    <vector3d name="Offset_Moving" value="46, 0, 0"/>
+    <float name="OffsetInterpTime" value="0.6"/>
+    <float name="Pitch" value="-0" range="[-80, 80]"/>
+    <float name="FOVMin" value="55" range="[20, 120]"/>
+    <float name="FOVMax" value="65" range="[20, 120]"/>
+    <float name="MaxSpeed" value="2000" range="[0, 10000]"/>
+    <float name="MaxFallPitch" value="-80" range="[-80, 80]"/>
+    <float name="FallPitchTime" value="1.5" range="[0.0, 5.0]"/>
+    <float name="ManualRotSpeed" value="22" range="[1, 50]"/>
+  </group>
+
+  <group name="FallingDive">
+    <float name="Height" value="20.000000"/>
+    <float name="RadiusMin" value="230.000000"/>
+    <float name="RadiusMax" value="330.000000"/>
+    <float name="StrafeLimit" value="1"/>
+    <vector3d name="Offset_Idle" value="40, 0, 0"/>
+    <vector3d name="Offset_Moving" value="46, 0, 0"/>
+    <float name="OffsetInterpTime" value="0.7"/>
+    <float name="Pitch" value="-0" range="[-80, 80]"/>
+    <float name="FOVMin" value="65" range="[20, 120]"/>
+    <float name="FOVMax" value="85" range="[20, 120]"/>
+    <float name="MaxSpeed" value="2000" range="[0, 10000]"/>
+    <float name="MaxFallPitch" value="-80" range="[-80, 80]"/>
+    <float name="FallPitchTime" value="1.0" range="[0.0, 5.0]"/>
+    <float name="ManualRotSpeed" value="22" range="[1, 50]"/>
+  </group>
+    
+
+  <group name="CombatGround">
+    <float name="Height" value="10.000000"/>
+    <float name="RadiusMin" value="500.000000"/>
+    <float name="RadiusMax" value="500.000000"/>
+    <float name="StrafeLimit" value="300"/>
+    <vector3d name="Offset_Idle" value="40, 0, 0"/>
+    <vector3d name="Offset_Moving" value="30, 0, 0"/>
+    <float name="OffsetInterpTime" value="2.0"/>
+    <float name="Pitch" value="-15" range="[-80, 80]"/>
+    <float name="FOVMin" value="45" range="[20, 120]"/>
+    <float name="FOVMax" value="60" range="[20, 120]"/>
+    <float name="ManualRotSpeed" value="22" range="[1, 50]"/>
+  </group>
+  <group name="CombatElectricMan">
+    <float name="Height" value="10.000000"/>
+    <float name="RadiusMin" value="180.000000"/>
+    <float name="RadiusMax" value="345.000000"/>
+    <float name="StrafeLimit" value="0"/>
+    <vector3d name="Offset_Idle" value="55, 40, 30"/>
+    <vector3d name="Offset_Moving" value="-80, 40, 30"/>
+    <float name="OffsetInterpTime" value="1.0"/>
+    <float name="Pitch" value="10" range="[-80, 80]"/>
+    <float name="FOVMin" value="45" range="[20, 120]"/>
+    <float name="FOVMax" value="45" range="[20, 120]"/>
+    <float name="StartDeg" value="45" range="[0, 359]"/>
+    <float name="EndDeg" value="45" range="[0, 359]"/>
+    <float name="ManualRotSpeed" value="22" range="[1, 50]"/>
+  </group>
+  <group name="CombatRhinoP1">
+    <float name="RadiusMin" value="342.000000"/>
+    <float name="RadiusMax" value="1090.000000"/>
+    <float name="TargetZMin" value="772.000000"/>
+    <float name="TargetZMax" value="772.000000"/>
+    <float name="OffsetInterpTime" value="1.0"/>
+    <float name="RadiusInterpTime" value="1.0"/>
+    <float name="Pitch" value="-5" range="[-80, 80]"/>
+    <float name="FOVMin" value="60" range="[20, 120]"/>
+    <float name="FOVMax" value="60" range="[20, 120]"/>
+    <vector3d name="Offset_Idle" value="-80,0,140"/>
+    <vector3d name="Offset_Moving" value="-80, 40, 30"/>
+    <float name="StrafeLimit" value="0"/>
+    <float name="StartDeg" value="45" range="[0, 359]"/>
+    <float name="EndDeg" value="45" range="[0, 359]"/>
+    <float name="Height" value="10.000000"/>
+    <float name="ManualRotSpeed" value="22" range="[1, 50]"/>
+  </group>
+  <group name="CombatVenom">
+    <float name="Height" value="10.000000"/>
+    <float name="RadiusMin" value="560.000000"/>
+    <float name="RadiusMax" value="600.000000"/>
+    <float name="StrafeLimit" value="0"/>
+    <vector3d name="Offset_Idle" value="0, 0, 0"/>
+    <vector3d name="Offset_Moving" value="0, 0, 0"/>
+    <float name="OffsetInterpTime" value="1.0"/>
+    <float name="Pitch" value="-20" range="[-80, 80]"/>
+    <float name="FOVMin" value="45" range="[20, 120]"/>
+    <float name="FOVMax" value="50" range="[20, 120]"/>
+    <float name="ManualRotSpeed" value="22" range="[1, 50]"/>
+  </group>
+  <group name="CombatInAir">
+    <float name="Height" value="0.000000"/>
+    <float name="RadiusMin" value="800.000000"/>
+    <float name="RadiusMax" value="900.000000"/>
+    <float name="StrafeLimit" value="300"/>
+    <vector3d name="Offset_Idle" value="00, 0, 0"/>
+    <vector3d name="Offset_Moving" value="30, 0, 0"/>
+    <float name="OffsetInterpTime" value="2.0"/>
+    <float name="Pitch" value="0" range="[-80, 80]"/>
+    <float name="FOVMin" value="35" range="[20, 120]"/>
+    <float name="FOVMax" value="40" range="[20, 120]"/>
+    <float name="ManualRotSpeed" value="22" range="[1, 50]"/>
+  </group>
+  <group name="CombatInAirPull">
+    <float name="Height" value="0.000000"/>
+    <float name="RadiusMin" value="400.000000"/>
+    <float name="RadiusMax" value="400.000000"/>
+    <float name="StrafeLimit" value="300"/>
+    <vector3d name="Offset_Idle" value="350, 0, 0"/>
+    <vector3d name="Offset_Moving" value="250, 0, 0"/>
+    <float name="OffsetInterpTime" value="2.0"/>
+    <float name="Pitch" value="0" range="[-80, 80]"/>
+    <float name="FOVMin" value="45" range="[20, 120]"/>
+    <float name="FOVMax" value="50" range="[20, 120]"/>
+    <float name="ManualRotSpeed" value="22" range="[1, 50]"/>
+  </group>
+  <group name="DockPoint">
+    <float name="Height" value="-40.000000"/>
+    <float name="RadiusMin" value="200.000000"/>
+    <float name="RadiusMax" value="320.000000"/>
+    <float name="StrafeLimit" value="300"/>
+    <vector3d name="Offset_Idle" value="60, 0, 0"/>
+    <vector3d name="Offset_Moving" value="45, 25, 0"/>
+    <float name="OffsetInterpTime" value="0.5"/>
+    <float name="Pitch" value="0" range="[-80, 80]"/>
+    <float name="FOVMin" value="45" range="[20, 120]"/>
+    <float name="FOVMax" value="70" range="[20, 120]"/>
+    <float name="ManualRotSpeed" value="22" range="[1, 50]"/>
+  </group>
+  <group name="ChaseDockPoint">
+    <float name="Height" value="-40.000000"/>
+    <float name="RadiusMin" value="200.000000"/>
+    <float name="RadiusMax" value="320.000000"/>
+    <float name="StrafeLimit" value="0"/>
+    <vector3d name="Offset_Idle" value="85, 0, 0"/>
+    <vector3d name="Offset_Moving" value="45, 0, 0"/>
+    <float name="OffsetInterpTime" value="2.0"/>
+    <float name="Pitch" value="-11.8" range="[-80, 80]"/>
+    <float name="FOVMin" value="45" range="[20, 120]"/>
+    <float name="FOVMax" value="50" range="[20, 120]"/>
+    <float name="ManualRotSpeed" value="22" range="[1, 50]"/>
+  </group>
+
+  <group name="Mission1">
+    <float name="Height" value="-40.000000"/>
+    <float name="RadiusMin" value="1150.000000"/>
+    <float name="RadiusMax" value="800.000000"/>
+    <float name="StrafeLimit" value="300"/>
+    <vector3d name="Offset_Idle" value="60, 0, 0"/>
+    <vector3d name="Offset_Moving" value="45, 25, 0"/>
+    <float name="OffsetInterpTime" value="0.5"/>
+    <float name="Pitch" value="-60" range="[-80, 80]"/>
+    <float name="FOVMin" value="45" range="[20, 120]"/>
+    <float name="FOVMax" value="45" range="[20, 120]"/>
+    <float name="ManualRotSpeed" value="22" range="[1, 50]"/>
+  </group>
+  <group name="MissionChaseCar">
+    <float name="Height" value="25.000000"/>
+    <float name="RadiusMin" value="300.000000"/>
+    <float name="RadiusMax" value="350.000000"/>
+    <float name="StrafeLimit" value="1"/>
+    <float name="RotSpeed" value="2.0" range="[0.0, 5.0]"/>
+    <float name="ManualRotSpeed" value="22" range="[1, 50]"/>
+    <vector3d name="Offset_Idle" value="0, 0, 0"/>
+    <vector3d name="Offset_Moving" value="0, 0, 0"/>
+    <float name="OffsetInterpTime" value="1.5"/>
+    <float name="Pitch" value="-10" range="[-80, 80]"/>
+    <float name="RollLimit" value="10" range="[0, 45]"/>
+    <float name="FOVMin" value="45" range="[20, 120]"/>
+    <float name="FOVMax" value="60" range="[20, 120]"/>
+  </group>
+  <group name="ShootMovingCar">
+    <float name="Height" value="15.000000"/>
+    <float name="RadiusMin" value="130.000000"/>
+    <float name="RadiusMax" value="260.000000"/>
+    <float name="StrafeLimit" value="165"/>
+    <float name="RotSpeed" value="1.750" range="[0.0, 5.0]"/>
+    <float name="ManualRotSpeed" value="22" range="[1, 50]"/>
+    <vector3d name="Offset_Idle" value="60, 0, 0"/>
+    <vector3d name="Offset_Moving" value="50, 0, 0"/>
+    <float name="OffsetInterpTime" value="0.5"/>
+    <float name="Pitch" value="-18" range="[-80, 80]"/>
+    <float name="RollLimit" value="10" range="[0, 45]"/>
+    <float name="FOVMin" value="41.57" range="[20, 120]"/>
+    <float name="FOVMax" value="60" range="[20, 120]"/>
+  </group>
+  <group name="MissionMysteryPerson">
+    <float name="Height" value="20.000000"/>
+    <float name="RadiusMin" value="900.000000"/>
+    <float name="RadiusMax" value="260.000000"/>
+    <float name="StrafeLimit" value="165"/>
+    <float name="RotSpeed" value="1.750" range="[0.0, 5.0]"/>
+    <float name="ManualRotSpeed" value="22" range="[1, 50]"/>
+    <vector3d name="Offset_Idle" value="40, 0, 0"/>
+    <vector3d name="Offset_Moving" value="50, 0, 0"/>
+    <float name="OffsetInterpTime" value="2"/>
+    <float name="Pitch" value="-16" range="[-80, 80]"/>
+    <float name="RollLimit" value="10" range="[0, 45]"/>
+    <float name="FOVMin" value="45" range="[20, 120]"/>
+    <float name="FOVMax" value="60" range="[20, 120]"/>
+  </group>
+  <group name="AvoidThunder">
+    <float name="Height" value="20.000000"/>
+    <float name="RadiusMin" value="600.000000"/>
+    <float name="RadiusMax" value="260.000000"/>
+    <float name="StrafeLimit" value="165"/>
+    <float name="RotSpeed" value="1.75" range="[0.0, 5.0]"/>
+    <float name="ManualRotSpeed" value="22" range="[1, 50]"/>
+    <vector3d name="Offset_Idle" value="40, 0, 0"/>
+    <vector3d name="Offset_Moving" value="50, 0, 0"/>
+    <float name="OffsetInterpTime" value="0.1"/>
+    <float name="Pitch" value="0" range="[-80, 80]"/>
+    <float name="FOVMin" value="45" range="[20, 120]"/>
+    <float name="FOVMax" value="50" range="[20, 120]"/>
+  </group>
+  <group name="EB_Falling">
+    <float name="Height" value="40.000000"/>
+    <float name="RadiusMin" value="150.000000"/>
+    <float name="RadiusMax" value="150.000000"/>
+    <float name="StrafeLimit" value="0"/>
+    <vector3d name="Offset_Idle" value="80, 0, 60"/>
+    <vector3d name="Offset_Moving" value="80, 0, 60"/>
+    <float name="OffsetInterpTime" value="0.6"/>
+    <float name="Pitch" value="-80" range="[-80, 80]"/>
+    <float name="FOVMin" value="45" range="[20, 120]"/>
+    <float name="FOVMax" value="60" range="[20, 120]"/>
+    <float name="ManualRotSpeed" value="22" range="[1, 50]"/>
+  </group>
+  <group name="SearchBlackCat">
+    <float name="Height" value="20.000000"/>
+    <float name="RadiusMin" value="1100.000000"/>
+    <float name="RadiusMax" value="1100.000000"/>
+    <float name="StrafeLimit" value="165"/>
+    <vector3d name="Offset_Idle" value="40, 0, 0"/>
+    <vector3d name="Offset_Moving" value="50, 0, 60"/>
+    <float name="OffsetInterpTime" value="2.0"/>
+    <float name="Pitch" value="7" range="[-80, 80]"/>
+    <float name="FOVMin" value="45" range="[20, 120]"/>
+    <float name="FOVMax" value="50" range="[20, 120]"/>
+    <float name="ManualRotSpeed" value="22" range="[1, 50]"/>
+  </group>
+
+  <group name="Intro_open">
+    <float name="Height" value="-25.000000"/>
+    <float name="RadiusMin" value="150.000000"/>
+    <float name="RadiusMax" value="260.000000"/>
+    <float name="StrafeLimit" value="165"/>
+    <float name="RotSpeed" value="1.75" range="[0.0, 5.0]"/>
+    <float name="ManualRotSpeed" value="22" range="[1, 50]"/>
+    <vector3d name="Offset_Idle" value="35, 0, 0"/>
+    <vector3d name="Offset_Moving" value="50, 0, 0"/>
+    <float name="OffsetInterpTime" value="2.0"/>
+    <float name="Pitch" value="-0" range="[-80, 80]"/>
+    <float name="FOVMin" value="45" range="[20, 120]"/>
+    <float name="FOVMax" value="50" range="[20, 120]"/>
+    <float name="FallPitchTime" value="1.5" range="[0.0, 5.0]"/>
+  </group>
+
+  <group name="RhinoRun">
+    <float name="Height" value="-50.000000"/>
+    <float name="RadiusMin" value="1300.000000"/>
+    <float name="RadiusMax" value="1300.000000"/>
+    <float name="StrafeLimit" value="165"/>
+    <float name="RotSpeed" value="1.75" range="[0.0, 5.0]"/>
+    <float name="ManualRotSpeed" value="22" range="[1, 50]"/>
+    <vector3d name="Offset_Idle" value="0, 0, 0"/>
+    <vector3d name="Offset_Moving" value="0, 0, 0"/>
+    <float name="OffsetInterpTime" value="2.0"/>
+    <float name="Pitch" value="0" range="[-80, 80]"/>
+    <float name="FOVMin" value="23" range="[20, 120]"/>
+    <float name="FOVMax" value="50" range="[20, 120]"/>
+    <float name="FallPitchTime" value="-6.7" range="[0.0, 5.0]"/>
+  </group>
+
+  <group name="CombatRhinoP2">
+    <float name="RadiusMin" value="200.000000"/>
+    <float name="RadiusMax" value="1090.000000"/>
+    <float name="OffsetInterpTime" value="1.0"/>
+    <float name="PitchMin" value="-1.68" range="[-80, 80]"/>
+    <float name="PitchMax" value="-1.68" range="[-80, 80]"/>
+    <float name="FOVMin" value="75" range="[20, 120]"/>
+    <float name="FOVMax" value="75" range="[20, 120]"/>
+    <vector3d name="Offset_Idle" value="20,40,140"/>
+    <vector3d name="Offset_Moving" value="-80, 140, 30"/>
+    <float name="StrafeLimit" value="0"/>
+    <float name="StartDeg" value="45" range="[0, 359]"/>
+    <float name="EndDeg" value="45" range="[0, 359]"/>
+    <float name="Height" value="10.000000"/>
+    <float name="ManualRotSpeed" value="22" range="[1, 50]"/>
+  </group>
+
+  <group name="MCAdjustLounch">
+    <float name="Height" value="20.000000"/>
+    <float name="RadiusMin" value="360.000000"/>
+    <float name="RadiusMax" value="360.000000"/>
+    <float name="StrafeLimit" value="165"/>
+    <float name="RotSpeed" value="1.75" range="[0.0, 5.0]"/>
+    <float name="ManualRotSpeed" value="22" range="[1, 50]"/>
+    <vector3d name="Offset_Idle" value="40, 0, 0"/>
+    <vector3d name="Offset_Moving" value="50, 0, 0"/>
+    <float name="OffsetInterpTime" value="0.5"/>
+    <float name="Pitch" value="0" range="[-80, 80]"/>
+    <float name="FOVMin" value="45" range="[20, 120]"/>
+    <float name="FOVMax" value="50" range="[20, 120]"/>
+    <float name="FallPitchTime" value="1.5" range="[0.0, 5.0]"/>
+    <float name="LockYaw" value="15" range="[0, 180]"/>
+    <float name="LockPitch" value="30" range="[0, 180]"/>
+  </group>
+  <group name="MCLounch">
+    <float name="Height" value="20.000000"/>
+    <float name="RadiusMin" value="400.000000"/>
+    <float name="RadiusMax" value="400.000000"/>
+    <float name="StrafeLimit" value="165"/>
+    <float name="RotSpeed" value="1.75" range="[0.0, 5.0]"/>
+    <float name="ManualRotSpeed" value="22" range="[1, 50]"/>
+    <vector3d name="Offset_Idle" value="0, 0, 50"/>
+    <vector3d name="Offset_Moving" value="0, 0, 50"/>
+    <float name="OffsetInterpTime" value="0.5"/>
+    <float name="Pitch" value="-22" range="[-80, 80]"/>
+    <float name="FOVMin" value="45" range="[20, 120]"/>
+    <float name="FOVMax" value="50" range="[20, 120]"/>
+    <float name="FallPitchTime" value="1.5" range="[0.0, 5.0]"/>
+  </group>
+    <group name="SeeFlyEnemy">
+    <float name="Height" value="25.000000"/>
+    <float name="RadiusMin" value="140.000000"/>
+    <float name="RadiusMax" value="260.000000"/>
+    <float name="StrafeLimit" value="165"/>
+    <float name="RotSpeed" value="1.75" range="[0.0, 5.0]"/>
+    <float name="ManualRotSpeed" value="22" range="[1, 50]"/>
+    <vector3d name="Offset_Idle" value="40, 0, 20"/>
+    <vector3d name="Offset_Moving" value="50, 0, 0"/>
+    <float name="OffsetInterpTime" value="1.0"/>
+    <float name="Pitch" value="-6" range="[-80, 80]"/>
+    <float name="FOVMin" value="35" range="[20, 120]"/>
+    <float name="FOVMax" value="50" range="[20, 120]"/>
+    <float name="FallPitchTime" value="1.5" range="[0.0, 5.0]"/>
+  </group>
+
+</attributes>

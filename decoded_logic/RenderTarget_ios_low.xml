@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<attributes>
+    <group name="RTA_Scene">
+        <string name="RTA_SizeLayout"  value="%100x100"/>
+        <string name="RTA_PixelFormat" value="EPF_R8G8B8A8"/>
+        <string name="RTA_Type"        value="ERTAT_TEXTURE"/>
+        <string name="RTA_Clamp"       value="ETC_CLAMP_TO_EDGE"/>
+        <string name="RTA_MinFilter"   value="ETFT_LINEAR"/>
+        <string name="RTA_MaxFilter"   value="ETFT_NEAREST"/>
+    </group>
+    <group name="RTA_SceneDepth">
+        <string name="RTA_SizeLayout"  value="%100x100"/>
+        <string name="RTA_PixelFormat" value="EPF_DEPTH24"/>
+        <string name="RTA_Type"        value="ERTAT_TEXTURE"/>
+        <string name="RTA_Clamp"       value="ETC_CLAMP_TO_EDGE"/>
+        <string name="RTA_MinFilter"   value="ETFT_LINEAR"/>
+        <string name="RTA_MaxFilter"   value="ETFT_NEAREST"/>
+    </group>
+    <group name="RTO_Scene">
+        <string name="RTO_ColorName" value="RTA(Scene)"/>
+        <string name="RTO_DepthName" value="RTA(SceneDepth)"/>
+    </group>
+
+    <group name="RTA_CapturedScene">
+        <string name="RTA_SizeLayout"  value="%100x100"/>
+        <string name="RTA_PixelFormat" value="EPF_R8G8B8"/>
+        <string name="RTA_Type"        value="ERTAT_TEXTURE"/>
+        <string name="RTA_Clamp"       value="ETC_CLAMP_TO_EDGE"/>
+        <string name="RTA_MinFilter"   value="ETFT_LINEAR"/>
+        <string name="RTA_MaxFilter"   value="ETFT_LINEAR"/>
+    </group>
+    <group name="RTO_CapturedScene">
+        <string name="RTO_ColorName" value="RTA(CapturedScene)"/>
+    </group>   
+
+    <group name="RTA_ShopUI">
+      <string name="RTA_SizeLayout"  value="296x384"/>
+      <string name="RTA_PixelFormat" value="EPF_R8G8B8A8"/>
+      <string name="RTA_Type"        value="ERTAT_TEXTURE"/>
+      <string name="RTA_Clamp"       value="ETC_CLAMP_TO_EDGE"/>
+      <string name="RTA_MinFilter"   value="ETFT_LINEAR"/>
+      <string name="RTA_MaxFilter"   value="ETFT_LINEAR"/>
+    </group>
+    <group name="RTA_ShopUIDepth">
+      <string name="RTA_SizeLayout"  value="296x384"/>
+      <string name="RTA_PixelFormat" value="EPF_DEPTH16"/>
+     <string name="RTA_Type"        value="ERTAT_RENDER_BUFFER"/>
+    </group>
+    <group name="RTO_ShopUI">
+      <string name="RTO_ColorName" value="RTA(ShopUI)"/>
+      <string name="RTO_DepthName" value="RTA(ShopUIDepth)"/>
+    </group>    
+
+    
+</attributes>

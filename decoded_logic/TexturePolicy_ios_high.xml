@@ -1,0 +1,127 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<attributes>
+  <group name="DefaultPolicy">
+    <int name="MemoryPoolSize" value="88"/>
+    <int name="TextureDistanceThreshold" value="18000"/>      
+    <int name="MipmapCountToSkip" value="0"/>
+    <bool name="UseOnlyOneMipmap" value="false"/>
+    <bool name="UseOnlySmallSubstitute" value="false"/>
+    <bool name="ToStreamingQueueOnLoad" value="false"/>
+    <bool name="UseTextureStreaming" value="true"/>
+    <int name="MipmapCountForSubstitute" value="3"/>
+    <string name="CustomSubstitute" value="TEX(texture-not-found)"/>
+    <string name="MinFilter" value="linear"/>
+    <string name="MagFilter" value="linear"/>
+    <string name="MipFilter" value="linear"/>	
+	<float name="Anisotropy" value="8"/>
+  </group>
+  <group name="MCOption">
+    <bool name="Enable" value="true"/>
+    <string name="Pat" value="REGEX(spiderman_.*)"/>
+    <bool name="UseTextureStreaming" value="false"/>
+  </group>
+  <group name="NPCOption">
+    <bool name="Enable" value="true"/>
+    <string name="Pat" value="REGEX(npc_.*)"/>
+    <bool name="UseTextureStreaming" value="false"/>
+  </group>
+  <group name="ENEMYOption">
+    <bool name="Enable" value="true"/>
+    <string name="Pat" value="REGEX(enemy_.*)"/>
+    <bool name="UseTextureStreaming" value="false"/>
+  </group>
+
+<!--    
+  <group name="Policy_a6">
+    <bool name="Enable" value="true"/>
+    <string name="Pat" value="REGEX(^a6[0-9][0-9][0-9])"/>
+    <int name="MipmapCountToSkip" value="1"/>
+  </group>
+  
+
+  <group name="Policy_building">
+    <bool name="Enable" value="true"/>
+    <string name="Pat" value="REGEX(^[a-z][0-9][0-9][0-9]_building_.*)"/>
+    <int name="MipmapCountToSkip" value="0"/>
+  </group>
+
+  <group name="Policy_building_lod">
+    <bool name="Enable" value="true"/>
+    <string name="Pat" value="REGEX(^building_.*_lod.*)"/>
+    <int name="MipmapCountToSkip" value="0"/>
+  </group>
+
+  <group name="Policy_centralpark">
+    <bool name="Enable" value="true"/>
+    <string name="Pat" value="REGEX(^[a-z][0-9][0-9][0-9]_centralpark_.*)"/>
+    <int name="MipmapCountToSkip" value="0"/>
+  </group>
+
+  <group name="Policy_atlas">
+    <bool name="Enable" value="true"/>
+    <string name="Pat" value="REGEX(^atlas[0-9].*)"/>
+    <int name="MipmapCountToSkip" value="0"/>
+  </group>
+
+  <group name="Policy_prop">
+    <bool name="Enable" value="true"/>
+    <string name="Pat" value="REGEX(^[a-z][0-9].*_prop_.*)"/>
+    <int name="MipmapCountToSkip" value="0"/>
+  </group>
+  <group name="Policy_props">
+    <bool name="Enable" value="true"/>
+    <string name="Pat" value="REGEX(^[a-z][0-9][0-9].*_props.*)"/>
+    <int name="MipmapCountToSkip" value="0"/>
+  </group>
+ 
+  <group name="Policy_lm">
+    <bool name="Enable" value="true"/>
+    <string name="Pat" value="REGEX(.*_lm)"/>
+    <int name="MipmapCountToSkip" value="1"/>
+  </group>
+
+  <group name="Policy_a6">
+    <bool name="Enable" value="true"/>
+    <string name="Pat" value="REGEX(^a6[0-9][0-9][0-9])"/>
+    <int name="MipmapCountToSkip" value="1"/>
+  </group>
+
+  <group name="Policy_npc1">
+    <bool name="Enable" value="true"/>
+    <string name="Pat" value="REGEX(^[a-z].*_all.*)"/>
+    <int name="MipmapCountToSkip" value="2"/>
+  </group>
+  <group name="Policy_npc2">
+    <bool name="Enable" value="true"/>
+    <string name="Pat" value="REGEX(boss_.*)"/>
+    <int name="MipmapCountToSkip" value="2"/>
+  </group>
+  <group name="Policy_npc3">
+    <bool name="Enable" value="true"/>
+    <string name="Pat" value="REGEX(object_helicopter.*)"/>
+    <int name="MipmapCountToSkip" value="2"/>
+  </group>
+   <group name="Policy_npc4">
+    <bool name="Enable" value="true"/>
+    <string name="Pat" value="REGEX(fashion_.*)"/>
+    <int name="MipmapCountToSkip" value="2"/>
+  </group>
+  <group name="Policy_npc5">
+    <bool name="Enable" value="true"/>
+    <string name="Pat" value="REGEX(enemy_oscorp_.*)"/>
+    <int name="MipmapCountToSkip" value="2"/>
+  </group>
+
+  <group name="Policy_MenuFX">
+    <bool name="Enable" value="true"/>
+    <string name="Pat" value="REGEX(I*.png)"/>
+    <int name="MipmapCountToSkip" value="0"/>
+  </group>
+  <group name="Policy_MenuFX_NA">
+    <bool name="Enable" value="true"/>
+    <string name="Pat" value="REGEX(NA_*.png)"/>
+    <int name="MipmapCountToSkip" value="0"/>
+  </group>
+-->
+
+</attributes>

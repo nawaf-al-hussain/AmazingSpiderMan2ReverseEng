@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<attributes>
+     <group name="FinalCompose">
+        <string name="Delegate" value="PASS(BuiltIn_Blit)"/>
+        <string name="Material" value="MTL(FinalCompose, compose.bdae)"/>
+    </group>
+
+    <group name="FinalComposeToRTT">
+        <string name="Delegate" value="PASS(BuiltIn_Blit)"/>
+        <string name="Material" value="MTL(FinalCompose, compose.bdae)"/>
+        <string name="Target" value="RTO(_TEMP_, %100x100, ERTAT_TEXTURE+EPF_R5G6B5)"/>
+    </group>
+
+    <group name="FinalComposeToCapture">
+        <string name="Delegate" value="PASS(BuiltIn_Blit)"/>
+        <string name="Material" value="MTL(FinalCompose, compose.bdae)"/>
+        <string name="Target" value="RTO(CapturedScene)"/>
+    </group>    
+
+    <group name="Twisted">
+        <string name="Delegate" value="PASS(BuiltIn_Blit)"/>
+        <string name="Material" value="MTL(Twisted, pfx_twisted.bdae, Default)"/>
+        <string name="Source" value="PRET(_PREVIOUS_, Color)"/>
+    </group>
+
+    <group name="Twisted_Colored">
+        <string name="Delegate" value="PASS(BuiltIn_Blit)"/>
+        <string name="Material" value="MTL(Twisted_Colored, pfx_twisted.bdae, Masked_Colored)"/>
+        <string name="Source" value="PRET(_PREVIOUS_, Color)"/>        
+    </group>
+
+    <group name="Twisted_Translate">
+        <string name="Delegate" value="PASS(BuiltIn_Blit)"/>
+        <string name="Material" value="MTL(Twisted_Translate, pfx_twisted.bdae, Translation)"/>
+        <string name="Source" value="PRET(_PREVIOUS_, Color)"/>
+    </group>        
+
+    <group name="MotionBlur">
+        <string name="Delegate" value="PASS(BuiltIn_Blit)"/>
+        <string name="Material" value="MTL(MotionBlur, pfx_motionblur.bdae)"/>
+        <string name="Source" value="PRET(_PREVIOUS_, Color)"/>                
+    </group>
+    <group name="RadialBlur">
+        <string name="Delegate" value="PASS(BuiltIn_Blit)"/>
+        <string name="Material" value="MTL(RadialBlur, chd_radialblur.bdae)"/>
+        <string name="Source" value="PRET(_PREVIOUS_, Color)"/> 
+    </group>
+
+    <group name="Blit">
+        <string name="Delegate" value="PASS(BuiltIn_Blit)"/>
+        <string name="Material" value="MTL(Blit, chd_blit.bdae)"/>
+        <string name="Source" value="PRET(_PREVIOUS_, Color)"/> 
+    </group>
+    
+    <group name="SmoothFilter">
+        <string name="Delegate" value="PASS(BuiltIn_Blit)"/>
+        <string name="Material" value="MTL(SmoothFilter, boxfilter.bdae, Smooth)"/>
+        <string name="Source" value="PRET(_PREVIOUS_, Color)"/> 
+    </group>
+
+    <!-- Compose Seqs -->
+    <string name="Compose_Normal" value="STR_TOKENS(FinalCompose)"/>
+    <string name="Compose_Capture" value="STR_TOKENS(FinalComposeToCapture, Blit)"/>    
+    <string name="Compose_RadialBlur" value="STR_TOKENS(FinalComposeToRTT, RadialBlur)"/>    
+    <string name="Compose_MotionBlur" value="STR_TOKENS(FinalComposeToRTT, MotionBlur)"/>    
+    <string name="Compose_Twisted" value="STR_TOKENS(FinalComposeToRTT, Twisted)"/>
+    <string name="Compose_Twisted_Translate" value="STR_TOKENS(FinalComposeToRTT, Twisted_Translate)"/>    
+    <string name="Compose_Twisted_Colored" value="STR_TOKENS(FinalComposeToRTT, Twisted_Colored)"/>
+    <string name="Compose_SmoothFilter" value="STR_TOKENS(FinalComposeToRTT, SmoothFilter)"/>    
+
+
+
+</attributes>

@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<attributes>
+    <int name="DEBUG_DisableLightmap" range="[0, 1]" value="0"/>
+    <string name="FakeSSRMapSampler" value="RTA(Scene)"/>
+    <float name="Fog_End" range="[1, 100000]" value="100000"/>
+    <float name="Fog_Start" range="[1, 100000]" value="10000"/>
+    <float name="LightmapIntensity" range="[1.0, 2.0]" value="1.500000"/>
+    <color name="LightmapSpecularColor" value="1996dc"/>
+    <float name="LightmapSpecularIntensity" range="[0.0, 1.0]" value="1.0"/>
+    <float name="LightmapSpecularLevel" range="[1.0, 256.0]" value="90"/>
+    <color name="ShadowColor" value="0095ff4e"/>
+    <float name="ShadowIntensity" range="[0, 1]" value="1.000000"/>
+    <float name="SkyFogEnd" range="[1.0, 100000.0]" value="15264.000000"/>
+    <float name="SkyFogStart" range="[1.0, 100000.0]" value="26317.000000"/>
+    <float name="SkySunDiscPow" range="[1.0, 512]" value="260"/>
+    <string name="SkyTexture" value="TEX(r050_skybox_dusk.pvx,WRAP=REPEAT,FILTER=LINEAR)"/>
+    <color name="SkyToneGain0" value="ff"/>
+    <color name="SkyToneGain1" value="e8"/>
+    <color name="SkyToneOffset0" value="0"/>
+    <color name="SkyToneOffset1" value="0"/>
+    <color name="ToneGain_Far" value="907210"/>
+    <color name="ToneGain_Near" value="c1efa"/>
+    <color name="ToneOffset_Far" value="9056b8"/>
+    <color name="ToneOffset_Near" value="00140004"/>
+    <float name="Tone_GainFactor" value="0.500000"/>
+    <float name="Tone_Saturation" value="1.000000"/>
+    <vector3d name="ImportLight_Pos" value="0,0,0"/>
+    <string name="DEBUG_MipVisMapSampler" value="TEX(lod_visualize_check_map.pvx,FILTER=NEAREST)"/>
+    <float name="DEBUG_MipVis" value="0.0" range="[0,1]"/>
+    <vector3d name="WaterColorGain" value="1.000000, 1.5, 1.5"/>
+    <vector3d name="WaterColorOffset" value="0.05, 0.05, 0.1"/>
+    <float name="ReflDistortFactor" value="1000.0" range="[0,1000]"/>
+    <matrix name="UIColorCorrectMat" value="1,0,0,0, 0,1,0,0, 0,0,1,0, 0,0,0,1"/>
+</attributes>

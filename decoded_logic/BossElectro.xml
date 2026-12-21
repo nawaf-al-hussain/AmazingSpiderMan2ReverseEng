@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<attributes>
+	<group name="Params">
+		<int name="ExplodeRange" value="3000"/>
+		<int name="BattleRange" value="900"/>
+		<int name="MCRange" value="1000"/>
+		<int name="P1_LaserDuration" value="3000"/>
+		<int name="P2_LaserDuration" value="3000"/>
+		<int name="P3_LaserDuration" value="3000"/>
+		<int name="P1_DLaserDuration" value="600"/>
+		<int name="P2_DLaserDuration" value="600"/>
+		<int name="P1_LaserSpeed" value="400"/>
+		<int name="P2_LaserSpeed" value="400"/>
+		<int name="P3_LaserSpeed" value="600"/>
+		<int name="P1_DLaserSpeed" value="8000"/>
+		<int name="P2_DLaserSpeed" value="8000"/>
+		<int name="LaserChargeTime" value="2500"/>
+		<int name="EBallChargeTime" value="1500"/>
+		<int name="LaserIdleTime" value="2000"/>
+		<int name="EBallIdleTime" value="2500"/>
+		<int name="ThunderIdleTime" value="1"/>
+		<int name="CallThunderCount" value="3"/>
+		<int name="FallDelay" value="150"/>
+		<int name="P1_HP" value="1"/>
+		<int name="P2_HP" value="1"/>
+		<int name="P3_HP" value="3"/>
+		<int name="P1_ATField" value="60"/> <!--boss shield hp-->
+		<int name="P2_ATField" value="125"/>
+		<int name="P3_ATField" value="60"/>
+		<int name="BindTime" value="4000"/>
+		<int name="BodyVFX_MinTime" value="2000"/>
+		<int name="BodyVFX_MaxTime" value="6000"/>
+		<int name="BodyVFX_UpH" value="5000"/>
+		<int name="BodyVFX_UpR" value="5000"/>
+		<int name="BodyVFX_UpRate" value="50"/>
+		<int name="VFX_AppeapRate" value="33"/>
+		<int name="VFX_Duration" value="200"/>
+		<int name="VFX_MaxNum" value="5"/>
+		<int name="EPoolDamage" value="15"/>
+		<int name="ELaserDamage" value="10"/>
+		<int name="ThunderDamage" value="10"/>
+		<int name="DamageZoneR" value="700"/>
+		<int name="LaserAttackR" value="200"/>
+		<int name="ThunderAttackR" value="250"/>
+		<int name="DamageZoneCD" value="500"/>
+		<int name="WeakTime" value="3500"/>
+		<int name="LightBlinkTime" value="200"/>
+	</group>
+	<group name="EBall">
+		<int name="P1_EBallNum" value="1"/>
+		<int name="P2_EBallNum" value="3"/>
+		<int name="FlyT1" value="1500"/>
+		<int name="FlyT2" value="1800"/>
+		<int name="Damage" value="5"/>
+		<float name="FlySpeed" value="600.0"/>
+		<float name="TarPosOff" value="400.0"/>
+		<float name="DamageR" value="80.0"/>
+		<float name="FloatingH" value="150.0"/>
+		<float name="FloatingR" value="120.0"/>
+	</group>
+</attributes>

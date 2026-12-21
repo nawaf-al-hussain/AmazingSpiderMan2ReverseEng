@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<attributes>
+    <group name="DayTime_Morning">
+        <string name="GlobalParamSet" value="GlobalParamSet_Morning"/>
+        <string name="LUT" value="PIXELS(lut_fpp.tga)"/>
+        <float name="SunAngle" range="[0, 180]" value="18.000000"/>
+        <float name="SunAnglePhi" range="[0, 360]" value="0.000000"/>
+        <color name="SunColor" value="000000ff"/>
+        <string name="Time" value="DAY_TIME(6,00)"/>
+    </group>
+    <group name="DayTime_Noon">
+        <string name="GlobalParamSet" value="GlobalParamSet_Noon"/>
+        <string name="LUT" value="PIXELS(lut_fpp.tga)"/>
+        <float name="SunAngle" range="[0, 180]" value="3.789063"/>
+        <float name="SunAnglePhi" range="[0, 360]" value="165.000000"/>
+        <color name="SunColor" value="004399cc"/>
+        <string name="Time" value="DAY_TIME(12,00)"/>
+    </group>
+    <group name="DayTime_Sunset">
+        <string name="GlobalParamSet" value="GlobalParamSet_Sunset"/>
+        <string name="LUT" value="PIXELS(lut_fpp.tga)"/>
+        <float name="SunAngle" range="[0, 180]" value="145.894531"/>
+        <float name="SunAnglePhi" range="[0, 360]" value="125.000000"/>
+        <color name="SunColor" value="2b00ff"/>
+        <string name="Time" value="DAY_TIME(18,00)"/>
+    </group>
+    <group name="GlobalParamSet_Morning" value=""/>
+    <group name="GlobalParamSet_Noon" value=""/>
+    <group name="GlobalParamSet_Sunset" value=""/>
+    <group name="SkyBox">
+        <string name="Mesh" value="skybox.bdae"/>
+        <float name="Radius" range="[10000, 100000]" value="100000.000000"/>
+        <float name="Rot" range="[0, 360]" value="360.000000"/>
+    </group>
+</attributes>

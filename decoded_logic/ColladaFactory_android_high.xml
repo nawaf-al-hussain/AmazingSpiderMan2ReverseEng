@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<attributes>
+
+    <group name="Shader">
+        <int name="Win32" value="0"/>
+        <int name="Device" value="10"/>
+        <int name="Toned" value="1"/>
+        <int name="Shadowed" value="1"/>
+        <int name="Bloom" value="0"/>
+        <int name="Bloom_UseDepthAsFactor" value="0"/>        
+        <int name="GodRay" value="1"/>
+        <int name="LightmapScale" value="1"/>
+        <int name="LightmapFixedScale" value="1"/>
+        <int name="GPUSkinning" value="0"/>
+        <int name="Bokeh" value="1"/>
+        <int name="LUT" value="1"/>
+        <int name="SunOcclusion" value="0"/>
+        <int name="AirDistortion" value="1"/>
+        <int name="NoHIGHP" value="0"/>
+        <int name="SplitAlphaTex" value="1"/>
+    </group>
+
+    <group name="Texture">
+        <bool name="Basename_Hash" value="true"/>
+    </group>
+
+    <group name="Buffer">
+        <bool name="HW_VertexBuffer" value="true"/>
+        <int name="HW_VertexBufferThreshold" value="300"/>
+        <bool name="HW_IndexBuffer" value="true"/>
+        <bool name="HW_ProcessBuffer" value="true"/>
+        <bool name="HW_SourceProcessBuffer" value="false"/>
+    </group>
+
+    <group name="Context">
+        <bool name="CreateNodeASync" value="false"/>
+        <string name="ShaderCompileOptions" value=""/>
+    </group>
+
+</attributes>

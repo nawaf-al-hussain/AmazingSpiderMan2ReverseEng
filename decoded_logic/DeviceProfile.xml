@@ -1,0 +1,264 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<attributes>
+  <group name="win32">
+
+    <!-- Engine & Rendering Related -->
+    <int name="FPSLimit" value="0"/>
+    <string name="TexturePolicy" value="TexturePolicy.xml"/>
+    <string name="TechniqueMap" value="TechniqueMap.xml"/>
+    <string name="RenderTarget" value="RenderTarget.xml"/>
+    <string name="ColladaFactory" value="ColladaFactory.xml"/>
+    <string name="MaterialParams" value="MaterialParams.xml"/>
+    <string name="GlobalMaterialParams" value="GlobalMaterialParams.xml"/>
+    <string name="CompositorMaterialParams" value="CompositorMaterialParams.xml"/>
+    <string name="Compositor" value="Compositor.xml"/>
+    <string name="SceneManager" value="SceneManager.xml"/>
+    <string name="LightManager" value="LightManager.xml"/>
+    <int name="DynamicBatchSegmentSize" value="300"/>
+    <int name="Streaming_RadiusAdd" value="70000"/>
+    <int name="Streaming_RadiusSafe" value="75000"/>
+    <int name="Streaming_VertexBuffer" value="15"/>
+    <int name="Streaming_IndexBuffer" value="7"/>
+    <int name="Streaming_LOD0_Range" value="8000"/>
+    <int name="Streaming_LOD0_Hysteresis" value="1000"/>
+    <int name="Streaming_LOD1_Range" value="26000"/>
+    <int name="Streaming_LOD1_Hysteresis" value="1000"/>
+    <int name="Streaming_MaxLodDistance" value="26000"/>
+    <string name="MeshLodRule" value="MeshLodRule.xml"/>
+    <int name="Anim_FrameSkip_InSight" value="8"/>
+    <int name="Anim_FrameSkip_OutSight" value="16"/>
+    <int name="Anim_FrameSkip_Distance" value="5000"/>
+    <float name="Culler_ClipDistance" value="10000"/>
+    <float name="Culler_ProjThreshold" value="2"/>
+    <bool name="Culler_MultiThreaded" value="false"/>
+    <bool name="Culler_UseGridBasedCulling" value="true"/>
+    <bool name="Culler_GridBasedCullingMultithreaded" value="true"/>
+    <float name="Occlusion_OccluderSizeThreshold" value="1"/>
+    <bool name="ShadowMapping" value="true"/>
+    <int name="MSAA" value="1"/>
+	<bool name="EnableNoShadowsWhenSwinging" value="false"/>
+
+    <!-- Game Related -->
+	<bool name="Traffic_HasSemaphore" value="true"/>
+	<bool name="Vehicle_FullAI" value="true"/>	
+    <int name="Vehicle_VehiclePoolCount" value="60"/>
+    <int name="Vehicle_BasicVehicleCount" value="20"/>
+    <bool name="Vehicle_IsDynamicCount" value="true"/>
+    <int name="NPC_PedestrianPoolSize" value="30"/>
+    <bool name="PedestrianShadowMapping" value="true"/>
+    <bool name="QuestNpcShadowMapping" value="true"/>
+    <bool name="EnemyShadowMapping" value="true"/>
+	<bool name="EnableNoShadowsWhenSwinging" value="false"/>
+    <!--Pedestrain Area Info-->
+    <string name="PedestrianArea" value="PedestrianArea.xml"/>
+
+    <!-- vox -->
+    <bool name="VoxUseReverb" value="true"/>
+    <bool name="VoxUseLowpassFilter" value="true"/>
+    <string name="VoxSoundPlayDevFilter" value="high"/>
+    <float name="VoxMaxPlaybacksRatio" value="1"/>
+	
+    <!-- sp effect -->
+    <int name="SP_RemoveLevel" value="0"/>
+    <float name="SP_Ratio" value="1"/>
+
+    <int name="OBJ_RemoveLevel" value="0"/>
+    <int name="OBJ_CreateLevel" value="0"/>
+    
+    <!-- for low device enterbackground free some textures -->
+    <bool name="FreeTexturesWhenBreak" value="false"/>
+    <!-- for low device save memory -->
+    <bool name="FreeSceneTexturesWhenShowUI" value="false"/>
+    <bool name="FreeIdleTexturesWhenBossBattle" value="false"/>
+
+    <!-- android optims -->
+	<int name="MaxVertexAllocatorRangeSpan" value="65535"/>
+	<bool name="AndroidGPUSkinning" value="false"/>
+	<bool name="EnableFovReduction" value="false"/>
+	<float name="FovReductionFactorGround" value="1.0"/>
+	<float name="FovReductionFactorAir" value="1.0"/>
+	<float name="FovReductionMoveBackAmount" value="80.0"/>	
+  </group>
+
+  <group name="iphone5s">
+    <string name="Inherit" value="win32"/>
+    <int name="FPSLimit" value="30"/>
+    <string name="TexturePolicy" value="TexturePolicy_ios_high.xml"/>
+    <string name="ColladaFactory" value="ColladaFactory_ios_high.xml"/>
+  </group>
+
+  <group name="ipad4">
+    <string name="Inherit" value="iphone5s"/>
+    <string name="ColladaFactory" value="ColladaFactory_ios_mid.xml"/>
+    <string name="Compositor" value="Compositor_ios_mid.xml"/>
+  </group>
+
+  <group name="ipadair">
+    <string name="Inherit" value="iphone5s"/>
+	<int name="SP_RemoveLevel" value="1"/>
+	<float name="SP_Ratio" value="1"/>
+  </group>
+
+  <group name="iphone5">
+    <string name="Inherit" value="iphone5s"/>
+    <string name="ColladaFactory" value="ColladaFactory_ios_mid.xml"/>
+    <string name="Compositor" value="Compositor_ios_mid.xml"/>
+    <string name="TexturePolicy" value="TexturePolicy_ios_mid_high.xml"/>
+    <int name="Streaming_RadiusAdd" value="70000"/>
+    <int name="Streaming_RadiusSafe" value="75000"/>
+    <int name="Streaming_VertexBuffer" value="13"/>
+    <int name="Streaming_IndexBuffer" value="5"/>
+    <int name="Streaming_LOD0_Range" value="7000"/>
+    <int name="Streaming_LOD0_Hysteresis" value="1000"/>
+    <int name="Streaming_LOD1_Range" value="20000"/>
+    <int name="Streaming_LOD1_Hysteresis" value="1000"/>
+    <int name="Streaming_MaxLodDistance" value="20000"/>
+
+    <bool name="PedestrianShadowMapping" value="false"/>
+    <bool name="QuestNpcShadowMapping" value="false"/>
+
+    <int name="Vehicle_VehiclePoolCount" value="30"/>
+    <int name="Vehicle_BasicVehicleCount" value="15"/>
+    <int name="NPC_PedestrianPoolSize" value="20"/>
+      
+  </group>
+  
+  <group name="newpad">
+    <string name="Inherit" value="iphone5"/>
+	<string name="RenderTarget" value="RenderTarget_newpad.xml"/>
+	<string name="Compositor" value="Compositor_ios_newpad.xml"/>
+
+	<bool name="EnableFovReduction" value="true"/>
+    <float name="FovReductionFactorGround" value="0.8"/>
+    <float name="FovReductionFactorAir" value="0.7"/>
+    <float name="FovReductionMoveBackAmount" value="80.0"/>
+
+	<int name="SP_RemoveLevel" value="1"/>
+	<float name="SP_Ratio" value="0.5"/>
+  </group>
+
+  <group name="ipod5">
+    <string name="Inherit" value="iphone5"/>
+    <string name="ColladaFactory" value="ColladaFactory_ios_mid_low.xml"/>
+    <string name="TexturePolicy" value="TexturePolicy_ios_low.xml"/>
+    <string name="Compositor" value="Compositor_ios_mid_low.xml"/>
+    <string name="RenderTarget" value="RenderTarget_ios_mid_low.xml"/>
+    <int name="Streaming_RadiusAdd" value="50000"/>
+    <int name="Streaming_RadiusSafe" value="60000"/>
+    <int name="Streaming_VertexBuffer" value="9"/>
+    <int name="Streaming_IndexBuffer" value="4"/>
+    <bool name="Vehicle_IsDynamicCount" value="false"/>
+	<int name="OBJ_RemoveLevel" value="1"/>
+	<int name="SP_RemoveLevel" value="1"/>
+	<float name="SP_Ratio" value="0.5"/>
+
+	<bool name="Traffic_HasSemaphore" value="false"/>
+	<bool name="Vehicle_FullAI" value="false"/>	
+    <int name="Vehicle_VehiclePoolCount" value="5"/>
+    <int name="Vehicle_BasicVehicleCount" value="5"/>
+    <bool name="Vehicle_IsDynamicCount" value="false"/>
+    <int name="NPC_PedestrianPoolSize" value="6"/>
+    <string name="PedestrianArea" value="PedestrianArea_ios_super_low.xml"/>
+
+    <bool name="EnableFovReduction" value="true"/>
+    <float name="FovReductionFactorGround" value="0.8"/>
+    <float name="FovReductionFactorAir" value="0.7"/>
+    <float name="FovReductionMoveBackAmount" value="80.0"/>
+
+    <bool name="Culler_UseGridBasedCulling" value="false"/>
+
+	<bool name="FreeTexturesWhenBreak" value="true"/>
+    <bool name="FreeSceneTexturesWhenShowUI" value="true"/>
+	<bool name="FreeIdleTexturesWhenBossBattle" value="true"/>
+  </group>
+
+  <group name="iphone4s">
+    <string name="Inherit" value="iphone5"/>
+	<string name="ColladaFactory" value="ColladaFactory_ios_mid_low.xml"/>
+    <string name="TexturePolicy" value="TexturePolicy_ios_low.xml"/>
+    <string name="Compositor" value="Compositor_ios_mid_low.xml"/>
+    <string name="RenderTarget" value="RenderTarget_ios_mid_low.xml"/>
+    <int name="Streaming_RadiusAdd" value="50000"/>
+    <int name="Streaming_RadiusSafe" value="60000"/>
+    <int name="Streaming_VertexBuffer" value="9"/>
+    <int name="Streaming_IndexBuffer" value="4"/>      
+    <bool name="Vehicle_IsDynamicCount" value="false"/>
+    <string name="LightManager" value="LightManager_mid.xml"/>
+	
+	<int name="Vehicle_VehiclePoolCount" value="5"/>
+    <int name="Vehicle_BasicVehicleCount" value="5"/>
+	<bool name="Traffic_HasSemaphore" value="false"/>
+	<bool name="Vehicle_FullAI" value="false"/>	
+	
+    <int name="NPC_PedestrianPoolSize" value="5"/>
+    <string name="PedestrianArea" value="PedestrianArea_ios_super_low.xml"/>
+	
+    <float name="VoxMaxPlaybacksRatio" value="0.5"/>
+	<string name="VoxSoundPlayDevFilter" value="mid"/>	
+	
+	<int name="OBJ_RemoveLevel" value="1"/>
+    <int name="SP_RemoveLevel" value="2"/>
+	<float name="SP_Ratio" value="0.5"/>
+    <bool name="FreeTexturesWhenBreak" value="true"/>
+    <bool name="FreeSceneTexturesWhenShowUI" value="true"/>
+	<bool name="FreeIdleTexturesWhenBossBattle" value="true"/>
+  </group>
+
+  <group name="ipad2">
+    <string name="Inherit" value="iphone4s"/>
+    <int name="Vehicle_VehiclePoolCount" value="5"/>
+    <int name="Vehicle_BasicVehicleCount" value="5"/>
+  </group>
+
+  <group name="iphone4">
+    <string name="Inherit" value="iphone4s"/>
+    <int name="FPSLimit" value="15"/>
+    <string name="TexturePolicy" value="TexturePolicy_ios_low.xml"/>
+    <string name="ColladaFactory" value="ColladaFactory_ios_low.xml"/>
+    <string name="RenderTarget" value="RenderTarget_ios_low.xml"/>
+    <string name="Compositor" value="Compositor_ios_low.xml"/>
+    <int name="Streaming_RadiusAdd" value="41000"/>
+    <int name="Streaming_RadiusSafe" value="45000"/>
+    <int name="Streaming_VertexBuffer" value="8"/>
+    <int name="Streaming_IndexBuffer" value="4"/>
+    <int name="Streaming_LOD0_Range" value="6000"/>
+    <int name="Streaming_LOD0_Hysteresis" value="1000"/>
+    <int name="Streaming_LOD1_Range" value="8000"/>
+    <int name="Streaming_LOD1_Hysteresis" value="1000"/>
+    <int name="Streaming_MaxLodDistance" value="10000"/>
+    <bool name="Streaming_UseTexDistance" value="false"/>
+    <int name="Anim_FrameSkip_InSight" value="10"/>
+    <int name="Anim_FrameSkip_OutSight" value="16"/>
+    <int name="Anim_FrameSkip_Distance" value="3000"/>
+    <float name="Culler_ClipDistance" value="7000"/>
+    <float name="Culler_ProjThreshold" value="2"/>
+    <bool name="Culler_MultiThreaded" value="false"/>
+    <bool name="Culler_UseGridBasedCulling" value="false"/>
+    <bool name="Culler_GridBasedCullingMultithreaded" value="false"/>
+    <float name="Occlusion_OccluderSizeThreshold" value="1"/>
+
+	<bool name="Traffic_HasSemaphore" value="false"/>
+	<bool name="Vehicle_FullAI" value="false"/>	
+    <int name="Vehicle_VehiclePoolCount" value="6"/>
+    <int name="Vehicle_BasicVehicleCount" value="4"/>
+    <bool name="Vehicle_IsDynamicCount" value="false"/>
+    <int name="NPC_PedestrianPoolSize" value="6"/>
+
+    <string name="PedestrianArea" value="PedestrianArea_ios_low.xml"/>
+
+    <bool name="VoxUseReverb" value="false"/>
+    <bool name="VoxUseLowpassFilter" value="false"/>
+    <float name="VoxMaxPlaybacksRatio" value="0.1"/>
+	<string name="VoxSoundPlayDevFilter" value="low"/>
+	
+    <bool name="Phys_MultiThreaded" value="false"/>
+  </group>
+
+  <group name="android">
+    <string name="Inherit" value="iphone5"/>
+    <string name="ColladaFactory" value="ColladaFactory_android.xml"/>
+    <string name="RenderTarget" value="RenderTarget_android.xml"/>
+  </group>
+</attributes>
+
+

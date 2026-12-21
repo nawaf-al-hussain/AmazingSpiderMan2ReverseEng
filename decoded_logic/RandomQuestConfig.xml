@@ -1,0 +1,344 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<attributes>
+<group name="RamdonQuest">
+	<int name="QuestWaitTime"                     value="2"/>
+	<int name="QuestDeleteDistance"               value="5000"/>
+	<int name="RandomQuestNumber"                 value="4"/>
+	<int name="QuestActiveMinRadius"              value="2000"/>
+	<int name="QuestActiveMaxRadius"              value="8000"/>
+	<int name="RepeatNeedFinishRandomQuestNumber" value="5"/>
+	<int name="ActiveGangWarWaitTime"         	  value="25"/>
+	<int name="RepeatSendMailQuestNumber"         value="10"/>
+	<int name="QuestCountActiveGangWar"           value="12"/>
+	<int name="LimitTimeCorrectionValue"          value="30"/>
+	<int name="DeleteDoingRandomDistance"		  value="8000"/>
+	<int name="RandomQuestNocontrolDialogDis"		  value="5000"/>
+</group>
+
+<group name="RamdonQuestLevelData">
+	<string name="EnemyTemplateTypeInLevel001"                     value="40000|50002|150005|40010|150006"/>
+	<string name="EnemyTemplateTypeInLevel002"                     value="40000|50002|150005|40010|150006|40011"/>
+	<string name="EnemyTemplateTypeInLevel003"                     value="40000|50002|150005|40010|150006|40011|150002|80000"/>
+	<string name="EnemyTemplateTypeInLevel004"                     value="40000|50002|150005|40010|150006|40011|150002|80000|150001"/>
+	<string name="EnemyTemplateTypeInLevel005"                     value="40000|50002|150005|40010|150006|40011|150002|80000|150001|150009"/>
+	<string name="EnemyTemplateTypeInLevel006"                     value="40000|50002|150005|40010|150006|40011|150002|80000|150007|150008|150001|150009|150000"/>
+	<string name="EnemyTemplateTypeInLevel007"                     value="40000|50002|150005|40010|150006|40011|150002|80000|150007|150008|150001|150009|150000"/>
+	<string name="EnemyTemplateTypeInLevel008"                     value="40000|50002|150005|40010|150006|40011|150002|80000|150007|150008|150001|150009|150000"/>
+</group>
+
+<group name="CampEnemyLevelData">
+	<String name ="EnemyGoup0"							value = "40000|80000|150004" >
+	<String name ="EnemyGoup1"							value = "50002|40010|40011|150001|150000|150007|150008" >
+	<String name ="EnemyGoup2"							value = "150006|150009|150005|150002|150003" >
+</group>
+
+<group name="RandomMissionNPCTemplateType">
+	<string name="NPCTemplateType"                     value="130018|130019|130020"/>
+</group>
+
+
+<group name="DefeatEnemy">
+	<string name="NPCTemplateType"                     value="130018|130019|130020"/>
+</group>
+
+<group name="Aid">
+	<string name="NPCTemplateType"                     value="130019"/>
+</group>
+
+<group name="LimitAid">
+	<string name="NPCTemplateType"                     value="130003"/>
+</group>
+
+<group name="GangWar">
+	<string name="NPCTemplateType"                     value="130003"/>
+</group>
+
+<group name="AutoGraph">
+	<string name="NPCTemplateType"					value="120006|120007|120009"/>
+</group>
+<group name="CarryToHospital3">
+	<string name="NPCTemplateType"					value="120016|120017|120015"/>
+</group>
+<group name="AutoGraph2">
+	<string name="NPCTemplateType"					value="120006|120007|120009"/>
+</group>
+
+<group name="SpotThief">
+	<string name="NPCTemplateType"					value="120005|130023"/>
+</group>
+
+<group name="CityFire">
+	<string name="NPCTemplateType"                     value="140001"/>
+	<float 	name="DisForDeleteCityFire"				   value="15000"/>
+	<int name="FinishPoint_250674" value="250675"/>
+	<int name="FinishPoint_250671" value="250672"/>
+	<int name="FinishPoint_702691" value="702692"/>
+	<int name="FinishPoint_702688" value="702689"/>
+	<int name="FinishPoint_702677" value="140059"/>
+	<int name="FinishPoint_702681" value="702682"/>
+	<int name="FinishPoint_702685" value="702686"/>
+</group>
+
+<group name="SideMission004AttemptedRobbery">
+	<string name="WayPoint"           value="450512|450513|450514|450521|450522|450668|450588|450587|450589|450530|450531|450533|450535|450536|450539|450148|450085|450086|450644|450642|450641|450509|450510|450511|450512"/>
+	<int name =  "VehicleVelocity"    value="1850"/>
+</group>
+<group name="SideMission033MenkenDead">
+	<string name="WayPoint"           value="450547"/>
+	<int name =  "NodeNumber"         value="50"/>
+	<int name =  "VehicleVelocity"    value="1800"/>
+</group>
+
+<group name="400334">
+	<string name="WayPoint"           value="754029"/>
+	<int name =  "NodeNumber"         value="30"/>
+	<int name =  "VehicleVelocity"    value="1850"/>
+</group>
+
+<group name="250176">
+	<string name="Car_stealed"           value="250177"/>
+	<string name="SentryEnemy"			 value="250180"/>
+	<String name="StealEnemy"			 value="250179"/>
+</group>
+<group name="250195">
+	<string name="Car_stealed"           value="250196|250205"/>
+	<string name="SentryEnemy"			 value="400422|250202"/>
+	<String name="StealEnemy"			 value="250206"/>
+</group>
+<group name="250211">
+	<string name="Car_stealed"           value="250209|250212"/>
+	<string name="SentryEnemy"			 value="250947|250214"/>
+	<String name="StealEnemy"			 value="250210"/>
+</group>
+<group name="250224">
+	<string name="Car_stealed"           value="250216|250217"/>
+	<string name="SentryEnemy"			 value="400426"/>
+	<String name="StealEnemy"			 value="250219"/>
+</group>
+<group name="250225">
+	<string name="Car_stealed"           value="250221"/>
+	<string name="SentryEnemy"			 value="400425"/>
+	<String name="StealEnemy"			 value="250223"/>
+</group>
+<group name="250238">
+	<string name="Car_stealed"           value="250232|250233|250235"/>
+	<string name="StealEnemy"			 value="250234"/>
+	<String name="SentryEnemy"			 value="250237|400428"/>
+</group>
+<group name="250623">
+	<string name="Car_stealed"           value="250628|250629"/>
+	<string name="SentryEnemy"			 value="250631|250632|250633"/>
+	<String name="StealEnemy"			 value="250630"/>
+</group>
+<group name="250624">
+	<string name="Car_stealed"           value="250635|250636|250637|250638"/>
+	<string name="SentryEnemy"			 value="250640|250641|250643"/>
+	<String name="StealEnemy"			 value="250639"/>
+</group>
+<group name="250625">
+	<string name="Car_stealed"           value="250645|250646"/>
+	<string name="SentryEnemy"			 value="250649|250650|250651|250648"/>
+	<String name="StealEnemy"			 value="250647"/>
+</group>
+<group name="250626">
+	<string name="Car_stealed"           value="250653"/>
+	<string name="SentryEnemy"			 value="250655"/>
+	<String name="StealEnemy"			 value="250654"/>
+</group>
+
+
+<group name="130049">
+	<int name="Helicopter"           value="400417"/>
+	<String name="AirEnemy"			 	value="400389|400390"/>
+</group>
+
+<group name="400398">
+	<int name="Helicopter"           value="400418"/>
+	<String name="AirEnemy"			 	value="400394|400395|400396"/>
+</group>
+<group name="400405">
+	<int name="Helicopter"           value="400419"/>
+	<String name="AirEnemy"			 	value="400401|400402|400403|400408"/>
+</group>
+<group name="400415">
+	<int name="Helicopter"           value="400420"/>
+	<String name="AirEnemy"			 	value="400410|400411|400412|400414"/>
+</group>
+<group name="120031">
+	<string name="Car"				value="120033"/>
+	<string name="Police"			value="120034"/>
+	<string name="Camera"			value="120036"/>
+	<string name="PullPoint"		value="120037"/>
+</group>
+<group name="250733">
+	<string name="Car"				value="250696"/>
+	<string name="Police"			value="250697"/>
+	<string name="Camera"			value="250698"/>
+	<string name="PullPoint"		value="250699"/>
+</group>
+<group name="250734">
+	<string name="Car"				value="250701"/>
+	<string name="Police"			value="250702"/>
+	<string name="Camera"			value="250703"/>
+	<string name="PullPoint"		value="250704"/>
+</group>
+
+<group name="250735">
+	<string name="Car"				value="250706"/>
+	<string name="Police"			value="250707"/>
+	<string name="Camera"			value="250708"/>
+	<string name="PullPoint"		value="250709"/>
+</group>
+
+<group name="250737">
+	<string name="Car"				value="250711"/>
+	<string name="Police"			value="250712"/>
+	<string name="Camera"			value="250713"/>
+	<string name="PullPoint"		value="250714"/>
+</group>
+
+<group name="250738">
+	<string name="Car"				value="250716"/>
+	<string name="Police"			value="250717"/>
+	<string name="Camera"			value="250718"/>
+	<string name="PullPoint"		value="250719"/>
+</group>
+
+<group name="250662">
+	<string name="WayPoint"           value="752549"/>
+	<int name =  "NodeNumber"         value="35"/>
+	<int name =  "VehicleVelocity"    value="1900"/>
+</group>
+
+<group name="250661">
+	<string name="WayPoint"           value="752441"/>
+	<int name =  "NodeNumber"         value="30"/>
+	<int name =  "VehicleVelocity"    value="1950"/>
+</group>
+
+<group name="250660">
+	<string name="WayPoint"           value="752357"/>
+	<int name =  "NodeNumber"         value="25"/>
+	<int name =  "VehicleVelocity"    value="1850"/>
+</group>
+
+<group name="250659">
+	<string name="WayPoint"           value="450063"/>
+	<int name =  "NodeNumber"         value="28"/>
+	<int name =  "VehicleVelocity"    value="1750"/>
+</group>
+
+<group name="250658">
+	<string name="WayPoint"           value="752041"/>
+	<int name =  "NodeNumber"         value="32"/>
+	<int name =  "VehicleVelocity"    value="1900"/>
+</group>
+
+<group name="400359">
+	<string name="WayPoint"           value="752684"/>
+	<int name =  "NodeNumber"         value="30"/>
+	<int name =  "VehicleVelocity"    value="1800"/>
+</group>
+
+<group name="400361">
+	<string name="WayPoint"           value="450642"/>
+	<int name =  "NodeNumber"         value="30"/>
+	<int name =  "VehicleVelocity"    value="1700"/>
+</group>
+
+<group name="400365">
+	<string name="WayPoint"           value="752604"/>
+	<int name =  "NodeNumber"         value="25"/>
+	<int name =  "VehicleVelocity"    value="1850"/>
+</group>
+
+<group name="400362">
+	<string name="WayPoint"           value="752786"/>
+	<int name =  "NodeNumber"         value="23"/>
+	<int name =  "VehicleVelocity"    value="1950"/>
+</group>
+
+<group name="400353">
+	<string name="WayPoint"           value="753027"/>
+	<int name =  "NodeNumber"         value="30"/>
+	<int name =  "VehicleVelocity"    value="1900"/>
+</group>
+
+<group name="400357">
+	<string name="WayPoint"           value="753502"/>
+	<int name =  "NodeNumber"         value="28"/>
+	<int name =  "VehicleVelocity"    value="1800"/>
+</group>
+
+<group name="250722">
+	<string name="WayPoint"           value="754038"/>
+	<int name =  "NodeNumber"         value="25"/>
+	<int name =  "VehicleVelocity"    value="1850"/>
+	<string name="EnemyTemplateType"  value= "150000">
+</group>
+
+<group name="250723">
+	<string name="WayPoint"           value="752093"/>
+	<int name =  "NodeNumber"         value="30"/>
+	<int name =  "VehicleVelocity"    value="1900"/>
+	<string name="EnemyTemplateType"  value= "150000">
+</group>
+
+<group name="250724">
+	<string name="WayPoint"           value="450085"/>
+	<int name =  "NodeNumber"         value="35"/>
+	<int name =  "VehicleVelocity"    value="1950"/>
+	<string name="EnemyTemplateType"  value= "150000">
+</group>
+
+<group name="250725">
+	<string name="WayPoint"           value="752612"/>
+	<int name =  "NodeNumber"         value="30"/>
+	<int name =  "VehicleVelocity"    value="1700"/>
+	<string name="EnemyTemplateType"  value= "150000">
+</group>
+
+<group name="250726">
+	<string name="WayPoint"           value="752171"/>
+	<int name =  "NodeNumber"         value="28"/>
+	<int name =  "VehicleVelocity"    value="1850"/>
+	<string name="EnemyTemplateType"  value= "150000">
+</group>
+
+<group name="250727">
+	<string name="WayPoint"           value="752145"/>
+	<int name =  "NodeNumber"         value="32"/>
+	<int name =  "VehicleVelocity"    value="1850"/>
+	<string name="EnemyTemplateType"  value= "150000">
+</group>
+
+<group name="250728">
+	<string name="WayPoint"           value="752782"/>
+	<int name =  "NodeNumber"         value="25"/>
+	<int name =  "VehicleVelocity"    value="1900"/>
+	<string name="EnemyTemplateType"  value= "150000">
+</group>
+
+<group name="ChaseVehicleAndDefeatEnemy">
+	<string name="EnemyTemplateType"  value= "150000">
+</group>
+
+<group name="RandomQuest8_DefeatCampEnemyWave">
+	<string name="UpdateRadius"				   value= "10000">
+</group>
+<group name="RandomQuest30_DefeatGroupCampEnemy">
+	<string name="EnemyTemplateType"				   value= "40000|40010|40011|50002|80000|150000">
+	<string name="UpdateRadius"				   value= "10000">
+</group>
+
+<group name="ChaseVehicleAndDefeatEnemy">
+	<string name="EnemyTemplateType"  value= "150000">
+</group>
+
+<group name="SniperAttack2">
+	<string name="EnemyTemplateType"				value="150003"/>
+</group>
+
+</attributes>
+
+

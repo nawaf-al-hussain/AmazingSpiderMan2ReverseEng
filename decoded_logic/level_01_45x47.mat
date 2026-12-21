@@ -1,0 +1,10 @@
+<?xml version="1.0"?>
+<materials>
+	<material id="0" triangles="494" friction="0" restitution="0" pad0="1" pad1="0" />
+	<material id="1" triangles="26" friction="0" restitution="0" pad0="1" pad1="0" />
+	<material id="2" triangles="26" friction="0" restitution="0" pad0="1" pad1="0" />
+	<material id="3" triangles="24" friction="0" restitution="0" pad0="1" pad1="0" />
+	<material id="4" triangles="2" friction="0" restitution="0" pad0="16" pad1="0" />
+	<material id="5" triangles="24" friction="0" restitution="0" pad0="1" pad1="0" />
+	<material id="6" triangles="2" friction="0" restitution="0" pad0="16" pad1="0" />
+</materials>

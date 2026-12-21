@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?> <attributes>
+<attributes>
+
+	<group name="MT_GROUND">
+		<vector3d name="RGB" value="255,255,255"/>
+		<int name="real" value="1"/>
+    </group>
+	<group name="MT_WALL">
+		<vector3d name="RGB" value="255,255,0"/>
+		<int name="real" value="2"/>
+    </group>
+	<group name="MT_SAND">
+		<vector3d name="RGB" value="0,0,128"/>
+		<int name="real" value="4"/>
+    </group>
+	<group name="MT_WATER">
+		<vector3d name="RGB" value="0,128,128"/>
+		<int name="real" value="8"/>
+    </group>
+	<group name="MT_GRASS">
+		<vector3d name="RGB" value="128,128,128"/>
+		<int name="real" value="16"/>
+    </group>
+	<group name="MT_INVISIBLE">
+		<vector3d name="RGB" value="255,0,0"/>
+		<int name="real" value="32"/>
+    </group>
+	<group name="MT_ONLY_COLLIDE_CAMERA">
+		<vector3d name="RGB" value="128,128,0"/>
+		<int name="real" value="128"/>
+    </group>
+
+</attributes>

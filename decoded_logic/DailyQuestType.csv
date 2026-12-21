@@ -1,0 +1,23 @@
+Event Type,Event ID
+Russian,0
+American,1
+Oscorp,2
+Maggia,3
+HelpFight,4
+StealCar,5
+Robbery,6
+ChaseVehicle,7
+CityFire,8
+HelpHelicopter,9
+DefeatCampEnemy,10
+DefeatCampEnemyTalk,11
+DefeatCampEnemyWave,12
+DisarmBomb,13
+SniperAttack,14
+SpotThief,15
+AutoGraph,16
+AutoGraphFight,17
+CarryToHospital,18
+ChaseVehicleAndDefeatEnemy,19
+HelpFight,20
+CarryToHospital,21

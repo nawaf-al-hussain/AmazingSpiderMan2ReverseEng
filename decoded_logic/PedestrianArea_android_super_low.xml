@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<attributes>	
+	<group name="EDowntown">
+		<int name="WalkNum" value="4"/>
+		<int name="StandNum" value="5"/>
+	</group>
+	<group name="EBeach">
+		<int name="WalkNum" value="2"/>
+		<int name="StandNum" value="2"/>
+	</group>
+	<group name="EPark">
+		<int name="WalkNum" value="3"/>
+		<int name="StandNum" value="8"/>
+	</group>
+	<group name="EPier">
+		<int name="WalkNum" value="3"/>
+		<int name="StandNum" value="3"/>
+	</group>
+	<group name="ETimesquare">
+		<int name="WalkNum" value="6"/>
+		<int name="StandNum" value="8"/>
+	</group>
+</attributes>

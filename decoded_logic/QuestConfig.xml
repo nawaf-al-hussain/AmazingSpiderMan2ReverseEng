@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<attributes>
+  <group name="QuestSlot">
+    <int name="Slot1ResCount" value="1"/>
+    <int name="Slot2ResCount" value="1"/>
+    <int name="Slot3ResCount" value="1"/>
+    <int name="Slot4ResCount" value="1"/>
+    <int name="Slot5ResCount" value="1"/>
+  </group>
+  <group name="QuestArg">
+    <int name="QuestFinishWaitTime"  value="1"/>
+    <int name="ShowInRardDis" value="10000"/>
+	<int name="ShowMission3DInstructionMinDis" value="100"/>
+	<int name="ShowMission3DInstructionMaxDis" value="14000"/>
+	<int name="ShowMission3DEffectDis"         value="700"/>
+    <int name="BriefingShowTime" value="3000"/>
+    <int name="TalkDis" value="400"/>
+	<int name="MaxFailNum" value="3"/>
+    <int name="ExcellentPerCoin" value="1">
+	<int name="GoodPerCoin" value="1">
+    <int name="WhiteSilhouette001R" value="9"/>
+    <int name="WhiteSilhouette001G" value="239"/>
+    <int name="WhiteSilhouette001B" value="220"/>
+	<int name="EddieBrockChaseMinDis" value="1000">
+	<int name="EddieBrockChaseMaxDis" value="2400">
+	
+	<int name="RandamQuestDialogCheckDis" value="50">
+  </group>
+  
+   <group name="MissionFinishEffectColor">
+    <int name="R" value="216"/>
+    <int name="G" value="212"/>
+    <int name="B" value="255"/>
+    <int name="A" value="78"/>
+  </group>
+  
+  <group name="LightningSetting">
+    <int name="LightningNeedXPMin"            value="50"/>
+    <int name="LightningNeedXPMax"            value="80"/>
+    <int name="LightningProbability"          value="20"/>
+  </group>
+  
+</attributes>
+

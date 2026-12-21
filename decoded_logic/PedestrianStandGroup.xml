@@ -1,0 +1,141 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<attributes>
+	<group name="default">
+		<node meshfile="fashion_fm_white_thin_01_mesh.bdae"			anifile="fashion_fm_white_thin_01_anim.bdae"		male="false"	automatfile="pedestrian_stand.graphml"/>
+		<node meshfile="fashion_m_white_thin_camera_01_mesh.bdae"	anifile="fashion_m_white_thin_camera_01_anim.bdae"	male="true"		automatfile="pedestrian_stand.graphml"/>
+
+		<node meshfile="fashion_fm_white_thin_02_mesh.bdae"			anifile="fashion_fm_white_thin_01_anim.bdae"		male="false"	automatfile="pedestrian_stand.graphml"/>
+		<node meshfile="fashion_fm_white_thin_03_mesh.bdae"			anifile="fashion_fm_white_thin_01_anim.bdae"		male="false"	automatfile="pedestrian_stand.graphml"/>
+		<node meshfile="fashion_m_white_thin_02_mesh.bdae"	anifile="fashion_m_white_thin_camera_01_anim.bdae"	male="true"		automatfile="pedestrian_stand.graphml"/>
+		
+		
+		<node meshfile="runner_fm_black_thin_mesh.bdae"				anifile="runner_fm_anim.bdae"						male="false"	automatfile="pedestrian_stand.graphml"/>
+		<node meshfile="runner_fm_white_thin_mesh.bdae"				anifile="runner_fm_anim.bdae"						male="false"	automatfile="pedestrian_stand.graphml"/>
+		<node meshfile="runner_fm_yellow_thin_mesh.bdae"			anifile="runner_fm_anim.bdae"						male="false"	automatfile="pedestrian_stand.graphml"/>
+		<node meshfile="runner_fm_white_thin_02_mesh.bdae"			anifile="runner_fm_anim.bdae"						male="false"	automatfile="pedestrian_stand.graphml"/>
+		
+		<node meshfile="suit_m_white_thin_mesh.bdae"				anifile="suit_m_white_thin_anim.bdae"				male="true"	automatfile="pedestrian_stand.graphml"/>
+		<node meshfile="suit_m_yellow_thin_mesh.bdae"				anifile="suit_m_white_thin_anim.bdae"				male="true"	automatfile="pedestrian_stand.graphml"/>
+		<node meshfile="suit_m_black_thin_mesh.bdae"				anifile="suit_m_white_thin_anim.bdae"				male="true"	automatfile="pedestrian_stand.graphml"/>
+		
+		<node meshfile="fashion_m_white_thin_camera_01_mesh.bdae"	anifile="fashion_m_white_thin_camera_01_anim.bdae"	male="true"		automatfile="pedestrian_standphone.graphml"/>
+		<node meshfile="fashion_m_white_thin_02_mesh.bdae"	anifile="fashion_m_white_thin_camera_01_anim.bdae"	male="true"		automatfile="pedestrian_standphone.graphml"/>
+		<node meshfile="suit_m_white_thin_mesh.bdae"				anifile="suit_m_white_thin_anim.bdae"				male="true"	automatfile="pedestrian_standphone.graphml"/>
+		<node meshfile="suit_m_yellow_thin_mesh.bdae"				anifile="suit_m_white_thin_anim.bdae"				male="true"	automatfile="pedestrian_standphone.graphml"/>
+		<node meshfile="fashion_fm_white_thin_02_mesh.bdae"	anifile="fashion_fm_white_thin_01_anim.bdae"	male="false"		automatfile="pedestrian_standphone.graphml"/>
+		<node meshfile="fashion_fm_white_thin_01_mesh.bdae"	anifile="fashion_fm_white_thin_01_anim.bdae"	male="false"		automatfile="pedestrian_standphone.graphml"/>
+		<node meshfile="fashion_fm_white_thin_03_mesh.bdae"	anifile="fashion_fm_white_thin_01_anim.bdae"	male="false"		automatfile="pedestrian_standphone.graphml"/>
+
+		
+		
+	</group>
+	<group name="normal_sit" >
+		<node meshfile="fashion_fm_white_thin_01_mesh.bdae"			anifile="fashion_fm_white_thin_01_anim.bdae"		male="false"	automatfile="pedestrian_sit_playphone.graphml"/>
+		<node meshfile="fashion_fm_white_thin_02_mesh.bdae"			anifile="fashion_fm_white_thin_01_anim.bdae"		male="false"	automatfile="pedestrian_sit_playphone.graphml"/>
+		<node meshfile="fashion_fm_white_thin_03_mesh.bdae"			anifile="fashion_fm_white_thin_01_anim.bdae"		male="false"	automatfile="pedestrian_sit_phone.graphml"/>
+
+		
+		<node meshfile="fashion_m_white_thin_02_mesh.bdae"			anifile="fashion_m_white_thin_camera_01_anim.bdae"		male="true"	automatfile="pedestrian_sit_phone.graphml"/>
+		<node meshfile="fashion_m_white_thin_camera_01_mesh.bdae"			anifile="fashion_m_white_thin_camera_01_anim.bdae"		male="true"	automatfile="pedestrian_sit_phone.graphml"/>
+		
+		<node meshfile="suit_m_white_thin_mesh.bdae"				anifile="suit_m_white_thin_anim.bdae"				male="true"	automatfile="pedestrian_sit_phone.graphml"/>
+		<node meshfile="suit_m_black_thin_mesh.bdae"				anifile="suit_m_white_thin_anim.bdae"				male="true"	automatfile="pedestrian_sit_phone.graphml"/>
+		<node meshfile="suit_m_yellow_thin_mesh.bdae"				anifile="suit_m_white_thin_anim.bdae"				male="true"	automatfile="pedestrian_sit_phone.graphml"/>
+		
+		
+		
+		<node meshfile="fashion_fm_white_thin_01_mesh.bdae"			anifile="fashion_fm_white_thin_01_anim.bdae"		male="false"	automatfile="pedestrian_sit.graphml"/>
+		<node meshfile="fashion_fm_white_thin_02_mesh.bdae"			anifile="fashion_fm_white_thin_01_anim.bdae"		male="false"	automatfile="pedestrian_sit.graphml"/>
+		<node meshfile="fashion_fm_white_thin_03_mesh.bdae"			anifile="fashion_fm_white_thin_01_anim.bdae"		male="false"	automatfile="pedestrian_sit.graphml"/>
+
+		
+		<node meshfile="fashion_m_white_thin_02_mesh.bdae"			anifile="fashion_m_white_thin_camera_01_anim.bdae"		male="true"	automatfile="pedestrian_sit.graphml"/>
+		<node meshfile="fashion_m_white_thin_camera_01_mesh.bdae"			anifile="fashion_m_white_thin_camera_01_anim.bdae"		male="true"	automatfile="pedestrian_sit.graphml"/>
+		
+		<node meshfile="suit_m_white_thin_mesh.bdae"				anifile="suit_m_white_thin_anim.bdae"				male="true"	automatfile="pedestrian_sit.graphml"/>
+		<node meshfile="suit_m_black_thin_mesh.bdae"				anifile="suit_m_white_thin_anim.bdae"				male="true"	automatfile="pedestrian_sit.graphml"/>
+		<node meshfile="suit_m_yellow_thin_mesh.bdae"				anifile="suit_m_white_thin_anim.bdae"				male="true"	automatfile="pedestrian_sit.graphml"/>
+		
+		<node meshfile="suit_m_white_thin_mesh.bdae"				anifile="suit_m_white_thin_anim.bdae"				male="true"	automatfile="pedestrian_sit_read.graphml"/>
+		<node meshfile="suit_m_black_thin_mesh.bdae"				anifile="suit_m_white_thin_anim.bdae"				male="true"	automatfile="pedestrian_sit_read.graphml"/>
+		<node meshfile="suit_m_yellow_thin_mesh.bdae"				anifile="suit_m_white_thin_anim.bdae"				male="true"	automatfile="pedestrian_sit_read.graphml"/>
+		
+	</group>
+	<group name="static">
+		<node meshfile="fashion_fm_white_thin_01_mesh.bdae"			anifile="fashion_fm_white_thin_01_anim.bdae"		male="false"	automatfile="pedestrian_stand.graphml"/>
+	</group>
+	<group name="newspaper_vendor" always_generate="true">
+		<node meshfile="fashion_m_white_thin_camera_01_mesh.bdae"			anifile="fashion_m_white_thin_camera_01_anim.bdae"		male="true"	automatfile="pedestrian_newsvendor.graphml"/>
+	</group>
+	<group name="hotdog" always_generate="true">
+		<node meshfile="fashion_m_white_thin_camera_01_mesh.bdae"			anifile="fashion_m_white_thin_camera_01_anim.bdae"		male="true"	automatfile="pedestrian_hotdog.graphml"/>
+	</group>
+	
+	
+	
+	<group name="sport">
+		<node meshfile="runner_fm_black_thin_mesh.bdae"				anifile="runner_fm_anim.bdae"						male="false"	automatfile="pedestrian_sport.graphml"/>
+		<node meshfile="runner_fm_white_thin_mesh.bdae"				anifile="runner_fm_anim.bdae"						male="false"	automatfile="pedestrian_sport.graphml"/>
+		<node meshfile="runner_fm_yellow_thin_mesh.bdae"			anifile="runner_fm_anim.bdae"						male="false"	automatfile="pedestrian_sport.graphml"/>
+		<node meshfile="runner_fm_white_thin_02_mesh.bdae"			anifile="runner_fm_anim.bdae"						male="false"	automatfile="pedestrian_sport.graphml"/>
+	</group>
+	
+	
+	<group name="park">
+		<node meshfile="fashion_fm_white_thin_01_mesh.bdae"			anifile="fashion_fm_white_thin_01_anim.bdae"		male="false"	automatfile="pedestrian_park.graphml"/>
+		<node meshfile="fashion_m_white_thin_camera_01_mesh.bdae"	anifile="fashion_m_white_thin_camera_01_anim.bdae"	male="true"		automatfile="pedestrian_park.graphml"/>
+		<node meshfile="fashion_fm_white_thin_02_mesh.bdae"			anifile="fashion_fm_white_thin_01_anim.bdae"		male="false"	automatfile="pedestrian_park.graphml"/>
+		<node meshfile="fashion_fm_white_thin_03_mesh.bdae"			anifile="fashion_fm_white_thin_01_anim.bdae"		male="false"	automatfile="pedestrian_park.graphml"/>
+		<node meshfile="fashion_m_white_thin_02_mesh.bdae"	anifile="fashion_m_white_thin_camera_01_anim.bdae"	male="true"		automatfile="pedestrian_park.graphml"/>
+		
+		
+		<node meshfile="runner_fm_black_thin_mesh.bdae"				anifile="runner_fm_anim.bdae"						male="false"	automatfile="pedestrian_park.graphml"/>
+		<node meshfile="runner_fm_white_thin_mesh.bdae"				anifile="runner_fm_anim.bdae"						male="false"	automatfile="pedestrian_park.graphml"/>
+		<node meshfile="runner_fm_yellow_thin_mesh.bdae"			anifile="runner_fm_anim.bdae"						male="false"	automatfile="pedestrian_park.graphml"/>
+		<node meshfile="runner_fm_white_thin_02_mesh.bdae"			anifile="runner_fm_anim.bdae"						male="false"	automatfile="pedestrian_park.graphml"/>
+		
+		<node meshfile="suit_m_white_thin_mesh.bdae"				anifile="suit_m_white_thin_anim.bdae"				male="true"	automatfile="pedestrian_park.graphml"/>
+		<node meshfile="suit_m_yellow_thin_mesh.bdae"				anifile="suit_m_white_thin_anim.bdae"				male="true"	automatfile="pedestrian_park.graphml"/>
+		<node meshfile="suit_m_black_thin_mesh.bdae"				anifile="suit_m_white_thin_anim.bdae"				male="true"	automatfile="pedestrian_park.graphml"/>
+	</group>
+	
+	<group name="takephone" always_generate="true">
+		<node meshfile="fashion_m_white_thin_02_mesh.bdae"			anifile="fashion_m_white_thin_camera_01_anim.bdae"		male="true"	automatfile="pedestrian_takephone.graphml"/>
+	</group>
+	
+	
+	<group name="busstop">
+		<node meshfile="fashion_fm_white_thin_01_mesh.bdae"			anifile="fashion_fm_white_thin_01_anim.bdae"		male="false"	automatfile="pedestrian_stand.graphml"/>
+		<node meshfile="fashion_m_white_thin_camera_01_mesh.bdae"	anifile="fashion_m_white_thin_camera_01_anim.bdae"	male="true"		automatfile="pedestrian_stand.graphml"/>
+
+		<node meshfile="fashion_fm_white_thin_02_mesh.bdae"			anifile="fashion_fm_white_thin_01_anim.bdae"		male="false"	automatfile="pedestrian_stand.graphml"/>
+		<node meshfile="fashion_fm_white_thin_03_mesh.bdae"			anifile="fashion_fm_white_thin_01_anim.bdae"		male="false"	automatfile="pedestrian_stand.graphml"/>
+		<node meshfile="fashion_m_white_thin_02_mesh.bdae"	anifile="fashion_m_white_thin_camera_01_anim.bdae"	male="true"		automatfile="pedestrian_stand.graphml"/>
+		
+		
+		<node meshfile="runner_fm_black_thin_mesh.bdae"				anifile="runner_fm_anim.bdae"						male="false"	automatfile="pedestrian_stand.graphml"/>
+		<node meshfile="runner_fm_white_thin_mesh.bdae"				anifile="runner_fm_anim.bdae"						male="false"	automatfile="pedestrian_stand.graphml"/>
+		<node meshfile="runner_fm_yellow_thin_mesh.bdae"			anifile="runner_fm_anim.bdae"						male="false"	automatfile="pedestrian_stand.graphml"/>
+		<node meshfile="runner_fm_white_thin_02_mesh.bdae"			anifile="runner_fm_anim.bdae"						male="false"	automatfile="pedestrian_stand.graphml"/>
+		
+		<node meshfile="suit_m_white_thin_mesh.bdae"				anifile="suit_m_white_thin_anim.bdae"				male="true"	automatfile="pedestrian_stand.graphml"/>
+		<node meshfile="suit_m_yellow_thin_mesh.bdae"				anifile="suit_m_white_thin_anim.bdae"				male="true"	automatfile="pedestrian_stand.graphml"/>
+		<node meshfile="suit_m_black_thin_mesh.bdae"				anifile="suit_m_white_thin_anim.bdae"				male="true"	automatfile="pedestrian_stand.graphml"/>
+		
+		<node meshfile="fashion_m_white_thin_camera_01_mesh.bdae"	anifile="fashion_m_white_thin_camera_01_anim.bdae"	male="true"		automatfile="pedestrian_standphone.graphml"/>
+		<node meshfile="fashion_m_white_thin_02_mesh.bdae"	anifile="fashion_m_white_thin_camera_01_anim.bdae"	male="true"		automatfile="pedestrian_standphone.graphml"/>
+		<node meshfile="suit_m_white_thin_mesh.bdae"				anifile="suit_m_white_thin_anim.bdae"				male="true"	automatfile="pedestrian_standphone.graphml"/>
+		<node meshfile="suit_m_yellow_thin_mesh.bdae"				anifile="suit_m_white_thin_anim.bdae"				male="true"	automatfile="pedestrian_standphone.graphml"/>
+		<node meshfile="fashion_fm_white_thin_02_mesh.bdae"	anifile="fashion_fm_white_thin_01_anim.bdae"	male="false"		automatfile="pedestrian_standphone.graphml"/>
+		<node meshfile="fashion_fm_white_thin_01_mesh.bdae"	anifile="fashion_fm_white_thin_01_anim.bdae"	male="false"		automatfile="pedestrian_standphone.graphml"/>
+		<node meshfile="fashion_fm_white_thin_03_mesh.bdae"	anifile="fashion_fm_white_thin_01_anim.bdae"	male="false"		automatfile="pedestrian_standphone.graphml"/>
+
+	</group>
+	<group name="birdline" >
+		
+	</group>
+	
+	<group name="birdscatter" >
+		
+	</group>
+</attributes>

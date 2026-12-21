@@ -1,0 +1,48 @@
+{
+	"snsConfig" :
+	{
+		"Win32"  :
+		{
+			"Test"		: 1,
+			"Ldap"		: 1,
+			"GLLive"	: 1
+
+		},
+		"iPhone"	:
+		{
+			"Test"		: 1,
+			"GLLive"	: 1,
+			"Facebook"	: 1,
+
+			"GameCenter"		: 1,
+			"EmailPhonebook"	: 1,
+			"NumberPhonebook"	: 1
+
+		},
+		"Android"	:
+		{
+			"Test"		: 1,
+
+			"Facebook"	:
+			{		
+				"appID"	: "446584868786398",
+				"gameExtension"	: "aaaa"
+			},
+			"GameCircle"	: 1, 		
+
+			"GameAPI" : 1
+		},
+		"WindowsPhone8"  :
+		{
+			"Test"		: 1,
+			"GLLive"	: 1,
+			"Facebook"	:
+			{		
+				"appID"			: "184552191594145",
+				"gameExtension"	: "aaaa"
+			},
+
+			"XboxLIVE"	: 1
+		}
+	}
+}

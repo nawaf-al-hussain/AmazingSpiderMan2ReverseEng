@@ -1,0 +1,239 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<attributes>
+    <group name="PP_Bloom_GaussianBlur">
+        <float name="PixelOffset" range="[0, 16]" value="1.3"/>
+        <string name="bdae" value="^Bloom_GaussianBlur$"/>
+        <string name="material" value="MTL_GAUSS_5x5_FAKED"/>
+    </group>
+    <group name="PP_Bloom_HighPassFilter">
+        <float name="BrightnessOffset" range="[-1, 1]" value="-0.52"/>
+        <float name="ContrastFactor" range="[0, 16]" value="2.27"/>
+        <float name="Saturation" range="[0, 1]" value="1.0"/>
+        <string name="bdae" value="^Bloom_HighPassFilter$"/>
+        <string name="material" value="MTL_FILTER"/>
+        <string name="texture0" value="MTL_SETTER(Compositor_getSource, Bloom_HighPassFilter)"/>
+    </group>
+    <group name="PP_FinalCompose">
+        <float name="BloomIntensity" range="[0.0, 2.0]" value="0.37"/>
+        <string name="BloomSampler" value="MTL_SETTER(Compositor_getResult, Bloom_GaussianBlur, Color)"/>
+        <float name="BloomStart" range="[1, 100000]" value="1500"/>
+        <float name="BloomEnd" value="10000" range="[1, 500000]"/>
+        <float name="BloomDepthFactor" range="[0, 16]" value="1.000000"/>
+        <int name="DEBUG_DepthOnly" range="[0, 1]" value="0"/>
+        <int name="DEBUG_EnableColorGrading" range="[0, 1]" value="1"/>
+        <string name="DepthSampler" value="RTA(SceneDepth)"/>
+        <string name="FrustumPlaneNear" value="MTL_SETTER(ScnMgr_getActiveCameraParam, NearValue)"/>
+        <string name="FrustumPlaneFar" value="MTL_SETTER(ScnMgr_getActiveCameraParam, FarValue)"/>        
+        <color name="GodRayColor" value="dffd0"/>
+        <float name="GodRayIntensity" range="[0.0, 4.0]" value="2.6328125"/>
+        <string name="GodRaySampler" value="RTA(GodRay)"/>
+		<!--<string name="LUTSampler" value="MTL_SETTER(LightManager_getLUT)"/>-->
+		<string name="LUTSampler" value="TEX(lut_fpp.tga,WRAP=REPEAT,FILTER=LINEAR)"/>
+        <float name="SceneIntensity" range="[0.0, 2.0]" value="1.0"/>
+        <string name="SceneSampler" value="RTA(Scene)"/>
+        <string name="SceneMaskSampler" value="TEX(scenemask_bokeh_vignetting.tga)"/>
+        <!--string name="VignettingColor" value="MTL_SETTER(Visual_getVignettingColor)"/-->
+		<vector3d name="VignettingColor" value="1.0, 1.0, 1.0"/>
+        <!--string name="VignettingIntensity" value="MTL_SETTER(Visual_getVignettingIntensity)"/-->
+		<float name="VignettingIntensity" value="0.0"/>
+        <!--string name="Saturation" value="MTL_SETTER(Visual_getSaturation)"/-->
+		<float name="Saturation" value="1.0"/>
+        <string name="bdae" value="^FinalCompose$"/>
+        <string name="material" value="MTL_COMPOSE"/>
+        <string name="DistortMaskSampler0" value="RTA(VelMask)"/>
+        <string name="ColorMat" value="MTL_SETTER(Compositor_getColorCorrectionMatrix)"/>
+    </group>
+    <group name="PP_GodRay_Blur0">
+        <string name="bdae" value="GodRay_Blur0"/>
+        <!--<string name="center" value="MTL_SETTER(LightManager_getSunPositionInUVSpace)"/>-->
+		<vector2d name="center" value="0.5, 0.5"/>
+        <string name="material" value="MTL_CHD_RADIALBLUR"/>
+        <vector2d name="strength" range="[0.0, 32.0]" value="1.5, 1.5"/>
+        <string name="texture0" value="MTL_SETTER(Compositor_getSource, GodRay_Blur0)"/>
+    </group>
+    <group name="PP_GodRay_Blur1">
+        <string name="bdae" value="GodRay_Blur1"/>
+        <!--<string name="center" value="MTL_SETTER(LightManager_getSunPositionInUVSpace)"/>-->
+		<vector2d name="center" value="0.5, 0.5"/>
+        <string name="material" value="MTL_CHD_RADIALBLUR"/>
+        <vector2d name="strength" range="[0.0, 32.0]" value="5, 5"/>
+        <string name="texture0" value="MTL_SETTER(Compositor_getSource, GodRay_Blur1)"/>
+    </group>
+    <group name="PP_GodRay_Blur2">
+        <string name="bdae" value="GodRay_Blur2"/>
+        <!--<string name="center" value="MTL_SETTER(LightManager_getSunPositionInUVSpace)"/>-->
+		<vector2d name="center" value="0.5, 0.5"/>
+        <string name="material" value="MTL_CHD_RADIALBLUR"/>
+        <vector2d name="strength" range="[0.0, 32.0]" value="12, 12"/>
+        <string name="texture0" value="MTL_SETTER(Compositor_getSource, GodRay_Blur2)"/>
+    </group>
+    <group name="PP_GodRay_Unblurred">
+        <string name="bdae" value="GodRay_Unblurred"/>
+        <string name="material" value="MTL_CHD_BLIT"/>
+        <string name="texture0" value="MTL_SETTER(Compositor_getSource, GodRay_Unblurred)"/>
+    </group>
+
+    <group name="PP_Twisted">
+        <string name="bdae" value="Twisted$"/>
+        <string name="material" value="MTL_PFX_TWISTED"/>
+        <string name="SceneSampler" value="MTL_SETTER(Compositor_getSource, Twisted)"/>
+        <string name="NoiseSampler" value="TEX(pfx_twist_noise.tga,WRAP=REPEAT,FILTER=LINEAR)"/>
+        <string name="OccludeMaskSampler" value="RTA(VelMask)"/>
+        <vector3d name="TwistFactor" value="0.2, 0.3, 0.5"/>
+        <vector3d name="TwistStr" value="0.1, -0.3, 0.1"/>
+        <vector2d name="Scale" value="1.0, 1.0"/>
+        <vector2d name="Speed" value="0.2, 0.1"/>
+        <string name="TwistIntensity" value="MTL_SETTER(Visual_getTwistedIntensity,Twisted)"/>
+    </group>
+
+	<group name="PP_Twisted1">
+        <string name="bdae" value="NOT USE"/>
+        <string name="material" value="NOT USE"/>
+        <string name="SceneSampler" value="MTL_SETTER(Compositor_getSource, Twisted)"/>
+        <string name="NoiseSampler" value="TEX(pfx_twist_noise.tga,WRAP=REPEAT,FILTER=LINEAR)"/>
+        <vector3d name="TwistFactor" value="0.2, 0.3, 0.5"/>
+        <vector3d name="TwistStr" value="0.1, -0.3, 0.1"/>
+        <vector2d name="Scale" value="1.0, 1.0"/>
+        <vector2d name="Speed" value="0.2, 0.1"/>
+    </group>
+	<group name="PP_Twisted2">
+        <string name="bdae" value="NOT USE"/>
+        <string name="material" value="NOT USE"/>
+        <string name="SceneSampler" value="MTL_SETTER(Compositor_getSource, Twisted)"/>
+        <string name="NoiseSampler" value="TEX(mc_twist.tga,WRAP=REPEAT,FILTER=LINEAR)"/>
+        <vector3d name="TwistFactor" value="0.5, 0.5, 0.5"/>
+        <vector3d name="TwistStr" value="0.2, -0.2, 0.2"/>
+        <vector2d name="Scale" value="1.5, 1.5"/>
+        <vector2d name="Speed" value="0.1, 0.1"/>
+    </group>
+	<group name="PP_Twisted_Super_Status">
+        <string name="bdae" value="NOT USE"/>
+        <string name="material" value="NOT USE"/>
+        <string name="SceneSampler" value="MTL_SETTER(Compositor_getSource, Twisted)"/>
+        <string name="NoiseSampler" value="TEX(mc_twist.tga,WRAP=REPEAT,FILTER=LINEAR)"/>
+        <vector3d name="TwistFactor" value="0.2, 0.3, 0.5"/>
+        <vector3d name="TwistStr" value="1.0, 1.0, 1.0"/>
+        <vector2d name="Scale" value="0.10, 0.050"/>
+        <vector2d name="Speed" value="0.0, 0.0"/>
+    </group>
+
+    <group name="PP_Twisted_Colored">
+        <string name="bdae" value="^Twisted_Colored$"/>
+        <string name="material" value="MTL_PFX_TWISTED"/>
+        <string name="SceneSampler" value="MTL_SETTER(Compositor_getSource, Twisted)"/>
+        <string name="NoiseSampler" value="TEX(pfx_twist_noise.tga,WRAP=REPEAT,FILTER=LINEAR)"/>
+        <string name="OccludeMaskSampler" value="RTA(VelMask)"/>
+        <vector3d name="TwistFactor" value="0.2, 0.3, 0.5"/>
+        <vector3d name="TwistStr" value="0.1, -0.3, 0.1"/>
+        <vector2d name="Scale" value="1.0, 1.0"/>
+        <vector2d name="Speed" value="0.2, 0.1"/>
+        <color name="SceneColor" value="ff"/>
+        <color name="SceneOff" value="0"/>
+        <color name="Twist0Color" value="ff"/>
+        <color name="Twist0Off" value="0"/>        
+        <color name="Twist1Color" value="ff"/>
+        <color name="Twist1Off" value="0"/>        
+        <color name="Twist2Color" value="ff"/>
+        <color name="Twist2Off" value="0"/>
+        <string name="TwistIntensity" value="MTL_SETTER(Visual_getTwistedIntensity,TwistedColored)"/>
+    </group>
+    <group name="PP_Twisted_Colored1">
+      <string name="bdae" value="NOT USE"/>
+      <string name="material" value="NOT USE"/>
+      <string name="SceneSampler" value="MTL_SETTER(Compositor_getSource, Twisted)"/>
+      <string name="NoiseSampler" value="TEX(pfx_twist_noise.tga,WRAP=REPEAT,FILTER=LINEAR)"/>
+      <string name="OccludeMaskSampler" value="RTA(VelMask)"/>
+      <vector3d name="TwistFactor" value="0.2, 0.3, 0.5"/>
+      <vector3d name="TwistStr" value="0.1, -0.3, 0.1"/>
+      <vector2d name="Scale" value="0.2, 0.2"/>
+      <vector2d name="Speed" value="0.2, 0.1"/>
+      <color name="SceneColor" value="ff"/>
+      <color name="SceneOff" value="0"/>
+      <color name="Twist0Color" value="ff"/>
+      <color name="Twist0Off" value="0"/>
+      <color name="Twist1Color" value="ff"/>
+      <color name="Twist1Off" value="0"/>
+      <color name="Twist2Color" value="ff"/>
+      <color name="Twist2Off" value="0"/>
+    </group>
+
+    <group name="PP_Twisted_Translate">
+        <string name="bdae" value="^Twisted_Translate$"/>
+        <string name="material" value="MTL_PFX_TWISTED"/>
+        <string name="SceneSampler" value="MTL_SETTER(Compositor_getSource, Twisted_Translate)"/>
+        <string name="PreviousSceneSampler" value="RTA(CapturedScene)"/>
+        <string name="NoiseSampler" value="TEX(mc_twist.tga,WRAP=REPEAT,FILTER=LINEAR)"/>
+        <vector3d name="TwistFactor" value="0.2, 0.3, 0.5"/>
+        <vector2d name="Scale" value="1.0, 1.0"/>
+        <vector2d name="Speed" value="0.2, 0.1"/>
+        <string name="TwistIntensity" value="MTL_SETTER(Visual_getTwistedIntensity,TwistedTranslate)"/>
+        <string name="TwistStr" value="MTL_SETTER(Visual_getTwistedStr,TwistedTranslate)"/>
+    </group>
+
+    <group name="PP_MotionBlur">
+        <string name="bdae" value="MotionBlur"/>
+        <string name="material" value="MTL_PFX_MOTIONBLUR"/>
+        <string name="SceneSampler" value="MTL_SETTER(Compositor_getSource, MotionBlur)"/>
+        <string name="DepthSampler" value="RTA(SceneDepth)"/>
+        <string name="Strength" value="MTL_SETTER(Visual_getMotionBlurStrength)"/>
+    </group>    
+
+    <group name="PP_RadialBlur">
+        <string name="bdae" value="RadialBlur"/>
+        <string name="material" value="MTL_CHD_RADIALBLUR"/>
+		<string name="center" value="MTL_SETTER(Visual_getRadialBlurCenter)"/>        
+        <string name="strength" value="MTL_SETTER(Visual_getRadialBlurStrength)"/>
+        <string name="texture0" value="MTL_SETTER(Compositor_getSource, RadialBlur)"/>
+    </group>        
+
+    <group name="PP_Blit">
+        <string name="bdae" value="^Blit$"/>
+        <string name="material" value="MTL_CHD_BLIT"/>
+        <string name="texture0" value="MTL_SETTER(Compositor_getSource, Blit)"/>
+    </group>
+
+    <group name="PP_SmoothFilter">
+        <string name="bdae" value="^SmoothFilter$"/>
+        <string name="material" value="MTL_BOXFILTER"/>
+        <string name="texture0" value="MTL_SETTER(Compositor_getSource, SmoothFilter)"/>
+        <float name="factor" value="0"/>
+    </group>
+
+    <group name="PP_Bloom_HighPassFilter_IGM">
+        <float name="BrightnessOffset" range="[-1, 1]" value="0"/>
+        <float name="ContrastFactor" range="[0, 16]" value="1"/>
+        <float name="Saturation" range="[0, 1]" value="1.0"/>
+        <string name="bdae" value="^Bloom_HighPassFilter_IGM$"/>
+        <string name="material" value="MTL_FILTER"/>
+        <string name="texture0" value="MTL_SETTER(Compositor_getSource, Bloom_HighPassFilter_IGM)"/>
+    </group>
+
+    <group name="PP_FinalCompose_IGM">
+        <float name="BloomIntensity" range="[0.0, 2.0]" value="1"/>
+        <string name="BloomSampler" value="MTL_SETTER(Compositor_getResult, Bloom_GaussianBlur, Color)"/>
+        <float name="BloomStart" range="[1, 100000]" value="1"/>
+        <float name="BloomEnd" value="1" range="[1, 500000]"/>
+        <float name="BloomDepthFactor" range="[0, 16]" value="1.000000"/>
+        <int name="DEBUG_DepthOnly" range="[0, 1]" value="0"/>
+        <int name="DEBUG_EnableColorGrading" range="[0, 1]" value="1"/>
+        <string name="DepthSampler" value="RTA(SceneDepth)"/>
+        <string name="FrustumPlaneNear" value="MTL_SETTER(ScnMgr_getActiveCameraParam, NearValue)"/>
+        <string name="FrustumPlaneFar" value="MTL_SETTER(ScnMgr_getActiveCameraParam, FarValue)"/>        
+        <color name="GodRayColor" value="dffd0"/>
+        <float name="GodRayIntensity" range="[0.0, 4.0]" value="2.6328125"/>
+        <string name="GodRaySampler" value="RTA(GodRay)"/>
+		<string name="LUTSampler" value="TEX(lut_fpp.tga,WRAP=REPEAT,FILTER=LINEAR)"/>
+        <float name="SceneIntensity" range="[0.0, 2.0]" value="0"/>
+        <!-- string name="SceneIntensity" value="MTL_SETTER(Compositor_interpFloat, 1.0, 0.0, 0.5"/ -->
+        <string name="SceneSampler" value="RTA(Scene)"/>
+        <string name="SceneMaskSampler" value="TEX(scenemask_bokeh_vignetting.tga)"/>
+		<vector3d name="VignettingColor" value="1.0, 1.0, 1.0"/>
+		<float name="VignettingIntensity" value="0.0"/>
+		<float name="Saturation" value="1.0"/>
+        <string name="bdae" value="^FinalCompose_IGM$"/>
+        <string name="material" value="MTL_COMPOSE"/>
+        <string name="DistortMaskSampler0" value="RTA(VelMask)"/>
+        <string name="ColorMat" value="MTL_SETTER(Compositor_getColorCorrectionMatrix)"/>
+    </group>    
+
+</attributes>

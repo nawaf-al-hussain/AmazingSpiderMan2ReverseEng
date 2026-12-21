@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GLITCHTECHNIQUEMAPS version="0.0.1">
+    <map id="RenderLiSPSM">
+        <group ref="*">
+            <renderer ref="*">
+                <rule from="*" to="CHD_COLORED"/>
+            </renderer>
+        </group>
+    </map>
+    <map id="RenderImportLightDisableTone">
+      <group ref="*">
+        <renderer ref="*">
+          <rule from="*" to="ImportLightDisableTone"/>
+        </renderer>
+      </group>
+    </map>
+    <map id="VelMap">
+        <group ref="*">
+            <renderer ref="MTL_CHAR_*">
+                <rule from="*" to="VelMap"/>
+            </renderer>
+        </group>
+    </map>
+    <map id="VelMapMask">
+        <group ref="*">
+            <renderer ref="MTL_CHAR_*">
+                <rule from="*" to="VelMapMask"/>
+            </renderer>
+            <renderer ref="MTL_FAKE_SSR_*">
+                <rule from="*" to="VelMapMask"/> <!-- for MC's eye -->
+            </renderer>
+        </group>
+    </map>    
+</GLITCHTECHNIQUEMAPS>

@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<attributes>
+	<group name="Venom">
+		<int name="BoundHitCount" value="30"/>
+	</group>
+	<group name="Karlven">
+		<int name="BoundHitCount" value="30"/>
+		<int name="CallFellowCD" value="15000"/>
+		<int name="FellowType" value="40020"/>
+		<float name="CallFellowActiveHP" value="0.6"/>
+		<string name="FellowSkillLst" value="33,38"/>
+		<string name="FellowPassiveSkillLst" value="38"/>
+		<string name="EnemyCreatorLst" value=""/>
+	</group>
+	<group name="HammerHead">
+		<int name="BoundHitCount" value="999999"/>
+	</group>
+	<group name="Goblin">
+		<int name="BoundHitCount" value="50"/>
+		<string name="EnemyCreatorLst" value="451015"/>
+		<string name="InstrumentList" value="451664,451665,451666"/>
+		<int name="BlackHole" value="451667"/>
+		<int name="BlackHoleStrength" value="150"/>
+	</group>
+	<group name="ElectricMan2">
+		<int name="BoundHitCount" value="13"/>
+		<int name="BoundTime" value="6000"/>
+		<int name="LimitZoneCenter" value="350034"/>
+		<int name="LimitZoneRange" value="3400"/>
+		<int name="WallDamageCD" value="1000"/>
+	</group>
+	<group name="Rhino">
+		<int name="BoundHitCount" value="99999"/>
+		<int name="P1_MoveDis" value="500"/>
+		<int name="FireDelay" value="100"/>
+		<int name="MissileRangeRight" value="800"/>
+		<int name="MissileRangeHead" value="500"/>
+		<string name="HurtPoint" value="Bip001_Footsteps,Bip001_Neck,Bip001_L_Hand,Bip001_R_Hand"/>
+		<int name="P2_DangerZone" value="500"/>
+		<int name="BigStoneNum" value="3"/>
+		<int name="SmallStoneNum" value="2"/>
+		<int name="BigStoneDisFromBoss" value="1750"/>
+		<int name="FallingStoneHeight" value="2000"/>
+		<int name="SmallFallingStoneTimer" value="2500"/>
+		<int name="FireRandMissileTimer" value="3000"/>
+		<int name="FireRandMissileMaxNum" value="4"/>
+		<int name="GetDownHitCount" value="3"/>
+		<string name="WayPointGroup" value="451081,451082,451083|451087,451086|451084,451085|451089,451088"/>
+		<int name="RushCount" value="3"/>
+		<string name="HurtVfx_P2" value="75-Bip001_L_Clavicle,Bip001_R_Clavicle,electro_concentrated-Bip001_L_UpperArm,Bip001_R_UpperArm,electro_current_body_rage|50-Bip001_L_Forearm,Bip001_R_Forearm,firework"/>
+		<int name="CamTarPoint1" value="452316"/>
+		<int name="CamTarPoint2" value="452317"/>
+	</group>
+	<group name="GoblinInstrument">
+		<int name="CoolDownTime" value="60000"/>
+		<int name="MasterId" value="451663"/>
+	</group>
+</attributes>

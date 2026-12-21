@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<attributes>
+<group name="CutSceneSkipState">
+	<string name="cutscene_middleboss_rhino_002"                value="true"/> 
+	<string name="cutscene_afterboss_greengoblin_001_chapter6"  value="true"/> 
+	<string name="story_01_mission_03_jump"                     value="true"/> 
+	<string name="story01_mission04"                            value="true"/> 
+</group>
+</attributes>
+
+

@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<attributes>
+    <group name="DefaultPolicy">
+        <int name="MemoryPoolSize" value="64"/>
+        <int name="TextureDistanceThreshold" value="20000"/>
+        <int name="MipmapCountToSkip" value="1"/>
+        <bool name="UseOnlyOneMipmap" value="false"/>
+        <bool name="UseOnlySmallSubstitute" value="false"/>
+        <bool name="ToStreamingQueueOnLoad" value="false"/>
+        <bool name="UseTextureStreaming" value="true"/>
+        <int name="MipmapCountForSubstitute" value="2"/>
+        <string name="CustomSubstitute" value="TEX(texture-not-found)"/>
+        <string name="MinFilter" value="linear"/>
+        <string name="MagFilter" value="linear"/>
+        <string name="MipFilter" value="linear"/>
+        <float name="Anisotropy" value="2"/>
+    </group>
+    <group name="MCOption">
+        <bool name="Enable" value="true"/>
+        <string name="Pat" value="REGEX(spiderman_.*)"/>
+        <bool name="UseTextureStreaming" value="false"/>
+    </group>
+    <group name="NPCOption">
+      <bool name="Enable" value="true"/>
+      <string name="Pat" value="REGEX(npc_.*)"/>
+      <bool name="UseTextureStreaming" value="false"/>
+    </group>
+    <group name="ENEMYOption">
+      <bool name="Enable" value="true"/>
+      <string name="Pat" value="REGEX(enemy_.*)"/>
+      <bool name="UseTextureStreaming" value="false"/>
+    </group>
+</attributes>

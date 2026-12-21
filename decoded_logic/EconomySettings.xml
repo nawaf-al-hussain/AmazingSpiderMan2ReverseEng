@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<attributes>
+	<group name="GenerateConfig">
+		<int name="MaxCoin" value="-1"/>
+		<int name="MaxXP" value="1000"/>
+		<int name="MaxCash" value="-1"/>
+	</group>
+</attributes> 
+
+

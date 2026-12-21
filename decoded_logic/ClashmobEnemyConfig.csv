@@ -1,0 +1,19 @@
+Name,Base DMG,Total HP,Difficulty,Template
+Maggia_Fist,15,162,1,150005
+American_Fist,15,162,1,50002
+Russian_Fist,15,162,1,40000
+Maggia_baseballbat,20,167,2,150006
+American_baseballbat,20,167,2,40010
+Oscorp_guard_riot_baton,20,167,2,150007
+Oscorp_FlyingMachine,25,128,3,40007
+American_baseballbat_advanced,20,167,3,40011
+Oscorp_Guard_shield_riot_baton,20,167,3,150000
+Maggia_Sniper,30,133,4,150003
+Maggia_handGun,30,133,4,150002
+Russian_Knife,15,167,4,80000
+Oscorp_guard_taser_Gun,36,133,5,150008
+American_Electric_stun_baton,25,167,5,150001
+Maggia_shotgun,40,133,6,150009
+Russian_Rocket,25,128,7,40008
+Russian_Giant,22,416,7,150004
+Oscorp_Modified_guard_Giant,80,588,29,

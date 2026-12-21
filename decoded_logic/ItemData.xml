@@ -1,0 +1,372 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<Items>
+
+  
+  <Item name="Spider_Serum">
+    <category name="OffLine" />
+    <id name="1" />
+    <effect name="RecoverHP" num="20" time="-1" />
+    <ui icon="xxx.png" title="Shop_item_Small_HP_Potion" desc="Shop_item_Small_HP_Potion_desc" />
+  </Item>
+  
+ <Item name="ATK_Booster">
+    <category name="OffLine" />
+    <id name="1000" />
+    <effect name="Booster" num="100" time="1000" />
+    <ui icon="xxx.png" title="Shop_atk_booster" desc="Shop_atk_booster_description" />
+ </Item>
+ 
+ <Item name="DEF_Booster">
+    <category name="OffLine" />
+    <id name="1001" />
+    <effect name="Booster" num="50" time="1000" />
+    <ui icon="xxx.png" title="Shop_def_booster" desc="Shop_def_booster_description" />
+ </Item>
+ 
+ <Item name="Tenacity_Stimulants">
+    <category name="OffLine" />
+    <id name="1002" />
+    <effect name="Booster" num="0" time="1000" />
+    <ui icon="xxx.png" title="Shop_strength_booster" desc="Shop_strength_booster_description" />
+ </Item>
+  
+  <Item name="Spider_gene">
+    <category name="OffLine" />
+    <id name="2" />
+    <effect name="RecoverHP" num="80" time="-1" />
+    <ui icon="xxx.png" title="Shop_item_Large_HP_Potion" desc="Shop_item_Large_HP_Potion_desc" />
+  </Item>
+
+  <Item name="Nano_Structure">
+    <category name="OffLine" />
+    <id name="3" />
+    <effect name="Revive" num="1" time="-1" />
+    <ui icon="xxx.png" title="Shop_item_Revive_Tokens" desc="Shop_item_Revive_Tokens_desc" />
+  </Item>
+  
+  <Item name="Battery">
+    <category name="OffLine" />
+    <id name="4" />
+    <effect name="Film" num="1" time="-1" />
+    <ui icon="xxx.png" title="Shop_item_Battery" desc="Shop_Item_Battery_desc" />
+  </Item>
+
+    <Item name="Sense_Amplifier">
+    <category name="OffLine" />
+    <id name="5" />
+    <effect name="ShowHidenCollection" num="20000" time="300" />
+    <ui icon="xxx.png" title="Shop_item_Sensory_Potion" desc="Shop_item_Sensory_Potion_desc" />
+  </Item>
+  
+  <Item name="Hyper_Potion">
+    <category name="Offline/Online" />
+    <id name="6" />
+    <effect name="IncreaseAbility" num="10" time="-1" />
+    <ui icon="xxx.png" title="Shop_item_Hyper_Potion" desc="Shop_item_Hyper_Potion_desc" />
+  </Item>
+
+  <Item name="Stimulant_Blue">
+    <category name="Online" />
+    <id name="7" />
+    <effect name="IncreasePts" num="5" time="300" />
+    <ui icon="xxx.png" title="Shop_item_StimulantBlue" desc="Shop_item_StimulantBlue_desc" />
+  </Item>
+
+  <Item name="Stimulant_Red">
+    <category name="Online" />
+    <id name="8" />
+    <effect name="IncreasePts" num="10" time="600" />
+    <ui icon="xxx.png" title="Shop_item_StimulantRed" desc="Shop_item_StimulantRed_desc" />
+  </Item>
+
+  <Item name="Arena_portoal_key">
+    <category name="Offline-Special" />
+    <id name="9" />
+    <effect name="EnterMystrio" num="1" time="-1" />
+    <ui icon="xxx.png" title="Shop_item_Arena_Portal_Key" desc="Shop_item_Arena_Portal_Key_desc" />
+  </Item>
+
+  
+  
+   <Item name="Black_Shard">
+    <category name="Collectable" />
+    <id name="10" />
+    <effect name="Collectable" num="1" time="-1" />
+    <ui icon="xxx.png" title="Shop_Black_Shard" desc="Shop_suit_UltimateComics_suit_desc" />
+  </Item>
+  
+     <Item name="Iron_Shard">
+    <category name="Collectable" />
+    <id name="11" />
+    <effect name="Collectable" num="1" time="-1" />
+    <ui icon="xxx.png" title="Shop_Iron_Shard" desc="Shop_suit_UltimateComics_suit_desc" />
+  </Item>
+  
+   <Item name="Blunt_Shard">
+    <category name="Collectable" />
+    <id name="12" />
+    <effect name="Collectable" num="1" time="-1" />
+    <ui icon="xxx.png" title="Shop_Blunt_Shard" desc="Shop_suit_UltimateComics_suit_desc" />
+  </Item>
+  
+     <Item name="Octo_Shard">
+    <category name="Collectable" />
+    <id name="13" />
+    <effect name="Collectable" num="1" time="-1" />
+    <ui icon="xxx.png" title="Shop_Octo_Shard" desc="Shop_suit_UltimateComics_suit_desc" />
+  </Item>
+  
+      <Item name="Scarlet_Shard">
+    <category name="Collectable" />
+    <id name="14" />
+    <effect name="Collectable" num="1" time="-1" />
+    <ui icon="xxx.png" title="Shop_Scarlet_Shard" desc="Shop_suit_UltimateComics_suit_desc" />
+  </Item>
+  
+    <Item name="Pale_Shard">
+    <category name="Collectable" />
+    <id name="82" />
+    <effect name="Collectable" num="1" time="-1" />
+    <ui icon="xxx.png" title="Shop_suit_UltimateComics_suit" desc="Shop_suit_UltimateComics_suit_desc" />
+  </Item>
+  
+      <Item name="Love_Letters">
+    <category name="DailyDrop" />
+    <id name="15" />
+    <effect name="Collectable" num="1" time="-1" />
+    <ui icon="xxx.png" title="Shop_Pale_Shard" desc="Shop_suit_UltimateComics_suit_desc" />
+  </Item>
+  
+        <Item name="RedCross">
+    <category name="DailyDrop" />
+    <id name="16" />
+    <effect name="Collectable" num="1" time="-1" />
+    <ui icon="xxx.png" title="Shop_suit_UltimateComics_suit" desc="Shop_suit_UltimateComics_suit_desc" />
+  </Item>
+  
+        <Item name="Car_Key">
+    <category name="DailyDrop" />
+    <id name="17" />
+    <effect name="Collectable" num="1" time="-1" />
+    <ui icon="xxx.png" title="Shop_suit_UltimateComics_suit" desc="Shop_suit_UltimateComics_suit_desc" />
+  </Item>
+  
+          <Item name="Scrowball_Helmet">
+    <category name="DailyDrop" />
+    <id name="18" />
+    <effect name="Collectable" num="1" time="-1" />
+    <ui icon="xxx.png" title="Shop_suit_UltimateComics_suit" desc="Shop_suit_UltimateComics_suit_desc" />
+  </Item>
+  
+          <Item name="Wood_Box">
+    <category name="Collectable" />
+    <id name="19" />
+    <effect name="Collectable" num="1" time="-1" />
+    <ui icon="xxx.png" title="Shop_suit_UltimateComics_suit" desc="Shop_suit_UltimateComics_suit_desc" />
+  </Item>
+  
+        <Item name="Power_Relay">
+    <category name="Collectable" />
+    <id name="20" />
+    <effect name="Collectable" num="1" time="-1" />
+    <ui icon="xxx.png" title="Shop_suit_UltimateComics_suit" desc="Shop_suit_UltimateComics_suit_desc" />
+  </Item>
+  
+         <Item name="Pumpkin_Bomb">
+    <category name="Collectable" />
+    <id name="21" />
+    <effect name="Collectable" num="1" time="-1" />
+    <ui icon="xxx.png" title="Shop_suit_UltimateComics_suit" desc="Shop_suit_UltimateComics_suit_desc" />
+  </Item>
+  
+      <Item name="Russian_Knife">
+    <category name="DailyDrop" />
+    <id name="22" />
+    <effect name="Collectable" num="1" time="-1" />
+    <ui icon="xxx.png" title="Shop_suit_UltimateComics_suit" desc="Shop_suit_UltimateComics_suit_desc" />
+  </Item>
+  
+       <Item name="Hitech_Chip">
+    <category name="DailyDrop" />
+    <id name="23" />
+    <effect name="Collectable" num="1" time="-1" />
+    <ui icon="xxx.png" title="Shop_suit_UltimateComics_suit" desc="Shop_suit_UltimateComics_suit_desc" />
+  </Item>
+  
+         <Item name="Mobster_Cap">
+    <category name="DailyDrop" />
+    <id name="24" />
+    <effect name="Collectable" num="1" time="-1" />
+    <ui icon="xxx.png" title="Shop_suit_UltimateComics_suit" desc="Shop_suit_UltimateComics_suit_desc" />
+  </Item>
+  
+         <Item name="Robot">
+    <category name="Collectable" />
+    <id name="25" />
+    <effect name="Collectable" num="1" time="-1" />
+    <ui icon="xxx.png" title="Shop_suit_UltimateComics_suit" desc="Shop_suit_UltimateComics_suit_desc" />
+  </Item>
+  
+     <Item name="Maggia_Sunglasses">
+    <category name="DailyDrop" />
+    <id name="26" />
+    <effect name="Collectable" num="1" time="-1" />
+    <ui icon="xxx.png" title="Shop_suit_UltimateComics_suit" desc="Shop_suit_UltimateComics_suit_desc" />
+  </Item>
+  
+     <Item name="Daily_Bugle">
+    <category name="Collectable" />
+    <id name="27" />
+    <effect name="Collectable" num="1" time="-1" />
+    <ui icon="xxx.png" title="Shop_suit_UltimateComics_suit" desc="Shop_suit_UltimateComics_suit_desc" />
+  </Item>
+  
+       <Item name="Mysterio's_Ball">
+    <category name="Collectable" />
+    <id name="28" />
+    <effect name="Collectable" num="1" time="-1" />
+    <ui icon="xxx.png" title="Shop_suit_UltimateComics_suit" desc="Shop_suit_UltimateComics_suit_desc" />
+  </Item>
+  
+      <Item name="BlackCat_Album">
+    <category name="Collectable" />
+    <id name="29" />
+    <effect name="Collectable" num="1" time="-1" />
+    <ui icon="xxx.png" title="Shop_suit_UltimateComics_suit" desc="Shop_suit_UltimateComics_suit_desc" />
+  </Item>
+  
+  <Item name="Scarlet_Spider_suit">
+    <category name="Offince-Suit" />
+    <id name="30" />
+    <effect name="ChangeSuit" num="1" time="-1" />
+    <ui icon="xxx.png" title="Shop_suit_Scrlet_suit" desc="Shop_suit_Scrlet_suit_desc" />
+  </Item>
+  
+  <Item name="Superior_Spider_suit">
+    <category name="Offince-Suit" />
+    <id name="31" />
+    <effect name="ChangeSuit" num="1" time="-1" />
+    <ui icon="xxx.png" title="Shop_suit_Superior_suit" desc="Shop_suit_Superior_suit_desc" />
+  </Item>
+  
+  <Item name="Iron_Spider_suit">
+    <category name="Offince-Suit" />
+    <id name="32" />
+    <effect name="ChangeSuit" num="1" time="-1" />
+    <ui icon="xxx.png" title="Shop_suit_Iron_suit" desc="Shop_suit_Iron_suit_desc" />
+  </Item>
+  
+  <Item name="Symbiote_Spider_suit">
+    <category name="Offince-Suit" />
+    <id name="33" />
+    <effect name="ChangeSuit" num="1" time="-1" />
+    <ui icon="xxx.png" title="Shop_suit_Symbiote_suit" desc="Shop_suit_Symbiote_suit_desc" />
+  </Item>
+  
+  <Item name="Ultimate_Comic_suit">
+    <category name="Offince-Suit" />
+    <id name="34" />
+    <effect name="ChangeSuit" num="1" time="-1" />
+    <ui icon="xxx.png" title="Shop_suit_UltimateComics_suit" desc="Shop_suit_UltimateComics_suit_desc" />
+  </Item>
+  
+<Item name="Feature_Spider_suit">
+    <category name="Offince-Suit" />
+    <id name="1005" />
+    <effect name="ChangeSuit" num="1" time="-1" />
+    <ui icon="xxx.png" title="Shop_suit_Future Foundation_suit" desc="Shop_suit_Future Foundation_suit_desc" />
+  </Item> 
+  
+  <Item name="EndOfEarth_Spider_suit">
+    <category name="Offince-Suit" />
+    <id name="87" />
+    <effect name="ChangeSuit" num="1" time="-1" />
+    <ui icon="xxx.png" title="Shop_suit_Ends_of_the_Earth_suit" desc="Shop_suit_Ends_of_the_Earth_suit_desc" />
+  </Item> 
+  
+    <Item name="Few_of_spider_points">
+    <category name="Offince-Suit" />
+    <id name="35" />
+    <effect name="ChangeSuit" num="1" time="-1" />
+    <ui icon="xxx.png" title="Shop_Few_of_spider_points" desc="" />
+  </Item>
+  
+    <Item name="A_handful_of_spider_points">
+    <category name="Offince-Suit" />
+    <id name="36" />
+    <effect name="ChangeSuit" num="1" time="-1" />
+    <ui icon="xxx.png" title="Shop_A_handful_of_spider_points" desc="" />
+  </Item>
+  
+   <Item name="A_coner_of_spider_points">
+    <category name="Offince-Suit" />
+    <id name="37" />
+    <effect name="ChangeSuit" num="1" time="-1" />
+    <ui icon="xxx.png" title="Shop_A_coner_of_spider_points" desc="" />
+  </Item>
+  
+    <Item name="A_bag_of_spider_points">
+    <category name="Offince-Suit" />
+    <id name="38" />
+    <effect name="ChangeSuit" num="1" time="-1" />
+    <ui icon="xxx.png" title="Shop_A_bag_of_spider_points" desc="" />
+  </Item>
+  
+    <Item name="A_box_of_spider_points">
+    <category name="Offince-Suit" />
+    <id name="39" />
+    <effect name="ChangeSuit" num="1" time="-1" />
+    <ui icon="xxx.png" title="Shop_A_box_of_spider_points" desc="" />
+  </Item>
+  
+   <Item name="A_truck_of_spider_points">
+    <category name="Offince-Suit" />
+    <id name="40" />
+    <effect name="ChangeSuit" num="1" time="-1" />
+    <ui icon="xxx.png" title="Shop_A_truck_of_spider_points" desc="" />
+  </Item>
+  
+  <Item name="Easter_Egg">
+    <category name="DailyDrop" />
+    <id name="78" />
+    <effect name="ChangeSuit" num="1" time="-1" />
+    <ui icon="xxx.png" title="Shop_A_truck_of_spider_points" desc="" />
+  </Item>
+  
+  <Item name="Labor_Spanner">
+    <category name="DailyDrop" />
+    <id name="79" />
+    <effect name="ChangeSuit" num="1" time="-1" />
+    <ui icon="xxx.png" title="Shop_A_truck_of_spider_points" desc="" />
+  </Item>
+  
+ <Item name="Mother_Carnation">
+    <category name="DailyDrop" />
+    <id name="80" />
+    <effect name="ChangeSuit" num="1" time="-1" />
+    <ui icon="xxx.png" title="Shop_A_truck_of_spider_points" desc="" />
+  </Item>
+  
+    <Item name="Father_Protfolio">
+    <category name="DailyDrop" />
+    <id name="83" />
+    <effect name="ChangeSuit" num="1" time="-1" />
+    <ui icon="xxx.png" title="Shop_A_truck_of_spider_points" desc="" />
+  </Item>
+  
+  <Item name="BigTime_Shard">
+    <category name="Collectable" />
+    <id name="84" />
+    <effect name="Collectable" num="1" time="-1" />
+    <ui icon="xxx.png" title="Shop_BigTime_Shard" desc="Shop_suit_UltimateComics_suit_desc" />
+  </Item>
+  
+  <Item name="Earth_Shard">
+    <category name="Collectable" />
+    <id name="85" />
+    <effect name="Collectable" num="1" time="-1" />
+    <ui icon="xxx.png" title="Shop_Earth_Shard" desc="Shop_suit_UltimateComics_suit_desc" />
+  </Item>
+</Items>
+
+

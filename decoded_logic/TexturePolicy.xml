@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<attributes>
+    <!-- DefaultPolicy
+*Notice* the group name *DefaultPolicy* here is pre-defined, all other policy 
+failback to DefaultPolicy if no entry found.
+
+All properties in a group have the same function as ITexturePolicy. It controls
+the behavior of ITexturePolicy applied for all textures.
+
+MemoryPoolSize, value in mega bytes. If total VRAM of loaded texture exceeds this 
+value, TexturePolicy will clear texture rencently not drawn and try to load new 
+added one. If still not enough, it will remain un-streamed.
+
+TextureDistanceThreshold, if texture distance to camera (or other disance can be 
+overridden in SUpdateTextureDistanceToCamera_Streaming.
+
+-->
+    
+    <group name="DefaultPolicy">
+        <int name="MemoryPoolSize" value="512"/>
+        <int name="TextureDistanceThreshold" value="30000"/>
+        <int name="MipmapCountToSkip" value="0"/>
+        <bool name="UseOnlyOneMipmap" value="false"/>
+        <bool name="UseOnlySmallSubstitute" value="false"/>
+        <bool name="ToStreamingQueueOnLoad" value="false"/>
+        <bool name="UseTextureStreaming" value="true"/>
+        <int name="MipmapCountForSubstitute" value="4"/>
+        <string name="CustomSubstitute" value="TEX(texture-not-found)"/>
+        <string name="MinFilter" value="linear"/>
+        <string name="MagFilter" value="linear"/>
+        <string name="MipFilter" value="linear"/>
+        <float name="Anisotropy" value="8"/>
+    </group>
+
+    <!-- 
+Customized policy for textures which's name matches the regular expression assigned
+to Pat. The group name can be any except DefaultPolicy. And the match order is sorted
+by group name. So if Pat matches two texture name, the front one will match first.
+
+Example,
+Policy_building (just a name),
+
+Enable, enable the policy
+Pat, regular expression for matching with texture name (thus required artist to provide
+good names.)
+MipmapCountToSkip, overrides entry in DefaultPolicy
+
+You can add other entries, like UseTextureStreaming, CustomSubstitute and etc to 
+overrides DefaultPolicy.
+
+This policy tells CTextureManager, skip first mip for all textures matches Pat.
+
+    <group name="Policy_building">
+        <bool name="Enable" value="true"/>
+        <string name="Pat" value="REGEX(^[a-z][0-9][0-9][0-9]_building_.*)"/>
+        <int name="MipmapCountToSkip" value="1"/>
+    </group>
+-->    
+
+
+</attributes>

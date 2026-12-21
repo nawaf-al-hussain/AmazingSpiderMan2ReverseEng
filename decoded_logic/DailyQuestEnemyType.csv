@@ -1,0 +1,17 @@
+Russian,Enemy_Fist,40000
+Russian,Enemy_Knife,80000
+Russian,Enemy_Giant,150004
+,,
+American,Enemy_American_Fist,50002
+American,Enemy_Bat,40010
+American,Enemy_BatDefend,40011
+American,Enemy_Electric,150001
+,,
+Oscorp,Enemy_Shield,150000
+Oscorp,Enemy_Ultra_Tasergun,150008
+,,
+Maggia,Enemy_Maggia_Fist,150005
+Maggia,Maggia_baseballbat,150006
+Maggia,Maggia_handGun,150002
+Maggia,Maggia_shotgun,150009
+Maggia,Enemy_Sniper,150003

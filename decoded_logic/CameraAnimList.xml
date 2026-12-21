@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<attributes>
+	<attribute file="camera_ground_fight_finishmove01_a1.bdae" need_convert = "true"/>
+	<attribute file="camera_ground_fight_finishmove01_a2.bdae" need_convert = "true"/>
+	<attribute file="camera_ground_fight_finishmove01_a3.bdae" need_convert = "true"/>
+	<attribute file="camera_ground_fight_finishmove01_a1toa2.bdae" need_convert = "true"/>
+	<attribute file="camera_fa_ELCTRO_01.bdae" need_convert = "true"/>
+	<attribute file="camera_fa_ELCTRO_02.bdae" need_convert = "true"/>
+	<attribute file="camera_fa_ELCTRO_03.bdae" need_convert = "true"/>
+	<attribute file="camera_ELCTRO_combat_float_rage_cutscene.bdae" need_convert = "true"/>
+	<attribute file="camera_fa_ELCTRO_p2_1.bdae" need_convert = "false" anchor_x="0" anchor_y="0" anchor_z="30"/>
+	<attribute file="camera_fa_ELCTRO_p2_2.bdae" need_convert = "false" anchor_x="0" anchor_y="0" anchor_z="30"/>
+	<attribute file="camera_fa_ELCTRO_p2_3_lefthand.bdae" need_convert = "false" anchor_z="30"/>
+	<attribute file="camera_fa_ELCTRO_p2_3_righthand.bdae" need_convert = "false" anchor_z="30"/>
+	<attribute file="camera_fa_ELCTRO_p2_4.bdae" need_convert = "false" anchor_z="30"/>
+	<attribute file="camera_fa_ELCTRO_p2_5.bdae" need_convert = "false" anchor_z="30"/>
+	<attribute file="camera_fa_ELCTRO_p2_5_success.bdae" need_convert = "false" anchor_z="30"/>
+	<attribute file="camera_fa_ELCTRO_p2_5_fail.bdae" need_convert = "false" anchor_z="30"/>
+	<attribute file="camera_fa_ELCTRO_p2_7.bdae" need_convert = "false" anchor_z="30"/>
+	<attribute file="camera_fa_ELCTRO_p2_8.bdae" need_convert = "false" anchor_z="30"/>
+  <attribute file="camera_fa_ELCTRO_p2_8_b.bdae" need_convert = "false" anchor_z="30"/>
+	<attribute file="camera_boss_hammerhead_onhelicopter.bdae" need_convert = "false"/>
+  <attribute file="camera_ground_fight_d7.bdae" need_convert = "true"/>
+  <attribute file="camera_ground_fight_f7.bdae" need_convert = "true"/>
+</attributes>

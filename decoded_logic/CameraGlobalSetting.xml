@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<attributes>
+  <group name="switch">
+    <float name="ground_to_wall" value="1.2"/>
+    <float name="wall_to_ground" value="0.5"/>
+    <float name="adjust_to_wall_normal" value="0.5"/>
+    <float name="climb_to_roof" value="0.5"/>
+    <float name="run_to_roof" value="0.125"/>
+    <float name="air_to_wall" value="0.5"/>
+  </group>
+  <group name="on_the_wall">
+    <float name="mc_change_side_walk" value="0.6"/>
+    <float name="mc_change_side_run" value="0.4"/>
+    <float name="camera_change_side_walk" value="0.6"/>
+    <float name="camera_change_side_run" value="0.4"/>
+  </group>
+  <group name="swing">
+    <float name="begin" value="1.0"/>
+    <float name="turn_back" value="3.0"/>
+    <float name="strafe" value="0.7"/>
+  </group>
+  <group name="generic">
+    <float name="pitch" value="0.3"/>
+    <float name="fall_pitch" value="2.0"/>
+    <float name="roll" value="0.5"/>
+    <float name="yaw" value="0.2"/>
+    <float name="zoom" value="0.2"/>
+    <float name="fov" value="0.2"/>
+    <float name="height" value="0.2"/>
+    <float name="strafe" value="0.2"/>
+  </group>
+</attributes>

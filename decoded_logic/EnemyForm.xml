@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<attributes>
+	<group name="BattleForm">
+		<int name="KeyPointStep" value="2"/><!-- Points Between Two Key Points -->
+		<int name="KeyPointStepAir" value="1"/>
+		
+		<int name="PointsInACircle" value="15"/><!-- Point Number In A Circle -->
+		<int name="PointsInACircleAir" value="15"/><!-- Point Number In A Circle air -->
+		
+		<float name="Range_1" value="300.0"/><!-- Circle 1 Range -->
+		<float name="Range_2" value="480.0"/><!-- Circle 2 Range -->
+		<float name="Range_3" value="600.0"/><!-- Circle 3 Range -->
+		<float name="RangeAir_1" value="1500.0"/><!-- Circle 1 Range air -->
+		<float name="RangeAir_2" value="2000.0"/><!-- Circle 2 Range air -->
+		<float name="RangeAir_3" value="2500.0"/><!-- Circle 3 Range air -->
+		
+		<float name="AirOffZ1" value="200.0"/>
+		<float name="AirOffZ2" value="500.0"/>
+		<float name="AirOffZ3" value="300.0"/>
+		<int name="AttackTimerAirL" value="2000"/>
+		<int name="AttackTimerAirM" value="4000"/>
+		<int name="AssistTimerAir" value="500"/><!-- timer for assist attack token -->
+		
+		<float name="SearchArc" value="0.38"/><!-- arc range for enemy search for key points -->
+		<float name="DetectArc" value="0.97"/><!-- check is there anyone in front -->
+		<int name="AttackTimerL" value="500"/><!-- timer for attack token -->
+		<string name="AttackTimerM" value="2-3000,4-5500,999-6500"/><!-- timer for attack token -->
+		<int name="AssistTimer" value="1500"/><!-- timer for assist attack token -->
+		<int name="ReformTimer" value="800"/><!-- timer for reform enemys -->
+		<int name="MaxAttacker"	value="2"/><!-- enemy num that can attack the target at the same time -->
+		<int name="MoreEnemyRate" value="0"/><!-- chance to have more enemy attack at the same time -->
+		<float name="FightBackRange" value="90"/>
+		
+		<float name="MoveDeg1" value="0.9063"/>
+		<float name="MoveDeg2" value="0.4226"/>
+		
+		<int name="TokenExpireTime" value="10000"/>
+	</group>
+	<group name="AimTip">
+		<int name="TipCoolDownTime" value="20000"/>
+	</group>
+	<group name="AttInc">
+		<float name="ChapterParam" value="8"/>
+		<float name="HpParam" value="1.9"/>
+		<float name="ApParam" value="3.5"/>
+		<float name="DefParam" value="2"/>
+	</group>
+</attributes>

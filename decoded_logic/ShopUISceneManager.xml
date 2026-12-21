@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<attributes>
+   
+    <group name="ESNL_GENERIC">
+        <string name="RT" value="RTO(ShopUI)"/>
+        <string name="TechMap" value=""/>
+        <vector4d name="ClearColor" value="0.0, 0.0, 0.0, 0.0"/>
+        <float name="ClearDepth" value="1.0"/>
+        <bool name="ForceClear" value="false"/>
+    </group>
+
+    <group name="ESNL_MASK_0"/>
+    <group name="ESNL_MASK_1"/>
+    <group name="ESNL_REFLECTION"/>
+    <group name="ESNL_REFRACTION"/> 
+    <group name="ESNL_MASK_2"/>
+    <group name="ESNL_MASK_3"/>
+    <group name="ESNL_UI"/>
+
+
+
+
+</attributes>

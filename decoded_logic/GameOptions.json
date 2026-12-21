@@ -1,0 +1,2268 @@
+{
+    "header": {
+        "file_version": 25,
+        "format_version": 1,
+        "library_version": 1
+    },
+    "profiles": {
+        "ColorCorrection": {
+            "defaults": [
+                {
+                    "Default": [
+                        [
+                            "CC_Tags",
+                            "mainmenu mainmenu_thor asgard asgard_thor jotunheim jotunheim_thor nidavellir nidavellir_thor vanaheim vanaheim_thor svartalfheim svartalfheim_thor"
+                        ],
+                        [
+                            "mainmenu_Saturation",
+                            1,
+                            "mainmenu Saturation",
+                            "[0;1]"
+                        ],
+                        [
+                            "mainmenu_Contrast",
+                            1,
+                            "mainmenu Contrast",
+                            "[0;1]"
+                        ],
+                        [
+                            "mainmenu_SaturationRed",
+                            0,
+                            "mainmenu SaturationRed",
+                            "[-1;1]"
+                        ],
+                        [
+                            "mainmenu_SaturationGreen",
+                            0,
+                            "mainmenu SaturationGreen",
+                            "[-1;1]"
+                        ],
+                        [
+                            "mainmenu_SaturationBlue",
+                            0,
+                            "mainmenu SaturationBlue",
+                            "[-1;1]"
+                        ],
+                        [
+                            "mainmenu_ColorOffsetRed",
+                            0,
+                            "mainmenu ColorOffsetRed",
+                            "[-1;1]"
+                        ],
+                        [
+                            "mainmenu_ColorOffsetGreen",
+                            0,
+                            "mainmenu ColorOffsetGreen",
+                            "[-1;1]"
+                        ],
+                        [
+                            "mainmenu_ColorOffsetBlue",
+                            0,
+                            "mainmenu ColorOffsetBlue",
+                            "[-1;1]"
+                        ],
+                        [
+                            "mainmenu_BrightnessRed",
+                            0,
+                            "mainmenu BrightnessRed",
+                            "[-1;1]"
+                        ],
+                        [
+                            "mainmenu_BrightnessGreen",
+                            0,
+                            "mainmenu BrightnessGreen",
+                            "[-1;1]"
+                        ],
+                        [
+                            "mainmenu_BrightnessBlue",
+                            0,
+                            "mainmenu BrightnessBlue",
+                            "[-1;1]"
+                        ],
+                        [
+                            "mainmenu_Brightness",
+                            1,
+                            "mainmenu Brightness",
+                            "[0;1]"
+                        ],
+                        [
+                            "mainmenu_thor_Saturation",
+                            1,
+                            "mainmenu_thor Saturation",
+                            "[0;1]"
+                        ],
+                        [
+                            "mainmenu_thor_Contrast",
+                            1,
+                            "mainmenu_thor Contrast",
+                            "[0;1]"
+                        ],
+                        [
+                            "mainmenu_thor_SaturationRed",
+                            0,
+                            "mainmenu_thor SaturationRed",
+                            "[-1;1]"
+                        ],
+                        [
+                            "mainmenu_thor_SaturationGreen",
+                            0,
+                            "mainmenu_thor SaturationGreen",
+                            "[-1;1]"
+                        ],
+                        [
+                            "mainmenu_thor_SaturationBlue",
+                            0,
+                            "mainmenu_thor SaturationBlue",
+                            "[-1;1]"
+                        ],
+                        [
+                            "mainmenu_thor_ColorOffsetRed",
+                            0,
+                            "mainmenu_thor ColorOffsetRed",
+                            "[-1;1]"
+                        ],
+                        [
+                            "mainmenu_thor_ColorOffsetGreen",
+                            0,
+                            "mainmenu_thor ColorOffsetGreen",
+                            "[-1;1]"
+                        ],
+                        [
+                            "mainmenu_thor_ColorOffsetBlue",
+                            0,
+                            "mainmenu_thor ColorOffsetBlue",
+                            "[-1;1]"
+                        ],
+                        [
+                            "mainmenu_thor_BrightnessRed",
+                            0,
+                            "mainmenu_thor BrightnessRed",
+                            "[-1;1]"
+                        ],
+                        [
+                            "mainmenu_thor_BrightnessGreen",
+                            0,
+                            "mainmenu_thor BrightnessGreen",
+                            "[-1;1]"
+                        ],
+                        [
+                            "mainmenu_thor_BrightnessBlue",
+                            0,
+                            "mainmenu_thor BrightnessBlue",
+                            "[-1;1]"
+                        ],
+                        [
+                            "mainmenu_thor_Brightness",
+                            1,
+                            "mainmenu_thor Brightness",
+                            "[0;1]"
+                        ],
+                        [
+                            "asgard_Saturation",
+                            1,
+                            "asgard Saturation",
+                            "[0;1]"
+                        ],
+                        [
+                            "asgard_Contrast",
+                            1,
+                            "asgard Contrast",
+                            "[0;1]"
+                        ],
+                        [
+                            "asgard_SaturationRed",
+                            0,
+                            "asgard SaturationRed",
+                            "[-1;1]"
+                        ],
+                        [
+                            "asgard_SaturationGreen",
+                            0,
+                            "asgard SaturationGreen",
+                            "[-1;1]"
+                        ],
+                        [
+                            "asgard_SaturationBlue",
+                            0,
+                            "asgard SaturationBlue",
+                            "[-1;1]"
+                        ],
+                        [
+                            "asgard_ColorOffsetRed",
+                            0,
+                            "asgard ColorOffsetRed",
+                            "[-1;1]"
+                        ],
+                        [
+                            "asgard_ColorOffsetGreen",
+                            0,
+                            "asgard ColorOffsetGreen",
+                            "[-1;1]"
+                        ],
+                        [
+                            "asgard_ColorOffsetBlue",
+                            0,
+                            "asgard ColorOffsetBlue",
+                            "[-1;1]"
+                        ],
+                        [
+                            "asgard_BrightnessRed",
+                            0,
+                            "asgard BrightnessRed",
+                            "[-1;1]"
+                        ],
+                        [
+                            "asgard_BrightnessGreen",
+                            0,
+                            "asgard BrightnessGreen",
+                            "[-1;1]"
+                        ],
+                        [
+                            "asgard_BrightnessBlue",
+                            0,
+                            "asgard BrightnessBlue",
+                            "[-1;1]"
+                        ],
+                        [
+                            "asgard_Brightness",
+                            1,
+                            "asgard Brightness",
+                            "[0;1]"
+                        ],
+                        [
+                            "asgard_thor_Saturation",
+                            1,
+                            "asgard_thor Saturation",
+                            "[0;1]"
+                        ],
+                        [
+                            "asgard_thor_Contrast",
+                            1,
+                            "asgard_thor Contrast",
+                            "[0;1]"
+                        ],
+                        [
+                            "asgard_thor_SaturationRed",
+                            0,
+                            "asgard_thor SaturationRed",
+                            "[-1;1]"
+                        ],
+                        [
+                            "asgard_thor_SaturationGreen",
+                            0,
+                            "asgard_thor SaturationGreen",
+                            "[-1;1]"
+                        ],
+                        [
+                            "asgard_thor_SaturationBlue",
+                            0,
+                            "asgard_thor SaturationBlue",
+                            "[-1;1]"
+                        ],
+                        [
+                            "asgard_thor_ColorOffsetRed",
+                            0,
+                            "asgard_thor ColorOffsetRed",
+                            "[-1;1]"
+                        ],
+                        [
+                            "asgard_thor_ColorOffsetGreen",
+                            0,
+                            "asgard_thor ColorOffsetGreen",
+                            "[-1;1]"
+                        ],
+                        [
+                            "asgard_thor_ColorOffsetBlue",
+                            0,
+                            "asgard_thor ColorOffsetBlue",
+                            "[-1;1]"
+                        ],
+                        [
+                            "asgard_thor_BrightnessRed",
+                            0,
+                            "asgard_thor BrightnessRed",
+                            "[-1;1]"
+                        ],
+                        [
+                            "asgard_thor_BrightnessGreen",
+                            0,
+                            "asgard_thor BrightnessGreen",
+                            "[-1;1]"
+                        ],
+                        [
+                            "asgard_thor_BrightnessBlue",
+                            0,
+                            "asgard_thor BrightnessBlue",
+                            "[-1;1]"
+                        ],
+                        [
+                            "asgard_thor_Brightness",
+                            1,
+                            "asgard_thor Brightness",
+                            "[0;1]"
+                        ],
+                        [
+                            "jotunheim_Saturation",
+                            1,
+                            "jotunheim Saturation",
+                            "[0;1]"
+                        ],
+                        [
+                            "jotunheim_Contrast",
+                            1,
+                            "jotunheim Contrast",
+                            "[0;1]"
+                        ],
+                        [
+                            "jotunheim_SaturationRed",
+                            0,
+                            "jotunheim SaturationRed",
+                            "[-1;1]"
+                        ],
+                        [
+                            "jotunheim_SaturationGreen",
+                            0,
+                            "jotunheim SaturationGreen",
+                            "[-1;1]"
+                        ],
+                        [
+                            "jotunheim_SaturationBlue",
+                            0,
+                            "jotunheim SaturationBlue",
+                            "[-1;1]"
+                        ],
+                        [
+                            "jotunheim_ColorOffsetRed",
+                            0,
+                            "jotunheim ColorOffsetRed",
+                            "[-1;1]"
+                        ],
+                        [
+                            "jotunheim_ColorOffsetGreen",
+                            0,
+                            "jotunheim ColorOffsetGreen",
+                            "[-1;1]"
+                        ],
+                        [
+                            "jotunheim_ColorOffsetBlue",
+                            0,
+                            "jotunheim ColorOffsetBlue",
+                            "[-1;1]"
+                        ],
+                        [
+                            "jotunheim_BrightnessRed",
+                            0,
+                            "jotunheim BrightnessRed",
+                            "[-1;1]"
+                        ],
+                        [
+                            "jotunheim_BrightnessGreen",
+                            0,
+                            "jotunheim BrightnessGreen",
+                            "[-1;1]"
+                        ],
+                        [
+                            "jotunheim_BrightnessBlue",
+                            0,
+                            "jotunheim BrightnessBlue",
+                            "[-1;1]"
+                        ],
+                        [
+                            "jotunheim_Brightness",
+                            1,
+                            "jotunheim Brightness",
+                            "[0;1]"
+                        ],
+                        [
+                            "jotunheim_thor_Saturation",
+                            1,
+                            "jotunheim_thor Saturation",
+                            "[0;1]"
+                        ],
+                        [
+                            "jotunheim_thor_Contrast",
+                            1,
+                            "jotunheim_thor Contrast",
+                            "[0;1]"
+                        ],
+                        [
+                            "jotunheim_thor_SaturationRed",
+                            0,
+                            "jotunheim_thor SaturationRed",
+                            "[-1;1]"
+                        ],
+                        [
+                            "jotunheim_thor_SaturationGreen",
+                            0,
+                            "jotunheim_thor SaturationGreen",
+                            "[-1;1]"
+                        ],
+                        [
+                            "jotunheim_thor_SaturationBlue",
+                            0,
+                            "jotunheim_thor SaturationBlue",
+                            "[-1;1]"
+                        ],
+                        [
+                            "jotunheim_thor_ColorOffsetRed",
+                            0,
+                            "jotunheim_thor ColorOffsetRed",
+                            "[-1;1]"
+                        ],
+                        [
+                            "jotunheim_thor_ColorOffsetGreen",
+                            0,
+                            "jotunheim_thor ColorOffsetGreen",
+                            "[-1;1]"
+                        ],
+                        [
+                            "jotunheim_thor_ColorOffsetBlue",
+                            0,
+                            "jotunheim_thor ColorOffsetBlue",
+                            "[-1;1]"
+                        ],
+                        [
+                            "jotunheim_thor_BrightnessRed",
+                            0,
+                            "jotunheim_thor BrightnessRed",
+                            "[-1;1]"
+                        ],
+                        [
+                            "jotunheim_thor_BrightnessGreen",
+                            0,
+                            "jotunheim_thor BrightnessGreen",
+                            "[-1;1]"
+                        ],
+                        [
+                            "jotunheim_thor_BrightnessBlue",
+                            0,
+                            "jotunheim_thor BrightnessBlue",
+                            "[-1;1]"
+                        ],
+                        [
+                            "jotunheim_thor_Brightness",
+                            1,
+                            "jotunheim_thor Brightness",
+                            "[0;1]"
+                        ],
+                        [
+                            "nidavellir_Saturation",
+                            1,
+                            "nidavellir Saturation",
+                            "[0;1]"
+                        ],
+                        [
+                            "nidavellir_Contrast",
+                            1,
+                            "nidavellir Contrast",
+                            "[0;1]"
+                        ],
+                        [
+                            "nidavellir_SaturationRed",
+                            0,
+                            "nidavellir SaturationRed",
+                            "[-1;1]"
+                        ],
+                        [
+                            "nidavellir_SaturationGreen",
+                            0,
+                            "nidavellir SaturationGreen",
+                            "[-1;1]"
+                        ],
+                        [
+                            "nidavellir_SaturationBlue",
+                            0,
+                            "nidavellir SaturationBlue",
+                            "[-1;1]"
+                        ],
+                        [
+                            "nidavellir_ColorOffsetRed",
+                            0,
+                            "nidavellir ColorOffsetRed",
+                            "[-1;1]"
+                        ],
+                        [
+                            "nidavellir_ColorOffsetGreen",
+                            0,
+                            "nidavellir ColorOffsetGreen",
+                            "[-1;1]"
+                        ],
+                        [
+                            "nidavellir_ColorOffsetBlue",
+                            0,
+                            "nidavellir ColorOffsetBlue",
+                            "[-1;1]"
+                        ],
+                        [
+                            "nidavellir_BrightnessRed",
+                            0,
+                            "nidavellir BrightnessRed",
+                            "[-1;1]"
+                        ],
+                        [
+                            "nidavellir_BrightnessGreen",
+                            0,
+                            "nidavellir BrightnessGreen",
+                            "[-1;1]"
+                        ],
+                        [
+                            "nidavellir_BrightnessBlue",
+                            0,
+                            "nidavellir BrightnessBlue",
+                            "[-1;1]"
+                        ],
+                        [
+                            "nidavellir_Brightness",
+                            1,
+                            "nidavellir Brightness",
+                            "[0;1]"
+                        ],
+                        [
+                            "nidavellir_thor_Saturation",
+                            1,
+                            "nidavellir_thor Saturation",
+                            "[0;1]"
+                        ],
+                        [
+                            "nidavellir_thor_Contrast",
+                            1,
+                            "nidavellir_thor Contrast",
+                            "[0;1]"
+                        ],
+                        [
+                            "nidavellir_thor_SaturationRed",
+                            0,
+                            "nidavellir_thor SaturationRed",
+                            "[-1;1]"
+                        ],
+                        [
+                            "nidavellir_thor_SaturationGreen",
+                            0,
+                            "nidavellir_thor SaturationGreen",
+                            "[-1;1]"
+                        ],
+                        [
+                            "nidavellir_thor_SaturationBlue",
+                            0,
+                            "nidavellir_thor SaturationBlue",
+                            "[-1;1]"
+                        ],
+                        [
+                            "nidavellir_thor_ColorOffsetRed",
+                            0,
+                            "nidavellir_thor ColorOffsetRed",
+                            "[-1;1]"
+                        ],
+                        [
+                            "nidavellir_thor_ColorOffsetGreen",
+                            0,
+                            "nidavellir_thor ColorOffsetGreen",
+                            "[-1;1]"
+                        ],
+                        [
+                            "nidavellir_thor_ColorOffsetBlue",
+                            0,
+                            "nidavellir_thor ColorOffsetBlue",
+                            "[-1;1]"
+                        ],
+                        [
+                            "nidavellir_thor_BrightnessRed",
+                            0,
+                            "nidavellir_thor BrightnessRed",
+                            "[-1;1]"
+                        ],
+                        [
+                            "nidavellir_thor_BrightnessGreen",
+                            0,
+                            "nidavellir_thor BrightnessGreen",
+                            "[-1;1]"
+                        ],
+                        [
+                            "nidavellir_thor_BrightnessBlue",
+                            0,
+                            "nidavellir_thor BrightnessBlue",
+                            "[-1;1]"
+                        ],
+                        [
+                            "nidavellir_thor_Brightness",
+                            1,
+                            "nidavellir_thor Brightness",
+                            "[0;1]"
+                        ],
+                        [
+                            "vanaheim_Saturation",
+                            1,
+                            "vanaheim Saturation",
+                            "[0;1]"
+                        ],
+                        [
+                            "vanaheim_Contrast",
+                            1,
+                            "vanaheim Contrast",
+                            "[0;1]"
+                        ],
+                        [
+                            "vanaheim_SaturationRed",
+                            0,
+                            "vanaheim SaturationRed",
+                            "[-1;1]"
+                        ],
+                        [
+                            "vanaheim_SaturationGreen",
+                            0,
+                            "vanaheim SaturationGreen",
+                            "[-1;1]"
+                        ],
+                        [
+                            "vanaheim_SaturationBlue",
+                            0,
+                            "vanaheim SaturationBlue",
+                            "[-1;1]"
+                        ],
+                        [
+                            "vanaheim_ColorOffsetRed",
+                            0,
+                            "vanaheim ColorOffsetRed",
+                            "[-1;1]"
+                        ],
+                        [
+                            "vanaheim_ColorOffsetGreen",
+                            0,
+                            "vanaheim ColorOffsetGreen",
+                            "[-1;1]"
+                        ],
+                        [
+                            "vanaheim_ColorOffsetBlue",
+                            0,
+                            "vanaheim ColorOffsetBlue",
+                            "[-1;1]"
+                        ],
+                        [
+                            "vanaheim_BrightnessRed",
+                            0,
+                            "vanaheim BrightnessRed",
+                            "[-1;1]"
+                        ],
+                        [
+                            "vanaheim_BrightnessGreen",
+                            0,
+                            "vanaheim BrightnessGreen",
+                            "[-1;1]"
+                        ],
+                        [
+                            "vanaheim_BrightnessBlue",
+                            0,
+                            "vanaheim BrightnessBlue",
+                            "[-1;1]"
+                        ],
+                        [
+                            "vanaheim_Brightness",
+                            1,
+                            "vanaheim Brightness",
+                            "[0;1]"
+                        ],
+                        [
+                            "vanaheim_thor_Saturation",
+                            1,
+                            "vanaheim_thor Saturation",
+                            "[0;1]"
+                        ],
+                        [
+                            "vanaheim_thor_Contrast",
+                            1,
+                            "vanaheim_thor Contrast",
+                            "[0;1]"
+                        ],
+                        [
+                            "vanaheim_thor_SaturationRed",
+                            0,
+                            "vanaheim_thor SaturationRed",
+                            "[-1;1]"
+                        ],
+                        [
+                            "vanaheim_thor_SaturationGreen",
+                            0,
+                            "vanaheim_thor SaturationGreen",
+                            "[-1;1]"
+                        ],
+                        [
+                            "vanaheim_thor_SaturationBlue",
+                            0,
+                            "vanaheim_thor SaturationBlue",
+                            "[-1;1]"
+                        ],
+                        [
+                            "vanaheim_thor_ColorOffsetRed",
+                            0,
+                            "vanaheim_thor ColorOffsetRed",
+                            "[-1;1]"
+                        ],
+                        [
+                            "vanaheim_thor_ColorOffsetGreen",
+                            0,
+                            "vanaheim_thor ColorOffsetGreen",
+                            "[-1;1]"
+                        ],
+                        [
+                            "vanaheim_thor_ColorOffsetBlue",
+                            0,
+                            "vanaheim_thor ColorOffsetBlue",
+                            "[-1;1]"
+                        ],
+                        [
+                            "vanaheim_thor_BrightnessRed",
+                            0,
+                            "vanaheim_thor BrightnessRed",
+                            "[-1;1]"
+                        ],
+                        [
+                            "vanaheim_thor_BrightnessGreen",
+                            0,
+                            "vanaheim_thor BrightnessGreen",
+                            "[-1;1]"
+                        ],
+                        [
+                            "vanaheim_thor_BrightnessBlue",
+                            0,
+                            "vanaheim_thor BrightnessBlue",
+                            "[-1;1]"
+                        ],
+                        [
+                            "vanaheim_thor_Brightness",
+                            1,
+                            "vanaheim_thor Brightness",
+                            "[0;1]"
+                        ],
+                        [
+                            "svartalfheim_Saturation",
+                            1,
+                            "svartalfheim Saturation",
+                            "[0;1]"
+                        ],
+                        [
+                            "svartalfheim_Contrast",
+                            1,
+                            "svartalfheim Contrast",
+                            "[0;1]"
+                        ],
+                        [
+                            "svartalfheim_SaturationRed",
+                            0,
+                            "svartalfheim SaturationRed",
+                            "[-1;1]"
+                        ],
+                        [
+                            "svartalfheim_SaturationGreen",
+                            0,
+                            "svartalfheim SaturationGreen",
+                            "[-1;1]"
+                        ],
+                        [
+                            "svartalfheim_SaturationBlue",
+                            0,
+                            "svartalfheim SaturationBlue",
+                            "[-1;1]"
+                        ],
+                        [
+                            "svartalfheim_ColorOffsetRed",
+                            0,
+                            "svartalfheim ColorOffsetRed",
+                            "[-1;1]"
+                        ],
+                        [
+                            "svartalfheim_ColorOffsetGreen",
+                            0,
+                            "svartalfheim ColorOffsetGreen",
+                            "[-1;1]"
+                        ],
+                        [
+                            "svartalfheim_ColorOffsetBlue",
+                            0,
+                            "svartalfheim ColorOffsetBlue",
+                            "[-1;1]"
+                        ],
+                        [
+                            "svartalfheim_BrightnessRed",
+                            0,
+                            "svartalfheim BrightnessRed",
+                            "[-1;1]"
+                        ],
+                        [
+                            "svartalfheim_BrightnessGreen",
+                            0,
+                            "svartalfheim BrightnessGreen",
+                            "[-1;1]"
+                        ],
+                        [
+                            "svartalfheim_BrightnessBlue",
+                            0,
+                            "svartalfheim BrightnessBlue",
+                            "[-1;1]"
+                        ],
+                        [
+                            "svartalfheim_Brightness",
+                            1,
+                            "svartalfheim Brightness",
+                            "[0;1]"
+                        ],
+                        [
+                            "svartalfheim_thor_Saturation",
+                            1,
+                            "svartalfheim_thor Saturation",
+                            "[0;1]"
+                        ],
+                        [
+                            "svartalfheim_thor_Contrast",
+                            1,
+                            "svartalfheim_thor Contrast",
+                            "[0;1]"
+                        ],
+                        [
+                            "svartalfheim_thor_SaturationRed",
+                            0,
+                            "svartalfheim_thor SaturationRed",
+                            "[-1;1]"
+                        ],
+                        [
+                            "svartalfheim_thor_SaturationGreen",
+                            0,
+                            "svartalfheim_thor SaturationGreen",
+                            "[-1;1]"
+                        ],
+                        [
+                            "svartalfheim_thor_SaturationBlue",
+                            0,
+                            "svartalfheim_thor SaturationBlue",
+                            "[-1;1]"
+                        ],
+                        [
+                            "svartalfheim_thor_ColorOffsetRed",
+                            0,
+                            "svartalfheim_thor ColorOffsetRed",
+                            "[-1;1]"
+                        ],
+                        [
+                            "svartalfheim_thor_ColorOffsetGreen",
+                            0,
+                            "svartalfheim_thor ColorOffsetGreen",
+                            "[-1;1]"
+                        ],
+                        [
+                            "svartalfheim_thor_ColorOffsetBlue",
+                            0,
+                            "svartalfheim_thor ColorOffsetBlue",
+                            "[-1;1]"
+                        ],
+                        [
+                            "svartalfheim_thor_BrightnessRed",
+                            0,
+                            "svartalfheim_thor BrightnessRed",
+                            "[-1;1]"
+                        ],
+                        [
+                            "svartalfheim_thor_BrightnessGreen",
+                            0,
+                            "svartalfheim_thor BrightnessGreen",
+                            "[-1;1]"
+                        ],
+                        [
+                            "svartalfheim_thor_BrightnessBlue",
+                            0,
+                            "svartalfheim_thor BrightnessBlue",
+                            "[-1;1]"
+                        ],
+                        [
+                            "svartalfheim_thor_Brightness",
+                            1,
+                            "svartalfheim_thor Brightness",
+                            "[0;1]"
+                        ]
+                    ]
+                }
+            ],
+            "selection": [
+                {
+                    "S3_I9300": [
+                        [
+                            [
+                                "MANUF=samsung"
+                            ],
+                            [
+                                "MODEL=GT-I9300"
+                            ]
+                        ]
+                    ]
+                },
+                {
+                    "S4_I9505_203784": [
+                        [
+                            [
+                                "MANUF=samsung"
+                            ],
+                            [
+                                "MODEL=GT-I9505"
+                            ]
+                        ]
+                    ]
+                },
+                {
+                    "I9100": [
+                        [
+                            [
+                                "MANUF=samsung"
+                            ],
+                            [
+                                "MODEL=GT-I9100G"
+                            ]
+                        ]
+                    ]
+                }
+            ],
+            "overrides": {
+                "GT-N7100": [],
+                "I9100": {
+                    "mainmenu_thor_Saturation": 0.88,
+                    "mainmenu_thor_SaturationRed": 0.86,
+                    "mainmenu_thor_SaturationGreen": 0.93,
+                    "mainmenu_thor_SaturationBlue": 0.86,
+                    "mainmenu_thor_BrightnessRed": 0.07,
+                    "mainmenu_thor_Brightness": 0.95,
+                    "asgard_Saturation": 0.87,
+                    "asgard_SaturationRed": 0.9,
+                    "asgard_SaturationGreen": 0.87,
+                    "asgard_SaturationBlue": 0.95,
+                    "asgard_Brightness": 1.05,
+                    "asgard_thor_Saturation": 0.93,
+                    "asgard_thor_SaturationRed": 0.88,
+                    "asgard_thor_SaturationGreen": 0.89,
+                    "asgard_thor_SaturationBlue": 0.87,
+                    "asgard_thor_BrightnessRed": 0.03,
+                    "asgard_thor_Brightness": 1.05,
+                    "nidavellir_Saturation": 0.8,
+                    "nidavellir_SaturationRed": 0.84,
+                    "nidavellir_SaturationGreen": 0.87,
+                    "nidavellir_SaturationBlue": 0.87,
+                    "nidavellir_BrightnessRed": 0.05,
+                    "nidavellir_Brightness": 1.05,
+                    "nidavellir_thor_Saturation": 0.93,
+                    "nidavellir_thor_SaturationRed": 0.88,
+                    "nidavellir_thor_SaturationGreen": 0.89,
+                    "nidavellir_thor_SaturationBlue": 0.87,
+                    "nidavellir_thor_BrightnessRed": 0.03
+                },
+                "S3_I9300": {
+                    "mainmenu_SaturationRed": 0.3,
+                    "mainmenu_thor_Saturation": 0.8,
+                    "mainmenu_thor_SaturationRed": 0.78,
+                    "mainmenu_thor_SaturationGreen": 0.85,
+                    "mainmenu_thor_SaturationBlue": 1,
+                    "mainmenu_thor_ColorOffsetRed": 1,
+                    "mainmenu_thor_Brightness": 1.15,
+                    "asgard_Saturation": 0.8,
+                    "asgard_SaturationRed": 0.9,
+                    "asgard_SaturationGreen": 0.85,
+                    "asgard_SaturationBlue": 1,
+                    "asgard_ColorOffsetRed": 1,
+                    "asgard_BrightnessGreen": 0.08,
+                    "asgard_Brightness": 1.1,
+                    "asgard_thor_Saturation": 0.8,
+                    "asgard_thor_SaturationRed": 0.9,
+                    "asgard_thor_SaturationGreen": 0.91,
+                    "asgard_thor_SaturationBlue": 0.99,
+                    "asgard_thor_ColorOffsetRed": 1,
+                    "asgard_thor_Brightness": 1.15,
+                    "nidavellir_Saturation": 0.75,
+                    "nidavellir_Contrast": 0.57,
+                    "nidavellir_SaturationRed": 0.95,
+                    "nidavellir_SaturationGreen": 0.8,
+                    "nidavellir_SaturationBlue": 1,
+                    "nidavellir_ColorOffsetRed": 1,
+                    "nidavellir_BrightnessGreen": 0.11,
+                    "nidavellir_BrightnessBlue": 0.05,
+                    "nidavellir_Brightness": 1.2,
+                    "nidavellir_thor_Saturation": 0.8,
+                    "nidavellir_thor_SaturationRed": 0.85,
+                    "nidavellir_thor_SaturationGreen": 1,
+                    "nidavellir_thor_SaturationBlue": 1,
+                    "nidavellir_thor_Brightness": 1.15
+                },
+                "S4_I9505_203784": {
+                    "asgard_Saturation": 0.75,
+                    "asgard_Contrast": 0.71,
+                    "asgard_SaturationRed": 0.91,
+                    "asgard_SaturationGreen": 0.94,
+                    "asgard_SaturationBlue": 1,
+                    "asgard_ColorOffsetRed": 1,
+                    "asgard_Brightness": 1.1,
+                    "asgard_thor_Saturation": 0.8,
+                    "asgard_thor_SaturationRed": 0.9,
+                    "asgard_thor_ColorOffsetRed": 1
+                },
+                "Samsung_S4": {
+                    "mainmenu_SaturationRed": 1,
+                    "mainmenu_SaturationGreen": -0.58,
+                    "mainmenu_SaturationBlue": -0.65,
+                    "mainmenu_ColorOffsetRed": -0.65,
+                    "mainmenu_thor_SaturationRed": 0.88,
+                    "mainmenu_thor_SaturationGreen": 0.88,
+                    "mainmenu_thor_SaturationBlue": 0.86,
+                    "asgard_Saturation": 0.81,
+                    "asgard_Contrast": 0.95,
+                    "asgard_SaturationRed": 0.86,
+                    "asgard_SaturationGreen": 0.89,
+                    "asgard_SaturationBlue": 0.86,
+                    "asgard_ColorOffsetRed": 0.89,
+                    "asgard_thor_Saturation": 0.92,
+                    "asgard_thor_Contrast": 0.97,
+                    "asgard_thor_SaturationRed": 0.92,
+                    "asgard_thor_SaturationGreen": 0.89,
+                    "asgard_thor_SaturationBlue": 0.87,
+                    "asgard_thor_ColorOffsetRed": -0.91,
+                    "asgard_thor_ColorOffsetGreen": -0.93,
+                    "jotunheim_Saturation": 0.96,
+                    "jotunheim_Contrast": 0.95,
+                    "jotunheim_SaturationRed": 0.94,
+                    "jotunheim_SaturationGreen": 0.84,
+                    "jotunheim_SaturationBlue": 0.87,
+                    "jotunheim_ColorOffsetRed": 0.86,
+                    "jotunheim_thor_SaturationRed": 0.94,
+                    "jotunheim_thor_SaturationGreen": 0.94,
+                    "jotunheim_thor_SaturationBlue": 0.94,
+                    "nidavellir_Saturation": 0.94,
+                    "nidavellir_SaturationRed": 0.88,
+                    "nidavellir_SaturationGreen": 0.9,
+                    "nidavellir_SaturationBlue": 0.9,
+                    "nidavellir_thor_Saturation": 0.94,
+                    "nidavellir_thor_SaturationRed": 0.88,
+                    "nidavellir_thor_SaturationGreen": 0.87,
+                    "nidavellir_thor_SaturationBlue": 0.88,
+                    "vanaheim_SaturationRed": 0.92,
+                    "vanaheim_SaturationGreen": 0.89,
+                    "vanaheim_SaturationBlue": 0.89,
+                    "vanaheim_thor_SaturationRed": 0.94,
+                    "vanaheim_thor_SaturationGreen": 0.87,
+                    "vanaheim_thor_SaturationBlue": 0.9,
+                    "svartalfheim_SaturationRed": -0.67,
+                    "svartalfheim_SaturationGreen": 0.91,
+                    "svartalfheim_SaturationBlue": -0.72,
+                    "svartalfheim_thor_SaturationRed": -0.77,
+                    "svartalfheim_thor_SaturationGreen": -0.8,
+                    "svartalfheim_thor_SaturationBlue": -0.86
+                }
+            },
+            "priority": []
+        },
+        "CPU": {
+            "defaults": [
+                {
+                    "Default": [
+                        [
+                            "g_enable_animation_blend",
+                            true,
+                            "g_enable_animation_blend",
+                            "[;]"
+                        ]
+                    ]
+                }
+            ],
+            "selection": [
+                {
+                    "CPU_0": [
+                        [
+                            [
+                                "CORES=1"
+                            ]
+                        ]
+                    ]
+                },
+                {
+                    "CPU_1": [
+                        [
+                            [
+                                "CORES=2"
+                            ]
+                        ]
+                    ]
+                },
+                {
+                    "CPU_2": [
+                        [
+                            [
+                                "CORES=4"
+                            ]
+                        ]
+                    ]
+                }
+            ],
+            "overrides": {
+                "CPU_0": {
+                    "g_enable_animation_blend": false
+                },
+                "CPU_1": [],
+                "CPU_2": []
+            },
+            "priority": []
+        },
+        "GPU": {
+            "defaults": [
+                {
+                    "Default": [
+                        [
+                            "g_enable_terrain_vertexSpecular",
+                            true,
+                            "g_enable_terrain_vertexSpecular",
+                            "[;]"
+                        ],
+                        [
+                            "g_terrain_merge_distance",
+                            5,
+                            "g_terrain_merge_distance",
+                            "[0;100]"
+                        ],
+                        [
+                            "g_enable_terrain_water",
+                            true,
+                            "enable_terrain_water",
+                            "[;]"
+                        ],
+                        [
+                            "g_enable_bloom_effect",
+                            true,
+                            "g_enable_bloom_effect",
+                            "[;]"
+                        ],
+                        [
+                            "g_enable_light_map_scene",
+                            false,
+                            "g_enable_light_map_scene",
+                            "[;]"
+                        ],
+                        [
+                            "g_enable_mip_map",
+                            true,
+                            "g_enable_mip_map",
+                            "[;]"
+                        ],
+                        [
+                            "g_enable_remove_trees",
+                            false,
+                            "g_enable_remove_trees",
+                            "[;]"
+                        ],
+                        [
+                            "g_enable_partical_effect_low",
+                            false,
+                            "g_enable_partical_effect_low",
+                            "[;]"
+                        ],
+                        [
+                            "g_enable_distance_culling",
+                            true,
+                            "g_enable_distance_culling",
+                            "[;]"
+                        ],
+                        [
+                            "g_enable_show_damage",
+                            false,
+                            "g_enable_show_damage",
+                            "[;]"
+                        ],
+                        [
+                            "g_enable_mipmap_on_npc",
+                            true,
+                            "g_enable_mipmap_on_npc",
+                            "[;]"
+                        ],
+                        [
+                            "g_enable_mipmap_on_scene_obj",
+                            true,
+                            "g_enable_mipmap_on_scene_obj",
+                            "[;]"
+                        ],
+                        [
+                            "g_enable_mipmap_on_scene_lightmap",
+                            true,
+                            "g_enable_mipmap_on_scene_lightmap",
+                            "[;]"
+                        ],
+                        [
+                            "g_enable_low_model",
+                            false,
+                            "g_enable_low_model",
+                            "[;]"
+                        ],
+                        [
+                            "g_fps_limit",
+                            30,
+                            "g_fps_limit",
+                            "[10;60]"
+                        ],
+                        [
+                            "g_detail_lv",
+                            0,
+                            "detail level, model with higher detail level won't be loaded & rendered",
+                            "[0;100]"
+                        ],
+                        [
+                            "g_enable_gpu_skinning",
+                            true,
+                            "g_enable_gpu_skinning",
+                            "[;]"
+                        ],
+                        [
+                            "g_enable_environment_map",
+                            true,
+                            "g_enable_environment_map",
+                            "[;]"
+                        ],
+                        [
+                            "g_enable_normal_map",
+                            true,
+                            "g_enable_normal_map",
+                            "[;]"
+                        ],
+                        [
+                            "g_enable_bump_offset",
+                            true,
+                            "g_enable_bump_offset",
+                            "[;]"
+                        ],
+                        [
+                            "g_enable_height_fog",
+                            true,
+                            "g_enable_height_fog",
+                            "[;]"
+                        ],
+                        [
+                            "g_enable_vertex_animation",
+                            true,
+                            "g_enable_vertex_animation",
+                            "[;]"
+                        ],
+                        [
+                            "g_enable_rim_light",
+                            true,
+                            "g_enable_rim_light",
+                            "[;]"
+                        ],
+                        [
+                            "g_enable_mob_shadow",
+                            true,
+                            "g_enable_mob_shadow",
+                            "[;]"
+                        ],
+                        [
+                            "g_enable_shadow_map",
+                            false,
+                            "g_enable_shadow_map",
+                            "[;]"
+                        ],
+                        [
+                            "g_shadow_level",
+                            2,
+                            "0=NO, 1=ALL_MOB, 2=THOR, 3=ALL",
+                            "[0;3]"
+                        ],
+                        [
+                            "g_enable_post_effect",
+                            true,
+                            "g_enable_post_effect",
+                            "[;]"
+                        ],
+                        [
+                            "g_enable_terrain_normal",
+                            true,
+                            "g_enable_terrain_normal",
+                            "[;]"
+                        ],
+                        [
+                            "g_rtt_pixel_format",
+                            0,
+                            "0=565, 1=888",
+                            "[0;1]"
+                        ],
+                        [
+                            "g_rtt_size",
+                            1024,
+                            "2048;1024;512;256",
+                            "[256;2048]"
+                        ],
+                        [
+                            "g_enable_terrain_lighting",
+                            true,
+                            "Used in NormalMapFP.glsl",
+                            "[;]"
+                        ],
+                        [
+                            "g_trans_occlusion",
+                            true,
+                            "g_trans_occlusion",
+                            "[;]"
+                        ],
+                        [
+                            "g_enable_simple_uv_anim",
+                            false,
+                            "g_enable_simple_uv_anim",
+                            "[;]"
+                        ]
+                    ]
+                }
+            ],
+            "selection": [
+                {
+                    "GPU_0": [
+                        [
+                            [
+                                "GPU=Adreno (TM) 200"
+                            ]
+                        ],
+                        [
+                            [
+                                "GPU=AMD Z430"
+                            ]
+                        ],
+                        [
+                            [
+                                "GPU=Adreno"
+                            ]
+                        ]
+                    ]
+                },
+                {
+                    "GPU_TEST": [
+                        [
+                            [
+                                "GPU=Adreno 200"
+                            ]
+                        ]
+                    ]
+                },
+                {
+                    "GPU_0": [
+                        [
+                            [
+                                "GPU=GC860 core"
+                            ]
+                        ],
+                        [
+                            [
+                                "GPU=GC860 Graphics Engine"
+                            ]
+                        ],
+                        [
+                            [
+                                "GPU=VideoCore IV HW"
+                            ]
+                        ],
+                        [
+                            [
+                                "GPU=FIMG"
+                            ]
+                        ],
+                        [
+                            [
+                                "GPU=FIMG-3DSE v1.5"
+                            ]
+                        ],
+                        [
+                            [
+                                "GPU=PowerVR SGX 530"
+                            ]
+                        ],
+                        [
+                            [
+                                "GPU=PowerVR SGX 531"
+                            ]
+                        ],
+                        [
+                            [
+                                "GPU=PowerVR SGX 535"
+                            ]
+                        ]
+                    ]
+                },
+                {
+                    "GPU_1": [
+                        [
+                            [
+                                "GPU=PowerVR SGX 540"
+                            ],
+                            [
+                                "W<=1000"
+                            ],
+                            [
+                                "H<=1000"
+                            ]
+                        ],
+                        [
+                            [
+                                "GPU=PowerVR SGX 540"
+                            ]
+                        ]
+                    ]
+                },
+                {
+                    "GPU_0": [
+                        [
+                            [
+                                "GPU=Adreno 205"
+                            ]
+                        ],
+                        [
+                            [
+                                "GPU=Adreno (TM) 205"
+                            ]
+                        ],
+                        [
+                            [
+                                "GPU=Adreno 203"
+                            ]
+                        ],
+                        [
+                            [
+                                "GPU=Adreno (TM) 203"
+                            ]
+                        ],
+                        [
+                            [
+                                "GPU=GC1000 core"
+                            ]
+                        ],
+                        [
+                            [
+                                "GPU=GC1000 Graphics Engine"
+                            ]
+                        ]
+                    ]
+                },
+                {
+                    "GPU_2": [
+                        [
+                            [
+                                "GPU=PowerVR SGX 544"
+                            ]
+                        ]
+                    ]
+                },
+                {
+                    "GPU_0": [
+                        [
+                            [
+                                "GPU=Adreno 220"
+                            ]
+                        ],
+                        [
+                            [
+                                "GPU=Adreno (TM) 220"
+                            ]
+                        ]
+                    ]
+                },
+                {
+                    "GPU_2": [
+                        [
+                            [
+                                "GPU=Tegra2"
+                            ],
+                            [
+                                "W<=640"
+                            ],
+                            [
+                                "H<=640"
+                            ]
+                        ]
+                    ]
+                },
+                {
+                    "GPU_0": [
+                        [
+                            [
+                                "GPU=Tegra2"
+                            ]
+                        ]
+                    ]
+                },
+                {
+                    "GPU_2": [
+                        [
+                            [
+                                "GPU=NVIDIA AP"
+                            ],
+                            [
+                                "W<=640"
+                            ],
+                            [
+                                "H<=640"
+                            ]
+                        ]
+                    ]
+                },
+                {
+                    "GPU_0": [
+                        [
+                            [
+                                "GPU=NVIDIA AP"
+                            ]
+                        ]
+                    ]
+                },
+                {
+                    "GPU_5": [
+                        [
+                            [
+                                "GPU=NVIDIA Tegra"
+                            ],
+                            [
+                                "MODEL=SHIELD"
+                            ]
+                        ]
+                    ]
+                },
+                {
+                    "GPU_2": [
+                        [
+                            [
+                                "GPU=NVIDIA Tegra"
+                            ],
+                            [
+                                "W<=960"
+                            ],
+                            [
+                                "H<=960"
+                            ]
+                        ]
+                    ]
+                },
+                {
+                    "GPU_0": [
+                        [
+                            [
+                                "GPU=NVIDIA Tegra"
+                            ]
+                        ]
+                    ]
+                },
+                {
+                    "GPU_2": [
+                        [
+                            [
+                                "GPU=ULP GeForce"
+                            ],
+                            [
+                                "W<=1000"
+                            ],
+                            [
+                                "H<=1000"
+                            ]
+                        ]
+                    ]
+                },
+                {
+                    "GPU_0": [
+                        [
+                            [
+                                "GPU=ULP GeForce"
+                            ]
+                        ]
+                    ]
+                },
+                {
+                    "GPU_5": [
+                        [
+                            [
+                                "GPU=PowerVR SGX 543"
+                            ],
+                            [
+                                "W<=640"
+                            ],
+                            [
+                                "H<=640"
+                            ]
+                        ]
+                    ]
+                },
+                {
+                    "GPU_4": [
+                        [
+                            [
+                                "GPU=PowerVR SGX 543"
+                            ],
+                            [
+                                "W<=1280"
+                            ],
+                            [
+                                "H<=1280"
+                            ]
+                        ]
+                    ]
+                },
+                {
+                    "GPU_3": [
+                        [
+                            [
+                                "GPU=PowerVR SGX 543"
+                            ],
+                            [
+                                "W<=2048"
+                            ],
+                            [
+                                "H<=2048"
+                            ]
+                        ]
+                    ]
+                },
+                {
+                    "GPU_0": [
+                        [
+                            [
+                                "GPU=PowerVR SGX 543"
+                            ]
+                        ]
+                    ]
+                },
+                {
+                    "GPU_5": [
+                        [
+                            [
+                                "GPU=PowerVR SGX 543MP2"
+                            ],
+                            [
+                                "W<=640"
+                            ],
+                            [
+                                "H<=640"
+                            ]
+                        ]
+                    ]
+                },
+                {
+                    "GPU_4": [
+                        [
+                            [
+                                "GPU=PowerVR SGX 543MP2"
+                            ],
+                            [
+                                "W<=1280"
+                            ],
+                            [
+                                "H<=1280"
+                            ]
+                        ]
+                    ]
+                },
+                {
+                    "GPU_3": [
+                        [
+                            [
+                                "GPU=PowerVR SGX 543MP2"
+                            ],
+                            [
+                                "W<=2048"
+                            ],
+                            [
+                                "H<=2048"
+                            ]
+                        ]
+                    ]
+                },
+                {
+                    "GPU_0": [
+                        [
+                            [
+                                "GPU=PowerVR SGX 543MP2"
+                            ]
+                        ]
+                    ]
+                },
+                {
+                    "GPU_5": [
+                        [
+                            [
+                                "GPU=PowerVR SGX 544MP2"
+                            ],
+                            [
+                                "W<=640"
+                            ],
+                            [
+                                "H<=640"
+                            ]
+                        ]
+                    ]
+                },
+                {
+                    "GPU_4": [
+                        [
+                            [
+                                "GPU=PowerVR SGX 544MP2"
+                            ],
+                            [
+                                "W<=1280"
+                            ],
+                            [
+                                "H<=1280"
+                            ]
+                        ]
+                    ]
+                },
+                {
+                    "GPU_3": [
+                        [
+                            [
+                                "GPU=PowerVR SGX 544MP2"
+                            ],
+                            [
+                                "W<=2048"
+                            ],
+                            [
+                                "H<=2048"
+                            ]
+                        ]
+                    ]
+                },
+                {
+                    "GPU_0": [
+                        [
+                            [
+                                "GPU=PowerVR SGX 544MP2"
+                            ]
+                        ]
+                    ]
+                },
+                {
+                    "GPU_2": [
+                        [
+                            [
+                                "GPU=Adreno 225"
+                            ],
+                            [
+                                "W<=960"
+                            ],
+                            [
+                                "H<=960"
+                            ]
+                        ],
+                        [
+                            [
+                                "GPU=Adreno 225"
+                            ],
+                            [
+                                "W<=2048"
+                            ],
+                            [
+                                "H<=2048"
+                            ]
+                        ]
+                    ]
+                },
+                {
+                    "GPU_0": [
+                        [
+                            [
+                                "GPU=Adreno 225"
+                            ]
+                        ]
+                    ]
+                },
+                {
+                    "GPU_3": [
+                        [
+                            [
+                                "GPU=Adreno (TM) 225"
+                            ],
+                            [
+                                "W<=960"
+                            ],
+                            [
+                                "H<=960"
+                            ]
+                        ]
+                    ]
+                },
+                {
+                    "GPU_2": [
+                        [
+                            [
+                                "GPU=Adreno (TM) 225"
+                            ],
+                            [
+                                "W<=2048"
+                            ],
+                            [
+                                "H<=2048"
+                            ]
+                        ]
+                    ]
+                },
+                {
+                    "GPU_0": [
+                        [
+                            [
+                                "GPU=Adreno (TM) 225"
+                            ]
+                        ]
+                    ]
+                },
+                {
+                    "GPU_2": [
+                        [
+                            [
+                                "GPU=Tegra3"
+                            ]
+                        ],
+                        [
+                            [
+                                "GPU=NVIDIA Tegra 3"
+                            ]
+                        ]
+                    ]
+                },
+                {
+                    "GPU_3": [
+                        [
+                            [
+                                "GPU=Mali-400MP"
+                            ],
+                            [
+                                "W<=800"
+                            ],
+                            [
+                                "H<=800"
+                            ]
+                        ],
+                        [
+                            [
+                                "GPU=Mali-400MP"
+                            ],
+                            [
+                                "W<=1280"
+                            ],
+                            [
+                                "H<=1280"
+                            ]
+                        ]
+                    ]
+                },
+                {
+                    "GPU_2": [
+                        [
+                            [
+                                "GPU=Mali-400MP"
+                            ]
+                        ]
+                    ]
+                },
+                {
+                    "GPU_3": [
+                        [
+                            [
+                                "GPU=Mali-400 MP"
+                            ],
+                            [
+                                "W<=960"
+                            ],
+                            [
+                                "H<=960"
+                            ]
+                        ]
+                    ]
+                },
+                {
+                    "GPU_4": [
+                        [
+                            [
+                                "GPU=Mali-400 MP"
+                            ],
+                            [
+                                "W<=1280"
+                            ],
+                            [
+                                "H<=1280"
+                            ]
+                        ]
+                    ]
+                },
+                {
+                    "GPU_2": [
+                        [
+                            [
+                                "GPU=Mali-400 MP"
+                            ]
+                        ]
+                    ]
+                },
+                {
+                    "GPU_5": [
+                        [
+                            [
+                                "GPU=PowerVR SGX 543MP4"
+                            ],
+                            [
+                                "W<=1280"
+                            ],
+                            [
+                                "H<=1280"
+                            ]
+                        ]
+                    ]
+                },
+                {
+                    "GPU_4": [
+                        [
+                            [
+                                "GPU=PowerVR SGX 543MP4"
+                            ],
+                            [
+                                "W=2048"
+                            ],
+                            [
+                                "H=2048"
+                            ]
+                        ]
+                    ]
+                },
+                {
+                    "GPU_3": [
+                        [
+                            [
+                                "GPU=PowerVR SGX 543MP4"
+                            ]
+                        ]
+                    ]
+                },
+                {
+                    "GPU_5": [
+                        [
+                            [
+                                "GPU=PowerVR SGX 544MP"
+                            ]
+                        ],
+                        [
+                            [
+                                "GPU=PowerVR SGX 544MP4"
+                            ],
+                            [
+                                "W<=1280"
+                            ],
+                            [
+                                "H<=1280"
+                            ]
+                        ]
+                    ]
+                },
+                {
+                    "GPU_4": [
+                        [
+                            [
+                                "GPU=PowerVR SGX 544MP4"
+                            ],
+                            [
+                                "W<=2048"
+                            ],
+                            [
+                                "H<=2048"
+                            ]
+                        ]
+                    ]
+                },
+                {
+                    "GPU_3": [
+                        [
+                            [
+                                "GPU=PowerVR SGX 544MP4"
+                            ]
+                        ]
+                    ]
+                },
+                {
+                    "GPU_5": [
+                        [
+                            [
+                                "GPU=Adreno 320"
+                            ]
+                        ],
+                        [
+                            [
+                                "GPU=Adreno (TM) 320"
+                            ]
+                        ]
+                    ]
+                },
+                {
+                    "GPU_4": [
+                        [
+                            [
+                                "GPU=Mali-450MP"
+                            ]
+                        ]
+                    ]
+                },
+                {
+                    "GPU_3": [
+                        [
+                            [
+                                "GPU=Mali-T604"
+                            ]
+                        ]
+                    ]
+                }
+            ],
+            "overrides": {
+                "GPU_0": {
+                    "g_enable_terrain_vertexSpecular": false,
+                    "g_enable_terrain_water": false,
+                    "g_enable_bloom_effect": false,
+                    "g_enable_partical_effect_low": true,
+                    "g_enable_low_model": true,
+                    "g_fps_limit": 20,
+                    "g_enable_gpu_skinning": false,
+                    "g_enable_environment_map": false,
+                    "g_enable_bump_offset": false,
+                    "g_enable_vertex_animation": false,
+                    "g_enable_rim_light": false,
+                    "g_enable_mob_shadow": false,
+                    "g_shadow_level": 1,
+                    "g_enable_post_effect": false,
+                    "g_enable_terrain_lighting": false,
+                    "g_enable_simple_uv_anim": true
+                },
+                "GPU_1": {
+                    "g_enable_terrain_water": false,
+                    "g_enable_bloom_effect": false,
+                    "g_enable_partical_effect_low": true,
+                    "g_enable_low_model": true,
+                    "g_fps_limit": 20,
+                    "g_enable_gpu_skinning": false,
+                    "g_enable_environment_map": false,
+                    "g_enable_bump_offset": false,
+                    "g_enable_vertex_animation": false,
+                    "g_enable_rim_light": false,
+                    "g_enable_mob_shadow": false,
+                    "g_shadow_level": 1,
+                    "g_enable_post_effect": false,
+                    "g_enable_simple_uv_anim": true
+                },
+                "GPU_2": {
+                    "g_enable_terrain_vertexSpecular": false,
+                    "g_enable_terrain_water": false,
+                    "g_enable_bloom_effect": false,
+                    "g_enable_partical_effect_low": true,
+                    "g_enable_low_model": true,
+                    "g_detail_lv": 2,
+                    "g_enable_gpu_skinning": false,
+                    "g_enable_vertex_animation": false,
+                    "g_enable_rim_light": false,
+                    "g_enable_mob_shadow": false,
+                    "g_shadow_level": 1,
+                    "g_enable_post_effect": false
+                },
+                "GPU_3": {
+                    "g_detail_lv": 2,
+                    "g_enable_gpu_skinning": false,
+                    "g_enable_vertex_animation": false,
+                    "g_enable_rim_light": false,
+                    "g_enable_mob_shadow": false,
+                    "g_shadow_level": 1
+                },
+                "GPU_4": {
+                    "g_detail_lv": 2
+                },
+                "GPU_5": {
+                    "g_detail_lv": 2
+                },
+                "GPU_TEST": {
+                    "g_enable_terrain_vertexSpecular": false,
+                    "g_enable_terrain_water": false,
+                    "g_enable_bloom_effect": false,
+                    "g_enable_partical_effect_low": true,
+                    "g_enable_low_model": true,
+                    "g_detail_lv": 2,
+                    "g_enable_gpu_skinning": false,
+                    "g_enable_vertex_animation": false,
+                    "g_enable_rim_light": false,
+                    "g_enable_mob_shadow": false,
+                    "g_shadow_level": 1,
+                    "g_enable_post_effect": false,
+                    "g_enable_terrain_lighting": false
+                }
+            },
+            "priority": {
+                "GPU_0": [
+                    "210",
+                    ""
+                ],
+                "GPU_1": [
+                    "211",
+                    "209"
+                ],
+                "GPU_2": [
+                    "212",
+                    "210"
+                ],
+                "GPU_3": [
+                    "214",
+                    "211"
+                ],
+                "GPU_4": [
+                    "215",
+                    "212"
+                ],
+                "GPU_5": [
+                    "",
+                    "214"
+                ]
+            }
+        },
+        "MEM": {
+            "defaults": [
+                {
+                    "Default": [
+                        [
+                            "g_textureBias",
+                            0,
+                            "skip frist some mipmaps(1=one level, 2=two levels)",
+                            "[0;4]"
+                        ],
+                        [
+                            "g_textureBias_lightmap",
+                            0,
+                            "skip frist some mipmaps from lightMap textures",
+                            "[0;4]"
+                        ],
+                        [
+                            "g_bLoadFontFromMem",
+                            false,
+                            "Load Fonst from Mem or from file (work in progress)",
+                            "[;]"
+                        ],
+                        [
+                            "g_enable_terrain_mask_low",
+                            false,
+                            "enable terrain mask low",
+                            "[;]"
+                        ],
+                        [
+                            "g_enable_animation_cache",
+                            true,
+                            "enable animation cache",
+                            "[;]"
+                        ],
+                        [
+                            "IsLowMemory256",
+                            false,
+                            "TRUE if the device is considered low end",
+                            "[;]"
+                        ],
+                        [
+                            "IsLowMemory512",
+                            false,
+                            "TRUE if device is considered medium end",
+                            "[;]"
+                        ],
+                        [
+                            "g_swfTextureType",
+                            0,
+                            "0=RGBA32, 1=RGBA16, 2=PVR, 3=ETC",
+                            "[0;3]"
+                        ],
+                        [
+                            "g_enable_alpha_mask_in_gameswf",
+                            true,
+                            "enable_alpha_mask_in_gameswf",
+                            "[;]"
+                        ],
+                        [
+                            "g_swfUsing2xImage",
+                            true,
+                            "g_swfUsing2xImage",
+                            "[;]"
+                        ]
+                    ]
+                }
+            ],
+            "selection": [
+                {
+                    "MEM_MAX_128": [
+                        [
+                            [
+                                "MEM_T<=128"
+                            ]
+                        ]
+                    ]
+                },
+                {
+                    "MEM_MAX_375": [
+                        [
+                            [
+                                "MEM_T<=375"
+                            ]
+                        ]
+                    ]
+                },
+                {
+                    "MEM_MAX_640": [
+                        [
+                            [
+                                "MEM_T<=640"
+                            ]
+                        ]
+                    ]
+                },
+                {
+                    "MEM_MAX_1024": [
+                        [
+                            [
+                                "MEM_T<=1024"
+                            ]
+                        ]
+                    ]
+                },
+                {
+                    "MEM_MAX_2048": [
+                        [
+                            [
+                                "MEM_T<=2048"
+                            ]
+                        ]
+                    ]
+                },
+                {
+                    "MEM_BAGA_MARE": [
+                        [
+                            [
+                                "MEM_T>2048"
+                            ]
+                        ]
+                    ]
+                }
+            ],
+            "overrides": {
+                "MEM_BAGA_MARE": [],
+                "MEM_MAX_1024": [],
+                "MEM_MAX_128": {
+                    "g_textureBias": 2,
+                    "g_enable_terrain_mask_low": true,
+                    "g_enable_animation_cache": false,
+                    "IsLowMemory256": true,
+                    "g_swfTextureType": 1,
+                    "g_enable_alpha_mask_in_gameswf": false,
+                    "g_swfUsing2xImage": false
+                },
+                "MEM_MAX_2048": [],
+                "MEM_MAX_375": {
+                    "g_textureBias": 1,
+                    "IsLowMemory256": true,
+                    "g_swfTextureType": 3,
+                    "g_enable_alpha_mask_in_gameswf": false,
+                    "g_swfUsing2xImage": false
+                },
+                "MEM_MAX_640": {
+                    "g_textureBias": 1,
+                    "g_textureBias_lightmap": 1,
+                    "IsLowMemory512": true,
+                    "g_enable_alpha_mask_in_gameswf": false
+                }
+            },
+            "priority": []
+        }
+    }
+}

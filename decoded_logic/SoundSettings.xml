@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<attributes>
+    <group name="sound_obj">
+        <bool name="enable" value="false"/>
+    </group>
+    <group name="vxa_ground_loop">
+        <float name="bottom" range="[0, 1]" value="0.000000"/>
+        <float name="left" range="[0, 300]" value="0.000000"/>
+        <bool name="mute" value="false"/>
+        <float name="right" range="[0, 300]" value="128"/>
+        <float name="top" range="[0, 1]" value="1.000000"/>
+    </group>
+    <group name="vxa_ground_oneshot">
+        <float name="bottom" range="[0, 1]" value="0.000000"/>
+        <float name="left" range="[0, 300]" value="0.000000"/>
+        <bool name="mute" value="false"/>
+        <float name="right" range="[0, 300]" value="90"/>
+        <float name="top" range="[0, 1]" value="1.000000"/>
+    </group>
+    <group name="vxa_sky_loop">
+        <float name="bottom" range="[0, 1]" value="0.000000"/>
+        <float name="left" range="[0, 300]" value="0.000000"/>
+        <bool name="mute" value="false"/>
+        <float name="right" range="[0, 300]" value="60"/>
+        <float name="top" range="[0, 1]" value="0.49609375"/>
+    </group>
+    <group name="vxa_sky_oneshot">
+        <float name="bottom" range="[0, 1]" value="0.000000"/>
+        <float name="left" range="[0, 300]" value="0.000000"/>
+        <bool name="mute" value="false"/>
+        <float name="right" range="[0, 300]" value="70.000000"/>
+        <float name="top" range="[0, 1]" value="1.000000"/>
+    </group>
+	<group name="mc_height">
+		<float name="height" range="[0,300]" value="100.000000"/>
+	</group>
+	<group name="projectile_passby_dis">
+		<float name="dis" range="[0,100]" value="20.000000"/>
+	</group>
+	<group name="meshKey">
+		<string name="enemy_american_electric_baton_alternate_02_mesh.bdae" value="3_AMERICAN"/>
+		<string name="enemy_american_electric_baton_mesh.bdae" value="3_AMERICAN"/>
+		<string name="enemy_american_fist_alternate_01_mesh.bdae" value="3_AMERICAN"/>
+		<string name="enemy_american_fist_alternate_02_mesh.bdae" value="3_AMERICAN"/>
+		<string name="enemy_american_fist_mesh.bdae" value="3_AMERICAN"/>
+		<string name="enemy_maggia_baseball_bat_mesh.bdae" value="3_AMERICAN"/>
+		<string name="enemy_maggia_fist_mesh.bdae" value="3_MAGGIA"/>
+		<string name="enemy_maggia_handgun_mesh.bdae" value="3_MAGGIA"/>
+		<string name="enemy_maggia_shotgun_mesh.bdae" value="3_MAGGIA"/>
+		<string name="enemy_maggia_sniper_front_mesh.bdae" value="3_MAGGIA"/>
+		<string name="enemy_oscorp_flyingmachine_01_mesh.bdae" value="3_OSCORP"/>
+		<string name="enemy_oscorp_riot_baton_mesh.bdae" value="3_OSCORP"/>
+		<string name="enemy_oscorp_shield_mesh.bdae" value="3_OSCORP"/>
+		<string name="enemy_oscorp_tasergun_mesh.bdae" value="3_OSCORP"/>
+		<string name="enemy_russians_bat_01_mesh.bdae" value="3_RUSSIAN"/>
+		<string name="enemy_russians_batOnlyBlock_mesh.bdae" value="3_RUSSIAN"/>
+		<string name="enemy_russians_fist_01_alternate_01_mesh.bdae" value="3_RUSSIAN"/>
+		<string name="enemy_russians_fist_01_alternate_02_mesh.bdae" value="3_RUSSIAN"/>
+		<string name="enemy_russians_fist_01_alternate_03_mesh.bdae" value="3_RUSSIAN"/>
+		<string name="enemy_russians_fist_01_alternate_04_mesh.bdae" value="3_RUSSIAN"/>
+		<string name="enemy_russians_fist_01_mesh.bdae" value="3_RUSSIAN"/>
+		<string name="enemy_russians_fist_02_alternate_01_mesh.bdae" value="3_RUSSIAN"/>
+		<string name="enemy_russians_fist_02_alternate_02_mesh.bdae" value="3_RUSSIAN"/>
+		<string name="enemy_russians_fist_02_alternate_03_mesh.bdae" value="3_RUSSIAN"/>
+		<string name="enemy_russians_giant_mesh.bdae" value="_GIANT_RUSSIAN"/>
+		<string name="enemy_russians_knife_alternate_01_mesh.bdae" value="3_RUSSIAN"/>
+		<string name="enemy_russians_knife_alternate_02_mesh.bdae" value="3_RUSSIAN"/>
+		<string name="enemy_russians_knife_alternate_03_mesh.bdae" value="3_RUSSIAN"/>
+		<string name="enemy_russians_knife_mesh.bdae" value="3_RUSSIAN"/>
+		<string name="enemy_russians_rocketlauncher_01_mesh.bdae" value="3_RUSSIAN"/>
+		<string name="fashion_fm_white_thin_01_mesh.bdae" value="10_FEMALECITIZEN"/>
+		<string name="fashion_fm_white_thin_02_mesh.bdae" value="10_FEMALECITIZEN"/>
+		<string name="fashion_fm_white_thin_03_mesh.bdae" value="10_FEMALECITIZEN"/>
+		<string name="fashion_fm_white_thin_04_mesh.bdae" value="10_FEMALECITIZEN"/>
+		<string name="fashion_m_white_thin_02_mesh.bdae" value="10_MALECITIZEN"/>
+		<string name="fashion_m_white_thin_camera_01_mesh.bdae" value="10_MALECITIZEN"/>
+		<string name="fireman_m_white_thin_02_mesh.bdae" value="1_MALEPOLICE"/>
+		<string name="npc_fm_scientists_black_mesh.bdae" value="2_FEMALESCIENTIST"/>
+		<string name="npc_fm_scientists_mesh.bdae" value="2_FEMALESCIENTIST"/>
+		<string name="npc_m_scientists_mesh.bdae" value="1_MALESCIENTIST"/>
+		<string name="npc_oscorp_shield_mesh.bdae" value="3_OSCORP"/>
+		<string name="runner_fm_black_thin_mesh.bdae" value="10_FEMALECITIZEN"/>
+		<string name="runner_fm_white_thin_02_mesh.bdae" value="10_FEMALECITIZEN"/>
+		<string name="runner_fm_white_thin_mesh.bdae" value="10_FEMALECITIZEN"/>
+		<string name="runner_fm_yellow_thin_mesh.bdae" value="10_FEMALECITIZEN"/>
+		<string name="suit_m_black_thin_mesh.bdae" value="10_MALECITIZEN"/>
+		<string name="suit_m_white_thin_mesh.bdae" value="10_MALECITIZEN"/>
+		<string name="suit_m_yellow_thin_mesh.bdae" value="10_MALECITIZEN"/>
+		<string name="cop_fm_white_thin_mesh.bdae" value="1_FEMALEPOLICE"/>
+		<string name="cop_m_black_fat_mesh.bdae" value="3_MALEPOLICE"/>
+		<string name="cop_m_black_thin_mesh.bdae" value="3_MALEPOLICE"/>
+		<string name="cop_m_white_thin_mesh.bdae" value="3_MALEPOLICE"/>
+		<string name="enemy_american_baseball_ball_bat_02_alternate_01_mesh.bdae" value="3_AMERICAN"/>
+		<string name="enemy_american_baseball_ball_bat_02_alternate_02_mesh.bdae" value="3_AMERICAN"/>
+		<string name="enemy_american_baseball_ball_bat_02_mesh.bdae" value="3_AMERICAN"/>
+		<string name="enemy_american_baseball_bat_01_alternate_01_mesh.bdae" value="3_AMERICAN"/>
+		<string name="enemy_american_baseball_bat_01_mesh.bdae" value="3_AMERICAN"/>
+		<string name="enemy_american_electric_baton_alternate_01_mesh.bdae" value="3_AMERICAN"/>		
+	</group>
+</attributes>

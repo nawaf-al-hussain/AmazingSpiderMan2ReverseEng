@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<attributes>
+    <group name="DefaultPolicy">
+        <int name="MemoryPoolSize" value="64"/>
+        <int name="TextureDistanceThreshold" value="16000"/>
+        <int name="MipmapCountToSkip" value="1"/>
+        <bool name="UseOnlyOneMipmap" value="false"/>
+        <bool name="UseOnlySmallSubstitute" value="false"/>
+        <bool name="ToStreamingQueueOnLoad" value="false"/>
+        <bool name="UseTextureStreaming" value="true"/>
+        <int name="MipmapCountForSubstitute" value="2"/>
+        <string name="CustomSubstitute" value="TEX(texture-not-found)"/>
+        <string name="MinFilter" value="linear"/>
+        <string name="MagFilter" value="linear"/>
+        <string name="MipFilter" value="linear"/>
+        <float name="Anisotropy" value="0"/>
+    </group>
+    <group name="Marvel_Logo">
+        <bool name="Enable" value="true"/>
+        <string name="Pat" value="REGEX(marvel_.*)"/>
+        <int name="MipmapCountToSkip" value="0"/>
+        <bool name="UseOnlyOneMipmap" value="true"/>
+        <bool name="UseTextureStreaming" value="false"/>
+    </group>
+    <group name="MCOption">
+        <bool name="Enable" value="true"/>
+        <string name="Pat" value="REGEX(mc_special_suit_.*)"/>
+        <int name="MipmapCountToSkip" value="1"/>	
+        <bool name="UseTextureStreaming" value="false"/>
+    </group>
+    <group name="SpidermanOption">
+        <bool name="Enable" value="true"/>
+        <string name="Pat" value="REGEX(spiderman_.*)"/>
+        <int name="MipmapCountToSkip" value="1"/>
+        <bool name="UseTextureStreaming" value="false"/>
+    </group>
+    <group name="NPCOption">
+        <bool name="Enable" value="true"/>
+        <string name="Pat" value="REGEX(npc_.*)"/>
+        <int name="MipmapCountToSkip" value="1"/>        
+    </group>
+    <group name="ENEMYOption_1">
+        <bool name="Enable" value="true"/>
+        <string name="Pat" value="REGEX(enemy_all_02_d.*)"/>
+        <int name="MipmapCountToSkip" value="0"/>        
+    </group>
+    <group name="A6901">
+        <bool name="Enable" value="true"/>
+        <string name="Pat" value="REGEX(a6901.*)"/>        
+        <int name="MipmapCountToSkip" value="0"/>
+        <bool name="UseOnlyOneMipmap" value="true"/>
+        <bool name="UseTextureStreaming" value="false"/>
+    </group>
+    <group name="A6201">
+        <bool name="Enable" value="true"/>
+        <string name="Pat" value="REGEX(a6201.*)"/>        
+        <int name="MipmapCountToSkip" value="1"/>
+        <bool name="UseOnlyOneMipmap" value="true"/>
+        <bool name="UseTextureStreaming" value="false"/>
+    </group>
+    <group name="A6262">
+        <bool name="Enable" value="true"/>
+        <string name="Pat" value="REGEX(a6262.*)"/>        
+        <int name="MipmapCountToSkip" value="1"/>
+        <bool name="UseOnlyOneMipmap" value="true"/>
+        <bool name="UseTextureStreaming" value="false"/>
+    </group>
+    <group name="A6913">
+        <bool name="Enable" value="true"/>
+        <string name="Pat" value="REGEX(a6913.*)"/>        
+        <int name="MipmapCountToSkip" value="0"/>
+        <bool name="UseOnlyOneMipmap" value="true"/>
+        <bool name="UseTextureStreaming" value="false"/>
+    </group>    
+    <group name="A6_effects">
+        <bool name="Enable" value="true"/>
+        <string name="Pat" value="REGEX(a6.*)"/>        
+        <int name="MipmapCountToSkip" value="2"/>
+        <bool name="UseOnlyOneMipmap" value="true"/>
+        <bool name="UseTextureStreaming" value="false"/>
+    </group>    
+    <group name="AdsBanners">
+        <bool name="Enable" value="true"/>
+        <string name="Pat" value="REGEX(k035_prop_advertising_.*)"/>        
+        <int name="MipmapCountToSkip" value="1"/>
+    </group>
+    <group name="k037_prop_">
+        <bool name="Enable" value="true"/>
+        <string name="Pat" value="REGEX(k037_prop_.*)"/>        
+        <int name="MipmapCountToSkip" value="0"/>
+    </group>
+    <group name="r090_prop_">
+        <bool name="Enable" value="true"/>
+        <string name="Pat" value="REGEX(r090_prop_.*)"/>        
+        <int name="MipmapCountToSkip" value="1"/>
+    </group>
+    <group name="r091_prop_">
+        <bool name="Enable" value="true"/>
+        <string name="Pat" value="REGEX(r091_prop_.*)"/>        
+        <int name="MipmapCountToSkip" value="1"/>
+    </group>
+    <group name="r050_skybox_">
+        <bool name="Enable" value="true"/>
+        <string name="Pat" value="REGEX(r050_skybox_.*)"/>        
+        <int name="MipmapCountToSkip" value="1"/>
+        <bool name="UseOnlyOneMipmap" value="true"/>
+        <bool name="UseTextureStreaming" value="false"/>
+    </group>
+</attributes>

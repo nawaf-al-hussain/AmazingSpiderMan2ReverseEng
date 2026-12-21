@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?> <attributes>
+<attributes>
+    <group name="MeshLODNormal">
+        <int name="Priority" value="0"/>
+        <string name="Regex" value="obj.*\.bdae"/>
+        <int name="FloorLOD" value="3"/>
+		<float name="Measure" value="100"/>
+		<int name="VerticalLOD" value="0"/>
+        <vector2d name="Range" value="10,30"/>
+        <vector2d name="Hysteresis" value="1,2"/>
+    </group>
+    <group name="MeshLODCar">
+        <int name="Priority" value="1"/>
+        <string name="Regex" value="vehicle_.*\.bdae"/>
+        <int name="FloorLOD" value="4"/>
+		<float name="Measure" value="100"/>
+		<int name="VerticalLOD" value="4"/>
+        <vector3d name="Range" value="20,50,80"/>
+        <vector3d name="Hysteresis" value="1,2,4"/>
+    </group>
+    <group name="MeshLODNpc">
+        <int name="Priority" value="1"/>
+        <string name="Regex" value="objnpc_*.bdae"/>
+        <int name="FloorLOD" value="3"/>
+		<float name="Measure" value="100"/>
+		<int name="VerticalLOD" value="0"/>
+        <vector2d name="Range" value="3,10"/>
+        <vector2d name="Hysteresis" value="1,2"/>
+    </group>
+</attributes>

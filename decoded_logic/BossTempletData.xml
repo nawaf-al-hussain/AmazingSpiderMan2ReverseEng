@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<attributes>
+	<group name="ASStateKey">
+		<string name="Boss_Active_Behaviour_None"                      value=""/>
+		<string name="Boss_Active_Behaviour_Choose_Skill"                      value="Boss_Active_Behaviour_Choose_Skill"/>
+		<string name="Boss_Active_Behaviour_Move_To_Target"                      value="Boss_Active_Behaviour_Move_To_Target"/>
+		<string name="Boss_Active_Behaviour_Attack"                      value="Boss_Active_Behaviour_Attack"/>
+		<string name="Boss_Active_Behaviour_Post_Attack"                      value="Boss_Active_Behaviour_Post_Attack"/>
+		<string name="Boss_Active_Behaviour_Weak"                      value="Boss_Active_Behaviour_Weak"/>
+	</group>
+
+</attributes>

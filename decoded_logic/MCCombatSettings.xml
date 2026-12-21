@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<attributes>
+  <group name="ControlBtn">
+    <float name="AvoidBtnWidthFactor" range="[0, 1]" value="0.5"/>  <!-- only read, Avoid Btn width -->
+    <float name="AvoidBtnHeightFactor" range="[0, 1]" value="0.67"/> <!-- only read, Avoid Btn Height -->
+    <int name="BtnHoldingCheckTimer"  value ="150"/> <!-- USE_XML_DEBUG, For Each btn holding checking timer -->
+    <int name="BtnRecentReleasedCheckTimer"  value ="300"/> <!-- USE_XML_DEBUG, For Each btn recent released checking timer -->
+    <int name="BtnDragCheckDisSquare"  value ="900"/> <!-- USE_XML_DEBUG, Check btn drag distance square -->
+    <float name="DpadBtnPressWidthFactor" range="[0, 1]" value="0.4"/>
+    <float name="DpadBtnPressHeightFactor" range="[0, 1]" value="0.5"/>
+    <float name="DpadBtnDragRadiusFactor" range="[0, 5]" value="1.89"/>
+  </group>
+  <group name="FindEnemyBlur">
+    <int name="TwoBlurIntervalTimer" value="30000"/> <!-- Can debug, Timber between two Blur -->
+	<int name="SlowMotionFactor" value="10"/> <!-- Can debug, Find enemy slow factor -->
+	<int name="SlowMotionTimer" value="1500"/> <!-- Can debug, Find enemy slow timer(real time) -->
+	<int name="BlurTimer" value="1300"/> <!-- Can debug, Find enemy Blur timer(real time) -->
+	<float name="BlurFactor" range="[0, 1]" value="0.5"/> <!-- Can debug, Find enemy Blur factor -->
+  </group>
+  <group name="SlowMotion">
+	<int name="smSlowFactor" value="70"/>	<!-- Can debug, Small slowmotion factor -->
+	<int name="smSlowTimer" value="300"/>	<!-- Can debug, Small slowmotion Timer -->
+	<int name="smSlowRandomNumFactor" value="50"/>	<!-- Can debug, Random factor -->
+	<int name="midSlowFactor" value="30"/>	<!-- Can debug, Middle slowmotion factor -->
+	<int name="midSlowTimer" value="300"/>	<!-- Can debug, Middle slowmotion Timer -->
+  <int name="bigSlowFactor" value="5"/>  <!-- Can debug, Big slowmotion factor -->
+  <int name="bigSlowTimer" value="2000"/> <!-- Can debug, Big slowmotion Timer -->
+  <int name="sealSlowFactor" value="5"/>  <!-- Can debug, Seal slowmotion factor -->
+  <int name="sealSlowTimer" value="350"/> <!-- Can debug, Seal slowmotion Timer -->
+  <int name="rhinoSlowFactor" value="20"/> <!-- Can debug, Middle slowmotion factor -->
+  <int name="rhinoSlowTimer" value="-1"/> <!-- Can debug, Middle slowmotion Timer -->
+  <int name="goblinSlowFactor" value="10"/> <!-- Can debug, Middle slowmotion factor -->
+  <int name="goblinSlowTimer" value="-1"/> <!-- Can debug, Middle slowmotion Timer -->
+  <int name="airpreattackSlowFactor" value="11"/> <!-- Can debug, air combat pre-attack slowmotion factor -->
+  <int name="airpreattackSlowTimer" value="450"/>  <!-- Can debug, air combat pre-attack slowmotion Timer -->
+  </group>
+  <group name="CombatInfo">
+	<int name="SuperAttackCheckHp" value="90"/>	<!-- Can debug, MC Super attack check hp -->
+	<float name="LandEnemySearchRange" value="1500"/> <!-- Can debug, MC Search land enemy range -->
+	<float name="LandEnemySearchAngle" range="[0, 180]" value="90"/> <!-- Can debug, MC Search land enemy angle -->
+	<float name="AirEnemySearchRange" value="3000"/>	<!-- Can debug, MC Search air enemy range -->
+	<float name="AirEnemySearchAngle" range="[0, 180]" value="180"/>	<!-- Can debug, MC Search air enemy angle -->
+  <float name="ShootToAirNoTargetSpeed" value="-1200"/><!-- Can debug, MC Shoot to air no target start speed -->
+  <float name="ShootToAirNoTargetAcc" value="1500"/><!-- Can debug, MC Shoot to air no target start acc -->
+  <float name="ChangeLandEnemyLimitDis" value="500"/><!-- Can debug, MC Change Land enemy distance limit -->
+  </group>
+  <group name="CombatLockEnemy">
+    <float name="LandPriorCheckDis" value="590"/>
+    <!-- Can debug, MC prior lock land enemy distance -->
+    <float name="LandLockAngle" value="180"/>
+    <!-- Can debug, MC lock land enemy angle -->
+    <float name="AirPriorCheckDis" value="1000"/>
+    <!-- Can debug, MC prior lock air enemy distance -->
+    <float name="AirLockAngle" value="180"/>
+    <!-- Can debug, MC lock land enemy angle -->
+    <float name="LandChangeEnemyAngle" value="60"/>
+    <!-- Can debug, MC change land enemy angle -->
+    <float name="AirChangeEnemyAngle" value="60"/>
+    <!-- Can debug, MC change air enemy angle -->
+    <float name="AirEnemyLockAngle" value = "60"/>
+    <!-- Can debug, MC lock air enemy angle -->
+  </group>
+
+  <group name="Rhino">
+    <int name="PerFrameSub" value="1"/>
+    <int name="PressAdd" value="10"/>
+    <int name="ForceChangeNum" value="2"/>
+  </group>
+  <group name="Debug">
+    <int name="DebugA" value="-500"/>
+    <int name="DebugB" value="2000"/>
+    <int name="DebugC" value="1500"/>
+  </group>
+  <group name="CombatFlight">
+	<int name="FlightTimer" value="100"/> <!-- Can debug, MC stay in the air timer -->
+	<int name="FlightBeginFallingAcc" value="400"/> <!-- Can debug, MC stay in the air timer -->
+	<int name="FlightBeginFallingSpeed" value="400"/> <!-- Can debug, MC stay in the air timer -->
+  </group>
+</attributes> 
+
+

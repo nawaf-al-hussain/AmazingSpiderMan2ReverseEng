@@ -1,0 +1,35 @@
+{
+	"Items":{
+		"Nano_Structure": "1",
+		"Spider_Serum": "2",
+		"Spider_gene": "3",
+		"Sense_Amplifier": "4",
+		"Hyper_Potion": "5",
+		"Stimulant_Blue": "6",
+		"Stimulant_Red": "7",
+		"Battery": "8",
+		"Arena_portoal_key": "9"
+	},
+	"Spider_Points":{
+		"Few_of_spider_points": "1",
+		"A_handful_of_spider_points": "2",
+		"A_coner_of_spider_points": "3",
+		"A_bag_of_spider_points": "4",
+		"A_box_of_spider_points": "5",
+		"A_truck_of_spider_points": "6"
+	},
+	"Boosts":{
+		"ATK_Booster": "1",
+		"DEF_Booster": "2",
+		"Tenacity_Stimulants": "3"
+	},
+	"Suits":{
+		"Scarlet_Spider_suit":"0",
+		"Ultimate_Comic_suit":"1",
+		"Superior_Spider_suit":"2",
+		"EndOfEarth_Spider_suit":"3",
+		"Feature_Spider_suit":"4",
+		"Symbiote_Spider_suit":"5",
+		"Iron_Spider_suit":"6"
+	}
+}

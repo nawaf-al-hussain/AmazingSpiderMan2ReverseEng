@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<attributes>
+    <group name="DefaultScratch">
+        <float name="BCP_Length" range="[0.01, 1000.0]" value="1000"/>
+        <string name="BCP_Material" value="MTL(BC,textured_blend_vc.bdae,add_no_depth)"/>
+        <string name="BCP_MaterialParamDesc" value="PARAM(DiffuseMapSampler|string(TEX(a9001_particleall01.tga,WRAP=REPEAT,FILTER=LINEAR)))"/>
+        <int name="BCP_MaxPointCount" range="[2, 128]" value="20"/>
+        <int name="BCP_MultiPointTrace" range="[0,1]" value="0"/>
+        <int name="BCP_OnScreen" value="1"/>
+        <int name="BCP_TextureAnimSpeed" range="[0, 60]" value="0"/>
+        <vector2d name="BCP_TextureAtlasInfo" value="1.000000, 1.000000"/>
+        <int name="BCP_TextureStretchOnUCoord" range="[0,1]" value="1"/>
+        <float name="BCP_Width" range="[0.01, 256.0]" value="30"/>
+        <int name="BCP_Interpolated" value="1"/>
+        <vector4d name="BCP_TextureRange" value="0.763, 0.762, 0.868, 0.859"/>
+    </group>
+    <group name="DefaultObjectTrail">
+      <float name="BCP_Length" range="[0.01, 1000.0]" value="1000"/>
+      <string name="BCP_Material" value="MTL(BC,textured_blend_vc.bdae,add_no_depth)"/>
+      <string name="BCP_MaterialParamDesc" value="PARAM(DiffuseMapSampler|string(TEX(a9001_particleall01.tga,WRAP=REPEAT,FILTER=LINEAR)))"/>
+      <int name="BCP_MaxPointCount" range="[2, 128]" value="20"/>
+      <int name="BCP_MultiPointTrace" range="[0,1]" value="0"/>
+      <int name="BCP_OnScreen" value="0"/>
+      <int name="BCP_TextureAnimSpeed" range="[0, 60]" value="0"/>
+      <vector2d name="BCP_TextureAtlasInfo" value="1.000000, 1.000000"/>
+      <int name="BCP_TextureStretchOnUCoord" range="[0,1]" value="1"/>
+      <float name="BCP_Width" range="[0.01, 256.0]" value="30"/>
+      <int name="BCP_Interpolated" value="1"/>
+      <vector4d name="BCP_TextureRange" value="0.763, 0.762, 0.868, 0.859"/>
+    </group>
+
+    <group name="BulletTrail">
+        <float name="BCP_Length" range="[0.01, 1000.0]" value="1000"/>
+        <string name="BCP_Material" value="MTL(BC_BulletTrail,mask_velmap.bdae)"/>
+        <float name="BCP_Width" range="[0.01, 100]" value="60"/>
+        <int name="BCP_TextureStretchOnUCoord" range="[0,1]" value="1"/>
+        <string name="BCP_RenderLayer" value="ESNL_MASK_0"/>
+        <bool name="BCP_EncodeAdvanceVecToColor" value="true"/>
+        <bool name="BCP_IsFadingOutAtStopping" value="false"/>
+    </group>
+
+  <group name="BulletTrailLine">
+    <float name="BCP_Length" range="[0.01, 1000.0]" value="1000"/>
+    <string name="BCP_Material" value="MTL(BC_BulletTrail,mask_velmap.bdae)"/>
+    <float name="BCP_Width" range="[0.01, 100]" value="20"/>
+    <int name="BCP_TextureStretchOnUCoord" range="[0,1]" value="1"/>
+    <string name="BCP_RenderLayer" value="ESNL_MASK_0"/>
+    <bool name="BCP_EncodeAdvanceVecToColor" value="true"/>
+    <bool name="BCP_IsFadingOutAtStopping" value="false"/>
+    <int name="BCP_MultiPointTrace" range="[0,1]" value="1"/>
+  </group>
+
+  <group name="BulletTrail02">
+    <float name="BCP_Length" range="[0.01, 1000.0]" value="20000"/>
+    <string name="BCP_Material" value="MTL(BC,textured_blend_vc.bdae,add_no_depth)"/>
+    <string name="BCP_MaterialParamDesc" value="PARAM(DiffuseMapSampler|string(TEX(a9001_particleall01.tga,WRAP=REPEAT,FILTER=LINEAR)))"/>
+    <int name="BCP_MaxPointCount" range="[2, 128]" value="32"/>
+    <int name="BCP_MultiPointTrace" range="[0,1]" value="0"/>
+    <int name="BCP_OnScreen" value="0"/>
+    <int name="BCP_TextureAnimSpeed" range="[0, 60]" value="0"/>
+    <vector2d name="BCP_TextureAtlasInfo" value="1.000000, 1.000000"/>
+    <int name="BCP_TextureStretchOnUCoord" range="[0,1]" value="1"/>
+    <float name="BCP_Width" range="[0.01, 256.0]" value="15"/>
+    <int name="BCP_Interpolated" value="1"/>
+    <vector4d name="BCP_TextureRange" value="0.881, 0.970, 0.99, 1.0"/>
+  </group>
+  
+  <group name="MCSuperStatusTrail">
+    <float name="BCP_Length" range="[0.01, 1000.0]" value="300"/>
+    <string name="BCP_Material" value="MTL(BC,textured_blend_vc.bdae,add_no_depth)"/>
+    <string name="BCP_MaterialParamDesc" value="PARAM(DiffuseMapSampler|string(TEX(a6173.tga,WRAP=REPEAT,FILTER=LINEAR)))"/>
+    <int name="BCP_MaxPointCount" range="[2, 128]" value="10"/>
+    <int name="BCP_MultiPointTrace" range="[0,1]" value="0"/>
+    <int name="BCP_OnScreen" value="0"/>
+    <int name="BCP_TextureAnimSpeed" range="[0, 60]" value="0"/>
+    <vector2d name="BCP_TextureAtlasInfo" value="1.000000, 1.000000"/>
+    <int name="BCP_TextureStretchOnUCoord" range="[0,1]" value="1"/>
+    <float name="BCP_Width" range="[0.01, 256.0]" value="30"/>
+    <int name="BCP_Interpolated" value="1"/>
+    <vector4d name="BCP_TextureRange" value="0.0, 0.0, 1.0, 1.0"/>
+  </group>
+</attributes>

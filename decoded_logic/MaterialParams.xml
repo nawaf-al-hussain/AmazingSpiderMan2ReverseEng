@@ -1,0 +1,402 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<attributes>
+	<group name="A_CutScene_A_VB_SHADER">
+    <color name="AmbientCube_BottomColor" value="7a"/>
+    <color name="AmbientCube_SideColor" value="76"/>
+    <color name="AmbientCube_TopColor" value="0000009d"/>
+    <color name="CharBackDiffuseColor" value="0000003f"/>
+    <color name="CharDiffuseColor" value="9d"/>
+    <float name="Shininess" range="[0.1, 128.0]" value="40.000000"/>
+    <color name="SpecularColor" value="ffff1fdc"/>
+    <float name="SpecularIntensity" range="[0.0, 2.0]" value="0.980000"/>
+    <float name="SpecularIntensityBack" range="[0.0, 2.0]" value="0.520000"/>
+    <string name="bdae" value="^.*cutscene_.*$"/>
+    <string name="compile_opt" value="VB_MC_SHADER=1"/>
+    <string name="material" value="MTL_CHAR_LIT_NM"/>
+	</group>
+	<group name="A_CutScene_C_CHAR_LIT">
+        <color name="CharAmbColor" value="0000007e"/>
+        <color name="CharBackDiffuseColor" value="00000066"/>
+        <color name="CharDiffuseColor" value="000000ff"/>
+        <int name="DEBUG_LightContrib" range="[0,1]" value="0"/>
+        <color name="FresnelColor" value="000000ff"/>
+        <float name="FresnelIntensity" range="[0.0, 4.0]" value="2.527344"/>
+        <float name="FresnelPower" range="[0.1, 128.0]" value="4.000000"/>
+        <float name="Shininess" range="[0.1, 128.0]" value="35.101563"/>
+        <color name="SpecularColor" value="000000e4"/>
+        <float name="SpecularIntensity" range="[0.1, 4.0]" value="4.000000"/>
+        <string name="bdae" value="^.*cutscene_.*$"/>
+        <string name="material" value="MTL_CHAR_LIT"/>
+	</group>
+    <group name="A_CutScene_B_CHAR_LIT_NM">
+		<color name="CharBackDiffuseColor" value="0000007A"/>
+		<color name="CharDiffuseColor" value="000000AD"/>		
+		<color name="AmbientCube_BottomColor" value="00000010"/>
+		<color name="AmbientCube_SideColor" value="00000064"/>		
+		<color name="AmbientCube_TopColor" value="00000095"/>			
+        <float name="Shininess" range="[0.1, 128.0]" value="40.0"/>
+        <color name="SpecularColor" value="ffff1fdc"/>        
+		<float name="SpecularIntensity" range="[0.0, 2.0]" value="0.9800000"/>
+		<float name="SpecularIntensityBack" range="[0.0, 2.0]" value="0.520000"/>
+        <string name="bdae" value="^.*cutscene_.*$"/>
+        <string name="material" value="MTL_CHAR_LIT_NM"/>
+    </group>
+    <group name="A_CutScene_Vehicles">
+        <color name="CharDiffuseColor" value="000000ff"/>
+        <color name="CharBackDiffuseColor" value="00000066"/>
+        <color name="CharAmbColor" value="0000007e"/>
+        <float name="ReflectionIntensity" range="[0, 2]" value="2.000000"/>
+        <color name="SpecularColor" value="005a005a"/>
+        <float name="SpecularPower" value="1.000000"/>
+        <string name="bdae" value="^.*cutscene_.*$"/>
+        <string name="material" value="MTL_FAKE.*"/>
+    </group>
+    <group name="QuestCop">
+        <color name="CharDiffuseColor" value="000000ff"/>
+        <color name="CharBackDiffuseColor" value="00000066"/>
+        <color name="CharAmbColor" value="0000007e"/>
+        <int name="DEBUG_LightContrib" range="[0,1]" value="0"/>
+        <string name="bdae" value="cop_.*_mesh"/>
+        <string name="material" value="MTL_CHAR_LIT.*"/>
+    </group>
+    <group name="QuestFashion">
+        <color name="CharDiffuseColor" value="000000ff"/>
+        <color name="CharBackDiffuseColor" value="00000066"/>
+        <color name="CharAmbColor" value="0000007e"/>
+        <int name="DEBUG_LightContrib" range="[0,1]" value="0"/>
+        <string name="bdae" value="fashion_.*_mesh"/>
+        <string name="material" value="MTL_CHAR_LIT.*"/>
+    </group>
+    <group name="SpiderMan_Body">
+		<color name="CharBackDiffuseColor" value="0000007A"/>
+		<color name="CharDiffuseColor" value="000000AD"/>		
+		<color name="AmbientCube_BottomColor" value="00000010"/>
+		<color name="AmbientCube_SideColor" value="00000064"/>		
+		<color name="AmbientCube_TopColor" value="00000095"/>			
+        <float name="Shininess" range="[0.1, 128.0]" value="40.0"/>
+        <color name="SpecularColor" value="ffff1fdc"/>        
+		<float name="SpecularIntensity" range="[0.0, 2.0]" value="0.9800000"/>
+		<float name="SpecularIntensityBack" range="[0.0, 2.0]" value="0.520000"/>
+        <int name="DEBUG_LightContrib" range="[0, 1]" value="0"/>		
+        <float name="VelStrength" range="[0, 1]" value="0.100000"/>
+        <string name="bdae" value="spiderman_mesh\.bdae"/>
+        <string name="material" value="MTL_CHAR_LIT_NM"/>
+        <string name="compile_opt" value="VB_MC_SHADER=1"/>
+    </group>
+    <group name="SpiderMan_Eye">
+        <color name="RefAmbColor" value="14"/>
+        <color name="RefBackDiffuseColor" value="0"/>
+        <color name="RefDiffuseColor" value="89a500"/>
+        <float name="ReflectionIntensity" range="[0.1, 4.0]" value="1.20703125"/>
+        <color name="SpecularColor" value="7e00ff"/>
+        <float name="SpecularPower" range="[0.1, 4.0]" value="0.34375"/>
+        <string name="bdae" value="spiderman_mesh\.bdae"/>
+        <string name="material" value="MTL_FAKE_SSR_FALLOFF_LIT_SPEC.*"/>
+    </group>
+  <group name="SpiderManSuit_Body">
+    <color name="CharBackDiffuseColor" value="0000007A"/>
+    <color name="CharDiffuseColor" value="000000AD"/>
+    <color name="AmbientCube_BottomColor" value="00000010"/>
+    <color name="AmbientCube_SideColor" value="00000064"/>
+    <color name="AmbientCube_TopColor" value="00000095"/>
+    <float name="Shininess" range="[0.1, 128.0]" value="40.0"/>
+    <color name="SpecularColor" value="ffff1fdc"/>
+    <float name="SpecularIntensity" range="[0.0, 2.0]" value="0.9800000"/>
+    <float name="SpecularIntensityBack" range="[0.0, 2.0]" value="0.520000"/>
+    <int name="DEBUG_LightContrib" range="[0, 1]" value="0"/>
+    <float name="VelStrength" range="[0, 1]" value="0.100000"/>
+    <string name="bdae" value="mc_special_suit_*"/>
+    <string name="material" value="MTL_CHAR_LIT_NM"/>
+    <string name="compile_opt" value="VB_MC_SHADER=1"/>
+  </group>
+  <group name="SpiderManSuit_Eye">
+    <color name="RefAmbColor" value="14"/>
+    <color name="RefBackDiffuseColor" value="0"/>
+    <color name="RefDiffuseColor" value="89a500"/>
+    <float name="ReflectionIntensity" range="[0.1, 4.0]" value="1.20703125"/>
+    <color name="SpecularColor" value="7e00ff"/>
+    <float name="SpecularPower" range="[0.1, 4.0]" value="0.34375"/>
+    <string name="bdae" value="mc_special_suit_*"/>
+    <string name="material" value="MTL_FAKE_SSR_FALLOFF_LIT_SPEC.*"/>
+  </group>
+    <group name="Vehicles">
+        <color name="RefDiffuseColor" value="000000ff"/>
+        <color name="RefBackDiffuseColor" value="00000066"/>
+        <color name="RefAmbColor" value="0000007e"/>
+        <float name="ReflectionIntensity" range="[0, 2]" value="1.000000"/>
+        <color name="SpecularColor" value="5a0096"/>
+        <float name="SpecularPower" value="1.000000"/>
+        <string name="bdae" value="vehicle_.*"/>
+        <string name="material" value="MTL_FAKE.*"/>
+    </group>
+    <group name="VehiclesLow">
+      <string name="bdae" value="vehicle_.*"/>
+      <string name="material" value="MTL_TEX_BLEND.*"/>
+    </group>
+  <group name="Helicopter">
+    <string name="bdae" value="object_helicopter.bdae"/>
+    <string name="material" value="MTL_TEX.*"/>
+  </group>
+  <group name="HelicopterAlekseiBody">
+    <string name="bdae" value="object_helicopter_*"/>
+    <string name="material" value="MTL_TEX.*"/>
+  </group>
+  <group name="HelicopterAlekseiBoss">
+    <string name="bdae" value="object_helicopter_*"/>
+    <string name="material" value="MTL_CHAR_LIT.*"/>
+  </group>
+  
+    <group name="Compass">
+      <color name="RefAmbColor" value="f3"/>
+      <color name="RefBackDiffuseColor" value="ff"/>
+      <color name="RefDiffuseColor" value="95"/>
+      <float name="ReflectionIntensity" range="[0, 2]" value="1.000000"/>
+      <color name="SpecularColor" value="005a0096"/>
+      <float name="SpecularPower" value="1.000000"/>
+      <string name="bdae" value="object_mainline_ui.bdae"/>
+      <string name="material" value="MTL_FAKE.*"/>
+    </group>
+    <group name="TransformerMission">
+        <string name="bdae" value="object_transformer_mission.bdae"/>
+        <string name="material" value="MTL_TEX.*"/>
+    </group>
+    <group name="QuestNpcFMScientists">
+		<color name="CharDiffuseColor" value="000000ff"/>
+        <color name="CharBackDiffuseColor" value="00000066"/>
+        <color name="CharAmbColor" value="0000007e"/>
+        <int name="DEBUG_LightContrib" range="[0,1]" value="0"/>
+        <string name="bdae" value="npc_fm_scientists.*"/>
+        <string name="material" value="MTL_CHAR_LIT.*"/>
+    </group>
+    <group name="object_prop_timeboom">
+        <string name="bdae" value="object_prop_timeboom.bdae"/>
+        <string name="material" value="MTL_TEX.*"/>
+    </group>
+    <group name="object_jammer">
+        <string name="bdae" value="object_jammer.bdae"/>
+        <string name="material" value="MTL_TEX.*"/>
+    </group>
+	<group name="vfx_object_jammer">
+        <string name="bdae" value="vfx_jammer_oscorp.bdae"/>
+        <string name="material" value="MTL_TEX.*"/>
+    </group>
+    <group name="oscorp_shield">
+		<color name="CharDiffuseColor" value="000000ff"/>
+        <color name="CharBackDiffuseColor" value="00000066"/>
+        <color name="CharAmbColor" value="0000007e"/>
+        <string name="bdae" value="^.*oscorp_shield_mesh.bdae$"/>
+        <string name="material" value="MTL_CHAR_LIT.*"/>
+    </group>
+    <group name="Pedestrian_Suit">
+		<color name="CharDiffuseColor" value="000000ff"/>
+        <color name="CharBackDiffuseColor" value="00000066"/>
+        <color name="CharAmbColor" value="0000007e"/>
+        <int name="DEBUG_LightContrib" range="[0,1]" value="0"/>
+        <string name="bdae" value="suit_.*_thin_mesh.bdae"/>
+        <string name="material" value="MTL_CHAR_LIT.*"/>
+    </group>
+	  <group name="Pedestrian_Runner">
+		    <color name="CharDiffuseColor" value="000000ff"/>
+        <color name="CharBackDiffuseColor" value="00000066"/>
+        <color name="CharAmbColor" value="0000007e"/>
+        <int name="DEBUG_LightContrib" range="[0,1]" value="0"/>
+        <string name="bdae" value="^.*runner_fm_.*$"/>
+        <string name="material" value="MTL_CHAR_LIT.*"/>
+    </group>
+	<group name="npc_black_cat_mesh">
+		<color name="CharDiffuseColor" value="000000ff"/>
+        <color name="CharBackDiffuseColor" value="00000066"/>
+        <color name="CharAmbColor" value="0000007e"/>
+    <color name="AmbientCube_BottomColor" value="00000010"/>
+    <color name="AmbientCube_SideColor" value="00000064"/>
+    <color name="AmbientCube_TopColor" value="00000095"/>
+    <float name="Shininess" range="[0.1, 128.0]" value="40.0"/>
+    <color name="SpecularColor" value="ffff1fdc"/>
+    <float name="SpecularIntensity" range="[0.0, 2.0]" value="0.9800000"/>
+    <float name="SpecularIntensityBack" range="[0.0, 2.0]" value="0.520000"/>
+        <int name="DEBUG_LightContrib" range="[0,1]" value="0"/>
+        <string name="bdae" value="npc_black_cat*"/>
+        <string name="material" value="MTL_CHAR_LIT_NM.*"/>
+    </group>
+	<group name="train_transparent">
+        <string name="bdae" value="train.bdae"/>
+        <string name="material" value="MTL_FAKE_SSR_FALLOFF_LIT_SPEC.*"/>
+    </group>	
+    <group name="BC_BulletTrail">
+        <string name="bdae" value="BC_BulletTrail"/>
+        <string name="material" value="MTL_MASK_VELMAP"/>
+        <string name="VelMaskSampler" value="TEX(fx_bulletrail_mm.tga)"/>
+        <float name="DistortFactor" value="0.3" range="[0, 1]"/>
+    </group>
+	<group name="object_console">
+        <string name="bdae" value="object_console.bdae"/>
+        <string name="material" value="MTL_TEX.*"/>
+    </group>
+	<group name="object_box_idle">
+        <string name="bdae" value="object_box_idle.bdae"/>
+        <string name="material" value="MTL_TEX.*"/>
+  </group>
+  <group name="Eddie_Brock">
+    <color name="CharDiffuseColor" value="000000ff"/>
+    <color name="CharBackDiffuseColor" value="00000066"/>
+    <color name="CharAmbColor" value="0000007e"/>
+    <int name="DEBUG_LightContrib" range="[0,1]" value="0"/>
+    <color name="FresnelColor" value="000000ff"/>
+    <float name="FresnelPower" range="[0.1, 128.0]" value="4.000000"/>
+    <float name="FresnelIntensity" range="[0.0, 4.0]" value="2.527344"/>
+    <float name="Shininess" range="[0.1, 128.0]" value="35.101563"/>
+    <color name="SpecularColor" value="000000e4"/>
+    <float name="SpecularIntensity" range="[0.1, 4.0]" value="4.000000"/>
+    <string name="bdae" value="^.*[Ee]ddie[Bb]rock_mesh.bdae$"/>
+    <string name="material" value="MTL_CHAR_LIT"/>
+    <float name="VelStrength" value="0.22" range="[0, 1]"/>
+  </group>
+  <group name="Enemy_FAKE_SSR">
+    <string name="bdae" value="^.*[Ee]nemy_.*$"/>
+    <string name="material" value="MTL_FAKE.*"/>
+    <color name="RefDiffuseColor" value="000000ff"/>
+    <color name="RefBackDiffuseColor" value="00000066"/>
+    <color name="RefAmbColor" value="0000007e"/>
+  </group>
+  <group name="Enemy_Rassians">
+    <color name="CharDiffuseColor" value="000000ff"/>
+    <color name="CharBackDiffuseColor" value="00000066"/>
+    <color name="CharAmbColor" value="0000007e"/>
+    <int name="DEBUG_LightContrib" range="[0,1]" value="0"/>
+    <color name="FresnelColor" value="000000ff"/>
+    <float name="FresnelPower" range="[0.1, 128.0]" value="4.000000"/>
+    <float name="FresnelIntensity" range="[0.0, 4.0]" value="2.527344"/>
+    <float name="Shininess" range="[0.1, 128.0]" value="35.101563"/>
+    <color name="SpecularColor" value="000000e4"/>
+    <float name="SpecularIntensity" range="[0.1, 4.0]" value="4.000000"/>
+    <string name="bdae" value="^.*[Ee]nemy_[Rr]ussians_.*$"/>
+    <string name="material" value="MTL_CHAR_LIT"/>
+    <float name="VelStrength" value="0.22" range="[0, 1]"/>
+  </group>
+  <group name="Enemy_Maggias">
+    <color name="CharDiffuseColor" value="000000ff"/>
+    <color name="CharBackDiffuseColor" value="00000066"/>
+    <color name="CharAmbColor" value="0000007e"/>
+    <int name="DEBUG_LightContrib" range="[0,1]" value="0"/>
+    <color name="FresnelColor" value="000000ff"/>
+    <float name="FresnelPower" range="[0.1, 128.0]" value="4.000000"/>
+    <float name="FresnelIntensity" range="[0.0, 4.0]" value="2.527344"/>
+    <float name="Shininess" range="[0.1, 128.0]" value="35.101563"/>
+    <color name="SpecularColor" value="000000e4"/>
+    <float name="SpecularIntensity" range="[0.1, 4.0]" value="4.000000"/>
+    <string name="bdae" value="^.*[Ee]nemy_[Mm]aggia_.*$"/>
+    <string name="material" value="MTL_CHAR_LIT"/>
+    <float name="VelStrength" value="0.22" range="[0, 1]"/>
+  </group>
+  <group name="Enemy_Americans">
+    <color name="CharDiffuseColor" value="000000ff"/>
+    <color name="CharBackDiffuseColor" value="00000066"/>
+    <color name="CharAmbColor" value="0000007e"/>
+    <int name="DEBUG_LightContrib" range="[0,1]" value="0"/>
+    <color name="FresnelColor" value="000000ff"/>
+    <float name="FresnelPower" range="[0.1, 128.0]" value="4.000000"/>
+    <float name="FresnelIntensity" range="[0.0, 4.0]" value="2.527344"/>
+    <float name="Shininess" range="[0.1, 128.0]" value="35.101563"/>
+    <color name="SpecularColor" value="000000e4"/>
+    <float name="SpecularIntensity" range="[0.1, 4.0]" value="4.000000"/>
+    <string name="bdae" value="^.*[Ee]nemy_[Aa]merican_.*$"/>
+    <string name="material" value="MTL_CHAR_LIT"/>
+    <float name="VelStrength" value="0.22" range="[0, 1]"/>
+  </group>
+	<group name="BossElectro">
+    <color name="CharDiffuseColor" value="000000ff"/>
+    <color name="CharBackDiffuseColor" value="00000066"/>
+    <color name="CharAmbColor" value="0000007e"/>
+		<color name="AmbientCube_BottomColor" value="00000010"/>
+		<color name="AmbientCube_SideColor" value="00000064"/>		
+		<color name="AmbientCube_TopColor" value="00000095"/>			
+    <float name="Shininess" range="[0.1, 128.0]" value="40.0"/>
+    <color name="SpecularColor" value="ffff1fdc"/>        
+		<float name="SpecularIntensity" range="[0.0, 2.0]" value="0.9800000"/>
+		<float name="SpecularIntensityBack" range="[0.0, 2.0]" value="0.520000"/>
+    <string name="bdae" value="^.*[Bb]oss_[Ee]lectro_[Mm]esh.bdae$"/>
+    <string name="material" value="MTL_CHAR_LIT_NM*"/>
+		<string name="compile_opt" value="VB_MC_SHADER=1"/>
+  </group>
+	<group name="BossGoblin">
+    <color name="AmbientCube_BottomColor" value="000000cc"/>
+    <color name="AmbientCube_SideColor" value="000000af"/>
+    <color name="AmbientCube_TopColor" value="00000066"/>
+    <color name="CharAmbColor" value="0000009d"/>
+    <color name="CharBackDiffuseColor" value="0000005a"/>
+    <color name="CharDiffuseColor" value="0000005a"/>
+    <int name="DEBUG_LightContrib" range="[0,1]" value="0"/>
+    <float name="Shininess" range="[0.1, 128.0]" value="31.062500"/>
+    <color name="SpecularColor" value="ffff1fff"/>
+    <float name="SpecularIntensity" range="[0.0, 2.0]" value="0.558594"/>
+    <float name="SpecularIntensityBack" range="[0.0, 2.0]" value="0.347656"/>
+    <float name="VelStrength" range="[0, 1]" value="0.500000"/>
+    <string name="bdae" value="^.*[Bb]oss_[Gg]oblin_[Mm]esh.bdae$"/>
+    <string name="compile_opt" value="VB_MC_SHADER=1"/>
+    <string name="material" value="MTL_CHAR_LIT_NM"/>
+  </group>	
+	<group name="BossRhino">
+    <color name="AmbientCube_BottomColor" value="d0"/>
+    <color name="AmbientCube_SideColor" value="9d"/>
+    <color name="AmbientCube_TopColor" value="d0"/>
+    <color name="CharAmbColor" value="a5"/>
+    <color name="CharBackDiffuseColor" value="a5"/>
+    <color name="CharDiffuseColor" value="ad"/>
+    <int name="DEBUG_LightContrib" range="[0,1]" value="0"/>
+    <float name="Shininess" range="[0.1, 128.0]" value="20.964844"/>
+    <color name="SpecularColor" value="ffff1fff"/>
+    <float name="SpecularIntensity" range="[0.0, 2.0]" value="0.65234375"/>
+    <float name="SpecularIntensityBack" range="[0.0, 2.0]" value="0.285156"/>
+    <string name="bdae" value="^.*[Bb]oss_[Rr]hino_.*$"/>
+    <string name="compile_opt" value="VB_MC_SHADER=1"/>
+    <string name="material" value="MTL_CHAR_LIT_NM"/>
+  </group>
+	<group name="BossKaraven">
+		<color name="AmbientCube_BottomColor" value="95"/>
+        <color name="AmbientCube_SideColor" value="bc"/>
+        <color name="AmbientCube_TopColor" value="e7"/>
+        <color name="CharAmbColor" value="7e"/>
+        <color name="CharBackDiffuseColor" value="66"/>
+        <color name="CharDiffuseColor" value="a9"/>
+        <int name="DEBUG_LightContrib" range="[0,1]" value="0"/>
+        <float name="Shininess" range="[0.1, 128.0]" value="40.000000"/>
+        <color name="SpecularColor" value="ffff1fff"/>
+        <float name="SpecularIntensity" range="[0.0, 2.0]" value="0.980000"/>
+        <float name="SpecularIntensityBack" range="[0.0, 2.0]" value="0.520000"/>
+        <string name="bdae" value="^.*[Bb]oss_[Kk]araven_.*$"/>
+        <string name="compile_opt" value="VB_MC_SHADER=1"/>
+        <string name="material" value="MTL_CHAR_LIT_NM"/>
+    </group>
+	<group name="BossVenom">
+        <color name="AmbientCube_BottomColor" value="c4"/>
+        <color name="AmbientCube_SideColor" value="95"/>
+        <color name="AmbientCube_TopColor" value="c4"/>
+        <color name="CharAmbColor" value="0"/>
+        <color name="CharBackDiffuseColor" value="18"/>
+        <color name="CharDiffuseColor" value="5a"/>
+        <int name="DEBUG_LightContrib" range="[0,1]" value="0"/>
+        <float name="Shininess" range="[0.1, 128.0]" value="40.000000"/>
+        <color name="SpecularColor" value="ffff1fff"/>
+        <float name="SpecularIntensity" range="[0.0, 2.0]" value="0.980000"/>
+        <float name="SpecularIntensityBack" range="[0.0, 2.0]" value="0.520000"/>
+        <string name="bdae" value="^.*[Bb]oss_[Vv]enom_[Mm]esh.bdae$"/>
+        <string name="compile_opt" value="VB_MC_SHADER=1"/>
+        <string name="material" value="MTL_CHAR_LIT_NM"/>
+    </group>
+	<group name="BossHammerhead">
+		<color name="AmbientCube_BottomColor" value="000000d0"/>
+        <color name="AmbientCube_SideColor" value="000000c8"/>
+        <color name="AmbientCube_TopColor" value="000000d8"/>
+        <color name="CharAmbColor" value="000000b4"/>
+        <color name="CharBackDiffuseColor" value="000000bb"/>
+        <color name="CharDiffuseColor" value="000000ff"/>
+        <int name="DEBUG_LightContrib" range="[0,1]" value="0"/>
+        <float name="Shininess" range="[0.1, 128.0]" value="40.000000"/>
+        <color name="SpecularColor" value="ffff1fff"/>
+        <float name="SpecularIntensity" range="[0.0, 2.0]" value="0.980000"/>
+        <float name="SpecularIntensityBack" range="[0.0, 2.0]" value="0.520000"/>
+        <string name="bdae" value="^.*[Bb]oss_[Hh]ammerhead_.*$"/>
+        <string name="compile_opt" value="VB_MC_SHADER=1"/>
+        <string name="material" value="MTL_CHAR_LIT_NM"/>
+    </group>
+</attributes>
