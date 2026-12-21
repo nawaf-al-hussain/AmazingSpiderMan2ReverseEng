@@ -1,0 +1,23 @@
+newmtl vfx_venom_dark_silk_shoot_568855
+Kd 1 1 1
+Ks 0 0 0
+illum 1
+map_Kd a6474.png
+
+newmtl vfx_venom_dark_silk_shoot_56888
+Kd 1 1 1
+Ks 0 0 0
+illum 1
+map_Kd a6473.png
+
+newmtl vfx_venom_dark_silk_shoot_568899
+Kd 1 1 1
+Ks 0 0 0
+illum 1
+map_Kd ../a6482.png
+
+newmtl vfx_venom_dark_silk_shoot_8963
+Kd 1 1 1
+Ks 0 0 0
+illum 1
+map_Kd a6473.png

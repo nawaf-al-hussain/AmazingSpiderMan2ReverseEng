@@ -1,0 +1,29 @@
+newmtl vfx_goblin_appear_1_-_Default
+Kd 1 1 1
+Ks 0 0 0
+illum 1
+map_Kd r090_prop_001.png
+
+newmtl vfx_goblin_appear_8_-_Defaul
+Kd 0.996078 0.913726 0
+Ks 0 0 0
+illum 1
+map_Kd a6188.png
+
+newmtl vfx_goblin_appear_8_-_Default
+Kd 0.564706 1 0
+Ks 0 0 0
+illum 1
+map_Kd ../a6187.png
+
+newmtl vfx_goblin_appear_8_-_Default121
+Kd 0.670588 0.980392 0.27451
+Ks 0 0 0
+illum 1
+map_Kd ../a6452.png
+
+newmtl vfx_goblin_appear_mat
+Kd 0.564706 1 0
+Ks 0 0 0
+illum 1
+map_Kd ../a6542.png

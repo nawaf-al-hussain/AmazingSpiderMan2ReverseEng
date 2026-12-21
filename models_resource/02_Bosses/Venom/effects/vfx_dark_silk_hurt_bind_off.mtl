@@ -1,0 +1,23 @@
+newmtl vfx_dark_silk_hurt_bind_off_4
+Kd 1 1 1
+Ks 0 0 0
+illum 1
+map_Kd a6916.png
+
+newmtl vfx_dark_silk_hurt_bind_off_444455
+Kd 1 1 1
+Ks 0 0 0
+illum 1
+map_Kd a6916.png
+
+newmtl vfx_dark_silk_hurt_bind_off_666
+Kd 1 1 1
+Ks 0 0 0
+illum 1
+map_Kd a6912.png
+
+newmtl vfx_dark_silk_hurt_bind_off_Material_4
+Kd 1 1 1
+Ks 0 0 0
+illum 1
+map_Kd a6916.png

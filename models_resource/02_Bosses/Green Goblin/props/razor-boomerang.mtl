@@ -1,0 +1,17 @@
+newmtl razor-boomerang_1_-_Default
+Kd 1 1 1
+Ks 0 0 0
+illum 1
+map_Kd ../k037_prop_merger_001.png
+
+newmtl razor-boomerang_1_-_Default1
+Kd 1 1 1
+Ks 0 0 0
+illum 1
+map_Kd ../k037_prop_merger_001.png
+
+newmtl razor-boomerang_1_-_Default2
+Kd 1 1 1
+Ks 0 0 0
+illum 1
+map_Kd enemy_oscorp_flyingmachine_01_tu.png

@@ -1,0 +1,29 @@
+newmtl vfx_venom_appear_000
+Kd 1 1 1
+Ks 0 0 0
+illum 1
+map_Kd a6517.png
+
+newmtl vfx_venom_appear_0_-_Default
+Kd 1 1 1
+Ks 0 0 0
+illum 1
+map_Kd a6534.png
+
+newmtl vfx_venom_appear_122
+Kd 1 1 1
+Ks 0 0 0
+illum 1
+map_Kd a6404.png
+
+newmtl vfx_venom_appear_66
+Kd 1 1 1
+Ks 0 0 0
+illum 1
+map_Kd a6404.png
+
+newmtl vfx_venom_appear_88
+Kd 1 1 1
+Ks 0 0 0
+illum 1
+map_Kd a6517.png

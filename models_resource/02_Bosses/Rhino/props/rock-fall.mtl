@@ -1,0 +1,11 @@
+newmtl rock
+Kd 1 1 1
+Ks 0 0 0
+illum 1
+map_Kd a6227.png
+
+newmtl trail
+Kd 1 1 1
+Ks 0 0 0
+illum 1
+map_Kd a6115.png
