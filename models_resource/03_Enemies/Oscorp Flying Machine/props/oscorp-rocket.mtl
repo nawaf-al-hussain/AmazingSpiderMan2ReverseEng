@@ -1,0 +1,5 @@
+newmtl oscorp-rocket_3_-_Default
+Kd 1 1 1
+Ks 0 0 0
+illum 1
+map_Kd prop_rocket_idle_d.png
