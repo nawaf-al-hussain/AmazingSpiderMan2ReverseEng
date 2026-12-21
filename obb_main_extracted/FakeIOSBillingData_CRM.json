@@ -1,0 +1,467 @@
+{
+  "products" :
+  [
+  	{
+		"content_id": "com.gameloft.AmazingSpiderMan2.iOS_suit_ultimate",
+		"title": "Ultimate_Comic_suit",
+		"description": "Ultimate Comic suit",
+		"locale": "en_US@currency=USD",
+		"price": 2.99
+	},
+	{
+		"content_id": "com.gameloft.AmazingSpiderMan2.iOS_suit_ultimate_2",
+		"title": "Ultimate_Comic_suit",
+		"description": "Ultimate Comic suit",
+		"locale": "en_US@currency=USD",
+		"price": 1.99
+	},
+	{
+		"content_id": "com.gameloft.AmazingSpiderMan2.iOS_suit_ultimate_3",
+		"title": "Ultimate_Comic_suit",
+		"description": "Ultimate Comic suit",
+		"locale": "en_US@currency=USD",
+		"price": 0.99
+	},
+	{
+		"content_id": "com.gameloft.AmazingSpiderMan2.iOS_suit_superior",
+		"title": "Superior_Spider_suit",
+		"description": "Superior Spider-Man",
+		"locale": "en_US@currency=USD",
+		"price": 4.99
+	},
+	{
+		"content_id": "com.gameloft.AmazingSpiderMan2.iOS_suit_superior_2",
+		"title": "Superior_Spider_suit",
+		"description": "Superior Spider-Man",
+		"locale": "en_US@currency=USD",
+		"price": 3.99
+	},
+	{
+		"content_id": "com.gameloft.AmazingSpiderMan2.iOS_suit_superior_3",
+		"title": "Superior_Spider_suit",
+		"description": "Superior Spider-Man",
+		"locale": "en_US@currency=USD",
+		"price": 2.99
+	},
+		{
+		"content_id": "com.gameloft.AmazingSpiderMan2.iOS_suit_superior_4",
+		"title": "Superior_Spider_suit",
+		"description": "Superior Spider-Man",
+		"locale": "en_US@currency=USD",
+		"price": 1.99
+	},
+		{
+		"content_id": "com.gameloft.AmazingSpiderMan2.iOS_suit_superior_5",
+		"title": "Superior_Spider_suit",
+		"description": "Superior Spider-Man",
+		"locale": "en_US@currency=USD",
+		"price": 0.99
+	},
+	{
+		"content_id": "com.gameloft.AmazingSpiderMan2.iOS_suit_symboite",
+		"title": "Symboite Spider-Man",
+		"description": "Symboite Spider-Man",
+		"locale": "en_US@currency=USD",
+		"price": 7.99
+	},
+	{
+		"content_id": "com.gameloft.AmazingSpiderMan2.iOS_suit_symboite_2",
+		"title": "Symboite Spider-Man",
+		"description": "Symboite Spider-Man",
+		"locale": "en_US@currency=USD",
+		"price": 4.99
+	},
+	{
+		"content_id": "com.gameloft.AmazingSpiderMan2.iOS_suit_symboite_3",
+		"title": "Symboite Spider-Man",
+		"description": "Symboite Spider-Man",
+		"locale": "en_US@currency=USD",
+		"price": 3.99
+	},
+	{
+		"content_id": "com.gameloft.AmazingSpiderMan2.iOS_suit_symboite_4",
+		"title": "Symboite Spider-Man",
+		"description": "Symboite Spider-Man",
+		"locale": "en_US@currency=USD",
+		"price": 2.99
+	},
+	{
+		"content_id": "com.gameloft.AmazingSpiderMan2.iOS_suit_symboite_5",
+		"title": "Symboite Spider-Man",
+		"description": "Symboite Spider-Man",
+		"locale": "en_US@currency=USD",
+		"price": 1.99
+	},
+	{
+		"content_id": "com.gameloft.AmazingSpiderMan2.iOS_suit_iron",
+		"title": "Iron Spider-Man",
+		"description": "Iron Spider-Man",
+		"locale": "en_US@currency=USD",
+		"price": 14.99
+	},
+	{
+		"content_id": "com.gameloft.AmazingSpiderMan2.iOS_suit_iron_2",
+		"title": "Iron Spider-Man",
+		"description": "Iron Spider-Man",
+		"locale": "en_US@currency=USD",
+		"price": 8.99
+	},
+	{
+		"content_id": "com.gameloft.AmazingSpiderMan2.iOS_suit_iron_3",
+		"title": "Iron Spider-Man",
+		"description": "Iron Spider-Man",
+		"locale": "en_US@currency=USD",
+		"price": 6.99
+	},
+	{
+		"content_id": "com.gameloft.AmazingSpiderMan2.iOS_suit_iron_4",
+		"title": "Iron Spider-Man",
+		"description": "Iron Spider-Man",
+		"locale": "en_US@currency=USD",
+		"price": 5.99
+	},
+	{
+		"content_id": "com.gameloft.AmazingSpiderMan2.iOS_suit_iron_5",
+		"title": "Iron Spider-Man",
+		"description": "Iron Spider-Man",
+		"locale": "en_US@currency=USD",
+		"price": 3.99
+	},
+	{
+		"content_id": "com.gameloft.AmazingSpiderMan2.iOS_revive",
+		"title": "Nano Structure",
+		"description": "Nano Structure",
+		"locale": "en_US@currency=USD",
+		"price": 1.99
+	},
+	{
+		"content_id": "com.gameloft.AmazingSpiderMan2.iOS_revive_2",
+		"title": "Nano Structure",
+		"description": "Nano Structure",
+		"locale": "en_US@currency=USD",
+		"price": 0.99
+	},
+	{
+		"content_id": "com.gameloft.AmazingSpiderMan2.iOS_spider_points1",
+		"title": "Few of spider points",
+		"description": "Few of Spider points",
+		"locale": "en_US@currency=USD",
+		"price": 1.99
+	},
+	{
+		"content_id": "com.gameloft.AmazingSpiderMan2.iOS_spider_points1_2",
+		"title": "Few of spider points",
+		"description": "Few of Spider points",
+		"locale": "en_US@currency=USD",
+		"price": 0.99
+	},
+	{
+		"content_id": "com.gameloft.AmazingSpiderMan2.iOS_spider_points2",
+		"title": "A handful of spider points",
+		"description": "A handful of Spider points",
+		"locale": "en_US@currency=USD",
+		"price": 4.99
+	},
+	{
+		"content_id": "com.gameloft.AmazingSpiderMan2.iOS_spider_points2_2",
+		"title": "A handful of spider points",
+		"description": "A handful of Spider points",
+		"locale": "en_US@currency=USD",
+		"price": 3.99
+	},
+	{
+		"content_id": "com.gameloft.AmazingSpiderMan2.iOS_spider_points2_3",
+		"title": "A handful of spider points",
+		"description": "A handful of Spider points",
+		"locale": "en_US@currency=USD",
+		"price": 2.99
+	},
+	{
+		"content_id": "com.gameloft.AmazingSpiderMan2.iOS_spider_points2_4",
+		"title": "A handful of spider points",
+		"description": "A handful of Spider points",
+		"locale": "en_US@currency=USD",
+		"price": 1.99
+	},
+	{
+		"content_id": "com.gameloft.AmazingSpiderMan2.iOS_spider_points3",
+		"title": "A coner of spider points",
+		"description": "A coner of spider points",
+		"locale": "en_US@currency=USD",
+		"price": 9.99
+	},
+	{
+		"content_id": "com.gameloft.AmazingSpiderMan2.iOS_spider_points3_2",
+		"title": "A coner of spider points",
+		"description": "A coner of spider points",
+		"locale": "en_US@currency=USD",
+		"price": 6.99
+	},
+	{
+		"content_id": "com.gameloft.AmazingSpiderMan2.iOS_spider_points3_3",
+		"title": "A coner of spider points",
+		"description": "A coner of spider points",
+		"locale": "en_US@currency=USD",
+		"price": 5.99
+	},
+	{
+		"content_id": "com.gameloft.AmazingSpiderMan2.iOS_spider_points3_4",
+		"title": "A coner of spider points",
+		"description": "A coner of spider points",
+		"locale": "en_US@currency=USD",
+		"price": 4.99
+	},
+	{
+		"content_id": "com.gameloft.AmazingSpiderMan2.iOS_spider_points3_5",
+		"title": "A coner of spider points",
+		"description": "A coner of spider points",
+		"locale": "en_US@currency=USD",
+		"price": 3.99
+	},
+	{
+		"content_id": "com.gameloft.AmazingSpiderMan2.iOS_spider_points4",
+		"title": "A bag of spider points",
+		"description": "A bag of spider points",
+		"locale": "en_US@currency=USD",
+		"price": 19.99
+	},
+	{
+		"content_id": "com.gameloft.AmazingSpiderMan2.iOS_spider_points4_2",
+		"title": "A bag of spider points",
+		"description": "A bag of spider points",
+		"locale": "en_US@currency=USD",
+		"price": 11.99
+	},
+	{
+		"content_id": "com.gameloft.AmazingSpiderMan2.iOS_spider_points4_3",
+		"title": "A bag of spider points",
+		"description": "A bag of spider points",
+		"locale": "en_US@currency=USD",
+		"price": 9.99
+	},
+	{
+		"content_id": "com.gameloft.AmazingSpiderMan2.iOS_spider_points4_4",
+		"title": "A bag of spider points",
+		"description": "A bag of spider points",
+		"locale": "en_US@currency=USD",
+		"price": 7.99
+	},
+	{
+		"content_id": "com.gameloft.AmazingSpiderMan2.iOS_spider_points4_5",
+		"title": "A bag of spider points",
+		"description": "A bag of spider points",
+		"locale": "en_US@currency=USD",
+		"price": 5.99
+	},
+	{
+		"content_id": "com.gameloft.AmazingSpiderMan2.iOS_spider_points5",
+		"title": "Supersized Gold Credits Pack",
+		"description": "Supersized Gold Credits Pack",
+		"locale": "en_US@currency=USD",
+		"price": 49.99
+	},
+	{
+		"content_id": "com.gameloft.AmazingSpiderMan2.iOS_spider_points5_2",
+		"title": "Supersized Gold Credits Pack",
+		"description": "Supersized Gold Credits Pack",
+		"locale": "en_US@currency=USD",
+		"price": 29.99
+	},
+	{
+		"content_id": "com.gameloft.AmazingSpiderMan2.iOS_spider_points5_3",
+		"title": "Supersized Gold Credits Pack",
+		"description": "Supersized Gold Credits Pack",
+		"locale": "en_US@currency=USD",
+		"price": 24.99
+	},
+	{
+		"content_id": "com.gameloft.AmazingSpiderMan2.iOS_spider_points5_4",
+		"title": "Supersized Gold Credits Pack",
+		"description": "Supersized Gold Credits Pack",
+		"locale": "en_US@currency=USD",
+		"price": 19.99
+	},
+	{
+		"content_id": "com.gameloft.AmazingSpiderMan2.iOS_spider_points5_5",
+		"title": "Supersized Gold Credits Pack",
+		"description": "Supersized Gold Credits Pack",
+		"locale": "en_US@currency=USD",
+		"price": 14.99
+	},
+	{
+		"content_id": "com.gameloft.AmazingSpiderMan2.iOS_spider_points6",
+		"title": "Supersized Gold Credits Pack",
+		"description": "Get a Supersized pack of gold credits.",
+		"locale": "en_US@currency=USD",
+		"price": 99.99
+	},
+	{
+		"content_id": "com.gameloft.AmazingSpiderMan2.iOS_spider_points6_2",
+		"title": "Supersized Gold Credits Pack",
+		"description": "Get a Supersized pack of gold credits.",
+		"locale": "en_US@currency=USD",
+		"price": 59.99
+	},
+	{
+		"content_id": "com.gameloft.AmazingSpiderMan2.iOS_spider_points6_3",
+		"title": "Supersized Gold Credits Pack",
+		"description": "Get a Supersized pack of gold credits.",
+		"locale": "en_US@currency=USD",
+		"price": 49.99
+	},
+	{
+		"content_id": "com.gameloft.AmazingSpiderMan2.iOS_spider_points6_4",
+		"title": "Supersized Gold Credits Pack",
+		"description": "Get a Supersized pack of gold credits.",
+		"locale": "en_US@currency=USD",
+		"price": 39.99
+	},
+	{
+		"content_id": "com.gameloft.AmazingSpiderMan2.iOS_spider_points6_5",
+		"title": "Supersized Gold Credits Pack",
+		"description": "Get a Supersized pack of gold credits.",
+		"locale": "en_US@currency=USD",
+		"price": 29.99
+	},
+	{
+		"content_id": "com.gameloft.AmazingSpiderMan2.iOS_buy_all_suit",
+		"title": "Buy all suits",
+		"description": "Buy all suits",
+		"locale": "en_US@currency=USD",
+		"price": 28.99
+	},
+	{
+		"content_id": "com.gameloft.AmazingSpiderMan2.iOS_buy_all_suit_2",
+		"title": "Buy all suits",
+		"description": "Buy all suits",
+		"locale": "en_US@currency=USD",
+		"price": 14.99
+	},
+	{
+		"content_id": "com.gameloft.AmazingSpiderMan2.iOS_buy_all_suit_3",
+		"title": "Buy all suits",
+		"description": "Buy all suits",
+		"locale": "en_US@currency=USD",
+		"price": 12.99
+	},
+	{
+		"content_id": "com.gameloft.AmazingSpiderMan2.iOS_buy_all_suit_4",
+		"title": "Buy all suits",
+		"description": "Buy all suits",
+		"locale": "en_US@currency=USD",
+		"price": 9.99
+	},
+	{
+		"content_id": "com.gameloft.AmazingSpiderMan2.iOS_buy_all_suit_5",
+		"title": "Buy all suits",
+		"description": "Buy all suits",
+		"locale": "en_US@currency=USD",
+		"price": 7.99
+	},
+	{
+		"content_id": "com.gameloft.AmazingSpiderMan2.iOS_spider_gene",
+		"title": "Spider gene",
+		"description": "recovery hp",
+		"locale": "en_US@currency=USD",
+		"price": 1.99
+	},
+	{
+		"content_id": "com.gameloft.AmazingSpiderMan2.iOS_spider_gene_2",
+		"title": "Spider gene",
+		"description": "recovery hp",
+		"locale": "en_US@currency=USD",
+		"price": 0.99
+	},
+	{
+		"content_id": "com.gameloft.AmazingSpiderMan2.iOS_ATK_Booster",
+		"title": "ATK Booster",
+		"description": "ATK Booster",
+		"locale": "en_US@currency=USD",
+		"price": 0.99
+	},
+	{
+		"content_id": "com.gameloft.AmazingSpiderMan2.iOS_DEF_Booster",
+		"title": "DEF Booster",
+		"description": "DEF Booster",
+		"locale": "en_US@currency=USD",
+		"price": 0.99
+	},
+	{
+		"content_id": "com.gameloft.AmazingSpiderMan2.iOS_Tenacity_Stimulants",
+		"title": "Tenacity Stimulants",
+		"description": "Tenacity Stimulants",
+		"locale": "en_US@currency=USD",
+		"price": 0.99
+	},
+	{
+		"content_id": "com.gameloft.AmazingSpiderMan2.iOS_suit_future",
+		"title": "Feature_Spider_suit",
+		"description": "Future Spider-Man",
+		"locale": "en_US@currency=USD",
+		"price": 4.99
+	},
+	{
+		"content_id": "com.gameloft.AmazingSpiderMan2.iOS_suit_future_2",
+		"title": "Feature_Spider_suit",
+		"description": "Future Spider-Man",
+		"locale": "en_US@currency=USD",
+		"price": 3.99
+	},
+	{
+		"content_id": "com.gameloft.AmazingSpiderMan2.iOS_suit_future_3",
+		"title": "Feature_Spider_suit",
+		"description": "Future Spider-Man",
+		"locale": "en_US@currency=USD",
+		"price": 2.99
+	},
+		{
+		"content_id": "com.gameloft.AmazingSpiderMan2.iOS_suit_future_4",
+		"title": "Feature_Spider_suit",
+		"description": "Future Spider-Man",
+		"locale": "en_US@currency=USD",
+		"price": 1.99
+	},
+		{
+		"content_id": "com.gameloft.AmazingSpiderMan2.iOS_suit_future_5",
+		"title": "Feature_Spider_suit",
+		"description": "Future Spider-Man",
+		"locale": "en_US@currency=USD",
+		"price": 0.99
+	},
+	{
+		"content_id": "com.gameloft.AmazingSpiderMan2.iOS_suit_bagman",
+		"title": "EndofEarth_Spider_suit",
+		"description": "EndofEarth_Spider_suit",
+		"locale": "en_US@currency=USD",
+		"price": 4.99
+	},
+	{
+		"content_id": "com.gameloft.AmazingSpiderMan2.iOS_suit_bagman_2",
+		"title": "EndofEarth_Spider_suit",
+		"description": "EndofEarth_Spider_suit",
+		"locale": "en_US@currency=USD",
+		"price": 3.99
+	},
+	{
+		"content_id": "com.gameloft.AmazingSpiderMan2.iOS_suit_bagman_3",
+		"title": "EndofEarth_Spider_suit",
+		"description": "EndofEarth_Spider_suit",
+		"locale": "en_US@currency=USD",
+		"price": 2.99
+	},
+	{
+		"content_id": "com.gameloft.AmazingSpiderMan2.iOS_suit_bagman_4",
+		"title": "EndofEarth_Spider_suit",
+		"description": "EndofEarth_Spider_suit",
+		"locale": "en_US@currency=USD",
+		"price": 1.99
+	},
+		{
+		"content_id": "com.gameloft.AmazingSpiderMan2.iOS_suit_bagman_5",
+		"title": "EndofEarth_Spider_suit",
+		"description": "EndofEarth_Spider_suit",
+		"locale": "en_US@currency=USD",
+		"price": 0.99
+	}
+]
+}

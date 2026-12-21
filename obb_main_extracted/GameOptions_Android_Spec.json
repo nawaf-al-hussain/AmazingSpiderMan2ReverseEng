@@ -1,0 +1,446 @@
+{
+    "header": {
+        "file_version": 5,
+        "format_version": 1,
+        "library_version": 1
+    },
+    "profiles": {
+        "DEVICE_SPEC": {
+            "defaults": [
+                {
+                    "Default": [
+                        [
+                            "VoxUseAudioTrack",
+                            false,
+                            "Force VOX to use AudioTrack driver",
+                            "[;]"
+                        ]
+                    ]
+                }
+            ],
+            "selection": [
+                {
+                    "XPERIA_E1": [
+                        [
+                            [
+                                "MANUF=Sony"
+                            ],
+                            [
+                                "MODEL=D2004"
+                            ]
+                        ],
+                        [
+                            [
+                                "MANUF=Sony"
+                            ],
+                            [
+                                "MODEL=D2005"
+                            ]
+                        ],
+                        [
+                            [
+                                "MANUF=Sony"
+                            ],
+                            [
+                                "MODEL=D2105"
+                            ]
+                        ]
+                    ]
+                }
+            ],
+            "overrides": {
+                "XPERIA_E1": {
+                    "VoxUseAudioTrack": true
+                }
+            },
+            "priority": []
+        },
+        "GPU_SPEC": {
+            "defaults": [
+                {
+                    "Default": [
+                        [
+                            "VertexUsage",
+                            "EBU_DYNAMIC",
+                            "Vertex Usage: EBU_DYNAMIC EBU_STATIC",
+                            "[;]"
+                        ],
+                        [
+                            "IndexUsage",
+                            "EBU_DYNAMIC",
+                            "Index Usage: EBU_DYNAMIC EBU_STATIC EBU_NONE",
+                            "[;]"
+                        ],
+                        [
+                            "IndexBufferInitialSize",
+                            32,
+                            "Index Buffer Initial Size: 8, 16, 32",
+                            "[8;32]"
+                        ],
+                        [
+                            "ForceVertexBufferSize",
+                            0,
+                            "Some GPU has limitation on Vertex/Index buffer size, this is to reduce the number",
+                            "[0;16]"
+                        ],
+                        [
+                            "ForceIndexBufferSize",
+                            0,
+                            "Some GPU has limitation on Vertex/Index buffer size, this is to reduce the number",
+                            "[0;16]"
+                        ],
+                        [
+                            "ForceDisableShadow",
+                            false,
+                            "Force disable shadow on problematic devices: Mali-400 for example",
+                            "[;]"
+                        ],
+                        [
+                            "ForceDisableMotionBlur",
+                            false,
+                            "Force disable Motion Blur on problematic devices: Mali-400, Tegra for example",
+                            "[;]"
+                        ],
+                        [
+                            "ForceEnableRenderTargetUsage",
+                            false,
+                            "Force Enable RTA on problematic devices: Tegra for example",
+                            "[;]"
+                        ],
+                        [
+                            "ForceShaderPVR54X",
+                            false,
+                            "Force to add macro Shader_PVR54X into shader definition",
+                            "[;]"
+                        ]
+                    ]
+                }
+            ],
+            "selection": [
+                {
+                    "GPU_MALI_4X_LOW": [
+                        [
+                            [
+                                "GPU$$Mali-400"
+                            ],
+                            [
+                                "CORES<=2"
+                            ]
+                        ],
+                        [
+                            [
+                                "GPU$$Mali-400"
+                            ],
+                            [
+                                "GPU!$MP"
+                            ]
+                        ]
+                    ]
+                },
+				{
+                    "GPU_MALI_4X_LOW_DYNAMIC": [
+                        [
+                            [
+                                "GPU$$Mali-400"
+                            ],
+                            [
+                                "MODEL$$ME172V"
+                            ]
+                        ]
+                    ]
+                },
+                {
+                    "GPU_MALI_4X": [
+                        [
+                            [
+                                "GPU$$Mali"
+                            ],
+                            [
+                                "GPU$$400"
+                            ],
+                            [
+                                "CORES>2"
+                            ],
+                            [
+                                "GPU$$MP"
+                            ]
+                        ],
+                        [
+                            [
+                                "GPU$$Mali"
+                            ],
+                            [
+                                "GPU$$450"
+                            ]
+                        ]
+                    ]
+                },
+                {
+                    "GPU_MALI": [
+                        [
+                            [
+                                "GPU$$Mali"
+                            ]
+                        ]
+                    ]
+                },
+                {
+                    "GPU_ADRENO_20X": [
+                        [
+                            [
+                                "GPU$$Adreno"
+                            ],
+                            [
+                                "GPU$$200"
+                            ]
+                        ],
+                        [
+                            [
+                                "GPU$$Adreno"
+                            ],
+                            [
+                                "GPU$$203"
+                            ]
+                        ],
+                        [
+                            [
+                                "GPU$$Adreno"
+                            ],
+                            [
+                                "GPU$$205"
+                            ]
+                        ],
+                        [
+                            [
+                                "GPU$$AMD"
+                            ],
+                            [
+                                "GPU$$Z430"
+                            ]
+                        ]
+                    ]
+                },
+                {
+                    "GPU_ADRENO_22X": [
+                        [
+                            [
+                                "GPU$$Adreno"
+                            ],
+                            [
+                                "GPU$$220"
+                            ]
+                        ],
+                        [
+                            [
+                                "GPU$$Adreno"
+                            ],
+                            [
+                                "GPU$$225"
+                            ]
+                        ]
+                    ]
+                },
+                {
+                    "GPU_ADRENO_30X": [
+                        [
+                            [
+                                "GPU$$Adreno"
+                            ],
+                            [
+                                "GPU$$302"
+                            ]
+                        ],
+                        [
+                            [
+                                "GPU$$Adreno"
+                            ],
+                            [
+                                "GPU$$305"
+                            ]
+                        ]
+                    ]
+                },
+                {
+                    "GPU_ADRENO": [
+                        [
+                            [
+                                "GPU$$Adreno"
+                            ]
+                        ]
+                    ]
+                },
+                {
+                    "GPU_POWERVR540": [
+                        [
+                            [
+                                "GPU$$PowerVR"
+                            ],
+                            [
+                                "GPU$$540"
+                            ]
+                        ],
+						[
+                            [
+                                "GPU$$PowerVR"
+                            ],
+                            [
+                                "GPU$$544"
+                            ]
+                        ]
+                    ]
+                },
+                {
+                    "GPU_POWERVR": [
+                        [
+                            [
+                                "GPU$$PowerVR"
+                            ]
+                        ]
+                    ]
+                },
+                {
+                    "GPU_NVIDIA_TEGRA2X_3X": [
+                        [
+                            [
+                                "GPU$$NVIDIA"
+                            ],
+                            [
+                                "CORES<4"
+                            ]
+                        ],
+                        [
+                            [
+                                "GPU$$NVIDIA"
+                            ],
+                            [
+                                "GPU$$Tegra 3"
+                            ]
+                        ]
+                    ]
+                },
+                {
+                    "GPU_NVIDIA": [
+                        [
+                            [
+                                "GPU$$NVIDIA"
+                            ]
+                        ],
+                        [
+                            [
+                                "GPU$$Tegra"
+                            ]
+                        ]
+                    ]
+                },
+                {
+                    "GPU_INTEL": [
+                        [
+                            [
+                                "GPU$$Intel"
+                            ]
+                        ]
+                    ]
+                },
+                {
+                    "GPU_VIDEOCORE4": [
+                        [
+                            [
+                                "GPU$$VideoCore IV"
+                            ]
+                        ]
+                    ]
+                },
+                {
+                    "GPU_GC1000_T230": [
+                        [
+                            [
+                                "GPU$$GC1000"
+                            ],
+							[
+                                "MODEL$$SM-T230"
+                            ]
+                        ]
+                    ]
+                }
+            ],
+            "overrides": {
+                "GPU_MALI_4X_LOW": {
+                    "IndexBufferInitialSize": 16,
+                    "ForceVertexBufferSize": 8,
+                    "ForceIndexBufferSize": 5,
+                    "ForceDisableShadow": true,
+                    "ForceDisableMotionBlur": true,
+                    "IndexUsage": "EBU_NONE"
+                },
+				"GPU_MALI_4X_LOW_DYNAMIC": {
+                    "IndexBufferInitialSize": 8,
+                    "ForceVertexBufferSize": 5,
+                    "ForceIndexBufferSize": 6,
+                    "ForceDisableShadow": true,
+                    "ForceDisableMotionBlur": true
+                },
+                "GPU_MALI_4X": {
+                    "ForceVertexBufferSize": 10,
+                    "ForceIndexBufferSize": 6,
+                    "IndexBufferInitialSize": 16,
+                    "ForceDisableShadow": true,
+                    "ForceDisableMotionBlur": true,
+                    "IndexUsage": "EBU_NONE"
+                },
+                "GPU_MALI": {
+                    "IndexUsage": "EBU_NONE"
+                },
+                "GPU_ADRENO_20X": {
+                    "IndexBufferInitialSize": 8,
+                    "ForceDisableShadow": true,
+                    "ForceVertexBufferSize": 5,
+                    "ForceIndexBufferSize": 6
+                },
+                "GPU_ADRENO_22X": {
+                    "IndexBufferInitialSize": 8,
+                    "ForceDisableShadow": true,
+                    "ForceVertexBufferSize": 5,
+                    "ForceIndexBufferSize": 8
+                },
+                "GPU_ADRENO_30X": {
+                    "IndexBufferInitialSize": 8,
+                    "ForceVertexBufferSize": 6,
+                    "ForceIndexBufferSize": 8,
+                    "ForceDisableShadow": true,
+                    "ForceDisableMotionBlur": true,
+					"IndexUsage": "EBU_NONE"
+                },
+                "GPU_ADRENO": {
+                },
+                "GPU_POWERVR540": {
+                    "ForceDisableShadow": true,
+					"ForceShaderPVR54X": true
+                },
+                "GPU_POWERVR": {},
+                "GPU_NVIDIA_TEGRA2X_3X": {
+                    "ForceDisableShadow": true,
+                    "ForceDisableMotionBlur": true,
+                    "ForceEnableRenderTargetUsage" : true
+                },
+                "GPU_NVIDIA": {
+                    "ForceDisableShadow": true,
+                    "ForceDisableMotionBlur": true,
+                    "ForceEnableRenderTargetUsage" : true
+                },
+                "GPU_INTEL": {},
+                "GPU_VIDEOCORE4": {
+                    "ForceDisableShadow": true,
+                    "ForceDisableMotionBlur": true,
+                    "ForceEnableRenderTargetUsage" : false,
+					"IndexBufferInitialSize": 8,
+                    "ForceVertexBufferSize": 5,
+                    "ForceIndexBufferSize": 8
+                },
+                "GPU_GC1000_T230": {
+                    "IndexUsage": "EBU_NONE"
+                }
+            },
+            "priority": []
+        }
+    }
+}

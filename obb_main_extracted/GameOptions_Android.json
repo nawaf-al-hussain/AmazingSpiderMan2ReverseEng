@@ -1,0 +1,3410 @@
+{
+    "header" : {
+        "file_version" : 14,
+        "format_version" : 1,
+        "library_version" : 1
+    },
+    "profiles" : {
+        "ColorCorrection" : {
+            "defaults" : [
+                {
+                    "Default" : [
+                        [
+                            "CC_Tags",
+                            "UIMatrix 3DMatrix MCMatrix"
+                        ],
+                        [
+                            "UIMatrix_Saturation",
+                            1.0,
+                            "UIMatrix Saturation",
+                            "[0;1]"
+                        ],
+                        [
+                            "UIMatrix_Contrast",
+                            1.0,
+                            "UIMatrix Contrast",
+                            "[0;1]"
+                        ],
+                        [
+                            "UIMatrix_SaturationRed",
+                            0.0,
+                            "UIMatrix SaturationRed",
+                            "[-1;1]"
+                        ],
+                        [
+                            "UIMatrix_SaturationGreen",
+                            0.0,
+                            "UIMatrix SaturationGreen",
+                            "[-1;1]"
+                        ],
+                        [
+                            "UIMatrix_SaturationBlue",
+                            0.0,
+                            "UIMatrix SaturationBlue",
+                            "[-1;1]"
+                        ],
+                        [
+                            "UIMatrix_ColorOffsetRed",
+                            0.0,
+                            "UIMatrix ColorOffsetRed",
+                            "[-1;1]"
+                        ],
+                        [
+                            "UIMatrix_ColorOffsetGreen",
+                            0.0,
+                            "UIMatrix ColorOffsetGreen",
+                            "[-1;1]"
+                        ],
+                        [
+                            "UIMatrix_ColorOffsetBlue",
+                            0.0,
+                            "UIMatrix ColorOffsetBlue",
+                            "[-1;1]"
+                        ],
+                        [
+                            "UIMatrix_BrightnessRed",
+                            0.0,
+                            "UIMatrix BrightnessRed",
+                            "[-1;1]"
+                        ],
+                        [
+                            "UIMatrix_BrightnessGreen",
+                            0.0,
+                            "UIMatrix BrightnessGreen",
+                            "[-1;1]"
+                        ],
+                        [
+                            "UIMatrix_BrightnessBlue",
+                            0.0,
+                            "UIMatrix BrightnessBlue",
+                            "[-1;1]"
+                        ],
+                        [
+                            "UIMatrix_Brightness",
+                            1.0,
+                            "UIMatrix Brightness",
+                            "[0;1]"
+                        ],
+                        [
+                            "3DMatrix_Saturation",
+                            1.0,
+                            "3DMatrix Saturation",
+                            "[0;1]"
+                        ],
+                        [
+                            "3DMatrix_Contrast",
+                            1.0,
+                            "3DMatrix Contrast",
+                            "[0;1]"
+                        ],
+                        [
+                            "3DMatrix_SaturationRed",
+                            0.0,
+                            "3DMatrix SaturationRed",
+                            "[-1;1]"
+                        ],
+                        [
+                            "3DMatrix_SaturationGreen",
+                            0.0,
+                            "3DMatrix SaturationGreen",
+                            "[-1;1]"
+                        ],
+                        [
+                            "3DMatrix_SaturationBlue",
+                            0.0,
+                            "3DMatrix SaturationBlue",
+                            "[-1;1]"
+                        ],
+                        [
+                            "3DMatrix_ColorOffsetRed",
+                            0.0,
+                            "3DMatrix ColorOffsetRed",
+                            "[-1;1]"
+                        ],
+                        [
+                            "3DMatrix_ColorOffsetGreen",
+                            0.0,
+                            "3DMatrix ColorOffsetGreen",
+                            "[-1;1]"
+                        ],
+                        [
+                            "3DMatrix_ColorOffsetBlue",
+                            0.0,
+                            "3DMatrix ColorOffsetBlue",
+                            "[-1;1]"
+                        ],
+                        [
+                            "3DMatrix_BrightnessRed",
+                            0.0,
+                            "3DMatrix BrightnessRed",
+                            "[-1;1]"
+                        ],
+                        [
+                            "3DMatrix_BrightnessGreen",
+                            0.0,
+                            "3DMatrix BrightnessGreen",
+                            "[-1;1]"
+                        ],
+                        [
+                            "3DMatrix_BrightnessBlue",
+                            0.0,
+                            "3DMatrix BrightnessBlue",
+                            "[-1;1]"
+                        ],
+                        [
+                            "3DMatrix_Brightness",
+                            1.0,
+                            "3DMatrix Brightness",
+                            "[0;1]"
+                        ],
+                        [
+                            "MCMatrix_Saturation",
+                            1.0,
+                            "MCMatrix Saturation",
+                            "[0;1]"
+                        ],
+                        [
+                            "MCMatrix_Contrast",
+                            1.0,
+                            "MCMatrix Contrast",
+                            "[0;1]"
+                        ],
+                        [
+                            "MCMatrix_SaturationRed",
+                            0.0,
+                            "MCMatrix SaturationRed",
+                            "[-1;1]"
+                        ],
+                        [
+                            "MCMatrix_SaturationGreen",
+                            0.0,
+                            "MCMatrix SaturationGreen",
+                            "[-1;1]"
+                        ],
+                        [
+                            "MCMatrix_SaturationBlue",
+                            0.0,
+                            "MCMatrix SaturationBlue",
+                            "[-1;1]"
+                        ],
+                        [
+                            "MCMatrix_ColorOffsetRed",
+                            0.0,
+                            "MCMatrix ColorOffsetRed",
+                            "[-1;1]"
+                        ],
+                        [
+                            "MCMatrix_ColorOffsetGreen",
+                            0.0,
+                            "MCMatrix ColorOffsetGreen",
+                            "[-1;1]"
+                        ],
+                        [
+                            "MCMatrix_ColorOffsetBlue",
+                            0.0,
+                            "MCMatrix ColorOffsetBlue",
+                            "[-1;1]"
+                        ],
+                        [
+                            "MCMatrix_BrightnessRed",
+                            0.0,
+                            "MCMatrix BrightnessRed",
+                            "[-1;1]"
+                        ],
+                        [
+                            "MCMatrix_BrightnessGreen",
+                            0.0,
+                            "MCMatrix BrightnessGreen",
+                            "[-1;1]"
+                        ],
+                        [
+                            "MCMatrix_BrightnessBlue",
+                            0.0,
+                            "MCMatrix BrightnessBlue",
+                            "[-1;1]"
+                        ],
+                        [
+                            "MCMatrix_Brightness",
+                            1.0,
+                            "MCMatrix Brightness",
+                            "[0;1]"
+                        ]
+                    ]
+                }
+            ],
+            "selection" : [
+                {
+                    "GTi9100" : [
+                        [
+                            [
+                                "MANUF=samsung"
+                            ],
+                            [
+                                "MODEL=GT-I9100"
+                            ]
+                        ],
+                        [
+                            [
+                                "MANUF=samsung"
+                            ],
+                            [
+                                "MODEL=GT-I9100G"
+                            ]
+                        ]
+                    ]
+                },
+                {
+                    "GTi9505" : [
+                        [
+                            [
+                                "MANUF=samsung"
+                            ],
+                            [
+                                "MODEL=GT-I9500"
+                            ]
+                        ],
+                        [
+                            [
+                                "MANUF=samsung"
+                            ],
+                            [
+                                "MODEL=GT-I9505"
+                            ]
+                        ],
+                        [
+                            [
+                                "MANUF=samsung"
+                            ],
+                            [
+                                "MODEL=GT-I9505G"
+                            ]
+                        ]
+                    ]
+                },
+                {
+                    "KF_HD89" : [
+                        [
+                            [
+                                "MANUF=Amazon"
+                            ],
+                            [
+                                "MODEL=Kindle Fire HD"
+                            ]
+                        ]
+                    ]
+                },
+                {
+                    "Nexus4" : [
+                        [
+                            [
+                                "MANUF=LGE"
+                            ],
+                            [
+                                "MODEL=Nexus 4"
+                            ]
+                        ]
+                    ]
+                },
+                {
+                    "P3100" : [
+                        [
+                            [
+                                "MANUF=samsung"
+                            ],
+                            [
+                                "MODEL=GT-P3100"
+                            ]
+                        ]
+                    ]
+                },
+                {
+                    "S3_PAR" : [
+                        [
+                            [
+                                "MANUF=samsung"
+                            ],
+                            [
+                                "MODEL=GT-I9300"
+                            ]
+                        ],
+                        [
+                            [
+                                "MANUF=samsung"
+                            ],
+                            [
+                                "MODEL=GT-I9300T"
+                            ]
+                        ]
+                    ]
+                },
+                {
+                    "N9005" : [
+                        [
+                            [
+                                "MANUF=samsung"
+                            ],
+                            [
+                                "MODEL=SM-N900R4"
+                            ]
+                        ]
+                    ]
+                }
+            ],
+            "overrides" : {
+                "G900" : {
+                    "UIMatrix_Saturation" : 0.69,
+                    "UIMatrix_SaturationRed" : 0.11,
+                    "UIMatrix_BrightnessBlue" : 0.13,
+                    "3DMatrix_Contrast" : 1.02,
+                    "3DMatrix_SaturationRed" : -0.05,
+                    "3DMatrix_SaturationGreen" : -0.11,
+                    "3DMatrix_SaturationBlue" : -0.04,
+                    "3DMatrix_ColorOffsetRed" : -0.02,
+                    "3DMatrix_BrightnessRed" : -0.21,
+                    "3DMatrix_BrightnessGreen" : -0.15,
+                    "3DMatrix_BrightnessBlue" : -0.1,
+                    "3DMatrix_Brightness" : 1.1,
+                    "MCMatrix_SaturationRed" : -0.05,
+                    "MCMatrix_SaturationGreen" : 0.1,
+                    "MCMatrix_SaturationBlue" : -0.03,
+                    "MCMatrix_ColorOffsetRed" : 0.1,
+                    "MCMatrix_BrightnessRed" : -0.09,
+                    "MCMatrix_BrightnessGreen" : -0.06,
+                    "MCMatrix_BrightnessBlue" : 0.02,
+                    "MCMatrix_Brightness" : 0.95
+                },
+                "GTi9100" : {
+                    "UIMatrix_Saturation" : 0.65,
+                    "UIMatrix_Contrast" : 1.075,
+                    "UIMatrix_SaturationRed" : -0.15,
+                    "UIMatrix_SaturationBlue" : 0.01,
+                    "UIMatrix_ColorOffsetRed" : -0.05,
+                    "UIMatrix_BrightnessRed" : 0.21,
+                    "UIMatrix_BrightnessGreen" : -0.1,
+                    "UIMatrix_BrightnessBlue" : -0.02,
+                    "UIMatrix_Brightness" : 1.2,
+                    "3DMatrix_Saturation" : 0.69,
+                    "3DMatrix_SaturationRed" : -0.08,
+                    "3DMatrix_SaturationGreen" : -0.12,
+                    "3DMatrix_SaturationBlue" : -0.12,
+                    "3DMatrix_ColorOffsetRed" : -0.08,
+                    "3DMatrix_ColorOffsetGreen" : -0.01,
+                    "3DMatrix_BrightnessRed" : -0.06,
+                    "3DMatrix_BrightnessGreen" : -0.22,
+                    "3DMatrix_BrightnessBlue" : -0.23,
+                    "3DMatrix_Brightness" : 1.3,
+                    "MCMatrix_Saturation" : 0.94,
+                    "MCMatrix_SaturationRed" : -0.15,
+                    "MCMatrix_SaturationGreen" : -0.18,
+                    "MCMatrix_SaturationBlue" : -0.32,
+                    "MCMatrix_ColorOffsetRed" : 0.09,
+                    "MCMatrix_ColorOffsetGreen" : -0.01,
+                    "MCMatrix_ColorOffsetBlue" : 0.11,
+                    "MCMatrix_BrightnessRed" : -0.27,
+                    "MCMatrix_BrightnessGreen" : -0.05,
+                    "MCMatrix_BrightnessBlue" : -0.05,
+                    "MCMatrix_Brightness" : 1.25
+                },
+                "GTI9300" : {
+                    "UIMatrix_Saturation" : 0.6,
+                    "UIMatrix_Contrast" : 1.05,
+                    "UIMatrix_SaturationRed" : 0.23,
+                    "UIMatrix_SaturationGreen" : -0.1,
+                    "UIMatrix_SaturationBlue" : -0.06,
+                    "UIMatrix_BrightnessRed" : -0.29,
+                    "UIMatrix_BrightnessGreen" : -0.18,
+                    "UIMatrix_Brightness" : 1.25,
+                    "3DMatrix_SaturationRed" : -0.25,
+                    "3DMatrix_SaturationGreen" : -0.13,
+                    "3DMatrix_SaturationBlue" : -0.2,
+                    "3DMatrix_ColorOffsetRed" : 0.03,
+                    "3DMatrix_ColorOffsetGreen" : -0.02,
+                    "3DMatrix_ColorOffsetBlue" : -0.07,
+                    "3DMatrix_BrightnessRed" : -0.04,
+                    "3DMatrix_BrightnessGreen" : -0.2,
+                    "3DMatrix_Brightness" : 1.35,
+                    "MCMatrix_Saturation" : 0.9,
+                    "MCMatrix_Contrast" : 1.04,
+                    "MCMatrix_SaturationRed" : 0.11,
+                    "MCMatrix_SaturationGreen" : 0.04,
+                    "MCMatrix_SaturationBlue" : 0.06,
+                    "MCMatrix_ColorOffsetRed" : 0.07,
+                    "MCMatrix_ColorOffsetGreen" : 0.04,
+                    "MCMatrix_ColorOffsetBlue" : -0.01,
+                    "MCMatrix_BrightnessRed" : -0.12,
+                    "MCMatrix_BrightnessGreen" : -0.03,
+                    "MCMatrix_BrightnessBlue" : 0.02,
+                    "MCMatrix_Brightness" : 1.1
+                },
+                "GTi9505" : {
+                    "UIMatrix_Saturation" : 0.88,
+                    "UIMatrix_Contrast" : 1.05,
+                    "UIMatrix_SaturationRed" : -0.05,
+                    "UIMatrix_SaturationGreen" : -0.1,
+                    "UIMatrix_SaturationBlue" : -0.06,
+                    "UIMatrix_ColorOffsetRed" : -0.01,
+                    "UIMatrix_BrightnessRed" : -0.14,
+                    "UIMatrix_BrightnessGreen" : -0.08,
+                    "UIMatrix_BrightnessBlue" : -0.09,
+                    "UIMatrix_Brightness" : 1.25,
+                    "3DMatrix_Contrast" : 1.02,
+                    "3DMatrix_SaturationRed" : -0.1,
+                    "3DMatrix_SaturationGreen" : -0.1,
+                    "3DMatrix_SaturationBlue" : -0.07,
+                    "3DMatrix_ColorOffsetRed" : -0.05,
+                    "3DMatrix_ColorOffsetGreen" : -0.05,
+                    "3DMatrix_ColorOffsetBlue" : -0.1,
+                    "3DMatrix_BrightnessRed" : -0.05,
+                    "3DMatrix_BrightnessGreen" : -0.03,
+                    "3DMatrix_BrightnessBlue" : -0.01,
+                    "3DMatrix_Brightness" : 1.3,
+                    "MCMatrix_Contrast" : 1.02,
+                    "MCMatrix_SaturationRed" : 0.03,
+                    "MCMatrix_ColorOffsetRed" : 0.05,
+                    "MCMatrix_ColorOffsetBlue" : 0.02,
+                    "MCMatrix_BrightnessRed" : -0.09,
+                    "MCMatrix_BrightnessGreen" : 0.04,
+                    "MCMatrix_BrightnessBlue" : 0.11
+                },
+                "GTi9505_NoCC" : {
+                    "UIMatrix_Saturation" : 0.88,
+                    "UIMatrix_Contrast" : 1.05,
+                    "UIMatrix_SaturationRed" : -0.05,
+                    "UIMatrix_SaturationGreen" : -0.1,
+                    "UIMatrix_SaturationBlue" : -0.06,
+                    "UIMatrix_ColorOffsetRed" : -0.01,
+                    "UIMatrix_BrightnessRed" : -0.14,
+                    "UIMatrix_BrightnessGreen" : -0.08,
+                    "UIMatrix_BrightnessBlue" : -0.09,
+                    "UIMatrix_Brightness" : 1.25
+                },
+                "KF_HD89" : {
+                    "UIMatrix_Saturation" : 0.82,
+                    "UIMatrix_SaturationRed" : 0.17,
+                    "UIMatrix_SaturationGreen" : -0.1,
+                    "UIMatrix_SaturationBlue" : 0.04,
+                    "UIMatrix_ColorOffsetRed" : 0.06,
+                    "UIMatrix_ColorOffsetBlue" : 0.09,
+                    "UIMatrix_BrightnessRed" : -0.05,
+                    "UIMatrix_BrightnessBlue" : 0.05,
+                    "3DMatrix_Saturation" : 0.9,
+                    "3DMatrix_Contrast" : 0.98,
+                    "3DMatrix_SaturationRed" : 0.16,
+                    "3DMatrix_SaturationGreen" : -0.1,
+                    "3DMatrix_SaturationBlue" : 0.15,
+                    "3DMatrix_ColorOffsetRed" : 0.01,
+                    "3DMatrix_ColorOffsetGreen" : 0.02,
+                    "3DMatrix_ColorOffsetBlue" : 0.03,
+                    "3DMatrix_BrightnessRed" : -0.09,
+                    "3DMatrix_BrightnessGreen" : 0.04,
+                    "3DMatrix_BrightnessBlue" : 0.05
+                },
+                "N9005" : {
+                    "UIMatrix_Saturation" : 0.8,
+                    "UIMatrix_Contrast" : 1.075,
+                    "UIMatrix_SaturationRed" : -0.11,
+                    "UIMatrix_SaturationGreen" : -0.1,
+                    "UIMatrix_SaturationBlue" : 0.1,
+                    "UIMatrix_ColorOffsetRed" : -0.05,
+                    "UIMatrix_ColorOffsetGreen" : -0.05,
+                    "UIMatrix_BrightnessRed" : 0.03,
+                    "UIMatrix_BrightnessBlue" : -0.04,
+                    "UIMatrix_Brightness" : 0.95,
+                    "3DMatrix_Saturation" : 0.8,
+                    "3DMatrix_Contrast" : 1.03,
+                    "3DMatrix_SaturationBlue" : 0.08,
+                    "3DMatrix_ColorOffsetRed" : 0.02,
+                    "3DMatrix_ColorOffsetGreen" : -0.01,
+                    "3DMatrix_BrightnessRed" : -0.05,
+                    "3DMatrix_BrightnessBlue" : 0.05,
+                    "3DMatrix_Brightness" : 1.05,
+                    "MCMatrix_Contrast" : 1.04,
+                    "MCMatrix_SaturationRed" : 0.08,
+                    "MCMatrix_SaturationGreen" : -0.15,
+                    "MCMatrix_SaturationBlue" : 0.21,
+                    "MCMatrix_ColorOffsetRed" : -0.02,
+                    "MCMatrix_ColorOffsetGreen" : -0.02,
+                    "MCMatrix_ColorOffsetBlue" : -0.04,
+                    "MCMatrix_BrightnessRed" : -0.17,
+                    "MCMatrix_BrightnessBlue" : -0.15
+                },
+                "N9005_NoCC" : {
+                    "UIMatrix_Saturation" : 0.8,
+                    "UIMatrix_Contrast" : 1.075,
+                    "UIMatrix_SaturationRed" : -0.11,
+                    "UIMatrix_SaturationGreen" : -0.1,
+                    "UIMatrix_SaturationBlue" : 0.1,
+                    "UIMatrix_ColorOffsetRed" : -0.05,
+                    "UIMatrix_ColorOffsetGreen" : -0.05,
+                    "UIMatrix_BrightnessRed" : 0.03,
+                    "UIMatrix_BrightnessBlue" : -0.04,
+                    "UIMatrix_Brightness" : 0.95
+                },
+                "Nexus4" : {
+                    "UIMatrix_SaturationRed" : 0.06,
+                    "UIMatrix_SaturationGreen" : -0.05,
+                    "UIMatrix_SaturationBlue" : -0.09,
+                    "UIMatrix_ColorOffsetRed" : -0.03,
+                    "UIMatrix_ColorOffsetBlue" : -0.04,
+                    "UIMatrix_BrightnessRed" : 0.13,
+                    "UIMatrix_Brightness" : 1.15,
+                    "3DMatrix_Saturation" : 1.1,
+                    "3DMatrix_Contrast" : 0.95,
+                    "3DMatrix_SaturationRed" : 0.06,
+                    "3DMatrix_SaturationGreen" : -0.05,
+                    "3DMatrix_SaturationBlue" : -0.09,
+                    "3DMatrix_ColorOffsetRed" : -0.05,
+                    "3DMatrix_ColorOffsetBlue" : -0.04,
+                    "3DMatrix_BrightnessRed" : 0.1,
+                    "3DMatrix_BrightnessGreen" : 0.1,
+                    "3DMatrix_BrightnessBlue" : 0.1,
+                    "3DMatrix_Brightness" : 1.25,
+                    "MCMatrix_Contrast" : 1.02,
+                    "MCMatrix_BrightnessRed" : -0.05,
+                    "MCMatrix_BrightnessGreen" : -0.12,
+                    "MCMatrix_BrightnessBlue" : -0.12
+                },
+                "Nexus7" : {
+                    "UIMatrix_Saturation" : 0.97,
+                    "UIMatrix_Contrast" : 0.95,
+                    "UIMatrix_ColorOffsetRed" : 0.04,
+                    "UIMatrix_ColorOffsetBlue" : 0.02,
+                    "UIMatrix_BrightnessRed" : -0.02,
+                    "UIMatrix_Brightness" : 0.92,
+                    "3DMatrix_Contrast" : 0.96,
+                    "3DMatrix_SaturationRed" : 0.02,
+                    "3DMatrix_ColorOffsetBlue" : -0.04,
+                    "3DMatrix_BrightnessBlue" : -0.03,
+                    "3DMatrix_Brightness" : 1.2,
+                    "MCMatrix_Contrast" : 0.97,
+                    "MCMatrix_SaturationRed" : -0.07,
+                    "MCMatrix_SaturationGreen" : -0.02,
+                    "MCMatrix_ColorOffsetRed" : -0.01
+                },
+                "P3100" : {
+                    "UIMatrix_Saturation" : 0.95,
+                    "UIMatrix_Contrast" : 0.8,
+                    "UIMatrix_SaturationRed" : -0.02,
+                    "UIMatrix_SaturationGreen" : 0.12,
+                    "UIMatrix_SaturationBlue" : 0.07,
+                    "UIMatrix_ColorOffsetRed" : 0.05,
+                    "UIMatrix_ColorOffsetGreen" : 0.06,
+                    "UIMatrix_ColorOffsetBlue" : 0.05,
+                    "UIMatrix_BrightnessRed" : 0.05,
+                    "UIMatrix_BrightnessGreen" : 0.11,
+                    "UIMatrix_BrightnessBlue" : 0.06,
+                    "UIMatrix_Brightness" : 1.1,
+                    "3DMatrix_Contrast" : 1.05,
+                    "3DMatrix_SaturationBlue" : 0.05,
+                    "3DMatrix_ColorOffsetRed" : 0.05,
+                    "3DMatrix_BrightnessGreen" : 0.05,
+                    "3DMatrix_BrightnessBlue" : 0.05,
+                    "MCMatrix_Contrast" : 0.97,
+                    "MCMatrix_SaturationRed" : 0.05,
+                    "MCMatrix_BrightnessRed" : 0.04
+                },
+                "P600" : {
+                    "UIMatrix_Contrast" : 0.95,
+                    "UIMatrix_SaturationRed" : -0.19,
+                    "UIMatrix_ColorOffsetRed" : 0.11,
+                    "UIMatrix_BrightnessRed" : -0.06,
+                    "UIMatrix_Brightness" : 1.1,
+                    "3DMatrix_SaturationRed" : 0.01,
+                    "3DMatrix_SaturationGreen" : -0.04,
+                    "3DMatrix_SaturationBlue" : -0.04,
+                    "3DMatrix_ColorOffsetGreen" : 0.01,
+                    "3DMatrix_Brightness" : 1.15,
+                    "MCMatrix_Contrast" : 1.025,
+                    "MCMatrix_SaturationRed" : -0.02,
+                    "MCMatrix_SaturationBlue" : -0.1,
+                    "MCMatrix_BrightnessRed" : 0.1,
+                    "MCMatrix_BrightnessGreen" : -0.09,
+                    "MCMatrix_BrightnessBlue" : 0.05
+                },
+                "S3_New" : {
+                    "UIMatrix_Saturation" : 0.6,
+                    "UIMatrix_Contrast" : 1.05,
+                    "UIMatrix_SaturationRed" : 0.23,
+                    "UIMatrix_SaturationGreen" : -0.1,
+                    "UIMatrix_SaturationBlue" : -0.06,
+                    "UIMatrix_BrightnessRed" : -0.29,
+                    "UIMatrix_BrightnessGreen" : -0.18,
+                    "UIMatrix_Brightness" : 1.25,
+                    "3DMatrix_SaturationRed" : -0.25,
+                    "3DMatrix_SaturationGreen" : -0.13,
+                    "3DMatrix_SaturationBlue" : -0.2,
+                    "3DMatrix_ColorOffsetRed" : 0.03,
+                    "3DMatrix_ColorOffsetGreen" : -0.02,
+                    "3DMatrix_ColorOffsetBlue" : -0.07,
+                    "3DMatrix_BrightnessRed" : -0.04,
+                    "3DMatrix_BrightnessGreen" : -0.2,
+                    "3DMatrix_Brightness" : 1.35,
+                    "MCMatrix_Saturation" : 0.9,
+                    "MCMatrix_Contrast" : 1.04,
+                    "MCMatrix_SaturationRed" : 0.11,
+                    "MCMatrix_SaturationGreen" : 0.04,
+                    "MCMatrix_SaturationBlue" : 0.06,
+                    "MCMatrix_ColorOffsetRed" : 0.07,
+                    "MCMatrix_ColorOffsetGreen" : 0.04,
+                    "MCMatrix_ColorOffsetBlue" : -0.01,
+                    "MCMatrix_BrightnessRed" : -0.12,
+                    "MCMatrix_BrightnessGreen" : -0.03,
+                    "MCMatrix_BrightnessBlue" : 0.02,
+                    "MCMatrix_Brightness" : 1.1
+                },
+                "S3_PAR" : {
+                    "UIMatrix_Saturation" : 0.6,
+                    "UIMatrix_Contrast" : 1.05,
+                    "UIMatrix_SaturationRed" : 0.23,
+                    "UIMatrix_SaturationGreen" : -0.1,
+                    "UIMatrix_SaturationBlue" : -0.06,
+                    "UIMatrix_BrightnessRed" : -0.29,
+                    "UIMatrix_BrightnessGreen" : -0.18,
+                    "UIMatrix_Brightness" : 1.25,
+                    "3DMatrix_Saturation" : 0.82,
+                    "3DMatrix_SaturationRed" : -0.25,
+                    "3DMatrix_SaturationGreen" : -0.13,
+                    "3DMatrix_SaturationBlue" : -0.2,
+                    "3DMatrix_ColorOffsetRed" : 0.03,
+                    "3DMatrix_ColorOffsetGreen" : -0.02,
+                    "3DMatrix_ColorOffsetBlue" : -0.07,
+                    "3DMatrix_BrightnessRed" : -0.04,
+                    "3DMatrix_BrightnessGreen" : -0.2,
+                    "3DMatrix_Brightness" : 1.25,
+                    "MCMatrix_Saturation" : 0.9,
+                    "MCMatrix_Contrast" : 1.04,
+                    "MCMatrix_SaturationRed" : 0.03,
+                    "MCMatrix_SaturationGreen" : 0.04,
+                    "MCMatrix_SaturationBlue" : 0.22,
+                    "MCMatrix_ColorOffsetRed" : 0.01,
+                    "MCMatrix_ColorOffsetGreen" : -0.02,
+                    "MCMatrix_ColorOffsetBlue" : -0.01,
+                    "MCMatrix_BrightnessRed" : -0.12,
+                    "MCMatrix_BrightnessGreen" : -0.03,
+                    "MCMatrix_BrightnessBlue" : 0.02,
+                    "MCMatrix_Brightness" : 1.1
+                },
+                "S4_new" : {
+                    "UIMatrix_Saturation" : 0.88,
+                    "UIMatrix_Contrast" : 1.05,
+                    "UIMatrix_SaturationRed" : -0.05,
+                    "UIMatrix_SaturationGreen" : -0.1,
+                    "UIMatrix_SaturationBlue" : -0.06,
+                    "UIMatrix_ColorOffsetRed" : -0.01,
+                    "UIMatrix_BrightnessRed" : -0.14,
+                    "UIMatrix_BrightnessGreen" : -0.08,
+                    "UIMatrix_BrightnessBlue" : -0.09,
+                    "UIMatrix_Brightness" : 1.25,
+                    "3DMatrix_Contrast" : 1.05,
+                    "3DMatrix_SaturationRed" : -0.04,
+                    "3DMatrix_SaturationGreen" : -0.08,
+                    "3DMatrix_SaturationBlue" : -0.14,
+                    "3DMatrix_ColorOffsetRed" : -0.06,
+                    "3DMatrix_ColorOffsetGreen" : -0.07,
+                    "3DMatrix_ColorOffsetBlue" : -0.07,
+                    "3DMatrix_BrightnessRed" : 0.01,
+                    "3DMatrix_BrightnessGreen" : -0.03,
+                    "3DMatrix_BrightnessBlue" : -0.05,
+                    "3DMatrix_Brightness" : 1.3,
+                    "MCMatrix_Contrast" : 1.02,
+                    "MCMatrix_SaturationRed" : 0.03,
+                    "MCMatrix_ColorOffsetRed" : 0.05,
+                    "MCMatrix_ColorOffsetBlue" : 0.02,
+                    "MCMatrix_BrightnessRed" : -0.09,
+                    "MCMatrix_BrightnessGreen" : 0.04,
+                    "MCMatrix_BrightnessBlue" : 0.11
+                },
+                "S4_new2" : {
+                    "UIMatrix_Saturation" : 0.88,
+                    "UIMatrix_Contrast" : 1.05,
+                    "UIMatrix_SaturationRed" : -0.05,
+                    "UIMatrix_SaturationGreen" : -0.1,
+                    "UIMatrix_SaturationBlue" : -0.06,
+                    "UIMatrix_ColorOffsetRed" : -0.01,
+                    "UIMatrix_BrightnessRed" : -0.14,
+                    "UIMatrix_BrightnessGreen" : -0.08,
+                    "UIMatrix_BrightnessBlue" : -0.09,
+                    "UIMatrix_Brightness" : 1.25,
+                    "3DMatrix_Contrast" : 1.02,
+                    "3DMatrix_SaturationRed" : -0.1,
+                    "3DMatrix_SaturationGreen" : -0.1,
+                    "3DMatrix_SaturationBlue" : -0.07,
+                    "3DMatrix_ColorOffsetRed" : -0.05,
+                    "3DMatrix_ColorOffsetGreen" : -0.05,
+                    "3DMatrix_ColorOffsetBlue" : -0.1,
+                    "3DMatrix_BrightnessRed" : -0.05,
+                    "3DMatrix_BrightnessGreen" : -0.03,
+                    "3DMatrix_BrightnessBlue" : -0.01,
+                    "3DMatrix_Brightness" : 1.3,
+                    "MCMatrix_Contrast" : 1.02,
+                    "MCMatrix_SaturationRed" : 0.03,
+                    "MCMatrix_ColorOffsetRed" : 0.05,
+                    "MCMatrix_ColorOffsetBlue" : 0.02,
+                    "MCMatrix_BrightnessRed" : -0.09,
+                    "MCMatrix_BrightnessGreen" : 0.04,
+                    "MCMatrix_BrightnessBlue" : 0.11
+                },
+                "test_S4" : {
+                    "UIMatrix_Saturation" : 0.88,
+                    "UIMatrix_Contrast" : 1.05,
+                    "UIMatrix_SaturationRed" : -0.05,
+                    "UIMatrix_SaturationGreen" : -0.1,
+                    "UIMatrix_SaturationBlue" : -0.06,
+                    "UIMatrix_ColorOffsetRed" : -0.01,
+                    "UIMatrix_BrightnessRed" : -0.14,
+                    "UIMatrix_BrightnessGreen" : -0.08,
+                    "UIMatrix_BrightnessBlue" : -0.09,
+                    "UIMatrix_Brightness" : 1.25,
+                    "3DMatrix_Contrast" : 1.02,
+                    "3DMatrix_SaturationRed" : -0.18,
+                    "3DMatrix_SaturationGreen" : -0.16,
+                    "3DMatrix_SaturationBlue" : -0.07,
+                    "3DMatrix_ColorOffsetGreen" : -0.05,
+                    "3DMatrix_ColorOffsetBlue" : -0.1,
+                    "3DMatrix_BrightnessRed" : -0.05,
+                    "3DMatrix_BrightnessGreen" : -0.03,
+                    "3DMatrix_BrightnessBlue" : 0.03,
+                    "3DMatrix_Brightness" : 1.15,
+                    "MCMatrix_Contrast" : 1.02,
+                    "MCMatrix_SaturationRed" : 0.03,
+                    "MCMatrix_ColorOffsetRed" : 0.05,
+                    "MCMatrix_ColorOffsetBlue" : 0.02,
+                    "MCMatrix_BrightnessRed" : -0.09,
+                    "MCMatrix_BrightnessGreen" : 0.04,
+                    "MCMatrix_BrightnessBlue" : 0.11
+                },
+                "Xperia_Z" : {
+                    "UIMatrix_Saturation" : 0.97,
+                    "UIMatrix_Contrast" : 0.89,
+                    "UIMatrix_SaturationRed" : -0.05,
+                    "UIMatrix_ColorOffsetRed" : -0.02,
+                    "UIMatrix_ColorOffsetBlue" : 0.02,
+                    "UIMatrix_BrightnessRed" : -0.02,
+                    "UIMatrix_Brightness" : 1.4,
+                    "3DMatrix_Saturation" : 1.2,
+                    "3DMatrix_Contrast" : 0.98,
+                    "3DMatrix_SaturationBlue" : -0.05,
+                    "3DMatrix_ColorOffsetRed" : 0.03,
+                    "3DMatrix_ColorOffsetGreen" : -0.02,
+                    "3DMatrix_ColorOffsetBlue" : -0.03,
+                    "3DMatrix_BrightnessRed" : -0.1,
+                    "3DMatrix_BrightnessBlue" : -0.08,
+                    "3DMatrix_Brightness" : 1.3,
+                    "MCMatrix_SaturationRed" : -0.07,
+                    "MCMatrix_SaturationBlue" : -0.09,
+                    "MCMatrix_ColorOffsetRed" : -0.04,
+                    "MCMatrix_ColorOffsetBlue" : 0.05,
+                    "MCMatrix_BrightnessRed" : -0.25,
+                    "MCMatrix_BrightnessGreen" : -0.1,
+                    "MCMatrix_BrightnessBlue" : -0.15,
+                    "MCMatrix_Brightness" : 1.1
+                }
+            },
+            "priority" : [
+
+            ]
+        },
+        "CPU" : {
+            "defaults" : [
+                {
+                    "Default" : [
+                        [
+                            "VoxUseReverb",
+                            true,
+                            "Enable VOX Reverb plugin",
+                            "[0;0]"
+                        ],
+                        [
+                            "VoxUseLowpassFilter",
+                            true,
+                            "Enable VOX Lowpass Filter plugin",
+                            "[0;0]"
+                        ],
+                        [
+                            "VoxMaxPlaybacksRatio",
+                            1.0,
+                            "Vox max playbacks ratio",
+                            "[0;1]"
+                        ],
+                        [
+                            "Culler_MultiThreaded",
+                            false,
+                            "Set Culler Multi Threaded",
+                            "[0;0]"
+                        ],
+                        [
+                            "Culler_GridBasedCullingMultithreaded",
+                            false,
+                            "Set Culler Grid Based Culling Multithreaded",
+                            "[0;0]"
+                        ],
+                        [
+                            "Phys_MultiThreaded",
+                            true,
+                            "Set physic update Multithreaded",
+                            "[0;0]"
+                        ],
+                        [
+                            "Traffic_HasSemaphore",
+                            true,
+                            "Traffic Has Semaphore",
+                            "[0;0]"
+                        ],
+                        [
+                            "Vehicle_FullAI",
+                            true,
+                            "Vehicle Full AI",
+                            "[0;0]"
+                        ]
+                    ]
+                }
+            ],
+            "selection" : [
+                {
+                    "CPU_C1" : [
+                        [
+                            [
+                                "MEM_T<=524288"
+                            ]
+                        ],
+                        [
+                            [
+                                "CORES=1"
+                            ]
+                        ],
+                        [
+                            [
+                                "CORES=2"
+                            ],
+                            [
+                                "CPUFMAX<=1000000"
+                            ]
+                        ]
+                    ]
+                },
+                {
+                    "CPU_C2" : [
+                        [
+                            [
+                                "CORES=2"
+                            ],
+                            [
+                                "CPUFMAX>1000000"
+                            ]
+                        ],
+                        [
+                            [
+                                "CORES>2"
+                            ],
+                            [
+                                "CPUFMAX<=1200000"
+                            ]
+                        ]
+                    ]
+                },
+                {
+                    "CPU_C4" : [
+                        [
+                            [
+                                "CORES>2"
+                            ],
+                            [
+                                "CPUFMAX>1200000"
+                            ]
+                        ]
+                    ]
+                }
+            ],
+            "overrides" : {
+                "CPU_C1" : {
+                    "VoxUseReverb" : false,
+                    "VoxMaxPlaybacksRatio" : 1.0,
+                    "Phys_MultiThreaded" : false,
+                    "Traffic_HasSemaphore" : false,
+                    "Vehicle_FullAI" : false
+                },
+                "CPU_C2" : {
+                    "VoxUseReverb" : false,
+                    "VoxMaxPlaybacksRatio" : 1.0,
+                    "Traffic_HasSemaphore" : false,
+                    "Vehicle_FullAI" : false
+                },
+                "CPU_C4" : [
+
+                ]
+            },
+            "priority" : [
+
+            ]
+        },
+        "GPU" : {
+            "defaults" : [
+                {
+                    "Default" : [
+                        [
+                            "FPSLimit",
+                            30,
+                            "Limit FPS",
+                            "[0;60]"
+                        ],
+                        [
+                            "TechniqueMap",
+                            "TechniqueMap.xml",
+                            "Technique Map Setting",
+                            "[0;0]"
+                        ],
+                        [
+                            "RenderTarget",
+                            "RenderTarget_android.xml",
+                            "Render Target Setting",
+                            "[0;0]"
+                        ],
+                        [
+                            "ColladaFactory",
+                            "ColladaFactory_android_high.xml",
+                            "Collada Factory Setting",
+                            "[0;0]"
+                        ],
+                        [
+                            "MaterialParams",
+                            "MaterialParams.xml",
+                            "Material Params Setting",
+                            "[0;0]"
+                        ],
+                        [
+                            "GlobalMaterialParams",
+                            "GlobalMaterialParams.xml",
+                            "Global Material Params Setting",
+                            "[0;0]"
+                        ],
+                        [
+                            "CompositorMaterialParams",
+                            "CompositorMaterialParams.xml",
+                            "Compositor Material Params Setting",
+                            "[0;0]"
+                        ],
+                        [
+                            "Compositor",
+                            "Compositor_android_mid.xml",
+                            "Compositor Setting",
+                            "[0;0]"
+                        ],
+                        [
+                            "SceneManager",
+                            "SceneManager.xml",
+                            "Scene Manager Setting",
+                            "[0;0]"
+                        ],
+                        [
+                            "LightManager",
+                            "LightManager.xml",
+                            "Light Manager Setting",
+                            "[0;0]"
+                        ],
+                        [
+                            "Streaming_RadiusAdd",
+                            55000,
+                            "Streaming Radius Add Value",
+                            "[0;80000]"
+                        ],
+                        [
+                            "Streaming_RadiusSafe",
+                            65000,
+                            "Streaming Radius Safe Value",
+                            "[0;90000]"
+                        ],
+                        [
+                            "Streaming_VertexBuffer",
+                            14,
+                            "Streaming Vertex Buffer Value",
+                            "[0;20]"
+                        ],
+                        [
+                            "Streaming_IndexBuffer",
+                            7,
+                            "Streaming Index Buffer Value",
+                            "[0;10]"
+                        ],
+                        [
+                            "Streaming_LOD0_Range",
+                            7000,
+                            "Streaming LOD0 Range Value",
+                            "[0;8000]"
+                        ],
+                        [
+                            "Streaming_LOD0_Hysteresis",
+                            1000,
+                            "Streaming LOD0 Hysteresis Value",
+                            "[0;1000]"
+                        ],
+                        [
+                            "Streaming_LOD1_Range",
+                            22000,
+                            "Streaming LOD1 Range Value",
+                            "[0;29000]"
+                        ],
+                        [
+                            "Streaming_LOD1_Hysteresis",
+                            1000,
+                            "Streaming LOD1 Hysteresis Value",
+                            "[0;1000]"
+                        ],
+                        [
+                            "Streaming_MaxLodDistance",
+                            22000,
+                            "Streaming Max Lod Distance Value",
+                            "[0;30000]"
+                        ],
+                        [
+                            "MeshLodRule",
+                            "MeshLodRule.xml",
+                            "Mesh Lod Rule",
+                            "[0;0]"
+                        ],
+                        [
+                            "Anim_FrameSkip_InSight",
+                            8,
+                            "Anim Frame Skip InSight Value",
+                            "[0;10]"
+                        ],
+                        [
+                            "Anim_FrameSkip_OutSight",
+                            16,
+                            "Anim Frame Skip OutSight Value",
+                            "[0;16]"
+                        ],
+                        [
+                            "Anim_FrameSkip_Distance",
+                            4000,
+                            "Anim FrameSkip Distance Value",
+                            "[0;5000]"
+                        ],
+                        [
+                            "Culler_ClipDistance",
+                            8000.0,
+                            "Culler Clip Distance Value",
+                            "[0;10000]"
+                        ],
+                        [
+                            "Culler_ProjThreshold",
+                            2.0,
+                            "Culler Proj Threshold Value",
+                            "[0;2]"
+                        ],
+                        [
+                            "Culler_UseGridBasedCulling",
+                            true,
+                            "Set Culler Use Grid Based Culling",
+                            "[0;0]"
+                        ],
+                        [
+                            "Occlusion_OccluderSizeThreshold",
+                            1.0,
+                            "Occlusion Occluder Size Threshold Value",
+                            "[0;1]"
+                        ],
+                        [
+                            "ShadowMapping",
+                            true,
+                            "Set Shadow Mapping",
+                            "[0;0]"
+                        ],
+                        [
+                            "MSAA",
+                            1,
+                            "MSAA Value",
+                            "[0;1]"
+                        ],
+                        [
+                            "Vehicle_VehiclePoolCount",
+                            30,
+                            "Vehicle Pool Count",
+                            "[0;60]"
+                        ],
+                        [
+                            "Vehicle_BasicVehicleCount",
+                            15,
+                            "Vehicle_BasicVehicleCount Value",
+                            "[0;20]"
+                        ],
+                        [
+                            "Vehicle_IsDynamicCount",
+                            true,
+                            "Set Vehicle_IsDynamicCount",
+                            "[0;0]"
+                        ],
+                        [
+                            "NPC_PedestrianPoolSize",
+                            20,
+                            "NPC_PedestrianPoolSize Value",
+                            "[0;30]"
+                        ],
+                        [
+                            "PedestrianArea",
+                            "PedestrianArea.xml",
+                            "Pedestrians count in config areas",
+                            "[0;0]"
+                        ],
+                        [
+                            "Streaming_UseTexDistance",
+                            true,
+                            "Texture distance updating using texture distance",
+                            "[0;0]"
+                        ],
+                        [
+                            "PedestrianShadowMapping",
+                            true,
+                            "Pedestrian Shadow-Mapping",
+                            "[0;0]"
+                        ],
+                        [
+                            "QuestNpcShadowMapping",
+                            true,
+                            "Quest Npc Shadow Mapping",
+                            "[0;0]"
+                        ],
+                        [
+                            "EnemyShadowMapping",
+                            true,
+                            "Enemy Shadow Mapping",
+                            "[0;0]"
+                        ],
+                        [
+                            "OBJ_RemoveLevel",
+                            0,
+                            "Object remove level: 0 1 2",
+                            "[0;2]"
+                        ],
+                        [
+                            "SP_RemoveLevel",
+                            0,
+                            "Effects remove level: 0 1 2",
+                            "[0;2]"
+                        ],
+                        [
+                            "SP_Ratio",
+                            1.0,
+                            "Ratio for ParticleSystem",
+                            "[0;1]"
+                        ],
+                        [
+                            "CameraNearValue",
+                            10.0,
+                            "Camera Near Value setting",
+                            "[10;30]"
+                        ],
+                        [
+                            "CameraFarValue",
+                            400000.0,
+                            "Camera Far Value setting",
+                            "[60000;500000]"
+                        ],
+                        [
+                            "EnableDynamicOcclusion",
+                            true,
+                            "Setting for Dynamic Occlusion",
+                            "[0;0]"
+                        ],
+                        [
+                            "DrawVehicle",
+                            true,
+                            "Option to turn on\/off vehicle",
+                            "[0;0]"
+                        ],
+                        [
+                            "DrawNPC",
+                            true,
+                            "Option to turn on\/off NPC",
+                            "[0;0]"
+                        ],
+                        [
+                            "EnableFovReduction",
+                            false,
+                            "reduce fov",
+                            "[0;0]"
+                        ],
+                        [
+                            "FovReductionFactorGround",
+                            1.0,
+                            "Fov reduction factor on ground",
+                            "[0;1]"
+                        ],
+                        [
+                            "FovReductionFactorAir",
+                            1.0,
+                            "Fov reduction factor in air",
+                            "[0;1]"
+                        ],
+                        [
+                            "FovReductionMoveBackAmount",
+                            80,
+                            "Fov reduction move back amount",
+                            "[0;200]"
+                        ],
+                        [
+                            "EnableRenderTargetUsage",
+                            true,
+                            "enable\/disable render target usage from Cristina Bradea",
+                            "[0;0]"
+                        ],
+                        [
+                            "MaxVertexAllocatorRangeSpan",
+                            65535,
+                            "Recude sparse vertex buffer, useful for mali gpus: 8192, 16384, 32768, 65535",
+                            "[0;65535]"
+                        ],
+                        [
+                            "AndroidGPUSkinning",
+                            true,
+                            "Enable gpu skinning from Victor Bernot",
+                            "[0;0]"
+                        ],
+                        [
+                            "VBOptimizeBatchDrawCalls",
+                            true,
+                            "Optimize draw calls with batching from Victor Bernot",
+                            "[0;0]"
+                        ],
+                        [
+                            "RTA_ScaleRatio",
+                            1.0,
+                            "Scale RTA to smaller, render faster on some GPUs",
+                            "[0.5;1.0]"
+                        ],
+                        [
+                            "EnableNoShadowsWhenSwinging",
+                            false,
+                            "disable shadow maps when swinging",
+                            "[0;0]"
+                        ]
+                    ]
+                }
+            ],
+            "selection" : [
+                {
+                    "GPU_0" : [
+                        [
+                            [
+                                "GPU$$Z430"
+                            ]
+                        ],
+                        [
+                            [
+                                "GPU$$FIMG"
+                            ]
+                        ],
+                        [
+                            [
+                                "GPU$$S5 Multicore"
+                            ]
+                        ],
+                        [
+                            [
+                                "GPU$$GC800"
+                            ]
+                        ],
+                        [
+                            [
+                                "GPU$$GC860"
+                            ]
+                        ],
+                        [
+                            [
+                                "GPU$$GC880"
+                            ]
+                        ],
+                        [
+                            [
+                                "GPU$$Adreno"
+                            ],
+                            [
+                                "GPU$$200"
+                            ]
+                        ],
+                        [
+                            [
+                                "GPU$$Adreno"
+                            ],
+                            [
+                                "GPU$$203"
+                            ]
+                        ],
+                        [
+                            [
+                                "GPU$$Adreno"
+                            ],
+                            [
+                                "GPU$$205"
+                            ]
+                        ],
+                        [
+                            [
+                                "GPU$$PowerVR"
+                            ],
+                            [
+                                "GPU$$530"
+                            ]
+                        ],
+                        [
+                            [
+                                "GPU$$PowerVR"
+                            ],
+                            [
+                                "GPU$$531"
+                            ]
+                        ],
+                        [
+                            [
+                                "GPU$$PowerVR"
+                            ],
+                            [
+                                "GPU$$535"
+                            ]
+                        ],
+                        [
+                            [
+                                "GPU$$PowerVR"
+                            ],
+                            [
+                                "GPU$$540"
+                            ],
+                            [
+                                "CORES<2"
+                            ]
+                        ],
+                        [
+                            [
+                                "GPU$$PowerVR"
+                            ],
+                            [
+                                "GPU$$540"
+                            ],
+                            [
+                                "MEM_T<=524288"
+                            ]
+                        ],
+                        [
+                            [
+                                "GPU$$NVIDIA"
+                            ],
+                            [
+                                "CORES<4"
+                            ]
+                        ],
+                        [
+                            [
+                                "GPU$$VideoCore IV"
+                            ]
+                        ],
+                        [
+                            [
+                                "GPU$$Immersion.16"
+                            ]
+                        ],
+                        [
+                            [
+                                "MODEL$$Galaxy Nexus"
+                            ]
+                        ],                        
+                        [
+                            [
+                                "MODEL$$GT-P5110"
+                            ]
+                        ]			
+                    ]
+                },
+                {
+                    "GPU_1" : [
+                        [
+                            [
+                                "GPU$$Adreno"
+                            ],
+                            [
+                                "GPU$$300"
+                            ]
+                        ],
+                        [
+                            [
+                                "GPU$$Adreno"
+                            ],
+                            [
+                                "GPU$$302"
+                            ]
+                        ],
+                        [
+                            [
+                                "MEM_T<=524288"
+                            ],
+                            [
+                                "GPU!$Mali"
+                            ]
+                        ],
+                        [
+                            [
+                                "GPU$$GC2000"
+                            ]
+                        ],
+                        [
+                            [
+                                "GPU$$GC2200"
+                            ]
+                        ],
+                        [
+                            [
+                                "GPU$$GC4000"
+                            ]
+                        ],
+                        [
+                            [
+                                "GPU$$Adreno"
+                            ],
+                            [
+                                "GPU$$220"
+                            ]
+                        ],
+                        [
+                            [
+                                "GPU$$Adreno"
+                            ],
+                            [
+                                "GPU$$225"
+                            ]
+                        ],
+                        [
+                            [
+                                "GPU$$PowerVR"
+                            ],
+                            [
+                                "GPU$$540"
+                            ],
+                            [
+                                "CORES>=2"
+                            ],
+                            [
+                                "MEM_T>524288"
+                            ]
+                        ],
+                        [
+                            [
+                                "GPU$$GC1000"
+                            ]
+                        ],
+						[
+                            [
+                                "GPU$$Adreno"
+                            ],
+                            [
+                                "GPU$$305"
+                            ],
+                            [
+                                "MODEL$$D5303"
+                            ]
+                        ],
+                        [
+                            [
+                                "GPU$$NVIDIA"
+                            ],
+                            [
+                                "GPU$$Tegra 3"
+                            ],
+                            [
+                                "MEM_T<1020000"
+                            ]
+                        ],
+						[
+                            [
+                                "MODEL$$GT-P5210"
+                            ]
+                        ],                        
+						[
+                            [
+                                "GPU$$Adreno"
+                            ],
+                            [
+                                "GPU$$305"
+                            ],
+							[
+                                "MEM_T<=1000000"
+                            ]
+                        ]
+                    ]
+                },
+                {
+                    "GPU_2" : [
+                        [
+                            [
+                                "GPU$$Adreno"
+                            ],
+                            [
+                                "GPU$$305"
+                            ]
+                        ],
+                        [
+                            [
+                                "GPU$$Adreno"
+                            ],
+                            [
+                                "GPU$$306"
+                            ]
+                        ],
+                        [
+                            [
+                                "GPU$$PowerVR"
+                            ],
+                            [
+                                "GPU$$543"
+                            ],
+                            [
+                                "CPUFMAX<=1200000"
+                            ],
+                            [
+                                "MEM_T<=524288"
+                            ]
+                        ],
+                        [
+                            [
+                                "GPU$$PowerVR"
+                            ],
+                            [
+                                "GPU$$544"
+                            ],
+                            [
+                                "CORES<4"
+                            ]
+                        ],
+                        [
+                            [
+                                "GPU$$PowerVR"
+                            ],
+                            [
+                                "GPU$$544"
+                            ],
+                            [
+                                "MEM_T<=1100000"
+                            ]
+                        ],
+                        [
+                            [
+                                "GPU$$Adreno"
+                            ],
+                            [
+                                "GPU$$320"
+                            ],
+                            [
+                                "CORES<4"
+                            ],
+                            [
+                                "MEM_T<=900000"
+                            ]
+                        ],
+                        [
+                            [
+                                "GPU$$NVIDIA"
+                            ],
+                            [
+                                "GPU$$Tegra 3"
+                            ]
+                        ]
+                    ]
+                },
+                {
+                    "GPU_3" : [
+                        [
+                            [
+                                "GPU$$PowerVR"
+                            ],
+                            [
+                                "GPU$$543"
+                            ],
+                            [
+                                "CPUFMAX<=1200000"
+                            ],
+                            [
+                                "MEM_T>524288"
+                            ]
+                        ],
+                        [
+                            [
+                                "GPU$$PowerVR"
+                            ],
+                            [
+                                "GPU$$543"
+                            ],
+                            [
+                                "CPUFMAX>1200000"
+                            ],
+                            [
+                                "MEM_T<=524288"
+                            ]
+                        ],
+                        [
+                            [
+                                "GPU$$Adreno"
+                            ],
+                            [
+                                "GPU$$320"
+                            ],
+                            [
+                                "CORES<4"
+                            ],
+                            [
+                                "MEM_T>900000"
+                            ]
+                        ],
+                        [
+                            [
+                                "GPU$$Adreno"
+                            ],
+                            [
+                                "GPU$$320"
+                            ],
+                            [
+                                "CORES>=4"
+                            ],
+                            [
+                                "CPUFMAX<1500000"
+                            ]
+                        ],
+                        [
+                            [
+                                "GPU$$PowerVR"
+                            ],
+                            [
+                                "GPU$$544"
+                            ],
+                            [
+                                "CORES>=4"
+                            ],
+                            [
+                                "CPUFMAX<1600000"
+                            ]
+                        ],
+                        [
+                            [
+                                "GPU$$GC5000"
+                            ]
+                        ],
+                        [
+                            [
+                                "GPU$$GC5200"
+                            ],
+                            [
+                                "CORES<4"
+                            ]
+                        ]
+                    ]
+                },
+                {
+                    "GPU_4" : [
+                        [
+                            [
+                                "GPU$$PowerVR"
+                            ],
+                            [
+                                "GPU$$543"
+                            ],
+                            [
+                                "CPUFMAX>1200000"
+                            ],
+                            [
+                                "MEM_T>524288"
+                            ]
+                        ],
+                        [
+                            [
+                                "GPU$$PowerVR"
+                            ],
+                            [
+                                "GPU$$544"
+                            ],
+                            [
+                                "CORES>=4"
+                            ],
+                            [
+                                "CPUFMAX>=1600000"
+                            ]
+                        ],
+                        [
+                            [
+                                "GPU$$PowerVR"
+                            ],
+                            [
+                                "GPU$$545"
+                            ]
+                        ],
+                        [
+                            [
+                                "GPU$$GC5200"
+                            ],
+                            [
+                                "CORES>=4"
+                            ]
+                        ],
+                        [
+                            [
+                                "GPU$$GC6000"
+                            ]
+                        ],
+                        [
+                            [
+                                "Model=SHIELD Tablet"
+                            ],
+                            [
+                                "GPU=NVIDIA Tegra"
+                            ],
+                            [
+                                "MEM_T<=2000000"
+                            ]
+                        ]
+                    ]
+                },
+                {
+                    "GPU_4_BayTrail" : [
+                        [
+                            [
+                                "GPU$$Intel"
+                            ],
+                            [
+                                "GPU$$BayTrail"
+                            ]
+                        ],
+                        [
+                            [
+                                "GPU$$Intel"
+                            ],
+                            [
+                                "GPU$$Unified 3D"
+                            ]
+                        ],
+                        [
+                            [
+                                "GPU$$Intel"
+                            ],
+                            [
+                                "GPU$$4000"
+                            ]
+                        ],
+                        [
+                            [
+                                "GPU$$Intel"
+                            ],
+                            [
+                                "GPU$$4200"
+                            ]
+                        ],
+                        [
+                            [
+                                "GPU$$Intel"
+                            ],
+                            [
+                                "GPU$$4400"
+                            ]
+                        ],
+                        [
+                            [
+                                "GPU$$Intel"
+                            ],
+                            [
+                                "GPU$$4600"
+                            ]
+                        ],
+						[
+                            [
+                                "GPU$$PowerVR"
+                            ],
+                            [
+                                "GPU$$Rogue"
+                            ]
+                        ]
+                    ]
+                },
+                {
+                    "GPU_5" : [
+                        [
+                            [
+                                "GPU$$PowerVR"
+                            ],
+                            [
+                                "GPU$$554"
+                            ]
+                        ],
+                        [
+                            [
+                                "GPU$$PowerVR"
+                            ],
+                            [
+                                "GPU$$G6"
+                            ]
+                        ],
+                        [
+                            [
+                                "GPU$$GC8000"
+                            ]
+                        ],
+                        [
+                            [
+                                "GPU$$NVIDIA"
+                            ],
+                            [
+                                "GPU!$Tegra 3"
+                            ],
+                            [
+                                "CORES>=4"
+                            ]
+                        ],
+                        [
+                            [
+                                "GPU$$Intel"
+                            ],
+                            [
+                                "GPU$$5000"
+                            ]
+                        ],
+                        [
+                            [
+                                "GPU$$Intel"
+                            ],
+                            [
+                                "GPU$$5100"
+                            ]
+                        ],
+                        [
+                            [
+                                "GPU$$Intel"
+                            ],
+                            [
+                                "GPU$$5200"
+                            ]
+                        ]
+                    ]
+                },
+                {
+                    "GPU_4_ADRENO" : [
+                        [
+                            [
+                                "GPU$$Adreno"
+                            ],
+                            [
+                                "GPU$$320"
+                            ],
+                            [
+                                "CORES>=4"
+                            ],
+                            [
+                                "CPUFMAX>=1500000"
+                            ]
+                        ],
+                        [
+                            [
+                                "GPU$$Adreno"
+                            ],
+                            [
+                                "GPU$$330"
+                            ],
+                            [
+                                "CORES<4"
+                            ]
+                        ]
+                    ]
+                },
+                {
+                    "GPU_5_N9005" : [
+                        [
+                            [
+                                "GPU$$Adreno"
+                            ],
+                            [
+                                "GPU$$330"
+                            ],
+                            [
+                                "CORES>=4"
+                            ],
+                            [
+                                "MODEL$$SM-N9005"
+                            ]
+                        ],
+                        [
+                            [
+                                "GPU$$Adreno"
+                            ],
+                            [
+                                "GPU$$330"
+                            ],
+                            [
+                                "CORES>=4"
+                            ],
+                            [
+                                "MODEL$$SM-G900S"
+                            ]
+                        ],
+                        [
+                            [
+                                "GPU$$Adreno"
+                            ],
+                            [
+                                "GPU$$330"
+                            ],
+                            [
+                                "CORES>=4"
+                            ],
+                            [
+                                "MODEL$$SM-G900F"
+                            ]
+                        ],
+                        [
+                            [
+                                "GPU$$Adreno"
+                            ],
+                            [
+                                "GPU$$330"
+                            ],
+                            [
+                                "CORES>=4"
+                            ],
+                            [
+                                "MODEL$$SM-G900M"
+                            ]
+                        ],
+                        [
+                            [
+                                "GPU$$Adreno"
+                            ],
+                            [
+                                "GPU$$330"
+                            ],
+                            [
+                                "CORES>=4"
+                            ],
+                            [
+                                "MODEL$$Nexus 5"
+                            ]
+                        ],
+                        [
+                            [
+                                "GPU$$Adreno"
+                            ],
+                            [
+                                "GPU$$330"
+                            ],
+                            [
+                                "CORES>=4"
+                            ],
+                            [
+                                "MODEL$$C6903"
+                            ]
+                        ],
+                        [
+                            [
+                                "GPU$$Adreno"
+                            ],
+                            [
+                                "GPU$$330"
+                            ],
+                            [
+                                "CORES>=4"
+                            ],
+                            [
+                                "MODEL$$C6906"
+                            ]
+                        ],
+                        [
+                            [
+                                "GPU$$Adreno"
+                            ],
+                            [
+                                "GPU$$330"
+                            ],
+                            [
+                                "CORES>=4"
+                            ],
+                            [
+                                "MODEL$$C6943"
+                            ]
+                        ],
+                        [
+                            [
+                                "GPU$$Adreno"
+                            ],
+                            [
+                                "GPU$$330"
+                            ],
+                            [
+                                "CORES>=4"
+                            ],
+                            [
+                                "MODEL$$SGP521"
+                            ]
+                        ],
+                        [
+                            [
+                                "GPU$$Adreno"
+                            ],
+                            [
+                                "GPU$$330"
+                            ],
+                            [
+                                "CORES>=4"
+                            ],
+                            [
+                                "MODEL$$LG-D800"
+                            ]
+                        ],
+                        [
+                            [
+                                "GPU$$Adreno"
+                            ],
+                            [
+                                "GPU$$330"
+                            ],
+                            [
+                                "CORES>=4"
+                            ],
+                            [
+                                "MODEL$$LG-D802"
+                            ]
+                        ]
+                    ]
+                },
+                {
+                    "GPU_5_ADRENO" : [
+                        [
+                            [
+                                "GPU$$Adreno"
+                            ],
+                            [
+                                "GPU$$330"
+                            ],
+                            [
+                                "CORES>=4"
+                            ]
+                        ],
+                        [
+                            [
+                                "GPU$$Adreno"
+                            ],
+                            [
+                                "GPU$$405"
+                            ]
+                        ],
+                        [
+                            [
+                                "GPU$$Adreno"
+                            ],
+                            [
+                                "GPU$$420"
+                            ]
+                        ]
+                    ]
+                },
+                {
+                    "GPU_0_MALI" : [
+                        [
+                            [
+                                "GPU$$Mali-300"
+                            ]
+                        ],
+                        [
+                            [
+                                "GPU$$Mali-400"
+                            ],
+                            [
+                                "CORES<2"
+                            ]
+                        ],
+                        [
+                            [
+                                "GPU$$Mali-400"
+                            ],
+                            [
+                                "GPU!$MP"
+                            ]
+                        ],
+                        [
+                            [
+                                "GPU$$Mali-400"
+                            ],
+                            [
+                                "MEM_T<=500000"
+                            ]
+                        ],
+                        [
+                            [
+                                "MODEL$$GT-N7000"
+                            ]
+                        ]
+                    ]
+                },
+                {
+                    "GPU_1_MALI" : [
+                        [
+                            [
+                                "MEM_T<=524288"
+                            ],
+                            [
+                                "GPU$$Mali"
+                            ]
+                        ],
+                        [
+                            [
+                                "GPU$$Mali-400"
+                            ],
+                            [
+                                "GPU$$MP"
+                            ],
+                            [
+                                "CORES=2"
+                            ]
+                        ],
+                        [
+                            [
+                                "GPU$$Mali-400"
+                            ],
+                            [
+                                "GPU$$MP"
+                            ],
+                            [
+                                "CORES>2"
+                            ],
+                            [
+                                "MODEL$$GT-N8000"
+                            ]
+                        ]
+                    ]
+                },
+                {
+                    "GPU_3_I9300" : [
+                        [
+                            [
+                                "GPU$$Mali-400"
+                            ],
+                            [
+                                "GPU$$MP"
+                            ],
+                            [
+                                "CORES>=2"
+                            ],
+                            [
+                                "MODEL$$GT-I9300"
+                            ]
+                        ],
+                        [
+                            [
+                                "GPU$$Mali-400"
+                            ],
+                            [
+                                "GPU$$MP"
+                            ],
+                            [
+                                "CORES>=2"
+                            ],
+                            [
+                                "MODEL$$GT-N7100"
+                            ]
+                        ],
+                        [
+                            [
+                                "GPU$$Mali-400"
+                            ],
+                            [
+                                "GPU$$MP"
+                            ],
+                            [
+                                "CORES>=2"
+                            ],
+                            [
+                                "MODEL$$GT-N7102"
+                            ]
+                        ],
+                        [
+                            [
+                                "GPU$$Mali-400"
+                            ],
+                            [
+                                "GPU$$MP"
+                            ],
+                            [
+                                "CORES>=2"
+                            ],
+                            [
+                                "MODEL$$GT-N7105"
+                            ]
+                        ],
+                        [
+                            [
+                                "GPU$$Mali-400"
+                            ],
+                            [
+                                "GPU$$MP"
+                            ],
+                            [
+                                "CORES>=2"
+                            ],
+                            [
+                                "MODEL$$GT-N7108"
+                            ]
+                        ]
+                    ]
+                },
+                {
+                    "GPU_2_MALI" : [
+                        [
+                            [
+                                "GPU$$Mali-400"
+                            ],
+                            [
+                                "GPU$$MP"
+                            ],
+                            [
+                                "CORES>2"
+                            ]
+                        ],
+                        [
+                            [
+                                "GPU$$Mali"
+                            ],
+                            [
+                                "GPU$$450"
+                            ]
+                        ]
+                    ]
+                },
+                {
+                    "GPU_3_MALI" : [
+                        [
+                            [
+                                "GPU$$Mali"
+                            ],
+                            [
+                                "GPU$$T604"
+                            ]
+                        ]
+                    ]
+                },
+                {
+                    "GPU_4_MALI" : [
+                        [
+                            [
+                                "GPU$$Mali"
+                            ],
+                            [
+                                "GPU$$T622"
+                            ]
+                        ],
+                        [
+                            [
+                                "GPU$$Mali"
+                            ],
+                            [
+                                "GPU$$T624"
+                            ]
+                        ]
+                    ]
+                },
+                {
+                    "GPU_5_P600" : [
+                        [
+                            [
+                                "GPU$$Mali"
+                            ],
+                            [
+                                "GPU$$T628"
+                            ],
+                            [
+                                "CORES>=4"
+                            ],
+                            [
+                                "MODEL$$SM-P600"
+                            ]
+                        ],
+                        [
+                            [
+                                "GPU$$Mali"
+                            ],
+                            [
+                                "GPU$$T628"
+                            ],
+                            [
+                                "CORES>=4"
+                            ],
+                            [
+                                "MODEL$$SM-G900H"
+                            ]
+                        ]
+                    ]
+                },
+                {
+                    "GPU_5_MALI" : [
+                        [
+                            [
+                                "GPU$$Mali"
+                            ],
+                            [
+                                "GPU$$T658"
+                            ]
+                        ],
+                        [
+                            [
+                                "GPU$$Mali"
+                            ],
+                            [
+                                "GPU$$T678"
+                            ]
+                        ],
+                        [
+                            [
+                                "GPU$$Mali"
+                            ],
+                            [
+                                "GPU$$T628"
+                            ]
+                        ],
+                        [
+                            [
+                                "GPU$$Mali"
+                            ],
+                            [
+                                "GPU$$T7"
+                            ]
+                        ],
+                        [
+                            [
+                                "GPU$$Mali"
+                            ],
+                            [
+                                "GPU$$T8"
+                            ]
+                        ]
+                    ]
+                }
+            ],
+            "overrides" : {
+                "GPU_0" : {
+                    "FPSLimit" : 22,
+                    "RenderTarget" : "RenderTarget_android_low.xml",
+                    "ColladaFactory" : "ColladaFactory_android_super_low.xml",
+                    "Compositor" : "Compositor_android_low.xml",
+                    "LightManager" : "LightManager_mid.xml",
+                    "Streaming_RadiusAdd" : 35000,
+                    "Streaming_RadiusSafe" : 40000,
+                    "Streaming_VertexBuffer" : 11,
+                    "Streaming_IndexBuffer" : 6,
+                    "Streaming_LOD0_Range" : 4000,
+                    "Streaming_LOD1_Range" : 15000,
+                    "Streaming_MaxLodDistance" : 15000,
+                    "Anim_FrameSkip_InSight" : 10,
+                    "Anim_FrameSkip_Distance" : 2000,
+                    "Culler_ClipDistance" : 5000.0,
+                    "Culler_UseGridBasedCulling" : false,
+                    "ShadowMapping" : false,
+                    "MSAA" : 0,
+                    "Vehicle_VehiclePoolCount" : 5,
+                    "Vehicle_BasicVehicleCount" : 5,
+                    "Vehicle_IsDynamicCount" : false,
+                    "NPC_PedestrianPoolSize" : 8,
+                    "PedestrianArea" : "PedestrianArea_android_super_low.xml",
+                    "Streaming_UseTexDistance" : false,
+                    "PedestrianShadowMapping" : false,
+                    "QuestNpcShadowMapping" : false,
+                    "EnemyShadowMapping" : false,
+                    "OBJ_RemoveLevel" : 1,
+                    "SP_RemoveLevel" : 2,
+                    "SP_Ratio" : 0.25,
+                    "EnableDynamicOcclusion" : false,
+                    "EnableFovReduction" : true,
+                    "FovReductionFactorGround" : 0.8,
+                    "FovReductionFactorAir" : 0.7,
+                    "EnableRenderTargetUsage" : false
+                },
+                "GPU_0_MALI" : {
+                    "FPSLimit" : 22,
+                    "RenderTarget" : "RenderTarget_android_low.xml",
+                    "ColladaFactory" : "ColladaFactory_android_super_low.xml",
+                    "Compositor" : "Compositor_android_low.xml",
+                    "LightManager" : "LightManager_mid.xml",
+                    "Streaming_RadiusAdd" : 35000,
+                    "Streaming_RadiusSafe" : 40000,
+                    "Streaming_VertexBuffer" : 11,
+                    "Streaming_IndexBuffer" : 6,
+                    "Streaming_LOD0_Range" : 4000,
+                    "Streaming_LOD1_Range" : 15000,
+                    "Streaming_MaxLodDistance" : 15000,
+                    "Anim_FrameSkip_InSight" : 10,
+                    "Anim_FrameSkip_Distance" : 2000,
+                    "Culler_ClipDistance" : 5000.0,
+                    "Culler_UseGridBasedCulling" : false,
+                    "ShadowMapping" : false,
+                    "MSAA" : 0,
+                    "Vehicle_VehiclePoolCount" : 5,
+                    "Vehicle_BasicVehicleCount" : 5,
+                    "Vehicle_IsDynamicCount" : false,
+                    "NPC_PedestrianPoolSize" : 8,
+                    "PedestrianArea" : "PedestrianArea_android_super_low.xml",
+                    "Streaming_UseTexDistance" : false,
+                    "PedestrianShadowMapping" : false,
+                    "QuestNpcShadowMapping" : false,
+                    "EnemyShadowMapping" : false,
+                    "OBJ_RemoveLevel" : 1,
+                    "SP_RemoveLevel" : 2,
+                    "SP_Ratio" : 0.25,
+                    "EnableDynamicOcclusion" : false,
+                    "EnableFovReduction" : true,
+                    "FovReductionFactorGround" : 0.8,
+                    "FovReductionFactorAir" : 0.7,
+                    "EnableRenderTargetUsage" : false,
+                    "MaxVertexAllocatorRangeSpan" : 10240
+                },
+                "GPU_1" : {
+                    "FPSLimit" : 22,
+                    "RenderTarget" : "RenderTarget_android_low.xml",
+                    "ColladaFactory" : "ColladaFactory_android_low.xml",
+                    "Compositor" : "Compositor_android_low.xml",
+                    "LightManager" : "LightManager_mid.xml",
+                    "Streaming_RadiusAdd" : 40000,
+                    "Streaming_RadiusSafe" : 45000,
+                    "Streaming_VertexBuffer" : 12,
+                    "Streaming_IndexBuffer" : 6,
+                    "Streaming_LOD0_Range" : 5000,
+                    "Streaming_LOD1_Range" : 15000,
+                    "Streaming_MaxLodDistance" : 15000,
+                    "Anim_FrameSkip_InSight" : 10,
+                    "Anim_FrameSkip_Distance" : 2500,
+                    "Culler_ClipDistance" : 5000.0,
+                    "Culler_UseGridBasedCulling" : false,
+                    "ShadowMapping" : false,
+                    "MSAA" : 0,
+                    "Vehicle_VehiclePoolCount" : 5,
+                    "Vehicle_BasicVehicleCount" : 5,
+                    "Vehicle_IsDynamicCount" : false,
+                    "NPC_PedestrianPoolSize" : 8,
+                    "PedestrianArea" : "PedestrianArea_android_super_low.xml",
+                    "Streaming_UseTexDistance" : false,
+                    "PedestrianShadowMapping" : false,
+                    "QuestNpcShadowMapping" : false,
+                    "EnemyShadowMapping" : false,
+                    "OBJ_RemoveLevel" : 1,
+                    "SP_RemoveLevel" : 1,
+                    "SP_Ratio" : 0.5,
+                    "EnableDynamicOcclusion" : false,
+                    "EnableFovReduction" : true,
+                    "FovReductionFactorGround" : 0.8,
+                    "FovReductionFactorAir" : 0.7,
+                    "EnableRenderTargetUsage" : false
+                },
+                "GPU_1_MALI" : {
+                    "FPSLimit" : 22,
+                    "RenderTarget" : "RenderTarget_android_low.xml",
+                    "ColladaFactory" : "ColladaFactory_android_low.xml",
+                    "Compositor" : "Compositor_android_low.xml",
+                    "LightManager" : "LightManager_mid.xml",
+                    "Streaming_RadiusAdd" : 40000,
+                    "Streaming_RadiusSafe" : 45000,
+                    "Streaming_VertexBuffer" : 12,
+                    "Streaming_IndexBuffer" : 6,
+                    "Streaming_LOD0_Range" : 5000,
+                    "Streaming_LOD1_Range" : 15000,
+                    "Streaming_MaxLodDistance" : 15000,
+                    "Anim_FrameSkip_InSight" : 10,
+                    "Anim_FrameSkip_Distance" : 2500,
+                    "Culler_ClipDistance" : 5000.0,
+                    "Culler_UseGridBasedCulling" : false,
+                    "ShadowMapping" : false,
+                    "MSAA" : 0,
+                    "Vehicle_VehiclePoolCount" : 5,
+                    "Vehicle_BasicVehicleCount" : 5,
+                    "Vehicle_IsDynamicCount" : false,
+                    "NPC_PedestrianPoolSize" : 8,
+                    "PedestrianArea" : "PedestrianArea_android_super_low.xml",
+                    "Streaming_UseTexDistance" : false,
+                    "PedestrianShadowMapping" : false,
+                    "QuestNpcShadowMapping" : false,
+                    "EnemyShadowMapping" : false,
+                    "OBJ_RemoveLevel" : 1,
+                    "SP_RemoveLevel" : 1,
+                    "SP_Ratio" : 0.5,
+                    "EnableDynamicOcclusion" : false,
+                    "EnableFovReduction" : true,
+                    "FovReductionFactorGround" : 0.8,
+                    "FovReductionFactorAir" : 0.7,
+                    "EnableRenderTargetUsage" : false,
+                    "MaxVertexAllocatorRangeSpan" : 10240
+                },
+                "GPU_2" : {
+                    "FPSLimit" : 25,
+                    "RenderTarget" : "RenderTarget_android_mid.xml",
+                    "ColladaFactory" : "ColladaFactory_android_mid.xml",
+                    "Compositor" : "Compositor_android_mid_low.xml",
+                    "Streaming_RadiusAdd" : 50000,
+                    "Streaming_RadiusSafe" : 56000,
+                    "Streaming_VertexBuffer" : 12,
+                    "Streaming_IndexBuffer" : 6,
+                    "Streaming_LOD0_Range" : 5000,
+                    "Streaming_LOD1_Range" : 18000,
+                    "Streaming_MaxLodDistance" : 18000,
+                    "Anim_FrameSkip_InSight" : 10,
+                    "Anim_FrameSkip_Distance" : 3000,
+                    "Culler_ClipDistance" : 7000.0,
+                    "ShadowMapping" : false,
+                    "MSAA" : 0,
+                    "Vehicle_VehiclePoolCount" : 5,
+                    "Vehicle_BasicVehicleCount" : 5,
+                    "Vehicle_IsDynamicCount" : false,
+                    "NPC_PedestrianPoolSize" : 15,
+                    "PedestrianArea" : "PedestrianArea_android_low.xml",
+                    "PedestrianShadowMapping" : false,
+                    "QuestNpcShadowMapping" : false,
+                    "EnemyShadowMapping" : false,
+                    "OBJ_RemoveLevel" : 1,
+                    "SP_RemoveLevel" : 1,
+                    "SP_Ratio" : 0.5,
+                    "EnableDynamicOcclusion" : false,
+                    "EnableFovReduction" : true,
+                    "FovReductionFactorGround" : 0.8,
+                    "FovReductionFactorAir" : 0.7,
+                    "EnableRenderTargetUsage" : false
+                },
+                "GPU_2_MALI" : {
+                    "FPSLimit" : 25,
+                    "RenderTarget" : "RenderTarget_android_mid.xml",
+                    "ColladaFactory" : "ColladaFactory_android_mid.xml",
+                    "Compositor" : "Compositor_android_mid_low.xml",
+                    "Streaming_RadiusAdd" : 50000,
+                    "Streaming_RadiusSafe" : 56000,
+                    "Streaming_VertexBuffer" : 12,
+                    "Streaming_IndexBuffer" : 6,
+                    "Streaming_LOD0_Range" : 5000,
+                    "Streaming_LOD1_Range" : 18000,
+                    "Streaming_MaxLodDistance" : 18000,
+                    "Anim_FrameSkip_InSight" : 10,
+                    "Anim_FrameSkip_Distance" : 3000,
+                    "Culler_ClipDistance" : 7000.0,
+                    "ShadowMapping" : false,
+                    "MSAA" : 0,
+                    "Vehicle_VehiclePoolCount" : 5,
+                    "Vehicle_BasicVehicleCount" : 5,
+                    "Vehicle_IsDynamicCount" : false,
+                    "NPC_PedestrianPoolSize" : 15,
+                    "PedestrianArea" : "PedestrianArea_android_low.xml",
+                    "PedestrianShadowMapping" : false,
+                    "QuestNpcShadowMapping" : false,
+                    "EnemyShadowMapping" : false,
+                    "OBJ_RemoveLevel" : 1,
+                    "SP_RemoveLevel" : 1,
+                    "SP_Ratio" : 0.5,
+                    "EnableDynamicOcclusion" : false,
+                    "EnableFovReduction" : true,
+                    "FovReductionFactorGround" : 0.8,
+                    "FovReductionFactorAir" : 0.7,
+                    "EnableRenderTargetUsage" : false,
+                    "MaxVertexAllocatorRangeSpan" : 10240
+                },
+                "GPU_3" : {
+                    "FPSLimit" : 25,
+                    "RenderTarget" : "RenderTarget_android_mid.xml",
+                    "ColladaFactory" : "ColladaFactory_android_mid.xml",
+                    "Compositor" : "Compositor_android_mid_low.xml",
+                    "Streaming_RadiusSafe" : 60000,
+                    "Streaming_LOD0_Range" : 6000,
+                    "Streaming_LOD1_Range" : 18000,
+                    "Streaming_MaxLodDistance" : 18000,
+                    "Anim_FrameSkip_InSight" : 10,
+                    "Anim_FrameSkip_Distance" : 3000,
+                    "Culler_ClipDistance" : 7000.0,
+                    "ShadowMapping" : false,
+                    "MSAA" : 0,
+                    "Vehicle_VehiclePoolCount" : 10,
+                    "Vehicle_BasicVehicleCount" : 5,
+                    "Vehicle_IsDynamicCount" : false,
+                    "NPC_PedestrianPoolSize" : 15,
+                    "PedestrianArea" : "PedestrianArea_android_low.xml",
+                    "PedestrianShadowMapping" : false,
+                    "QuestNpcShadowMapping" : false,
+                    "EnemyShadowMapping" : false,
+                    "OBJ_RemoveLevel" : 1,
+                    "SP_RemoveLevel" : 1,
+                    "SP_Ratio" : 0.5,
+                    "CameraFarValue" : 450000.0,
+                    "EnableFovReduction" : true,
+                    "FovReductionFactorGround" : 0.8,
+                    "FovReductionFactorAir" : 0.7
+                },
+                "GPU_3_I9300" : {
+                    "FPSLimit" : 25,
+                    "RenderTarget" : "RenderTarget_android_mid.xml",
+                    "ColladaFactory" : "ColladaFactory_android_mid.xml",
+                    "Compositor" : "Compositor_android_mid_low.xml",
+                    "Streaming_RadiusAdd" : 50000,
+                    "Streaming_RadiusSafe" : 56000,
+                    "Streaming_VertexBuffer" : 12,
+                    "Streaming_IndexBuffer" : 6,
+                    "Streaming_LOD0_Range" : 5000,
+                    "Streaming_LOD1_Range" : 18000,
+                    "Streaming_MaxLodDistance" : 18000,
+                    "Anim_FrameSkip_InSight" : 10,
+                    "Anim_FrameSkip_Distance" : 3000,
+                    "Culler_ClipDistance" : 7000.0,
+                    "ShadowMapping" : false,
+                    "MSAA" : 0,
+                    "Vehicle_VehiclePoolCount" : 5,
+                    "Vehicle_BasicVehicleCount" : 5,
+                    "Vehicle_IsDynamicCount" : false,
+                    "NPC_PedestrianPoolSize" : 15,
+                    "PedestrianArea" : "PedestrianArea_android_low.xml",
+                    "PedestrianShadowMapping" : false,
+                    "QuestNpcShadowMapping" : false,
+                    "EnemyShadowMapping" : false,
+                    "OBJ_RemoveLevel" : 1,
+                    "SP_RemoveLevel" : 1,
+                    "SP_Ratio" : 0.5,
+                    "EnableDynamicOcclusion" : false,
+                    "EnableFovReduction" : true,
+                    "FovReductionFactorGround" : 0.8,
+                    "FovReductionFactorAir" : 0.7,
+                    "EnableRenderTargetUsage" : false,
+                    "MaxVertexAllocatorRangeSpan" : 10240
+                },
+                "GPU_3_MALI" : {
+                    "FPSLimit" : 25,
+                    "RenderTarget" : "RenderTarget_android_mid.xml",
+                    "ColladaFactory" : "ColladaFactory_android_mid.xml",
+                    "Compositor" : "Compositor_android_mid_low.xml",
+                    "Streaming_RadiusSafe" : 60000,
+                    "Streaming_LOD0_Range" : 6000,
+                    "Streaming_LOD1_Range" : 18000,
+                    "Streaming_MaxLodDistance" : 18000,
+                    "Anim_FrameSkip_InSight" : 10,
+                    "Anim_FrameSkip_Distance" : 3000,
+                    "Culler_ClipDistance" : 7000.0,
+                    "ShadowMapping" : false,
+                    "MSAA" : 0,
+                    "Vehicle_VehiclePoolCount" : 10,
+                    "Vehicle_BasicVehicleCount" : 5,
+                    "Vehicle_IsDynamicCount" : false,
+                    "NPC_PedestrianPoolSize" : 15,
+                    "PedestrianArea" : "PedestrianArea_android_low.xml",
+                    "PedestrianShadowMapping" : false,
+                    "QuestNpcShadowMapping" : false,
+                    "EnemyShadowMapping" : false,
+                    "OBJ_RemoveLevel" : 1,
+                    "SP_RemoveLevel" : 1,
+                    "SP_Ratio" : 0.5,
+                    "CameraFarValue" : 450000.0,
+                    "EnableFovReduction" : true,
+                    "FovReductionFactorGround" : 0.8,
+                    "FovReductionFactorAir" : 0.7,
+                    "MaxVertexAllocatorRangeSpan" : 10240
+                },
+                "GPU_4" : {
+                    "RenderTarget" : "RenderTarget_android_high.xml",
+                    "Streaming_IndexBuffer" : 8,
+                    "Streaming_LOD1_Range" : 20000,
+                    "Streaming_MaxLodDistance" : 20000,
+                    "Anim_FrameSkip_Distance" : 3000,
+                    "MSAA" : 0,
+                    "Vehicle_VehiclePoolCount" : 15,
+                    "Vehicle_BasicVehicleCount" : 10,
+                    "NPC_PedestrianPoolSize" : 15,
+                    "PedestrianArea" : "PedestrianArea_android.xml",
+                    "PedestrianShadowMapping" : false,
+                    "QuestNpcShadowMapping" : false,
+                    "SP_RemoveLevel" : 1,
+                    "SP_Ratio" : 0.5,
+                    "CameraFarValue" : 500000.0,
+                    "EnableFovReduction" : true,
+                    "FovReductionFactorAir" : 0.7,
+                    "EnableNoShadowsWhenSwinging" : true
+                },
+                "GPU_4_BayTrail" : {
+                    "FPSLimit" : 33,
+                    "RenderTarget" : "RenderTarget_android_high.xml",
+                    "ColladaFactory" : "ColladaFactory_android_mid_shadow.xml",
+                    "Compositor" : "Compositor_android_mid_low_motionblur.xml",
+					"Streaming_IndexBuffer" : 8,
+                    "Streaming_RadiusSafe" : 60000,
+                    "Streaming_LOD0_Range" : 6000,
+                    "Streaming_LOD1_Range" : 18000,
+                    "Streaming_MaxLodDistance" : 18000,
+                    "Anim_FrameSkip_InSight" : 10,
+                    "Anim_FrameSkip_Distance" : 3000,
+                    "Culler_ClipDistance" : 7000.0,
+                    "MSAA" : 0,
+                    "Vehicle_VehiclePoolCount" : 10,
+                    "Vehicle_BasicVehicleCount" : 5,
+                    "Vehicle_IsDynamicCount" : false,
+                    "NPC_PedestrianPoolSize" : 15,
+                    "PedestrianArea" : "PedestrianArea_android.xml",
+                    "PedestrianShadowMapping" : false,
+                    "QuestNpcShadowMapping" : false,
+                    "EnemyShadowMapping" : false,
+                    "OBJ_RemoveLevel" : 1,
+                    "SP_RemoveLevel" : 1,
+                    "SP_Ratio" : 0.5,
+                    "CameraFarValue" : 450000.0,
+                    "EnableFovReduction" : true,
+                    "FovReductionFactorGround" : 0.8,
+                    "FovReductionFactorAir" : 0.7,
+                    "EnableNoShadowsWhenSwinging" : true
+                },
+                "GPU_4_ADRENO" : {
+                    "RenderTarget" : "RenderTarget_android_high.xml",
+                    "ColladaFactory" : "ColladaFactory_android_mid_shadow.xml",
+                    "Compositor" : "Compositor_android_mid_low_motionblur.xml",
+					"Streaming_IndexBuffer" : 8,
+                    "Streaming_RadiusSafe" : 60000,
+                    "Streaming_LOD0_Range" : 6000,
+                    "Streaming_LOD1_Range" : 18000,
+                    "Streaming_MaxLodDistance" : 18000,
+                    "Anim_FrameSkip_InSight" : 10,
+                    "Anim_FrameSkip_Distance" : 3000,
+                    "Culler_ClipDistance" : 7000.0,
+                    "MSAA" : 0,
+                    "Vehicle_VehiclePoolCount" : 10,
+                    "Vehicle_BasicVehicleCount" : 5,
+                    "Vehicle_IsDynamicCount" : false,
+                    "NPC_PedestrianPoolSize" : 15,
+                    "PedestrianArea" : "PedestrianArea_android.xml",
+                    "PedestrianShadowMapping" : false,
+                    "QuestNpcShadowMapping" : false,
+                    "EnemyShadowMapping" : false,
+                    "OBJ_RemoveLevel" : 1,
+                    "SP_RemoveLevel" : 1,
+                    "SP_Ratio" : 0.5,
+                    "CameraFarValue" : 450000.0,
+                    "EnableFovReduction" : true,
+                    "FovReductionFactorGround" : 0.8,
+                    "FovReductionFactorAir" : 0.7,
+                    "MaxVertexAllocatorRangeSpan" : 10240,
+                    "EnableNoShadowsWhenSwinging" : true
+                },
+                "GPU_4_MALI" : {
+                    "RenderTarget" : "RenderTarget_android_high.xml",
+                    "Streaming_IndexBuffer" : 8,
+                    "Streaming_LOD1_Range" : 20000,
+                    "Streaming_MaxLodDistance" : 20000,
+                    "Anim_FrameSkip_Distance" : 3000,
+                    "MSAA" : 0,
+                    "Vehicle_VehiclePoolCount" : 15,
+                    "Vehicle_BasicVehicleCount" : 10,
+                    "NPC_PedestrianPoolSize" : 15,
+                    "PedestrianArea" : "PedestrianArea_android.xml",
+                    "PedestrianShadowMapping" : false,
+                    "QuestNpcShadowMapping" : false,
+                    "SP_RemoveLevel" : 1,
+                    "SP_Ratio" : 0.5,
+                    "CameraFarValue" : 500000.0,
+                    "EnableFovReduction" : true,
+                    "FovReductionFactorAir" : 0.7,
+                    "MaxVertexAllocatorRangeSpan" : 10240,
+                    "RTA_ScaleRatio" : 0.83333,
+                    "EnableNoShadowsWhenSwinging" : true
+                },
+                "GPU_5" : {
+                    "RenderTarget" : "RenderTarget_android_high.xml",
+                    "ColladaFactory" : "ColladaFactory_android_super_high.xml",
+                    "Compositor" : "Compositor_android_high.xml",
+                    "Streaming_RadiusAdd" : 70000,
+                    "Streaming_RadiusSafe" : 75000,
+                    "Streaming_IndexBuffer" : 10,
+                    "Streaming_LOD1_Range" : 20000,
+                    "MSAA" : 0,
+                    "PedestrianArea" : "PedestrianArea_android.xml",
+                    "CameraFarValue" : 500000.0,
+                    "EnableFovReduction" : true,
+                    "FovReductionFactorAir" : 0.7,
+                    "EnableNoShadowsWhenSwinging" : true
+                },
+                "GPU_5_ADRENO" : {
+                    "RenderTarget" : "RenderTarget_android_high.xml",
+                    "ColladaFactory" : "ColladaFactory_android_super_high.xml",
+                    "Compositor" : "Compositor_android_high.xml",
+                    "Streaming_RadiusAdd" : 70000,
+                    "Streaming_RadiusSafe" : 75000,
+                    "Streaming_IndexBuffer" : 10,
+                    "Streaming_LOD1_Range" : 20000,
+                    "MSAA" : 0,
+                    "PedestrianArea" : "PedestrianArea_android.xml",
+                    "CameraFarValue" : 500000.0,
+                    "EnableFovReduction" : true,
+                    "FovReductionFactorAir" : 0.7,
+                    "MaxVertexAllocatorRangeSpan" : 10240,
+                    "EnableNoShadowsWhenSwinging" : true
+                },
+                "GPU_5_MALI" : {
+                    "RenderTarget" : "RenderTarget_android_high.xml",
+                    "ColladaFactory" : "ColladaFactory_android_super_high.xml",
+                    "Compositor" : "Compositor_android_high.xml",
+                    "Streaming_RadiusAdd" : 65000,
+                    "Streaming_RadiusSafe" : 70000,
+                    "Streaming_IndexBuffer" : 10,
+                    "Streaming_LOD1_Range" : 20000,
+                    "MSAA" : 0,
+                    "PedestrianArea" : "PedestrianArea_android.xml",
+                    "CameraFarValue" : 500000.0,
+                    "EnableFovReduction" : true,
+                    "FovReductionFactorAir" : 0.7,
+                    "MaxVertexAllocatorRangeSpan" : 10240,
+                    "RTA_ScaleRatio" : 0.83333
+                },
+                "GPU_5_N9005" : {
+                    "RenderTarget" : "RenderTarget_android_high.xml",
+                    "Streaming_IndexBuffer" : 8,
+                    "Streaming_LOD1_Range" : 20000,
+                    "Streaming_MaxLodDistance" : 20000,
+                    "Anim_FrameSkip_Distance" : 3000,
+                    "MSAA" : 0,
+                    "Vehicle_VehiclePoolCount" : 15,
+                    "Vehicle_BasicVehicleCount" : 10,
+                    "NPC_PedestrianPoolSize" : 15,
+                    "PedestrianArea" : "PedestrianArea_android.xml",
+                    "PedestrianShadowMapping" : false,
+                    "QuestNpcShadowMapping" : false,
+                    "SP_RemoveLevel" : 1,
+                    "SP_Ratio" : 0.8,
+                    "CameraFarValue" : 500000.0,
+                    "EnableFovReduction" : true,
+                    "FovReductionFactorAir" : 0.7,
+                    "MaxVertexAllocatorRangeSpan" : 10240,
+                    "EnableNoShadowsWhenSwinging" : true
+                },
+                "GPU_5_P600" : {
+                    "RenderTarget" : "RenderTarget_android_high.xml",
+                    "Streaming_IndexBuffer" : 8,
+                    "Streaming_LOD1_Range" : 20000,
+                    "Streaming_MaxLodDistance" : 20000,
+                    "Anim_FrameSkip_Distance" : 3000,
+                    "MSAA" : 0,
+                    "Vehicle_VehiclePoolCount" : 15,
+                    "Vehicle_BasicVehicleCount" : 10,
+                    "NPC_PedestrianPoolSize" : 15,
+                    "PedestrianArea" : "PedestrianArea_android.xml",
+                    "PedestrianShadowMapping" : false,
+                    "QuestNpcShadowMapping" : false,
+                    "SP_RemoveLevel" : 1,
+                    "SP_Ratio" : 0.5,
+                    "CameraFarValue" : 500000.0,
+                    "EnableFovReduction" : true,
+                    "FovReductionFactorAir" : 0.7,
+                    "MaxVertexAllocatorRangeSpan" : 10240,
+                    "RTA_ScaleRatio" : 0.83333,
+                    "EnableNoShadowsWhenSwinging" : true
+                },
+                "GPU_6" : {
+                    "RenderTarget" : "RenderTarget_android_high.xml",
+                    "ColladaFactory" : "ColladaFactory_android_super_high.xml",
+                    "Compositor" : "Compositor_android_high.xml",
+                    "Streaming_RadiusAdd" : 70000,
+                    "Streaming_RadiusSafe" : 75000,
+                    "Streaming_IndexBuffer" : 10,
+                    "CameraFarValue" : 500000.0,
+                    "EnableFovReduction" : true,
+                    "FovReductionFactorAir" : 0.7
+                },
+                "GPU_6_ADRENO" : {
+                    "RenderTarget" : "RenderTarget_android_high.xml",
+                    "ColladaFactory" : "ColladaFactory_android_super_high.xml",
+                    "Compositor" : "Compositor_android_high.xml",
+                    "Streaming_RadiusAdd" : 70000,
+                    "Streaming_RadiusSafe" : 75000,
+                    "Streaming_IndexBuffer" : 10,
+                    "CameraFarValue" : 500000.0,
+                    "EnableFovReduction" : true,
+                    "FovReductionFactorAir" : 0.7,
+                    "MaxVertexAllocatorRangeSpan" : 10240
+                },
+                "GPU_6_MALI" : {
+                    "RenderTarget" : "RenderTarget_android_high.xml",
+                    "ColladaFactory" : "ColladaFactory_android_super_high.xml",
+                    "Compositor" : "Compositor_android_high.xml",
+                    "Streaming_RadiusAdd" : 70000,
+                    "Streaming_RadiusSafe" : 75000,
+                    "Streaming_IndexBuffer" : 10,
+                    "CameraFarValue" : 500000.0,
+                    "EnableFovReduction" : true,
+                    "FovReductionFactorAir" : 0.7,
+                    "MaxVertexAllocatorRangeSpan" : 10240
+                }
+            },
+            "priority" : {
+                "GPU_0" : [
+                    "GPU_1",
+                    ""
+                ],
+                "GPU_0_MALI" : [
+                    "GPU_1_MALI",
+                    ""
+                ],
+                "GPU_1" : [
+                    "GPU_2",
+                    "GPU_0"
+                ],
+                "GPU_1_MALI" : [
+                    "GPU_2_MALI",
+                    "GPU_0_MALI"
+                ],
+                "GPU_2" : [
+                    "GPU_3",
+                    "GPU_1"
+                ],
+                "GPU_2_MALI" : [
+                    "GPU_3_MALI",
+                    "GPU_1_MALI"
+                ],
+                "GPU_3" : [
+                    "GPU_4",
+                    "GPU_2"
+                ],
+                "GPU_3_I9300" : [
+                    "GPU_3_MALI",
+                    "GPU_1_MALI"
+                ],
+                "GPU_3_MALI" : [
+                    "GPU_4_MALI",
+                    "GPU_2_MALI"
+                ],
+                "GPU_4" : [
+                    "GPU_5",
+                    "GPU_3"
+                ],
+                "GPU_4_ADRENO" : [
+                    "GPU_5_N9005",
+                    "GPU_2"
+                ],
+                "GPU_4_MALI" : [
+                    "GPU_5_MALI",
+                    "GPU_3_MALI"
+                ],
+                "GPU_5" : [
+                    "GPU_6",
+                    "GPU_4"
+                ],
+                "GPU_5_ADRENO" : [
+                    "GPU_6_ADRENO",
+                    "GPU_4_ADRENO"
+                ],
+                "GPU_5_MALI" : [
+                    "GPU_6_MALI",
+                    "GPU_4_MALI"
+                ],
+                "GPU_5_N9005" : [
+                    "GPU_5_ADRENO",
+                    "GPU_3"
+                ],
+                "GPU_5_P600" : [
+                    "GPU_5_MALI",
+                    "GPU_3_MALI"
+                ],
+                "GPU_6" : [
+                    "",
+                    "GPU_5"
+                ],
+                "GPU_6_ADRENO" : [
+                    "",
+                    "GPU_5_ADRENO"
+                ],
+                "GPU_6_MALI" : [
+                    "",
+                    "GPU_5_MALI"
+                ]
+            }
+        },
+        "MEM" : {
+            "defaults" : [
+                {
+                    "Default" : [
+                        [
+                            "DynamicBatchSegmentSize",
+                            300,
+                            "Dynamic Batch SegmentSize",
+                            "[0;300]"
+                        ],
+                        [
+                            "TexturePolicy",
+                            "TexturePolicy_android_high.xml",
+                            "Texture Policy Setting",
+                            "[0;0]"
+                        ],
+                        [
+                            "MemoryEnableMMap",
+                            false,
+                            "Enable MMap on lowmem devices",
+                            "[0;0]"
+                        ],
+                        [
+                            "VoxSoundPlayDevFilter",
+                            "high",
+                            "Vox Sound Play Dev Filter: high mid low",
+                            "[0;0]"
+                        ],
+                        [
+                            "MemCacheVoxSfx",
+                            false,
+                            "Preload vox sound sfx at loading time",
+                            "[0;0]"
+                        ],
+                        [
+                            "MemCachePedestrianLevel",
+                            0,
+                            "Preload vox sound sfx at loading time",
+                            "[0;2]"
+                        ],
+                        [
+                            "OBJ_CreateLevel",
+                            0,
+                            "Object create level: 0 1 2",
+                            "[0;2]"
+                        ],
+                        [
+                            "FreeTexturesWhenBreak",
+                            false,
+                            "Free some textures when enter background",
+                            "[0;0]"
+                        ],
+                        [
+                            "FreeSceneTexturesWhenShowUI",
+                            false,
+                            "Free some textures when show Igm UI",
+                            "[0;0]"
+                        ],
+                        [
+                            "FreeIdleTexturesWhenBossBattle",
+                            false,
+                            "Free some textures when enter battle with boss",
+                            "[0;0]"
+                        ]
+                    ]
+                }
+            ],
+            "selection" : [
+                {
+                    "MEM_0_Sensation4G" : [
+                        [
+                            [
+                                "MEM_T<=900000"
+                            ],
+                            [
+                                "MODEL$$HTC Sensation 4G"
+                            ]
+                        ],
+                        [
+                            [
+                                "MEM_T<=900000"
+                            ],
+                        [
+                                "MODEL$$MB886"
+                            ]
+                        ],
+                        [
+                            [
+                                "MODEL$$GT-P5210"
+                            ]
+                        ],
+                        [
+                            [
+                                "MODEL$$GT-N7000"
+                            ]
+                        ],
+                        [
+                            [
+                                "MODEL$$GT-P5110"
+                            ]
+                        ],
+                        [
+                            [
+                                "GPU$$VideoCore IV"
+                            ]
+                        ]
+                    ]
+                },
+                {
+                    "MEM_0" : [
+                        [
+                            [
+                                "MEM_T<=500000"
+                            ]
+                        ],
+                        [
+							[
+                                "MEM_T<=1000000"
+                            ],
+                            [
+                                "MODEL$$D5303"
+                            ]
+                        ],
+                        [
+                            [
+                                "MEM_T<=900000"
+                            ],
+                            [
+                                "MODEL$$LT28at"
+                            ]
+                        ],
+						[
+                            [
+                                "MEM_T<=900000"
+                            ],
+							[
+                                "MODEL$$LT28i"
+                            ]
+                        ],
+						[
+                            [
+                                "MEM_T<=900000"
+                            ],
+							[
+                                "MODEL$$LT28ii"
+                            ]
+                        ],
+						[
+                            [
+                                "MEM_T<=900000"
+                            ],
+							[
+                                "MODEL$$D2004"
+                            ]
+                        ],
+						[
+                            [
+                                "MEM_T<=900000"
+                            ],
+							[
+                                "MODEL$$D2005"
+                            ]
+                        ]
+                    ]
+                },
+                {
+                    "MEM_1_NO_MMAP" : [
+                        [
+                            [
+                                "MEM_T<=1200000"
+                            ],
+                            [
+                                "MODEL$$GT-P5110"
+                            ]
+                        ],
+						[
+                            [
+                                "MEM_T<=1200000"
+                            ],
+                            [
+                                "MODEL$$SGH-I717"
+                            ]
+                        ],
+						[
+                            [
+                                "MEM_T<=1200000"
+                            ],
+                            [
+                                "MODEL$$SGH-I717R"
+                            ]
+                        ],
+						[
+                            [
+                                "MEM_T<=1000000"
+                            ],
+                            [
+                                "MODEL$$GT-I9300"
+                            ]
+                        ],
+						[
+                            [
+                                "MODEL$$DROID4"
+                            ]
+                        ],
+						[
+                            [
+                                "MODEL$$SM-T210"
+                            ]
+                        ],
+						[
+                            [
+                                "MODEL$$Galaxy Nexus"
+                            ]
+                        ],
+						[
+                            [
+                                "MODEL$$GT-I8910"
+                            ]
+                        ],
+						[
+                            [
+                                "MODEL$$ME173X"
+                            ]
+                        ],
+                        [
+                            [
+                                "GPU$$GC1000"
+                            ]
+                        ],
+						[
+                            [
+                                "MEM_T<=1000000"
+                            ],
+							[
+                                "GPU$$Adreno"
+                            ],
+                            [
+                                "GPU$$305"
+                            ]
+                        ]
+                    ]
+                },
+                {
+                    "MEM_1" : [
+                        [
+                            [
+                                "MEM_T<=700000"
+                            ]
+                        ],
+                        [
+                            [
+                                "GPU$$Adreno"
+                            ],
+                            [
+                                "GPU$$225"
+                            ]
+                        ],
+                        [
+                            [
+                                "GPU$$Adreno"
+                            ],
+                            [
+                                "GPU$$220"
+                            ]
+                        ],
+                        [
+                            [
+                                "GPU$$Mali-400"
+                            ],
+                            [
+                                "MEM_T<=1000000"
+                            ]
+                        ],
+                        [
+                            [
+                                "GPU$$PowerVR"
+                            ],
+                            [
+                                "GPU$$540"
+                            ]
+                        ],
+                        [
+                            [
+                                "GPU$$PowerVR"
+                            ],
+                            [
+                                "GPU$$544"
+                            ],
+                            [
+                                "MEM_T<=1200000"
+                            ]
+                        ],
+                        [
+                            [
+                                "GPU$$Immersion.16"
+                            ]
+                        ],
+						[
+                            [
+                                "MEM_T<=900000"
+                            ],
+							[
+                                "GPU$$Adreno"
+                            ],
+                            [
+                                "GPU$$320"
+                            ]
+                        ]
+                    ]
+                },
+                {
+                    "MEM_2" : [
+                        [
+                            [
+                                "MEM_T<=1100000"
+                            ]
+                        ],
+                        [
+                            [
+                                "GPU$$Mali-400"
+                            ],
+                            [
+                                "MEM_T>1000000"
+                            ]
+                        ]
+                    ]
+                },
+                {
+                    "MEM_3" : [
+                        [
+                            [
+                                "MEM_T<=2000000"
+                            ]
+                        ]
+                    ]
+                },
+                {
+                    "MEM_4" : [
+                        [
+                            [
+                                "MEM_T>2000000"
+                            ]
+                        ]
+                    ]
+                }
+            ],
+            "overrides" : {
+                "MEM_0" : {
+                    "DynamicBatchSegmentSize" : 128,
+                    "TexturePolicy" : "TexturePolicy_android_super_low.xml",
+                    "MemoryEnableMMap" : true,
+                    "VoxSoundPlayDevFilter" : "low",
+					"OBJ_CreateLevel" : 2
+                },
+				"MEM_0_Sensation4G" : {
+                    "DynamicBatchSegmentSize" : 128,
+                    "TexturePolicy" : "TexturePolicy_android_super_low.xml",
+                    "MemoryEnableMMap" : false,
+                    "VoxSoundPlayDevFilter" : "low",
+					"OBJ_CreateLevel" : 2
+                },
+                "MEM_1" : {
+                    "DynamicBatchSegmentSize" : 128,
+                    "TexturePolicy" : "TexturePolicy_android_low.xml",
+                    "VoxSoundPlayDevFilter" : "low",
+					"MemoryEnableMMap" : true,
+                    "MemCachePedestrianLevel" : 1,
+					"OBJ_CreateLevel" : 2
+                },
+                "MEM_1_NO_MMAP" : {
+                    "DynamicBatchSegmentSize" : 128,
+                    "TexturePolicy" : "TexturePolicy_android_low.xml",
+                    "VoxSoundPlayDevFilter" : "low",
+					"MemoryEnableMMap" : false,
+                    "MemCachePedestrianLevel" : 1,
+					"OBJ_CreateLevel" : 2
+                },
+                "MEM_2" : {
+                    "DynamicBatchSegmentSize" : 192,
+                    "TexturePolicy" : "TexturePolicy_android_mid_low.xml",
+                    "VoxSoundPlayDevFilter" : "mid",
+                    "MemCachePedestrianLevel" : 1,
+					"OBJ_CreateLevel" : 2
+                },
+                "MEM_3" : {
+                    "DynamicBatchSegmentSize" : 256,
+                    "TexturePolicy" : "TexturePolicy_android_mid.xml",
+                    "MemCachePedestrianLevel" : 2,
+					"OBJ_CreateLevel" : 1
+                },
+                "MEM_4" : {
+                    "MemCacheVoxSfx" : true,
+                    "MemCachePedestrianLevel" : 2,
+					"OBJ_CreateLevel" : 1
+                }
+            },
+            "priority" : [
+
+            ]
+        }
+    }
+}
