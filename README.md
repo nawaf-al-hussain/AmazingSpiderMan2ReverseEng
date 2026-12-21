@@ -6,6 +6,12 @@ Reverse engineering of **The Amazing Spider-Man 2** (Gameloft, 2014, Android) �
 
 > Research-only repository. Game assets are copyrighted (Marvel/Gameloft). Owner decision (2026-12-21): the 73 community model rips from models-resource.com are committed under `models_resource/` for private research reference — everything else follows the original rule (documentation, scripts, format dumps, tiny verification previews only; no game audio or binaries beyond the rip collection). Full extraction still runs locally with the committed scripts (commands below).
 
+> **Restored 2026-12-21:** the full OBB record extractions, unpacked soundpack, decoded logic
+> layer and analysis reports (previously shipped as download archives and lost in a sandbox
+> recycle) were re-uploaded by the owner (dlvr.sh, `ASM2_.zip`, SHA-256 ea707529…def7de4d) and
+> are now committed under `obb_main_extracted/`, `obb_patch_extracted/`, `audio_soundpack_unpacked/`,
+> `decoded_logic/`, `analysis/` and `audio_check/`. Provenance: `analysis/BUNDLE_PROVENANCE.txt`.
+
 ## Key findings (all verified — see docs/)
 
 1. **Engine: proprietary Gameloft (Goliath/GLF family) — NOT Unity.** No `libunity/libmono/libil2cpp`, no `assets/bin/Data/`. The game is `libtasm2.so` (ARMv7, 20.2 MB, stripped, zlib+OpenSSL bundled). The "Unity3D" claim in some reviews is wrong. → docs/APK_RECON.md
@@ -20,6 +26,12 @@ Reverse engineering of **The Amazing Spider-Man 2** (Gameloft, 2014, Android) �
 ```
 ├── README.md
 ├── models_resource/            # 73 community model rips (OBJ/glTF/DAE + textures), see INDEX.md
+├── obb_main_extracted/         # full main OBB record extraction (4748 records: .and packages, .bdae, .bin, graphs)
+├── obb_patch_extracted/        # full patch OBB record extraction (2650 records)
+├── audio_soundpack_unpacked/   # unpacked audio.bin soundpack (5445 Musepack SV8 tracks + 57 VX containers)
+├── decoded_logic/              # decoded game logic layer (2826 files: graphml/lvc/sub/bdae/bullet/mat/glsl)
+├── analysis/                   # analysis reports, decoded_manifest.csv, format census, texture previews, BUNDLE_PROVENANCE.txt
+├── audio_check/                # audio format verification samples
 ├── docs/{APK_RECON, OBB_FORMAT, ASSETS, ANIMATIONS, GAMEPLAY_LOGIC, FILE_FORMATS}.md
 ├── scripts/                     # full reproducible pipeline (Python)
 │   ├── unpack_obb.py            # verified OBB container unpacker

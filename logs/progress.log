@@ -30,3 +30,25 @@
 2026-12-19 17:53 DOCS      wrote docs/{GAMEPLAY_LOGIC, ANIMATIONS, ASSETS, FILE_FORMATS}.md + README.md
 2026-12-19 17:54 PUSH      milestones code+assets+animations+docs: commit "code+assets+animations: decode payload layer, map behavior graphs, docs" -> origin main
 2026-12-19 18:23 DELIVER  bulk-asset zips built in download/ (user request: push OR zip; zip chosen - audio.bin 231M & lod_data.bin 224M exceed GitHub 100MB non-LFS limit, LFS quota nearly exhausted): ASM2_main_obb_extracted.zip 387M/4749 files (main OBB unpack, audio.bin excluded), ASM2_patch_obb_extracted.zip 34M/2651 files, ASM2_decoded_logic_and_analysis.zip 61M/2954 entries (asm2_decoded XOR0xAB+deflate logic layer + analysis strings + manifest + previews), ASM2_audio_soundpack_unpacked.zip 228M/5728 entries (audio.bin plain-zip unpacked: 5445 Musepack + VX). All unzip -t CRC PASS. Raw APK/OBB originals excluded (user already has dlvr.sh link)
+2026-12-21 16:33:18 BUNDLE: restoring earlier-delivery archives from user re-upload (dlvr.sh mRhuSQXC-bR8, ASM2_.zip)
+2026-12-21 16:33:19 BUNDLE: outer bundle SHA-256: ea707529b77417ba3824c4a754ed28850434c507d2113c8f2f20d349def7de4d
+2026-12-21 16:33:19 BUNDLE: inner ASM2_audio_soundpack_unpacked.zip SHA-256: 81c295349df6280dcda786e3644c171fd525cc153cb9d8d9aac7bd384d1914be
+2026-12-21 16:33:19 BUNDLE: inner ASM2_decoded_logic_and_analysis.zip SHA-256: f8a70a56219d6119bba457ceb681576da53491ce1e6b55830ba1fa4effaebeed
+2026-12-21 16:33:20 BUNDLE: inner ASM2_main_obb_extracted.zip SHA-256: 78693d5f3a5bbf6272f0066d102e63e580898ea2fdaddbe84e5e8b63f88472ce
+2026-12-21 16:33:20 BUNDLE: inner ASM2_patch_obb_extracted.zip SHA-256: 610e039dd25141e4bd023459428a0c4175224dee4cefcf4e5ffeaace1bc3017d
+2026-12-21 16:33:22 BUNDLE: restored ASM2_main_obb_extracted/asm2_main_out -> obb_main_extracted: 4748 files, 995.0MB
+2026-12-21 16:33:22 BUNDLE: restored ASM2_patch_obb_extracted/asm2_patch_out -> obb_patch_extracted: 2650 files, 98.4MB
+2026-12-21 16:33:25 BUNDLE: restored ASM2_audio_soundpack_unpacked/audio_unpacked -> audio_soundpack_unpacked: 5516 files, 239.9MB
+2026-12-21 16:33:27 BUNDLE: restored ASM2_decoded_logic_and_analysis/asm2_decoded -> decoded_logic: 2826 files, 160.8MB
+2026-12-21 16:33:27 BUNDLE: restored ASM2_decoded_logic_and_analysis/analysis -> analysis: 106 files, 14.6MB
+2026-12-21 16:33:27 BUNDLE: restored ASM2_decoded_logic_and_analysis/audio_check -> audio_check: 5 files, 4.2MB
+2026-12-21 16:33:27 BUNDLE: restored flat file -> analysis/decoded_manifest.csv
+2026-12-21 16:33:27 BUNDLE: restored flat file -> analysis/format_census.txt
+2026-12-21 16:33:27 BUNDLE: restored flat file -> analysis/tex_bare.png
+2026-12-21 16:33:27 BUNDLE: restored flat file -> analysis/tex_zip-rgb.png
+2026-12-21 16:33:27 BUNDLE: restored flat file -> analysis/tex_zip-alpha.png
+2026-12-21 16:33:27 BUNDLE: restored flat file -> analysis/tex_combined_preview.png
+2026-12-21 16:33:27 BUNDLE: wrote analysis/BUNDLE_PROVENANCE.txt
+2026-12-21 16:33:27 BUNDLE: RESTORE COMPLETE
+2026-12-21 16:34:07 BUNDLE: log merged into logs/progress.log
+2026-12-21 16:39:11 BUNDLE: lod_data.bin split into 3 parts for the 100MB GitHub cap (rejoin script committed alongside)
