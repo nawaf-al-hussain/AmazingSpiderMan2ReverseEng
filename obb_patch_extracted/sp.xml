@@ -1,0 +1,1531 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?> <attributes>
+	<!-- RemoveLevel Define:
+		Devide RemoveLevel Config:
+			high( 0 ) / mid( 1 ) / low( 2 )
+		0:	show		show		show	(none limit)
+		1:	show		show		show
+		2:	show		show		hide
+		3:	show		hide		hide
+	-->
+	<!-- high / mid / low -->
+	<group name="particles_yellow">
+		<int name="FarHide" value="0"/>
+		<int name="RemoveLevel" value="0"/>
+		<vector3d name="MinEdge" value="-80, -80, 0"/>
+		<vector3d name="MaxEdge" value="80, 80, 13100"/>
+    </group>
+	<group name="vfx_generator_lightning.bdae">
+		<int name="FarHide" value="0"/>
+		<int name="RemoveLevel" value="0"/>
+		  <string name="SP_Sfx" value="sfx_obj_gen_sparks_lp"/>
+    </group>
+	<group name="vfx_electro_absorb_current03.bdae">
+		<int name="FarHide" value="0"/>
+		<int name="RemoveLevel" value="0"/>
+		  <string name="SP_Sfx" value="sfx_obj_gen_sparks_lp"/>
+    </group>
+	<group name="particles_yellow_02">
+		<int name="FarHide" value="0"/>
+		<int name="RemoveLevel" value="0"/>
+		<vector3d name="MinEdge" value="-80, -80, 0"/>
+		<vector3d name="MaxEdge" value="80, 80, 20000"/>
+    </group>
+	<group name="particles_blue_02">
+		<int name="FarHide" value="200"/>
+		<int name="RemoveLevel" value="0"/>
+		<vector3d name="MinEdge" value="-80, -80, 0"/>
+		<vector3d name="MaxEdge" value="80, 80, 20000"/>
+	</group>
+	<group name="mission_waypoint_blue">
+		<int name="FarHide" value="200"/>
+		<int name="RemoveLevel" value="0"/>
+		<vector3d name="MinEdge" value="-80, -80, 0"/>
+		<vector3d name="MaxEdge" value="80, 80, 210"/>
+    <string name="BindEffect" value="vfx_mission_waypoint_blue.bdae"/>
+	</group>
+	<group name="mission_waypoint_short">
+		<int name="FarHide" value="200"/>
+		<int name="RemoveLevel" value="0"/>
+		<vector3d name="MinEdge" value="-80, -80, 0"/>
+		<vector3d name="MaxEdge" value="80, 80, 210"/>
+    <string name="BindEffect" value="vfx_mission_waypoint_short.bdae"/>
+	</group>
+	<group name="vfx_electro_current_pretty.bdae">
+      <int name="FarHide" value="80"/>
+	  <int name="RemoveLevel" value="0"/>
+	  <string name="SP_Sfx" value="sfx_obj_gen_sparks_lp"/>
+    </group>
+	
+	<!-- high / mid / low -->
+	<group name="Battery">
+		<int name="RemoveLevel" value="1"/>
+		<vector3d name="MinEdge" value="-420, -420, 0"/>
+	    <vector3d name="MaxEdge" value="420, 420, 470"/>
+	</group>
+	<group name="block_fire">
+		<int name="FarHide" value="200"/>
+		<int name="RangeType" value="1"/>           
+		<int name="RangeRadius" value="90"/>   
+		<int name="DamageType" value="3"/>  
+		<string name="SP_Sfx" value="ev_sfx_obj_fire_lp"/>
+		<bool name="UseForBossMission" value="0"/>
+		<int name="RemoveLevel" value="1"/>
+		<vector3d name="MinEdge" value="-400, -400, 0"/>
+		<vector3d name="MaxEdge" value="400, 400, 440"/>
+	</group>
+	<group name="bomb_off">
+		<int name="RemoveLevel" value="1"/>
+		<vector3d name="MinEdge" value="-160, -160, 0"/>
+		<vector3d name="MaxEdge" value="160, 160, 390"/>
+	</group>
+	<group name="rhino_bullet">
+		<int name="RemoveLevel" value="1"/>
+		<vector3d name="MinEdge" value="-600, -600, 0"/>
+		<vector3d name="MaxEdge" value="600, 600, 15"/>
+    </group>
+	<group name="cage_trap_idle_loop">
+		<int name="FarHide" value="200"/>
+		<int name="RemoveLevel" value="1"/>
+		<vector3d name="MinEdge" value="-340, -340, 0"/>
+		<vector3d name="MaxEdge" value="340, 340, 630"/>
+	</group>
+	<group name="vfx_cage_trap_idle_loop_new">
+		<int name="FarHide" value="200"/>
+		<int name="RemoveLevel" value="1"/>
+		<vector3d name="MinEdge" value="-800, -800, 0"/>
+		<vector3d name="MaxEdge" value="800, 800, 200"/>
+		<string name="SP_Sfx" value="sfx_obj_gen_sparks_lp"/>
+	</group>
+	<group name="cage_trap_relief">
+		<int name="RemoveLevel" value="1"/>
+		<vector3d name="MinEdge" value="-340, -340, 0"/>
+		<vector3d name="MaxEdge" value="340, 340, 630"/>
+	</group>
+	<group name="car_explosive">
+		<int name="RemoveLevel" value="1"/>
+		<vector3d name="MinEdge" value="-260, -260, 0"/>
+	    <vector3d name="MaxEdge" value="260, 260, 400"/>
+	</group>
+	<group name="collect">
+		<int name="RemoveLevel" value="1"/>
+		<vector3d name="MinEdge" value="-80, -80, 0"/>
+	    <vector3d name="MaxEdge" value="80, 80, 120"/>
+	</group>
+	<group name="collect_blackcat">
+		<int name="RemoveLevel" value="1"/>
+		<vector3d name="MinEdge" value="-40, -40, 0"/>
+		<vector3d name="MaxEdge" value="40, 40, 40"/>
+	</group>
+	<group name="combat_crash_ground">
+		<int name="FarHide" value="0"/>
+		<string name="SP_Sfx" value="ev_sfx_ground_slam_impact"/>
+		<int name="RemoveLevel" value="1"/>
+		<vector3d name="MinEdge" value="-230, -230, 0"/>
+		<vector3d name="MaxEdge" value="230, 230, 330"/>
+    </group>
+	<group name="combat_machine_explosive">
+		<int name="RemoveLevel" value="1"/>
+		<vector3d name="MinEdge" value="-170, -170, 0"/>
+		<vector3d name="MaxEdge" value="170, 170, 280"/>
+    </group>
+	<group name="cutscene_afterboss_greengoblin_1_chapter3">
+		<int name="RemoveLevel" value="1"/>
+		<vector3d name="MinEdge" value="-440, -440, 0"/>
+		<vector3d name="MaxEdge" value="440, 440, 400"/>
+    </group>
+	<group name="cutscene_afterboss_venom_01">
+		<int name="RemoveLevel" value="1"/>
+		<vector3d name="MinEdge" value="-210, -210, 0"/>
+		<vector3d name="MaxEdge" value="210, 210, 160"/>
+    </group>
+	<group name="cutscene_beforeboss_greengoblinl1_explosive">
+		<int name="RemoveLevel" value="1"/>
+		<vector3d name="MinEdge" value="-500, -500, 0"/>
+		<vector3d name="MaxEdge" value="500, 500, 550"/>
+    </group>
+	<group name="cutscene_mc_meet_venom_bomm">
+		<int name="RemoveLevel" value="1"/>
+		<vector3d name="MinEdge" value="-200, -200, 0"/>
+		<vector3d name="MaxEdge" value="200, 200, 200"/>
+    </group>
+	<group name="cutscene_mc_meet_venom_smoke">
+		<int name="RemoveLevel" value="1"/>
+    </group>
+	<group name="cutscene_mc_meet_venom_smoke">
+		<int name="RemoveLevel" value="1"/>
+		<vector3d name="MinEdge" value="-200, -200, 0"/>
+		<vector3d name="MaxEdge" value="200, 200, 300"/>
+    </group>
+	<group name="eddie_photograph_flash">
+		<int name="FarHide" value="0"/>
+		<string name="SP_Sfx" value="ev_sfx_npc_camera_flash"/>
+		<int name="RemoveLevel" value="1"/>
+		<vector3d name="MinEdge" value="-240, -240, 0"/>
+		<vector3d name="MaxEdge" value="240, 240, 280"/>
+    </group>
+	<group name="ele_current_new_01">
+		<int name="RemoveLevel" value="1"/>
+		<vector3d name="MinEdge" value="-650, -650, 0"/>
+		<vector3d name="MaxEdge" value="650, 650, 40"/>
+	</group>
+	<group name="ele_current_new_02">
+		<int name="RemoveLevel" value="1"/>
+		<vector3d name="MinEdge" value="-750, -750, 0"/>
+		<vector3d name="MaxEdge" value="750, 750, 40"/>
+	</group>
+	<group name="electro_electic_ball_spark">
+		<int name="RemoveLevel" value="1"/>
+		<vector3d name="MinEdge" value="-550, -550, 0"/>
+		<vector3d name="MaxEdge" value="550, 550, 550"/>
+    </group>
+	<group name="electro_electric_ball_trap">
+		<int name="RemoveLevel" value="1"/>
+		<vector3d name="MinEdge" value="-1000, -1000, 0"/>
+		<vector3d name="MaxEdge" value="1000, 1000, 550"/>
+    </group>
+	<group name="electro_eletric_ball">
+		<int name="RemoveLevel" value="1"/>
+		<vector3d name="MinEdge" value="-80, -80, 0"/>
+		<vector3d name="MaxEdge" value="80, 80, 80"/>
+    </group>
+	<group name="electro_eletric_ball_big">
+		<int name="FarHide" value="0"/>
+		<int name="RemoveLevel" value="1"/>
+		<vector3d name="MinEdge" value="-160, -160, 0"/>
+		<vector3d name="MaxEdge" value="160, 160, 160"/>
+    </group>
+	<group name="electro_hurt_bind_off_current">
+		<int name="RemoveLevel" value="1"/>
+		<vector3d name="MinEdge" value="-400, -400, 0"/>
+		<vector3d name="MaxEdge" value="400, 400, 500"/>
+    </group>
+	<group name="vfx_electro_shield_hurt.bdae">
+		<int name="RemoveLevel" value="3"/>
+	</group>
+	<group name="electro_idle_to_migration_current">
+		<int name="FarHide" value="0"/>	
+		<string name="SP_Sfx" value="ev_sfx_electro_disappear"/>
+		<int name="RemoveLevel" value="1"/>
+		<vector3d name="MinEdge" value="-200, -200, 0"/>
+		<vector3d name="MaxEdge" value="200, 200, 300"/>
+    </group>
+	<group name="electro_move_current">
+		<int name="FarHide" value="0"/>
+		<int name="RemoveLevel" value="1"/>
+		<vector3d name="MinEdge" value="-1500, -1500, 0"/>
+		<vector3d name="MaxEdge" value="1500, 1500, 150"/>
+    </group>
+	<group name="electro_phase2_electric_ground_crash_leave">
+		<int name="RemoveLevel" value="1"/>
+		<vector3d name="MinEdge" value="-700, -700, 0"/>
+		<vector3d name="MaxEdge" value="700, 700, 3000"/>
+    </group>
+	<group name="electro_phase2_electric_ground_crash_pre">
+		<int name="RemoveLevel" value="1"/>
+		<vector3d name="MinEdge" value="-700, -700, 0"/>
+		<vector3d name="MaxEdge" value="700, 700, 3000"/>
+    </group>
+	<group name="electro_phase2_move_current">
+		<int name="RemoveLevel" value="1"/>
+		<vector3d name="MinEdge" value="-1200, -1200, 0"/>
+		<vector3d name="MaxEdge" value="1200, 1200, 200"/>
+    </group>
+	<group name="electro_smoke">
+		<int name="RemoveLevel" value="1"/>
+		<vector3d name="MinEdge" value="-1200, -1200, 0"/>
+		<vector3d name="MaxEdge" value="1200, 1200, 200"/>
+    </group>
+	<group name="electro_thunderbolt">
+		<int name="FarHide" value="0"/>
+		<string name="SP_Sfx" value="ev_sfx_electro_thunderbold_shoot"/>
+		<int name="RemoveLevel" value="1"/>
+		<vector3d name="MinEdge" value="-500, -500, 0"/>
+		<vector3d name="MaxEdge" value="500, 500, 1700"/>
+    </group>
+	<group name="enemy_missile_air_fly">
+		<int name="RemoveLevel" value="1"/>
+		<vector3d name="MinEdge" value="-60, -60, 0"/>
+		<vector3d name="MaxEdge" value="60, 60, 45"/>
+    </group>
+	<group name="enemy_tasergun_charge">
+		<int name="RemoveLevel" value="1"/>
+		<vector3d name="MinEdge" value="-80, -80, 0"/>
+		<vector3d name="MaxEdge" value="80, 80, 150"/>
+    </group>
+	<group name="enemy_shield_hit">
+		<int name="RemoveLevel" value="1"/>
+		<vector3d name="MinEdge" value="-80, -80, 0"/>
+		<vector3d name="MaxEdge" value="80, 80, 150"/>
+	</group>
+	<group name="giant_hurt_bind_off">
+		<int name="RemoveLevel" value="1"/>
+		<vector3d name="MinEdge" value="-80, -80, 0"/>
+		<vector3d name="MaxEdge" value="80, 80, 100"/>
+    </group>
+	<group name="goblin_satellite_burst">
+		<int name="RemoveLevel" value="1"/>
+		<vector3d name="MinEdge" value="-185, -185, 0"/>
+		<vector3d name="MaxEdge" value="185, 185, 250"/>
+    </group>
+	<group name="goblin_satellite_spark">
+		<int name="RemoveLevel" value="1"/>
+		<vector3d name="MinEdge" value="-120, -120, 0"/>
+		<vector3d name="MaxEdge" value="120, 120, 100"/>
+    </group>
+	<group name="goblin_surf_fire">
+		<int name="RemoveLevel" value="1"/>
+		<vector3d name="MinEdge" value="-1000, -1000, 0"/>
+		<vector3d name="MaxEdge" value="1000, 1000, 310"/>
+    </group>
+	<group name="goblin_surf_fire_trail">
+		<int name="RemoveLevel" value="1"/>
+		<vector3d name="MinEdge" value="-145, -145, 0"/>
+		<vector3d name="MaxEdge" value="145, 145, 100"/>
+    </group>
+	<group name="goblin_tail_fire">
+		<int name="RemoveLevel" value="1"/>
+		<vector3d name="MinEdge" value="-15, -15, 0"/>
+		<vector3d name="MaxEdge" value="15, 15, 15"/>
+    </group>
+	<group name="greenGobin_blackhole">
+		<int name="FarHide" value="0"/>	
+		<string name="SP_Sfx" value="ev_sfx_goblin_black_hole_emitter_loop"/>
+		<int name="RemoveLevel" value="1"/>
+		<vector3d name="MinEdge" value="-550, -550, 0"/>
+		<vector3d name="MaxEdge" value="550, 550, 475"/>
+	</group>
+	<group name="gun_fire_spark">
+		<int name="RemoveLevel" value="1"/>
+		<vector3d name="MinEdge" value="-20, -20, 0"/>
+		<vector3d name="MaxEdge" value="20, 20, 20"/>
+    </group>
+	<group name="jammer_halo">
+		<int name="RemoveLevel" value="1"/>
+		<vector3d name="MinEdge" value="-15, -15, 0"/>
+		<vector3d name="MaxEdge" value="15, 15, 30"/>
+    </group>
+	<group name="instrument_fall_ground_dust">
+		<int name="RemoveLevel" value="1"/>
+		<vector3d name="MinEdge" value="-400, -400, 0"/>
+		<vector3d name="MaxEdge" value="400, 400, 400"/>
+    </group>
+	<group name="kraven_appear_sparks">
+		<int name="RemoveLevel" value="1"/>
+		<vector3d name="MinEdge" value="-100, -100, 0"/>
+		<vector3d name="MaxEdge" value="100, 100, 120"/>
+    </group>
+	<group name="kraven_poison_cloud">
+		<int name="RemoveLevel" value="1"/>
+		<vector3d name="MinEdge" value="-100, -100, 0"/>
+		<vector3d name="MaxEdge" value="100, 100, 100"/>
+    </group>
+	<group name="kraven_poison_cloud_hand">
+		<int name="RemoveLevel" value="1"/>
+		<vector3d name="MinEdge" value="-100, -100, 0"/>
+		<vector3d name="MaxEdge" value="100, 100, 100"/>
+    </group>
+	<group name="kraven_triple_attack_hit">
+		<int name="RemoveLevel" value="1"/>
+		<vector3d name="MinEdge" value="-150, -150, 0"/>
+		<vector3d name="MaxEdge" value="150, 150, 80"/>
+    </group>
+	<group name="mchurt_bullet">
+		<int name="RemoveLevel" value="1"/>
+		<vector3d name="MinEdge" value="-80, -80, 0"/>
+		<vector3d name="MaxEdge" value="80, 80, 80"/>
+    </group>
+	<group name="mchurt_eletric_body">
+		<int name="RemoveLevel" value="1"/>
+		<vector3d name="MinEdge" value="-80, -80, 0"/>
+		<vector3d name="MaxEdge" value="80, 80, 80"/>
+    </group>
+	<group name="mchurt_venom_attack">
+		<int name="RemoveLevel" value="1"/>
+		<vector3d name="MinEdge" value="-60, -60, 0"/>
+		<vector3d name="MaxEdge" value="60, 60, 80"/>
+    </group>
+	<group name="Nano_Structure">
+		<int name="RemoveLevel" value="1"/>
+		<vector3d name="MinEdge" value="-80, -80, 0"/>
+		<vector3d name="MaxEdge" value="80, 80, 1400"/>
+    </group>
+	<group name="object_box_spark">
+		<int name="RemoveLevel" value="1"/>
+		<vector3d name="MinEdge" value="-80, -80, 0"/>
+		<vector3d name="MaxEdge" value="80, 80, 210"/>
+    </group>
+	<group name="oil_boop">
+		<int name="RemoveLevel" value="1"/>
+		<vector3d name="MinEdge" value="-450, -450, 0"/>
+		<vector3d name="MaxEdge" value="450, 450, 600"/>
+    </group>
+	<group name="oil_smoke">
+		<int name="RemoveLevel" value="1"/>
+		<vector3d name="MinEdge" value="-60, -60, 0"/>
+		<vector3d name="MaxEdge" value="60, 60, 80"/>
+    </group>
+	<group name="particles_circle">
+		<int name="RemoveLevel" value="1"/>
+		<vector3d name="MinEdge" value="-60, -60, 0"/>
+		<vector3d name="MaxEdge" value="60, 60, 80"/>
+    </group>
+	<group name="particles_coin">
+		<int name="RemoveLevel" value="1"/>
+		<vector3d name="MinEdge" value="-60, -60, 0"/>
+		<vector3d name="MaxEdge" value="60, 60, 80"/>
+    </group>
+	<group name="quest_camera_flash">
+		<int name="RemoveLevel" value="1"/>
+		<vector3d name="MinEdge" value="-450, -450, 0"/>
+		<vector3d name="MaxEdge" value="450, 450, 450"/>
+    </group>
+	<group name="rhino_strafe_hint">
+		<int name="RemoveLevel" value="1"/>
+    </group>
+	<group name="shotgun_spark">
+		<int name="RemoveLevel" value="1"/>
+		<vector3d name="MinEdge" value="-140, -140, 0"/>
+		<vector3d name="MaxEdge" value="140, 140, 20"/>
+    </group>
+	<group name="spiderman_combat_enemy_hint_shatter_break_attack">
+		<int name="RemoveLevel" value="1"/>
+		<vector3d name="MinEdge" value="-120, -120, 0"/>
+		<vector3d name="MaxEdge" value="120, 120, 150"/>
+    </group>
+	<group name="venom_poison_ball_explode">
+		<int name="RemoveLevel" value="1"/>
+		<vector3d name="MinEdge" value="-80, -80, 0"/>
+		<vector3d name="MaxEdge" value="80, 80, 80"/>
+    </group>
+	<group name="venom_poison_ball_idle">
+		<int name="RemoveLevel" value="1"/>
+		<vector3d name="MinEdge" value="-120, -120, 0"/>
+		<vector3d name="MaxEdge" value="120, 120, 80"/>
+    </group>
+	<group name="water_green">
+		<int name="RemoveLevel" value="1"/>
+		<vector3d name="MinEdge" value="-250, -250, 0"/>
+		<vector3d name="MaxEdge" value="250, 250, 300"/>
+    </group>
+	<group name="whirlybird_explodes">
+		<int name="RemoveLevel" value="1"/>
+		<vector3d name="MinEdge" value="-370, -370, 0"/>
+		<vector3d name="MaxEdge" value="370, 370, 400"/>
+    </group>
+	<group name="hammerhead_strafe_hint">
+		<int name="RemoveLevel" value="1"/>
+		<vector3d name="MinEdge" value="-100, -100, 0"/>
+		<vector3d name="MaxEdge" value="100, 100, 15"/>
+    </group>
+	<group name="goblin_bomb_burst">
+		<int name="RemoveLevel" value="1"/>
+		<vector3d name="MinEdge" value="-130, -130, 0"/>
+		<vector3d name="MaxEdge" value="130, 130, 240"/>
+    </group>
+	<group name="goblin_explosive">
+		<int name="RemoveLevel" value="1"/>
+		<vector3d name="MinEdge" value="-185, -185, 0"/>
+		<vector3d name="MaxEdge" value="185, 185, 475"/>
+    </group>
+  <group name="vfx_combat_enemy_attack_prompt.bdae">
+    <int name="RemoveLevel" value="1"/>
+    <int name="RenderLayer" value="-1"/>
+  </group>
+  <group name="vfx_combat_enemy_attack_prompt_success.bdae">
+    <int name="RemoveLevel" value="1"/>
+    <int name="RenderLayer" value="-1"/>
+  </group>
+  <group name="vfx_combat_enemy_attack_prompt_fail.bdae">
+    <int name="RemoveLevel" value="1"/>
+    <int name="RenderLayer" value="-1"/>
+  </group>
+  <group name="vfx_combat_ta_prompt_first.bdae">
+    <int name="RemoveLevel" value="1"/>
+    <int name="RenderLayer" value="-1"/>
+  </group>
+  <group name="vfx_combat_ta_prompt_full.bdae">
+    <int name="RemoveLevel" value="1"/>
+    <int name="RenderLayer" value="-1"/>
+  </group>
+  <group name="vfx_mc_spider_sense_icon.bdae">
+    <int name="RemoveLevel" value="1"/>
+    <int name="RenderLayer" value="-1"/>
+  </group>
+  <group name="vfx_mc_spider_sense_icon01.bdae">
+    <int name="RemoveLevel" value="1"/>
+    <int name="RenderLayer" value="-1"/>
+  </group>
+  <group name="vfx_mc_spider_sense_icon02.bdae">
+    <int name="RemoveLevel" value="1"/>
+    <int name="RenderLayer" value="-1"/>
+  </group>
+  <group name="vfx_mc_spider_sense_icon03.bdae">
+    <int name="RemoveLevel" value="1"/>
+    <int name="RenderLayer" value="-1"/>
+  </group>
+  <group name="vfx_ground_fight_enemy_sealed.bdae">
+    <int name="RemoveLevel" value="1"/>
+    <bool name="ClipOff" value="true"/>
+  </group>
+  <group name="vfx_ground_fight_enemy_sealed_milesmorales.bdae">
+    <int name="RemoveLevel" value="1"/>
+    <bool name="ClipOff" value="true"/>
+  </group>
+  <group name="vfx_ground_fight_enemy_sealed_future.bdae">
+    <int name="RemoveLevel" value="1"/>
+    <bool name="ClipOff" value="true"/>
+  </group>
+  <group name="vfx_ground_fight_enemy_sealed_modenscarlet.bdae">
+    <int name="RemoveLevel" value="1"/>
+    <bool name="ClipOff" value="true"/>
+  </group>
+  <group name="vfx_ground_fight_enemy_sealed_symbiote.bdae">
+    <int name="RemoveLevel" value="1"/>
+    <bool name="ClipOff" value="true"/>
+  </group>
+  <group name="vfx_ground_fight_enemy_sealed_iron.bdae">
+    <int name="RemoveLevel" value="1"/>
+    <bool name="ClipOff" value="true"/>
+  </group>
+
+	<!-- high / mid -->
+	<group name="anime_broken">
+		<int name="FarHide" value="200"/>
+		<string name="SP_Sfx" value="ev_sfx_obj_fire_lp"/>
+		<int name="RangeType" value="1"/>
+		<int name="RangeRadius" value="54"/>
+		<int name="DamageType" value="3"/>
+		<bool name="UseForBossMission" value="0"/>
+		<int name="RemoveLevel" value="2"/>
+		<vector3d name="MinEdge" value="-185, -185, 0"/>
+		<vector3d name="MaxEdge" value="185, 185, 790"/>
+    </group>
+	<group name="car_exhaust">
+		<int name="RemoveLevel" value="2"/>
+		<vector3d name="MinEdge" value="-100, -100, 0"/>
+		<vector3d name="MaxEdge" value="100, 100, 200"/>
+    </group>
+	<group name="car_explosive_smoke">
+		<int name="RemoveLevel" value="2"/>
+		<string name="SP_Sfx" value="ev_sfx_obj_fire_lp"/>
+		<vector3d name="MinEdge" value="-80, -80, 0"/>
+		<vector3d name="MaxEdge" value="80, 80, 160"/>
+    </group>
+	<group name="collect_spark">
+		<int name="RemoveLevel" value="2"/>
+		<vector3d name="MinEdge" value="-20, -20, 0"/>
+		<vector3d name="MaxEdge" value="20, 20, 30"/>
+    </group>
+	<group name="collect_treasurbox">
+		<int name="RemoveLevel" value="2"/>
+		<vector3d name="MinEdge" value="-45, -45, 0"/>
+		<vector3d name="MaxEdge" value="45, 45, 80"/>
+    </group>
+	<group name="combat_black_smoke">
+		<int name="FarHide" value="200"/>
+		<int name="RangeType" value="1"/>
+		<int name="RangeRadius" value="40"/>
+		<int name="DamageType" value="3"/>
+		<bool name="UseForBossMission" value="0"/>
+		<string name="SP_Sfx" value="ev_sfx_obj_fire_lp"/>
+		<int name="RemoveLevel" value="2"/>
+		<vector3d name="MinEdge" value="-70, -70, 0"/>
+		<vector3d name="MaxEdge" value="70, 70, 360"/>
+    </group>
+	<group name="combat_melee_hit">
+		<int name="RemoveLevel" value="2"/>
+		<vector3d name="MinEdge" value="-30, -30, 0"/>
+		<vector3d name="MaxEdge" value="30, 30, 45"/>
+    </group>
+	<group name="combat_melee_hit02">
+		<int name="RemoveLevel" value="2"/>
+		<vector3d name="MinEdge" value="-30, -30, 0"/>
+		<vector3d name="MaxEdge" value="30, 30, 45"/>
+	</group>
+	<group name="combat_metal_hit">
+		<int name="RemoveLevel" value="2"/>
+		<vector3d name="MinEdge" value="-165, -165, 0"/>
+		<vector3d name="MaxEdge" value="165, 165, 210"/>
+    </group>
+	<group name="cutenemy_shild_break">
+		<int name="RemoveLevel" value="2"/>
+		<vector3d name="MinEdge" value="-120, -120, 0"/>
+		<vector3d name="MaxEdge" value="120, 120, 210"/>
+    </group>
+	<group name="cutscene_afterboss_electro_001_xuli">
+		<int name="RemoveLevel" value="2"/>
+		<vector3d name="MinEdge" value="-110, -110, 0"/>
+		<vector3d name="MaxEdge" value="110, 110, 180"/>
+    </group>
+	<group name="cutscene_afterboss_rhino_001_smoke">
+		<int name="RemoveLevel" value="2"/>
+		<vector3d name="MinEdge" value="-100, -100, 0"/>
+		<vector3d name="MaxEdge" value="100, 100, 300"/>
+    </group>
+	<group name="cutscene_middleboss_rhino_003_star">
+		<int name="RemoveLevel" value="2"/>
+		<vector3d name="MinEdge" value="-170, -170, 0"/>
+		<vector3d name="MaxEdge" value="170, 170, 220"/>
+    </group>
+	<group name="cutscene_middleboss_rhino_explosive">
+		<int name="RemoveLevel" value="2"/>
+		<vector3d name="MinEdge" value="-350, -350, 0"/>
+		<vector3d name="MaxEdge" value="350, 350, 320"/>
+    </group>
+	<group name="cutscene_middleboss_rhino_star">
+		<int name="RemoveLevel" value="2"/>
+		<vector3d name="MinEdge" value="-150, -150, 0"/>
+		<vector3d name="MaxEdge" value="150, 150, 230"/>
+    </group>
+	<group name="cutscene_quest_jammer_spark">
+		<int name="RemoveLevel" value="2"/>
+		<vector3d name="MinEdge" value="-50, -50, 0"/>
+		<vector3d name="MaxEdge" value="50, 50, 140"/>
+	</group>
+	<group name="electric_box_eaplode">
+		<int name="RemoveLevel" value="2"/>
+		<vector3d name="MinEdge" value="-660, -660, 0"/>
+		<vector3d name="MaxEdge" value="660, 660, 1300"/>
+    </group>
+	<group name="electro_box_eaplode">
+		<int name="RemoveLevel" value="2"/>
+		<vector3d name="MinEdge" value="-660, -660, 0"/>
+		<vector3d name="MaxEdge" value="660, 660, 1000"/>
+	</group>
+	<group name="electro_body_rage_spark">
+		<int name="RemoveLevel" value="2"/>
+		<vector3d name="MinEdge" value="-100, -100, 0"/>
+		<vector3d name="MaxEdge" value="100, 100, 160"/>
+    </group>
+	<group name="electro_concentrated">
+		<int name="RemoveLevel" value="2"/>
+		<vector3d name="MinEdge" value="-80, -80, 0"/>
+		<vector3d name="MaxEdge" value="80, 80, 100"/>
+    </group>
+	<group name="electro_concentrated_light">
+		<int name="RemoveLevel" value="2"/>
+		<vector3d name="MinEdge" value="-160, -160, 0"/>
+		<vector3d name="MaxEdge" value="160, 160, 230"/>
+    </group>
+	<group name="electro_current_body_rage">
+		<int name="RemoveLevel" value="2"/>
+		<vector3d name="MinEdge" value="-80, -80, 0"/>
+		<vector3d name="MaxEdge" value="80, 80, 80"/>
+    </group>
+	<group name="electro_current_electro_optics">
+		<int name="RemoveLevel" value="3"/>
+		<vector3d name="MinEdge" value="-240, -240, 0"/>
+		<vector3d name="MaxEdge" value="240, 240, 240"/>
+    </group>
+	<group name="electro_hand">
+		<int name="RemoveLevel" value="2"/>
+		<vector3d name="MinEdge" value="-30, -30, 0"/>
+		<vector3d name="MaxEdge" value="30, 30, 35"/>
+    </group>
+	<group name="electro_light_foot">
+		<int name="RemoveLevel" value="2"/>
+		<vector3d name="MinEdge" value="-40, -40, 0"/>
+		<vector3d name="MaxEdge" value="40, 40, 40"/>
+    </group>
+	<group name="electro_phase2_electic_wave_gathering">
+		<int name="RemoveLevel" value="2"/>
+		<vector3d name="MinEdge" value="-240, -240, 0"/>
+		<vector3d name="MaxEdge" value="240, 240, 250"/>
+    </group>
+	<group name="electro_phase2_electric_wave_dust">
+		<int name="RemoveLevel" value="2"/>
+		<vector3d name="MinEdge" value="-400, -400, 0"/>
+		<vector3d name="MaxEdge" value="400, 400, 500"/>
+    </group>
+	<group name="electro_phase2_idle_to_migration_current">
+		<int name="RemoveLevel" value="2"/>
+		<vector3d name="MinEdge" value="-400, -400, 0"/>
+		<vector3d name="MaxEdge" value="400, 400, 500"/>
+    </group>
+	<group name="electro_spark">
+		<int name="FarHide" value="200"/>
+		<int name="RangeType" value="1"/>
+		<int name="RangeRadius" value="54"/>
+		<int name="DamageType" value="3"/>
+		<bool name="UseForBossMission" value="0"/>
+		<int name="RemoveLevel" value="2"/>
+		<string name="SP_Sfx" value="ev_sfx_ingame_burning_generator_loop "/>
+		<vector3d name="MinEdge" value="-400, -400, 0"/>
+		<vector3d name="MaxEdge" value="400, 400, 800"/>
+    </group>
+	<group name="electro_spark_nofire">
+		<int name="FarHide" value="0"/>
+		<int name="RemoveLevel" value="3"/>
+		<vector3d name="MinEdge" value="-300, -300, 0"/>
+		<vector3d name="MaxEdge" value="300, 300, 160"/>
+    </group>
+	<group name="enemy_appear_smog">
+		<int name="FarHide" value="0"/>
+		<string name="SP_Sfx" value="ev_sfx_mysterio_arena_enemy_appear"/>
+		<int name="RemoveLevel" value="2"/>
+		<vector3d name="MinEdge" value="-140, -140, 0"/>
+		<vector3d name="MaxEdge" value="140, 140, 800"/>
+    </group>
+	<group name="enemy_lightning">
+		<int name="RemoveLevel" value="2"/>
+		<vector3d name="MinEdge" value="-100, -100, 0"/>
+		<vector3d name="MaxEdge" value="100, 100, 120"/>
+    </group>
+	<group name="enemy_missile_air_hurt01">
+		<int name="RemoveLevel" value="2"/>
+		<vector3d name="MinEdge" value="-150, -150, 0"/>
+		<vector3d name="MaxEdge" value="150, 150, 140"/>
+    </group>
+	<group name="enemy_missile_air_hurt02">
+		<int name="RemoveLevel" value="2"/>
+		<vector3d name="MinEdge" value="-500, -500, 0"/>
+		<vector3d name="MaxEdge" value="500, 500, 600"/>
+    </group>
+	<group name="enemy_missile_air_launch">
+		<int name="RemoveLevel" value="2"/>
+		<vector3d name="MinEdge" value="-80, -80, 0"/>
+		<vector3d name="MaxEdge" value="80, 80, 150"/>
+    </group>
+	<group name="fog_green">
+		<int name="RemoveLevel" value="2"/>
+		<vector3d name="MinEdge" value="-600, -600, 0"/>
+		<vector3d name="MaxEdge" value="600, 600, 1000"/>
+    </group>
+	<group name="generator_lightning">
+		<int name="RemoveLevel" value="2"/>
+		<vector3d name="MinEdge" value="-80, -80, 0"/>
+		<vector3d name="MaxEdge" value="80, 80, 60"/>
+    </group>
+	<group name="goblin_bomb_halo">
+		<int name="RemoveLevel" value="2"/>
+		<vector3d name="MinEdge" value="-15, -15, 0"/>
+		<vector3d name="MaxEdge" value="15, 15, 15"/>
+    </group>
+	<group name="goblin_instrument_connect">
+		<int name="RemoveLevel" value="2"/>
+		<vector3d name="MinEdge" value="-200, -200, 0"/>
+		<vector3d name="MaxEdge" value="200, 200, 600"/>
+    </group>
+	<group name="goblin_instrument_on">
+		<int name="RemoveLevel" value="2"/>
+		<vector3d name="MinEdge" value="-600, -600, 0"/>
+		<vector3d name="MaxEdge" value="600, 600, 600"/>
+    </group>
+	<group name="goblin_plane_laser_ground">
+		<int name="RemoveLevel" value="2"/>
+		<vector3d name="MinEdge" value="-370, -370, 0"/>
+		<vector3d name="MaxEdge" value="370, 370, 300"/>
+    </group>
+	<group name="goblin_surf">
+		<int name="RemoveLevel" value="2"/>
+		<vector3d name="MinEdge" value="-120, -120, 0"/>
+		<vector3d name="MaxEdge" value="120, 120, 310"/>
+    </group>
+	<group name="goblin_surf_fire_small">
+		<int name="RemoveLevel" value="2"/>
+		<vector3d name="MinEdge" value="-80, -80, 0"/>
+		<vector3d name="MaxEdge" value="80, 80, 100"/>
+    </group>
+	<group name="ground_fight_counter_direct_smoke">
+		<int name="RemoveLevel" value="2"/>
+		<vector3d name="MinEdge" value="-100, -100, 0"/>
+		<vector3d name="MaxEdge" value="100, 100, 150"/>
+    </group>
+	<group name="ground_fight_hold_web_hand_gathering">
+		<int name="RemoveLevel" value="2"/>
+		<vector3d name="MinEdge" value="-55, -55, 0"/>
+		<vector3d name="MaxEdge" value="55, 55, 55"/>
+    </group>
+	<group name="ground_fight_special_skill_attack_blow1_f7">
+		<int name="RemoveLevel" value="2"/>
+		<vector3d name="MinEdge" value="-320, -320, 0"/>
+		<vector3d name="MaxEdge" value="320, 320, 80"/>
+    </group>
+	<group name="ground_fight_super_status_enter">
+		<int name="RemoveLevel" value="2"/>
+		<vector3d name="MinEdge" value="-320, -320, 0"/>
+		<vector3d name="MaxEdge" value="320, 320, 820"/>
+    </group>
+	<group name="hammerhead_fall_ground_dust">
+		<int name="RemoveLevel" value="2"/>
+		<vector3d name="MinEdge" value="-400, -400, 0"/>
+		<vector3d name="MaxEdge" value="400, 400, 600"/>
+    </group>
+	<group name="hammerhead_strafe">
+		<int name="RemoveLevel" value="2"/>
+		<vector3d name="MinEdge" value="-80, -80, 0"/>
+		<vector3d name="MaxEdge" value="80, 80, 120"/>
+    </group>
+	<group name="hanmmerhead_muzzle_fire">
+		<int name="RemoveLevel" value="2"/>
+		<vector3d name="MinEdge" value="-30, -30, 0"/>
+		<vector3d name="MaxEdge" value="30, 30, 30"/>
+    </group>
+	<group name="kraven_air_boom_break">
+		<int name="RemoveLevel" value="2"/>
+		<vector3d name="MinEdge" value="-260, -260, 0"/>
+		<vector3d name="MaxEdge" value="260, 260, 480"/>
+    </group>
+	<group name="kraven_appear">
+		<int name="RemoveLevel" value="2"/>
+		<vector3d name="MinEdge" value="-600, -600, 0"/>
+		<vector3d name="MaxEdge" value="600, 600, 600"/>
+    </group>
+	<group name="kraven_arrow_rain_bullet">
+		<int name="RemoveLevel" value="2"/>
+		<vector3d name="MinEdge" value="-30, -30, 0"/>
+		<vector3d name="MaxEdge" value="30, 30, 60"/>
+    </group>
+	<group name="kraven_attack_foot_spark">
+		<int name="RemoveLevel" value="2"/>
+		<vector3d name="MinEdge" value="-110, -110, 0"/>
+		<vector3d name="MaxEdge" value="110, 110, 150"/>
+    </group>
+	<group name="kraven_crossbow_shoot">
+		<int name="RemoveLevel" value="2"/>
+		<vector3d name="MinEdge" value="-50, -50, 0"/>
+		<vector3d name="MaxEdge" value="50, 50, 90"/>
+    </group>
+	<group name="kraven_hand_rage">
+		<int name="RemoveLevel" value="2"/>
+		<vector3d name="MinEdge" value="-20, -20, 0"/>
+		<vector3d name="MaxEdge" value="20, 20, 25"/>
+    </group>
+	<group name="kraven_muzzle_spark">
+		<int name="RemoveLevel" value="2"/>
+		<vector3d name="MinEdge" value="-110, -110, 0"/>
+		<vector3d name="MaxEdge" value="110, 110, 100"/>
+    </group>
+	<group name="kraven_rage_aura">
+		<int name="RemoveLevel" value="2"/>
+		<vector3d name="MinEdge" value="-65, -65, 0"/>
+		<vector3d name="MaxEdge" value="65, 65, 80"/>
+    </group>
+	<group name="mccombat_web_hit">
+		<int name="RemoveLevel" value="2"/>
+		<vector3d name="MinEdge" value="-80, -80, 0"/>
+		<vector3d name="MaxEdge" value="80, 80, 80"/>
+    </group>
+	<group name="mchurt_venom_bind_off">
+		<int name="RemoveLevel" value="2"/>
+		<vector3d name="MinEdge" value="-80, -80, 0"/>
+		<vector3d name="MaxEdge" value="80, 80, 80"/>
+    </group>
+	<group name="missile_air_wings_broken_pieces">
+		<int name="RemoveLevel" value="2"/>
+		<vector3d name="MinEdge" value="-270, -270, 0"/>
+		<vector3d name="MaxEdge" value="270, 270, 80"/>
+    </group>
+	<group name="rhino_attack01_hit">
+		<int name="RemoveLevel" value="2"/>
+		<vector3d name="MinEdge" value="-310, -310, 0"/>
+		<vector3d name="MaxEdge" value="310, 310, 300"/>
+    </group>
+	<group name="rhino_attack03_hit">
+		<int name="RemoveLevel" value="2"/>
+		<vector3d name="MinEdge" value="-250, -250, 0"/>
+		<vector3d name="MaxEdge" value="250, 250, 350"/>
+    </group>
+	<group name="rhino_attack02_rub">
+		<int name="RemoveLevel" value="2"/>
+		<vector3d name="MinEdge" value="-100, -100, 0"/>
+		<vector3d name="MaxEdge" value="100, 100, 250"/>
+    </group>
+	<group name="rhino_missile_launch_smoke">
+		<int name="RemoveLevel" value="2"/>
+		<vector3d name="MinEdge" value="-370, -370, 0"/>
+		<vector3d name="MaxEdge" value="370, 370, 300"/>
+    </group>
+	<group name="rhino_smoke_charge">
+		<int name="RemoveLevel" value="2"/>
+		<vector3d name="MinEdge" value="-400, -400, 0"/>
+		<vector3d name="MaxEdge" value="400, 400, 250"/>
+    </group>
+	<group name="rocket_smoke_tail">
+		<int name="RemoveLevel" value="2"/>
+		<vector3d name="MinEdge" value="-40, -40, 0"/>
+		<vector3d name="MaxEdge" value="40, 40, 40"/>
+    </group>
+	<group name="spiderman_combat_melee_hit_01">
+		<int name="RemoveLevel" value="2"/>
+		<vector3d name="MinEdge" value="-90, -90, 0"/>
+		<vector3d name="MaxEdge" value="90, 90, 120"/>
+    </group>
+	<group name="spiderman_combat_melee_hit_01_break_attack">
+		<int name="RemoveLevel" value="2"/>
+		<vector3d name="MinEdge" value="-400, -400, 0"/>
+		<vector3d name="MaxEdge" value="400, 400, 400"/>
+    </group>
+	<group name="spiderman_combat_melee_hit_01_iron">
+		<int name="RemoveLevel" value="2"/>
+		<vector3d name="MinEdge" value="-100, -100, 0"/>
+		<vector3d name="MaxEdge" value="100, 100, 140"/>
+    </group>
+	<group name="spiderman_combat_melee_hit_01_milesmorales">
+		<int name="RemoveLevel" value="2"/>
+		<vector3d name="MinEdge" value="-400, -400, 0"/>
+		<vector3d name="MaxEdge" value="400, 400, 140"/>
+    </group>
+	<group name="spiderman_combat_melee_hit_01_modenscarlet">
+		<int name="RemoveLevel" value="2"/>
+		<vector3d name="MinEdge" value="-90, -90, 0"/>
+		<vector3d name="MaxEdge" value="90, 90, 140"/>
+    </group>
+	<group name="spiderman_combat_melee_hit_01_shield">
+		<int name="RemoveLevel" value="2"/>
+		<vector3d name="MinEdge" value="-400, -400, 0"/>
+		<vector3d name="MaxEdge" value="400, 400, 140"/>
+    </group>
+	<group name="spiderman_combat_melee_hit_01_super_status">
+		<int name="RemoveLevel" value="2"/>
+		<vector3d name="MinEdge" value="-160, -160, 0"/>
+		<vector3d name="MaxEdge" value="160, 160, 140"/>
+    </group>
+	<group name="spiderman_combat_melee_hit_01_super_status_iron">
+		<int name="RemoveLevel" value="2"/>
+		<vector3d name="MinEdge" value="-160, -160, 0"/>
+		<vector3d name="MaxEdge" value="160, 160, 180"/>
+    </group>
+	<group name="spiderman_combat_melee_hit_01_super_status_milesmorales">
+		<int name="RemoveLevel" value="2"/>
+		<vector3d name="MinEdge" value="-360, -360, 0"/>
+		<vector3d name="MaxEdge" value="360, 360, 180"/>
+    </group>
+	<group name="spiderman_combat_melee_hit_01_super_status_modenscarlet">
+		<int name="RemoveLevel" value="2"/>
+		<vector3d name="MinEdge" value="-160, -160, 0"/>
+		<vector3d name="MaxEdge" value="160, 160, 180"/>
+    </group>
+	<group name="spiderman_combat_melee_hit_01_super_status_symbiote">
+		<int name="RemoveLevel" value="2"/>
+		<vector3d name="MinEdge" value="-160, -160, 0"/>
+		<vector3d name="MaxEdge" value="160, 160, 180"/>
+    </group>
+	<group name="spiderman_combat_melee_hit_01_symbiote">
+		<int name="RemoveLevel" value="2"/>
+		<vector3d name="MinEdge" value="-120, -120, 0"/>
+		<vector3d name="MaxEdge" value="120, 120, 130"/>
+    </group>
+	<group name="spiderman_combat_melee_hit_02">
+		<int name="RemoveLevel" value="2"/>
+		<vector3d name="MinEdge" value="-80, -80, 0"/>
+		<vector3d name="MaxEdge" value="80, 80, 80"/>
+    </group>
+	<group name="spiderman_combat_melee_hit_02_iron">
+		<int name="RemoveLevel" value="2"/>
+		<vector3d name="MinEdge" value="-100, -100, 0"/>
+		<vector3d name="MaxEdge" value="100, 100, 100"/>
+    </group>
+	<group name="spiderman_combat_melee_hit_02_milesmorles">
+		<int name="RemoveLevel" value="2"/>
+		<vector3d name="MinEdge" value="-150, -150, 0"/>
+		<vector3d name="MaxEdge" value="150, 150, 150"/>
+    </group>
+	<group name="spiderman_combat_melee_hit_02_modenscarlet">
+		<int name="RemoveLevel" value="2"/>
+		<vector3d name="MinEdge" value="-150, -150, 0"/>
+		<vector3d name="MaxEdge" value="150, 150, 150"/>
+    </group>
+	<group name="spiderman_combat_melee_hit_02_shield">
+		<int name="RemoveLevel" value="2"/>
+		<vector3d name="MinEdge" value="-200, -200, 0"/>
+		<vector3d name="MaxEdge" value="200, 200, 200"/>
+    </group>
+	<group name="spiderman_combat_melee_hit_02_super_status">
+		<int name="RemoveLevel" value="2"/>
+		<vector3d name="MinEdge" value="-150, -150, 0"/>
+		<vector3d name="MaxEdge" value="150, 150, 150"/>
+    </group>
+	<group name="spiderman_combat_melee_hit_02_super_status_iron">
+		<int name="RemoveLevel" value="2"/>
+		<vector3d name="MinEdge" value="-150, -150, 0"/>
+		<vector3d name="MaxEdge" value="150, 150, 150"/>
+    </group>
+	<group name="spiderman_combat_melee_hit_02_super_status_milesmorles">
+		<int name="RemoveLevel" value="2"/>
+		<vector3d name="MinEdge" value="-200, -200, 0"/>
+		<vector3d name="MaxEdge" value="200, 200, 150"/>
+    </group>
+	<group name="spiderman_combat_melee_hit_02_super_status_modenscarlet">
+		<int name="RemoveLevel" value="2"/>
+		<vector3d name="MinEdge" value="-200, -200, 0"/>
+		<vector3d name="MaxEdge" value="200, 200, 150"/>
+    </group>
+	<group name="spiderman_combat_melee_hit_02_super_status_symbiote">
+		<int name="RemoveLevel" value="2"/>
+		<vector3d name="MinEdge" value="-150, -150, 0"/>
+		<vector3d name="MaxEdge" value="150, 150, 150"/>
+    </group>
+	<group name="spiderman_combat_melee_hit_02_symbiote">
+		<int name="RemoveLevel" value="2"/>
+		<vector3d name="MinEdge" value="-150, -150, 0"/>
+		<vector3d name="MaxEdge" value="150, 150, 150"/>
+    </group>
+	<group name="spiderman_combat_melee_hit_03_iron">
+		<int name="RemoveLevel" value="2"/>
+		<vector3d name="MinEdge" value="-150, -150, 0"/>
+		<vector3d name="MaxEdge" value="150, 150, 150"/>
+    </group>
+	<group name="spiderman_combat_melee_hit_03">
+		<int name="RemoveLevel" value="2"/>
+		<vector3d name="MinEdge" value="-110, -110, 0"/>
+		<vector3d name="MaxEdge" value="110, 110, 110"/>
+    </group>
+	<group name="spiderman_combat_melee_hit_03_milesmorles">
+		<int name="RemoveLevel" value="2"/>
+		<vector3d name="MinEdge" value="-150, -150, 0"/>
+		<vector3d name="MaxEdge" value="150, 150, 150"/>
+    </group>
+	<group name="spiderman_combat_melee_hit_03_modenscarlet">
+		<int name="RemoveLevel" value="2"/>
+		<vector3d name="MinEdge" value="-150, -150, 0"/>
+		<vector3d name="MaxEdge" value="150, 150, 150"/>
+    </group>
+	<group name="spiderman_combat_melee_hit_03_shield">
+		<int name="RemoveLevel" value="2"/>
+		<vector3d name="MinEdge" value="-200, -200, 0"/>
+		<vector3d name="MaxEdge" value="200, 200, 200"/>
+    </group>
+	<group name="spiderman_combat_melee_hit_03_super_status">
+		<int name="RemoveLevel" value="2"/>
+		<vector3d name="MinEdge" value="-200, -200, 0"/>
+		<vector3d name="MaxEdge" value="200, 200, 200"/>
+    </group>
+	<group name="spiderman_combat_melee_hit_03_super_status_iron">
+		<int name="RemoveLevel" value="2"/>
+		<vector3d name="MinEdge" value="-200, -200, 0"/>
+		<vector3d name="MaxEdge" value="200, 200, 200"/>
+    </group>
+	<group name="spiderman_combat_melee_hit_03_super_status_milesmorles">
+		<int name="RemoveLevel" value="2"/>
+		<vector3d name="MinEdge" value="-200, -200, 0"/>
+		<vector3d name="MaxEdge" value="200, 200, 200"/>
+    </group>
+	<group name="spiderman_combat_melee_hit_03_super_status_modenscarlet">
+		<int name="RemoveLevel" value="2"/>
+		<vector3d name="MinEdge" value="-200, -200, 0"/>
+		<vector3d name="MaxEdge" value="200, 200, 200"/>
+    </group>
+	<group name="spiderman_combat_melee_hit_03_super_status_symbiote">
+		<int name="RemoveLevel" value="2"/>
+		<vector3d name="MinEdge" value="-200, -200, 0"/>
+		<vector3d name="MaxEdge" value="200, 200, 200"/>
+    </group>
+	<group name="spiderman_combat_melee_hit_03_symbiote">
+		<int name="RemoveLevel" value="2"/>
+		<vector3d name="MinEdge" value="-150, -150, 0"/>
+		<vector3d name="MaxEdge" value="150, 150, 150"/>
+    </group>
+	<group name="spiderman_knife_hurt">
+		<int name="RemoveLevel" value="2"/>
+		<vector3d name="MinEdge" value="-80, -80, 0"/>
+		<vector3d name="MaxEdge" value="80, 80, 80"/>
+    </group>
+	<group name="spiderman_land_to_ground_dust">
+		<int name="RemoveLevel" value="2"/>
+		<vector3d name="MinEdge" value="-120, -120, 0"/>
+		<vector3d name="MaxEdge" value="120, 120, 80"/>
+    </group>
+	<group name="spiderman_revive">
+		<int name="RemoveLevel" value="2"/>
+		<vector3d name="MinEdge" value="-80, -80, 0"/>
+		<vector3d name="MaxEdge" value="80, 80, 200"/>
+    </group>
+	<group name="stimulant_blue_loop">
+		<int name="RemoveLevel" value="2"/>
+		<vector3d name="MinEdge" value="-50, -50, 0"/>
+		<vector3d name="MaxEdge" value="50, 50, 250"/>
+    </group>
+	<group name="stimulant_red_loop">
+		<int name="RemoveLevel" value="2"/>
+    </group>
+	<group name="venom_ground_spikes">
+		<int name="RemoveLevel" value="2"/>
+		<vector3d name="MinEdge" value="-300, -300, 0"/>
+		<vector3d name="MaxEdge" value="300, 300, 120"/>
+    </group>
+	
+	<!-- high -->
+	<group name="boss_eletric_hurt">
+		<int name="RemoveLevel" value="3"/>
+		<vector3d name="MinEdge" value="-30, -30, 0"/>
+		<vector3d name="MaxEdge" value="30, 30, 40"/>
+    </group>
+	<group name="car_accident_spark">
+		<int name="RemoveLevel" value="3"/>
+		<vector3d name="MinEdge" value="-100, -100, 0"/>
+		<vector3d name="MaxEdge" value="100, 100, 200"/>
+    </group>
+	<group name="combo_reward">
+		<int name="RemoveLevel" value="3"/>
+		<vector3d name="MinEdge" value="-200, -200, 0"/>
+		<vector3d name="MaxEdge" value="200, 200, 300"/>
+    </group>
+	<group name="combo_super_status">
+		<int name="RemoveLevel" value="3"/>
+		<vector3d name="MinEdge" value="-200, -200, 0"/>
+		<vector3d name="MaxEdge" value="200, 200, 300"/>
+	</group>
+	<group name="dynamo_current">
+		<int name="RemoveLevel" value="3"/>
+		<vector3d name="MinEdge" value="-240, -240, 0"/>
+		<vector3d name="MaxEdge" value="240, 240, 280"/>
+    </group>
+	<group name="electro_burst_spark">
+		<int name="RemoveLevel" value="3"/>
+		<vector3d name="MinEdge" value="-600, -600, 0"/>
+		<vector3d name="MaxEdge" value="600, 600, 640"/>
+    </group>
+	<group name="electro_burst_spark_fire">
+		<int name="RemoveLevel" value="3"/>
+		<vector3d name="MinEdge" value="-600, -600, 0"/>
+		<vector3d name="MaxEdge" value="600, 600, 640"/>
+    </group>
+	<group name="electro_current_body">
+		<int name="FarHide" value="0"/>
+		<int name="RemoveLevel" value="3"/>
+		<vector3d name="MinEdge" value="-80, -80, 0"/>
+		<vector3d name="MaxEdge" value="80, 80, 80"/>
+    </group>
+	<group name="electro_current_hand">
+		<int name="FarHide" value="0"/>
+		<int name="RemoveLevel" value="3"/>
+		<vector3d name="MinEdge" value="-40, -40, 0"/>
+		<vector3d name="MaxEdge" value="40, 40, 40"/>
+    </group>
+	<group name="electro_current_round">
+		<int name="RemoveLevel" value="3"/>
+		<vector3d name="MinEdge" value="-340, -340, 0"/>
+		<vector3d name="MaxEdge" value="340, 340, 150"/>
+    </group>
+	<group name="electro_electric_shock_spark">
+		<int name="RemoveLevel" value="3"/>
+		<vector3d name="MinEdge" value="-80, -80, 0"/>
+		<vector3d name="MaxEdge" value="80, 80, 90"/>
+    </group>
+	<group name="electro_land_to_ground">
+		<int name="RemoveLevel" value="3"/>
+		<vector3d name="MinEdge" value="-400, -400, 0"/>
+		<vector3d name="MaxEdge" value="400, 400, 150"/>
+    </group>
+	<group name="electro_phase2_electric_ground_crash_energy">
+		<int name="RemoveLevel" value="3"/>
+		<vector3d name="MinEdge" value="-900, -900, 0"/>
+		<vector3d name="MaxEdge" value="900, 900, 550"/>
+    </group>
+	<group name="electro_phase2_electric_ground_crash_web">
+		<int name="RemoveLevel" value="3"/>
+		<vector3d name="MinEdge" value="-400, -400, 0"/>
+		<vector3d name="MaxEdge" value="400, 400, 150"/>
+    </group>
+	<group name="electro_smoke_lightning">
+		<int name="RemoveLevel" value="3"/>
+		<vector3d name="MinEdge" value="-1300, -1300, 0"/>
+		<vector3d name="MaxEdge" value="1300, 1300, 2000"/>
+    </group>
+	<group name="electro_spark01">
+		<int name="RemoveLevel" value="3"/>
+		<vector3d name="MinEdge" value="-150, -150, 0"/>
+		<vector3d name="MaxEdge" value="150, 150, 150"/>
+    </group>
+	<group name="electro_stone">
+		<int name="RemoveLevel" value="3"/>
+		<vector3d name="MinEdge" value="-370, -370, 0"/>
+		<vector3d name="MaxEdge" value="370, 370, 1200"/>
+    </group>
+	<group name="electro_strafing_rilgun_spark">
+		<int name="RemoveLevel" value="3"/>
+		<vector3d name="MinEdge" value="-300, -300, 0"/>
+		<vector3d name="MaxEdge" value="300, 300, 300"/>
+    </group>
+	<group name="electro_thunder_prompt">
+		<int name="RemoveLevel" value="3"/>
+		<vector3d name="MinEdge" value="-120, -120, 0"/>
+		<vector3d name="MaxEdge" value="120, 120, 1700"/>
+    </group>
+	<group name="enemy_fist_attack">
+		<int name="RemoveLevel" value="3"/>
+		<vector3d name="MinEdge" value="-60, -60, 0"/>
+		<vector3d name="MaxEdge" value="60, 60, 120"/>
+    </group>
+	<group name="env_explosive_smoke">
+		<int name="FarHide" value="200"/>
+		<int name="RemoveLevel" value="3"/>
+		<vector3d name="MinEdge" value="-240, -240, 0"/>
+		<vector3d name="MaxEdge" value="240, 240, 2000"/>
+    </group>
+	<group name="goblin_satellite_laser">
+		<int name="RemoveLevel" value="3"/>
+		<vector3d name="MinEdge" value="-80, -80, 0"/>
+		<vector3d name="MaxEdge" value="80, 80, 100"/>
+    </group>
+	<group name="ground_fight_hold_web_weball_hit">
+		<int name="RemoveLevel" value="3"/>
+		<vector3d name="MinEdge" value="-100, -100, 0"/>
+		<vector3d name="MaxEdge" value="100, 100, 100"/>
+    </group>
+	<group name="ground_fight_seal_shoot_frog">
+		<int name="RemoveLevel" value="3"/>
+		<vector3d name="MinEdge" value="-100, -100, 0"/>
+		<vector3d name="MaxEdge" value="100, 100, 100"/>
+    </group>
+	<group name="ground_fight_seal_shoot_frog02">
+		<int name="RemoveLevel" value="3"/>
+		<vector3d name="MinEdge" value="-36, -36, 0"/>
+		<vector3d name="MaxEdge" value="36, 36, 50"/>
+    </group>
+	<group name="ground_fight_seal_shoot_frog02_iron">
+		<int name="RemoveLevel" value="3"/>
+		<vector3d name="MinEdge" value="-36, -36, 0"/>
+		<vector3d name="MaxEdge" value="36, 36, 50"/>
+    </group>
+	<group name="ground_fight_seal_shoot_frog02_milesmorales">
+		<int name="RemoveLevel" value="3"/>
+		<vector3d name="MinEdge" value="-36, -36, 0"/>
+		<vector3d name="MaxEdge" value="36, 36, 50"/>
+    </group>
+	<group name="ground_fight_seal_shoot_frog02_modenscarlet">
+		<int name="RemoveLevel" value="3"/>
+		<vector3d name="MinEdge" value="-36, -36, 0"/>
+		<vector3d name="MaxEdge" value="36, 36, 50"/>
+    </group>
+	<group name="ground_fight_seal_shoot_frog02_symbiote">
+		<int name="RemoveLevel" value="3"/>
+		<vector3d name="MinEdge" value="-36, -36, 0"/>
+		<vector3d name="MaxEdge" value="36, 36, 50"/>
+    </group>
+	<group name="kraven_air_boom_spatk">
+		<int name="RemoveLevel" value="3"/>
+		<vector3d name="MinEdge" value="-150, -150, 0"/>
+		<vector3d name="MaxEdge" value="150, 150, 400"/>
+    </group>
+	<group name="mccombat_web_shoot">
+		<int name="RemoveLevel" value="3"/>
+		<vector3d name="MinEdge" value="-15, -15, 0"/>
+		<vector3d name="MaxEdge" value="15, 15, 15"/>
+    </group>
+	<group name="mchurt_eletric_hand">
+		<int name="RemoveLevel" value="3"/>
+		<vector3d name="MinEdge" value="-80, -80, 0"/>
+		<vector3d name="MaxEdge" value="80, 80, 80"/>
+    </group>
+	<group name="particles_purple">
+		<int name="RemoveLevel" value="3"/>
+    </group>
+	<group name="rhino_fire_flake">
+		<int name="FarHide" value="200"/>
+		<int name="RemoveLevel" value="3"/>
+		<vector3d name="MinEdge" value="-1000, -1000, 0"/>
+		<vector3d name="MaxEdge" value="1000, 1000, 1000"/>
+    </group>
+	<group name="rhino_fire_wall">
+		<int name="FarHide" value="200"/>
+		<int name="RemoveLevel" value="3"/>
+		<string name="SP_Sfx" value="ev_sfx_obj_fire_lp"/>
+		<vector3d name="MinEdge" value="-250, -250, 0"/>
+		<vector3d name="MaxEdge" value="250, 250, 600"/>
+	</group>
+	<group name="rhino_magazine_fire01">
+		<int name="RemoveLevel" value="3"/>
+		<vector3d name="MinEdge" value="-80, -80, 0"/>
+		<vector3d name="MaxEdge" value="80, 80, 240"/>
+    </group>
+	<group name="rhino_magazine_fire03">
+		<int name="RemoveLevel" value="3"/>
+		<vector3d name="MinEdge" value="-100, -100, 0"/>
+		<vector3d name="MaxEdge" value="100, 100, 500"/>
+    </group>
+	<group name="rhino_missile_smoke">
+		<int name="RemoveLevel" value="3"/>
+		<vector3d name="MinEdge" value="-30, -30, 0"/>
+		<vector3d name="MaxEdge" value="30, 30, 35"/>
+    </group>
+	<group name="rhino_rockfall_hint">
+		<int name="RemoveLevel" value="3"/>
+		<vector3d name="MinEdge" value="-110, -110, 0"/>
+		<vector3d name="MaxEdge" value="110, 110, 15"/>
+    </group>
+	<group name="rhino_smoke">
+		<int name="RemoveLevel" value="3"/>
+		<vector3d name="MinEdge" value="-30, -30, 0"/>
+		<vector3d name="MaxEdge" value="30, 30, 160"/>
+    </group>
+	<group name="rhino_smoke_black">
+		<int name="RemoveLevel" value="3"/>
+		<vector3d name="MinEdge" value="-30, -30, 0"/>
+		<vector3d name="MaxEdge" value="30, 30, 160"/>
+    </group>
+	<group name="rhino_smoke_charge_02">
+		<int name="RemoveLevel" value="3"/>
+		<vector3d name="MinEdge" value="-450, -450, 0"/>
+		<vector3d name="MaxEdge" value="450, 450, 160"/>
+    </group>
+	<group name="rock_fire_spark">
+		<int name="RemoveLevel" value="3"/>
+		<vector3d name="MinEdge" value="-130, -130, 0"/>
+		<vector3d name="MaxEdge" value="130, 130, 200"/>
+    </group>
+	<group name="rock_smoke">
+		<int name="RemoveLevel" value="3"/>
+		<vector3d name="MinEdge" value="-800, -800, 0"/>
+		<vector3d name="MaxEdge" value="800, 800, 15"/>
+    </group>
+	<group name="rocket_launch_spark">
+		<int name="RemoveLevel" value="3"/>
+		<vector3d name="MinEdge" value="-130, -130, 0"/>
+		<vector3d name="MaxEdge" value="130, 130, 200"/>
+    </group>
+	<group name="rocketlauncher_exhaust">
+		<int name="RemoveLevel" value="3"/>
+		<vector3d name="MinEdge" value="-70, -70, 0"/>
+		<vector3d name="MaxEdge" value="70, 70, 70"/>
+    </group>
+	<group name="smoke_black">
+		<int name="RemoveLevel" value="3"/>
+		<vector3d name="MinEdge" value="-60, -60, 0"/>
+		<vector3d name="MaxEdge" value="60, 60, 80"/>
+    </group>
+	<group name="spiderman_land_to_water">
+		<int name="RemoveLevel" value="3"/>
+		<vector3d name="MinEdge" value="-200, -200, 0"/>
+		<vector3d name="MaxEdge" value="200, 200, 200"/>
+    </group>
+	<group name="tin_smoke">
+		<int name="RemoveLevel" value="3"/>
+		<vector3d name="MinEdge" value="-200, -200, 0"/>
+		<vector3d name="MaxEdge" value="200, 200, 320"/>
+    </group>
+	<group name="venom_air_boom_break">
+		<int name="RemoveLevel" value="3"/>
+		<vector3d name="MinEdge" value="-300, -300, 0"/>
+		<vector3d name="MaxEdge" value="300, 300, 200"/>
+    </group>
+	<group name="venom_ground_spikes_appear">
+		<int name="RemoveLevel" value="3"/>
+		<vector3d name="MinEdge" value="-300, -300, 0"/>
+		<vector3d name="MaxEdge" value="300, 300, 330"/>
+    </group>
+	<group name="venom_ground_spikes_loop">
+		<int name="RemoveLevel" value="3"/>
+		<vector3d name="MinEdge" value="-300, -300, 0"/>
+		<vector3d name="MaxEdge" value="300, 300, 330"/>
+    </group>
+	<group name="venom_hand_to_ground">
+		<int name="RemoveLevel" value="3"/>
+		<vector3d name="MinEdge" value="-60, -60, 0"/>
+		<vector3d name="MaxEdge" value="60, 60, 80"/>
+    </group>
+	<group name="venom_run_smoke">
+		<int name="RemoveLevel" value="3"/>
+		<vector3d name="MinEdge" value="-80, -80, 0"/>
+		<vector3d name="MaxEdge" value="80, 80, 120"/>
+    </group>
+	<group name="venom_transfer_prison">
+		<int name="RemoveLevel" value="3"/>
+		<vector3d name="MinEdge" value="-45, -45, 0"/>
+		<vector3d name="MaxEdge" value="45, 45, 60"/>
+  </group>
+	<group name="venom_transfer_spike">
+		<int name="RemoveLevel" value="3"/>
+		<vector3d name="MinEdge" value="-200, -200, 0"/>
+		<vector3d name="MaxEdge" value="200, 200, 200"/>
+  </group>
+	<group name="venom_transfer_spike_noball">
+		<int name="RemoveLevel" value="3"/>
+		<vector3d name="MinEdge" value="-200, -200, 0"/>
+		<vector3d name="MaxEdge" value="200, 200, 200"/>
+  </group>
+  <group name="vfx_LimitZone_Normal.bdae">
+    <int name="FarHide" value="200"/>
+    <int name="RemoveLevel" value="3"/>
+  </group>
+	<group name="fog_white">
+		<int name="RemoveLevel" value="3"/>
+		<vector3d name="MinEdge" value="-30, -30, 0"/>
+		<vector3d name="MaxEdge" value="30, 30, 60"/>
+	</group>
+	<group name="object_paper.bdae">
+		<int name="RemoveLevel" value="3"/>
+    </group>
+	
+	<!-- need todo -->
+  <group name="vfx_ground_fight_finishmove01_a1toa2.bdae">
+    <bool name="ClipOff" value="true"/>
+  </group>
+  <group name="vfx_clashmob_enter.bdae">
+		<int name="FarHide" value="0"/>
+		<string name="SP_Sfx" value="ev_sfx_mysterio_emitter_amb">
+		<int name="SP_SoundActiveDis" value="5000"/>
+    </group>
+    <group name="vfx_electro_current.bdae">
+		<int name="FarHide" value="0"/>
+		<int name="RemoveLevel" value="2"/>
+		<string name="SP_Sfx" value="ev_sfx_obj_gen_sparks_lp">
+    </group>
+	<group name="object_targetminor4.bdae">
+		<int name="FarHide" value="0"/>
+    </group>
+		<group name="object_targetminor0.bdae">
+		<int name="FarHide" value="0"/>
+    </group>
+	<group name="object_targetminor6.bdae">
+		<int name="FarHide" value="0"/>
+    </group>
+	<group name="object_targetminor5.bdae">
+		<int name="FarHide" value="0"/>
+    </group>
+	<group name="object_targetminor6.bdae">
+		<int name="FarHide" value="0"/>
+    </group>
+	<group name="object_northsquare_tower_01.bdae">
+		<int name="FarHide" value="160"/>
+    </group>
+	<group name="object_southsquare_tower_03.bdae">
+		<int name="FarHide" value="160"/>
+    </group>
+	<group name="object_southsquare_tower_05.bdae">
+		<int name="FarHide" value="160"/>
+    </group>
+	<group name="object_building_modern_high_b1_02.bdae">
+		<int name="FarHide" value="160"/>
+    </group>
+	<group name="object_building_modern_high_b1_03.bdae">
+		<int name="FarHide" value="160"/>
+    </group>
+	<group name="object_building_modern_high_b1_04.bdae">
+		<int name="FarHide" value="160"/>
+    </group>
+	<group name="object_building_retro_high_d_02.bdae">
+		<int name="FarHide" value="160"/>
+    </group>
+		<group name="object_building_northsquare_tower_01_01.bdae">
+		<int name="FarHide" value="160"/>
+    </group>
+		<group name="object_building_northsquare_tower_02_01.bdae">
+		<int name="FarHide" value="160"/>
+    </group>
+		<group name="object_building_northsquare_tower_03_01.bdae">
+		<int name="FarHide" value="160"/>
+    </group>
+		<group name="object_building_northsquare_tower_03_02.bdae">
+		<int name="FarHide" value="160"/>
+    </group>
+		<group name="object_building_northsquare_tower_05_01.bdae">
+		<int name="FarHide" value="160"/>
+    </group>
+		<group name="object_building_northsquare_tower_05_02.bdae">
+		<int name="FarHide" value="160"/>
+    </group>
+		<group name="object_building_northsquare_tower_07_02.bdae">
+		<int name="FarHide" value="160"/>
+    </group>
+		<group name="object_building_northsquare_tower_07_03.bdae">
+		<int name="FarHide" value="160"/>
+    </group>
+		<group name="object_building_northsquare_tower_07_04.bdae">
+		<int name="FarHide" value="160"/>
+    </group>
+		<group name="object_building_northsquare_tower_08_01.bdae">
+		<int name="FarHide" value="160"/>
+    </group>
+		<group name="object_building_retro_high_d_03.bdae">
+		<int name="FarHide" value="160"/>
+    </group>
+		<group name="object_building_southsquare_tower_01_01.bdae">
+		<int name="FarHide" value="160"/>
+    </group>
+	<group name="object_building_southsquare_tower_03_02.bdae">
+		<int name="FarHide" value="160"/>
+    </group>
+	<group name="vfx_handgun_infrared_flicker.bdae">
+		<int name="FarHide" value="0"/>
+    </group>
+		<group name="vfx_questmark.bdae">
+		<int name="FarHide" value="0"/>
+    </group>
+		<group name="vfx_questmark_01.bdae">
+		<int name="FarHide" value="0"/>
+    </group>
+		<group name="vfx_questmark_02.bdae">
+		<int name="FarHide" value="0"/>
+    </group>
+	<group name="object_building_southsquare_tower_03_03.bdae">
+		<int name="FarHide" value="160"/>
+    </group>
+	<group name="object_building_southsquare_tower_04_01.bdae">
+		<int name="FarHide" value="160"/>
+    </group>
+	<group name="object_building_southsquare_tower_05_01.bdae">
+		<int name="FarHide" value="160"/>
+    </group>
+	<group name="object_building_southsquare_tower_06_01.bdae">
+		<int name="FarHide" value="160"/>
+    </group>
+	<group name="object_building_theater_01.bdae">
+		<int name="FarHide" value="160"/>
+    </group>
+	<group name="object_modern_high_b1_01.bdae">
+		<int name="FarHide" value="160"/>
+    </group>
+	<group name="object_modern_high_b1_02.bdae">
+		<int name="FarHide" value="160"/>
+    </group>
+	<group name="object_southsquare_tower_06.bdae">
+		<int name="FarHide" value="160"/>
+    </group>
+	<group name="object_targetminor8.bdae">
+		<int name="FarHide" value="0"/>
+    </group>
+	<group name="object_targetminor9.bdae">
+		<int name="FarHide" value="0"/>
+    </group>
+	<group name="object_targetminor10.bdae">
+		<int name="FarHide" value="0"/>
+    </group>
+	<group name="object_targetminor11.bdae">
+		<int name="FarHide" value="0"/>
+    </group>
+   <group name="ground_fight_enemy_sealed.bdae">
+		<int name="FarHide" value="0"/>
+    </group>
+	<group name="electro_migration_current">
+		<int name="FarHide" value="0"/>
+		<string name="SP_Sfx" value="ev_sfx_electro_reappear"/>
+		<vector3d name="MinEdge" value="-60, -60, 0"/>
+		<vector3d name="MaxEdge" value="60, 60, 270"/>
+	</group>
+	<group name="electro_migration_current_to_idle">
+		<int name="FarHide" value="0"/>	
+		<string name="SP_Sfx" value="ev_sfx_electro_reappear">
+		<vector3d name="MinEdge" value="-500, -500, 0"/>
+		<vector3d name="MaxEdge" value="500, 500, 800"/>
+    </group>
+	<group name="object_greengoblin_halo.bdae">
+		<int name="FarHide" value="0"/>	
+     </group>
+	 <group name="vfx_goblin_plane_laser.bdae">
+		<int name="FarHide" value="5000"/>
+     <int name="RenderLayer" value="-1"/>
+     </group>	
+	 <group name="object_fisk.bdae">
+		<int name="FarHide" value="0"/>	
+     </group>	
+	 <group name="vfx_electro_absorb_current.bdae">
+	 <int name="FarHide" value="200"/>
+	 <int name="RemoveLevel" value="2"/>
+	 <string name="SP_Sfx" value="ev_sfx_obj_gen_sparks_lp">
+     </group>
+	 <group name="vfx_electro_absorb_current02.bdae">
+	 <int name="FarHide" value="200"/>	
+	 <int name="RemoveLevel" value="3"/>
+     </group>
+	 <group name="enemy_die_smog">
+		<int name="FarHide" value="0"/>
+		<string name="SP_Sfx" value="ev_sfx_mysterio_arena_enemy_disappear">
+		<vector3d name="MinEdge" value="-140, -140, 0"/>
+		<vector3d name="MaxEdge" value="140, 140, 280"/>
+    </group>
+    <group name="vfx_runfast.bdae">
+      <int name="FarHide" value="0"/>
+    </group>
+</attributes>
