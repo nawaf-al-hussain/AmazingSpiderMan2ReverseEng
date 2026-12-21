@@ -4,7 +4,7 @@ Reverse engineering of **The Amazing Spider-Man 2** (Gameloft, 2014, Android) �
 
 **Package** `com.gameloft.android.ANMP.GloftASHM` · **versionName `1.2.8d`** · **versionCode `12723`** (verified from AndroidManifest via pyaxmlparser)
 
-> Research-only repository. Game assets are copyrighted (Marvel/Gameloft): this repo commits **documentation, scripts, format dumps, and tiny verification previews only** — no game art, audio, models, or binaries. Full extraction runs locally with the committed scripts (commands below).
+> Research-only repository. Game assets are copyrighted (Marvel/Gameloft). Owner decision (2026-12-21): the 73 community model rips from models-resource.com are committed under `models_resource/` for private research reference — everything else follows the original rule (documentation, scripts, format dumps, tiny verification previews only; no game audio or binaries beyond the rip collection). Full extraction still runs locally with the committed scripts (commands below).
 
 ## Key findings (all verified — see docs/)
 
@@ -19,6 +19,7 @@ Reverse engineering of **The Amazing Spider-Man 2** (Gameloft, 2014, Android) �
 
 ```
 ├── README.md
+├── models_resource/            # 73 community model rips (OBJ/glTF/DAE + textures), see INDEX.md
 ├── docs/{APK_RECON, OBB_FORMAT, ASSETS, ANIMATIONS, GAMEPLAY_LOGIC, FILE_FORMATS}.md
 ├── scripts/                     # full reproducible pipeline (Python)
 │   ├── unpack_obb.py            # verified OBB container unpacker
