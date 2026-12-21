@@ -1,0 +1,2 @@
+env_explosive_smoke
+block_fire

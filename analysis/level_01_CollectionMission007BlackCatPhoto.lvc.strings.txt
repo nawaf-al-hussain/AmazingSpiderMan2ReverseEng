@@ -1,0 +1,12 @@
+CollectionMission007BlackCatPhoto/
+CollectionMission007BlackCatPhoto_ActiveMission
+NoneQuest
+NoneCondition
+npc_black_cat_anim.bdae
+npc_black_cat_mesh.bdae,
+questiconforkeysidequestactiveatonce.graphml
+Collection007_BlackCatPhoto
+vfx_collect_blackcat.bdae
+AUTO_Current_Range
+worldcollection_script.graphml
+-- NONE --

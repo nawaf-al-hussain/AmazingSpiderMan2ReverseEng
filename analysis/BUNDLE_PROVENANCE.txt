@@ -1,0 +1,13 @@
+Bundle: ASM2_.zip (dlvr.sh/f/mRhuSQXC-bR8, downloaded 2026-12-21)
+outer SHA-256: ea707529b77417ba3824c4a754ed28850434c507d2113c8f2f20d349def7de4d
+re-upload of the four earlier delivery archives (previously lost in a sandbox recycle)
+
+obb_main_extracted/ <- ASM2_main_obb_extracted/asm2_main_out: 4748 files, 995.0MB (SHA-256 of source archive: 78693d5f3a5bbf6272f0066d102e63e580898ea2fdaddbe84e5e8b63f88472ce)
+obb_patch_extracted/ <- ASM2_patch_obb_extracted/asm2_patch_out: 2650 files, 98.4MB (SHA-256 of source archive: 610e039dd25141e4bd023459428a0c4175224dee4cefcf4e5ffeaace1bc3017d)
+audio_soundpack_unpacked/ <- ASM2_audio_soundpack_unpacked/audio_unpacked: 5516 files, 239.9MB (SHA-256 of source archive: 81c295349df6280dcda786e3644c171fd525cc153cb9d8d9aac7bd384d1914be)
+decoded_logic/ <- ASM2_decoded_logic_and_analysis/asm2_decoded: 2826 files, 160.8MB (SHA-256 of source archive: f8a70a56219d6119bba457ceb681576da53491ce1e6b55830ba1fa4effaebeed)
+analysis/ <- ASM2_decoded_logic_and_analysis/analysis: 106 files, 14.6MB (SHA-256 of source archive: f8a70a56219d6119bba457ceb681576da53491ce1e6b55830ba1fa4effaebeed)
+audio_check/ <- ASM2_decoded_logic_and_analysis/audio_check: 5 files, 4.2MB (SHA-256 of source archive: f8a70a56219d6119bba457ceb681576da53491ce1e6b55830ba1fa4effaebeed)
+
+flat files restored into analysis/: decoded_manifest.csv, format_census.txt, tex_bare.png, tex_zip-rgb.png, tex_zip-alpha.png, tex_combined_preview.png
+lod_data.bin (223.33MB) exceeded GitHub's 100MB file cap; committed as 3 split parts (85M/85M/63.9M) + rejoin_lod_data.sh; original SHA-256 6b6aa0fc669e5aa50fa3e6316bf316ee9abaf08fe5b74d024d102a7dbfd90e29, rejoined SHA-256 verified identical.

@@ -1,0 +1,14 @@
+NoneQuest
+NoneCondition'
+enemy_oscorp_flyingmachine_01_anim.bdae
+combat_float01'
+enemy_oscorp_flyingmachine_01_mesh.bdae
+enemy_air_passive.graphml
+enemy_air_move.graphml
+enemy_air_fight.graphml
+enemy_air_fakeattack.graphml
+Bip001_L_Hand
+Bip001_R_Hand
+object_helicopter_anim.bdae
+idle_loop
+object_helicopter_mesh.bdae

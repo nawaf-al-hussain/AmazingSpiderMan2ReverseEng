@@ -1,0 +1,12 @@
+K^F^zhE
+KeyCollectionMission001MechanicalPart*
+KeyCollectionMission001MechanicalPart_Talk,
+questiconforkeysidequestactiveatonce.graphml
+particles_blue_02,
+KeyCollectionMission001MechanicalPart_Active
+NoneQuest
+NoneCondition
+npc_fm_scientists_anim.bdae
+idle_loop
+npc_fm_scientists_mesh.bdae
+obj_facetomc.graphml

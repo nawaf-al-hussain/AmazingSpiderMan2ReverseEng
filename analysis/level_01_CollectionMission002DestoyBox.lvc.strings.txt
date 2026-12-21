@@ -1,0 +1,12 @@
+CollectionMission002DestoyBox+
+CollectionMission002DestoyBox_ActiveMission,
+questiconforkeysidequestactiveatonce.graphml
+NoneQuest
+NoneCondition
+cop_m_black_fat_anim.bdae
+cop_m_black_fat_mesh.bdae
+Collection002_DestroyBox
+object_box_anim.bdae
+object_box_idle
+object_box_mesh.bdae
+collectionobjectbox.graphml

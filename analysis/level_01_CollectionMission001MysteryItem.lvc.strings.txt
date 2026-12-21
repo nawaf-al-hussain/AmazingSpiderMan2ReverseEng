@@ -1,0 +1,7 @@
+CollectionMission001MysteryItem-
+CollectionMission001MysteryItem_ActiveMission,
+questiconforkeysidequestactiveatonce.graphml
+Collection001_MysteryItem
+vfx_collect_treasurbox.bdae
+anime_idle
+worldcollection_script.graphml

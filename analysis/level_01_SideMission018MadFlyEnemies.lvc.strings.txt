@@ -1,0 +1,24 @@
+SideMission018MadFlyEnemies"
+SideMission018MadFlyEnemies_Arrive,
+questiconforkeysidequestactiveatonce.graphml
+particles_blue_02
+NoneCondition
+NoneQuest
+object_transformer_mission.bdae
+anime_idle
+box.bdae
+conditionzone.graphml
+story02_MadFlyEnemies"
+cutscene_story_02_madflyenemy.bdae!
+SideMission018MadFlyEnemies_Fight'
+enemy_oscorp_flyingmachine_01_anim.bdae
+-- NONE --'
+enemy_oscorp_flyingmachine_01_mesh.bdae
+enemy_air_passive.graphml
+enemy_air_move.graphml
+enemy_air_fight.graphml
+enemy_air_fakeattack.graphml
+Bip001_L_Hand
+Bip001_R_Hand
+vfx_electro_current_pretty.bdae
+damagetrigger_scriptlst.graphml

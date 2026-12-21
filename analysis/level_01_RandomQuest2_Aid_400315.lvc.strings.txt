@@ -1,0 +1,2 @@
+block_fire
+object_helicopter_stop.bdae

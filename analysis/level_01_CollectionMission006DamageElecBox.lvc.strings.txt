@@ -1,0 +1,14 @@
+CollectionMission006DamageElecBox/
+CollectionMission006DamageElecBox_ActiveMission,
+questiconforkeysidequestactiveatonce.graphml
+NoneQuest
+NoneCondition
+cop_m_black_thin_anim.bdae
+cop_m_black_thin_mesh.bdae
+obj_facetomc.graphml@
+CollectionMission006DamageElecBox_ActiveRelatedCollectionMission
+box.bdae
+damageelec.graphml
+Collection006_DamageElecBox
+object_transformer_mission.bdae
+anime_idle

@@ -1,0 +1,17 @@
+?d;_>V
+object_transformer_mission.bdae
+anime_idle
+SideMission010ElectricBox%
+SideMission010ElectricBox_ActiveQuest%
+questiconforpseudorandomquest.graphml
+particles_yellow_02 
+SideMission010ElectricBox_Arrive
+NoneQuest
+NoneCondition"
+fashion_fm_white_thin_01_anim.bdae
+hurt_sitdown_loop"
+fashion_fm_white_thin_01_mesh.bdae
+box.bdae
+conditionpoint.graphml
+vfx_cage_trap_idle_loop_new
+damagetrigger_scriptlst.graphml

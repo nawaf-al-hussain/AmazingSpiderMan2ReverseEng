@@ -1,0 +1,30 @@
+>FR "E
+"$FB03
+MainMission007
+MainMission007_Active
+questiconboss.graphml
+object_greengoblin_halo.bdae
+greengoblin_halo_idle
+goblinring.graphml
+triggerred.bdae
+vfx_limitzone_normal.bdae
+combat_forwardmove_loop
+combat_rightmove_loop
+combat_leftmove_loop
+-- NONE --!
+object_greengoblin_halo_goal.bdae
+NoneCondition
+NoneQuest
+boss_goblin_anim.bdae
+boss_goblin_mesh.bdae!
+enemy_boss_goblin_passive.graphml!
+enemy_boss_templet_active.graphml
+Bip001_L_Hand
+Bip001_R_Hand!
+enemy_boss_goblin_chaseai.graphml
+MainMission007_BossRegionCombat
+combat_idle_loop
+object_jammer_goblin_anim.bdae
+float_02
+object_jammer_goblin_mesh.bdae
+goblin_instrument.graphml

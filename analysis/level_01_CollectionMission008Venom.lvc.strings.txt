@@ -1,0 +1,16 @@
+u!HFO^
+CollectionMission008Venom%
+CollectionMission008Venom_TalkWithNPC
+questicon.graphml
+particles_blue_02'
+CollectionMission008Venom_ActiveMission
+NoneQuest
+NoneCondition
+npc_fm_scientists_anim.bdae
+idle_loop!
+npc_fm_scientists_black_mesh.bdae
+Collection008_Venom
+vfx_collect_venom.bdae
+AUTO_Current_Range
+worldcollection_script.graphml
+Collection001_MysteryItem

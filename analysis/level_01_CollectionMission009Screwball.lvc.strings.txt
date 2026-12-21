@@ -1,0 +1,11 @@
+siF^zhE
+CollectionMission009Screwball)
+CollectionMission009Screwball_TalkWithNPC
+questicon.graphml
+particles_blue_02+
+CollectionMission009Screwball_ActiveMission
+NoneQuest
+NoneCondition
+npc_fm_scientists_anim.bdae
+idle_loop
+npc_fm_scientists_mesh.bdae
