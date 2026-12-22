@@ -29,7 +29,9 @@ Two `.and` variants:
 
 ## 4. Model/rig/anim: `.bdae` ("BRES" binary resource) — partially mapped
 
-Header (verified byte-level): `BRES` | u16 `0xFFFE` | u16 0 | u32 `0x40` | u32 file size (exact match on all inspected) | u32 section count | section offset pairs. Examples: `AlphaTest.bdae` size 0x0A40 == 2,624; `spiderman_anim.bdae` size 0xD35CA0 == 13,851,808, count `0x887` (2,183 sections — **[I]** clips). Section chunk schemas not reversed (open item); engine string `"BDAE File"` is the loader tag.
+Header (verified byte-level): `BRES` | u16 `0xFFFE` | u16 0 | u32 `0x40` | u32 file size (exact match on all inspected) | u32 section count | section offset pairs. Examples: `AlphaTest.bdae` size 0x0A40 == 2,624; `spiderman_anim.bdae` size 0xD35CA0 == 13,851,808, count `0x887` (2,183 sections — **[I]** clips). Engine string `"BDAE File"` is the loader tag.
+
+**Container reverse (2026-12-22, `scripts/bdae_schema.py` → `port_data/bdae_schema.json`):** the section table at +0x14 holds `(u32 flags, u32 offset)` 8-byte entries with monotonically increasing offsets (first section at 0x40 = right after header+table). The 95 shader-technique `.bdae` of decoded_logic (AlphaTest, DirectIndirectCombine, GIAlphaAsset…) share a uniform 4-chunk layout: `u32 24` (register/const table) → `u32 9` (param block) → `u32 N` (CSV text vectors, e.g. `"0,0,0,911"` — shader constants) → `u32 1` (single-entry tail). The mesh/anim payload chunks of the big game `.bdae` (`spiderman_anim.bdae`, world assets) use the same container but their chunk schemas remain **[I]** open items.
 
 ## 5. Behavior graphs: `.graphml` (compiled automat) — partially mapped
 

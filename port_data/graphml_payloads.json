@@ -1,0 +1,3228 @@
+{
+ "_provenance": "Float/int payload scan over 427 compiled .graphml behavior graphs (XOR 0xAB + inflate). Payloads are attributed to the nearest preceding (u32 len, name) record \u2014 a heuristic attribution, not the exact node/field schema (GAMEPLAY_LOGIC \u00a77). Values verified plausible-range f32 (exp 100..133).",
+ "aggregate": {
+  "graphs": 427,
+  "anchors": 16958,
+  "f32": 43126
+ },
+ "boss_graph_payload_counts": {
+  "Alexsei_Boss.graphml": 45,
+  "BossChaseVehicle.graphml": 11,
+  "BossElectricMan_Fight.graphml": 269,
+  "BossElectricMan_Move.graphml": 7,
+  "BossElectricMan_Passive.graphml": 639,
+  "BossElectricMan_RunAway.graphml": 5,
+  "BossElectro_Car.graphml": 12,
+  "BossElectro_CarFly.graphml": 12,
+  "BossGoblin_chase.graphml": 11,
+  "BossVenom_CorruptingAI.graphml": 24,
+  "Enemy_Boss_ElectricMan2_Attack_Counter.graphml": 28,
+  "Enemy_Boss_ElectricMan2_Attack_Flux.graphml": 27,
+  "Enemy_Boss_ElectricMan2_Attack_Jump.graphml": 41,
+  "Enemy_Boss_ElectricMan2_AttakEndMove.graphml": 60,
+  "Enemy_Boss_ElectricMan2_ChooseSkill.graphml": 25,
+  "Enemy_Boss_ElectricMan2_Move.graphml": 42,
+  "Enemy_Boss_ElectricMan2_Move_Wave.graphml": 27,
+  "Enemy_Boss_ElectricMan2_P1_Passive.graphml": 79,
+  "Enemy_Boss_ElectricMan2_Passive.graphml": 101,
+  "Enemy_Boss_ElectricMan2_Passive_cm.graphml": 101,
+  "Enemy_Boss_Giant_ChooseSkill.graphml": 15,
+  "Enemy_Boss_Giant_Move.graphml": 39,
+  "Enemy_Boss_Giant_Passive.graphml": 50,
+  "Enemy_Boss_Goblin_ChaseAI.graphml": 47,
+  "Enemy_Boss_Goblin_ChooseSkill.graphml": 28,
+  "Enemy_Boss_Goblin_Move.graphml": 111,
+  "Enemy_Boss_Goblin_Passive.graphml": 96,
+  "Enemy_Boss_Goblin_Passive_cm.graphml": 69,
+  "Enemy_Boss_Goblin_PumpkinFire.graphml": 16,
+  "Enemy_Boss_Goblin_Satellite.graphml": 35,
+  "Enemy_Boss_Goblin_SatelliteFire.graphml": 27,
+  "Enemy_Boss_HammerHead_Attack.graphml": 37,
+  "Enemy_Boss_HammerHead_BulletSpark.graphml": 5,
+  "Enemy_Boss_HammerHead_ChooseSkill.graphml": 15,
+  "Enemy_Boss_HammerHead_Move.graphml": 26,
+  "Enemy_Boss_HammerHead_Passive.graphml": 55,
+  "Enemy_Boss_HammerHead_Passive_cm.graphml": 60,
+  "Enemy_Boss_KarlVen_ChooseSkill.graphml": 36,
+  "Enemy_Boss_Karlven_Arrow.graphml": 4,
+  "Enemy_Boss_Karlven_ChaseAI.graphml": 54,
+  "Enemy_Boss_Karlven_Move.graphml": 112,
+  "Enemy_Boss_Karlven_Passive.graphml": 77,
+  "Enemy_Boss_Karlven_Passive_cm.graphml": 74,
+  "Enemy_Boss_Karlven_PoisonSmoke.graphml": 21,
+  "Enemy_Boss_RhinoP2_Chase01.graphml": 17,
+  "Enemy_Boss_RhinoP2_Chase01_Top.graphml": 2,
+  "Enemy_Boss_RhinoP2_Chase02.graphml": 19,
+  "Enemy_Boss_RhinoP2_Chase02_Top.graphml": 2,
+  "Enemy_Boss_RhinoP2_Move.graphml": 42,
+  "Enemy_Boss_RhinoP2_Passive.graphml": 48,
+  "Enemy_Boss_RhinoP2_Passive_cm.graphml": 47,
+  "Enemy_Boss_Rhino_BigStone_ThrowOut.graphml": 2,
+  "Enemy_Boss_Rhino_BigStone_Throwable.graphml": 17,
+  "Enemy_Boss_Rhino_ChooseSkill.graphml": 27,
+  "Enemy_Boss_Rhino_FallingBigStone.graphml": 22,
+  "Enemy_Boss_Rhino_FallingSmallStone.graphml": 14,
+  "Enemy_Boss_Rhino_Missile.graphml": 12,
+  "Enemy_Boss_Rhino_Move.graphml": 36,
+  "Enemy_Boss_Rhino_Passive.graphml": 54,
+  "Enemy_Boss_Templet_AI_Control.graphml": 7,
+  "Enemy_Boss_Templet_Active.graphml": 51,
+  "Enemy_Boss_Templet_Active_SubAS.graphml": 5,
+  "Enemy_Boss_Templet_ChaseAI.graphml": 30,
+  "Enemy_Boss_Templet_Passive.graphml": 70,
+  "Enemy_Boss_Templet_Passive_cm.graphml": 69,
+  "Enemy_Boss_Venom_Attack.graphml": 19,
+  "Enemy_Boss_Venom_ChaseAI.graphml": 89,
+  "Enemy_Boss_Venom_ChooseSkill.graphml": 27,
+  "Enemy_Boss_Venom_GroundSpikes.graphml": 24,
+  "Enemy_Boss_Venom_Move.graphml": 78,
+  "Enemy_Boss_Venom_PoisonWave.graphml": 3,
+  "Enemy_Boss_Venom_PoisonWave_Rage.graphml": 9,
+  "Enemy_Boss_Venom_PostAttack.graphml": 18,
+  "Enemy_Boss_Venom_Weak.graphml": 14,
+  "MC_BossFight_Electri.graphml": 29,
+  "MC_BossFight_Electri_End_Qte.graphml": 115,
+  "QuestIconBoss.graphml": 17
+ },
+ "detail": {
+  "MC.graphml": {
+   "bytes": 23236,
+   "anchor_names": [
+    "dummy",
+    "start",
+    "CheckInstantAction",
+    "InstantToDock",
+    "InstantToDockMove",
+    "FallToDockPoint",
+    "FaceToDockPoint",
+    "MoveToDockPoint",
+    "StayOnDockPoint",
+    "DockToDockPoint",
+    "MCCombat",
+    "MC_BossFight_Electri.graphml",
+    "MCBossElecCombat",
+    "unnamed2",
+    "unnamed7",
+    "ground_fight_idle_to_normalidle",
+    "MCElecCombatAvoid",
+    "bosselectro_dodge_lighting_bolt",
+    "MCNormalCombat",
+    "MCAvoidPreState",
+    "ground_fight_pre_counter_back",
+    "MCFrontAvoidState",
+    "ground_fight_counter_front",
+    "MCLeftAvoidState",
+    "ground_fight_counter_left",
+    "MCRightAvoidState",
+    "ground_fight_counter_right",
+    "MCFrontFarAvoidState",
+    "ground_fight_counter_front_range",
+    "MCBackFarAvoidState",
+    "ground_fight_counter_back_range",
+    "MCRightFarAvoidState",
+    "ground_fight_counter_right_range",
+    "MCLeftFarAvoidState",
+    "ground_fight_counter_left_range",
+    "MCSuperAvoidState",
+    "ground_fight_counter_direct",
+    "MCBackAvoidState",
+    "ground_fight_counter_back_new",
+    "MCCounterAvoidState",
+    "ground_fight_pre_counter_back",
+    "MCCounterAvoidVenomState",
+    "ground_fight_dodge_front",
+    "MCAirAvoidState",
+    "float_fight_counter02",
+    "MCPunishState",
+    "unnamed4",
+    "MCChangeEnemyOnAir",
+    "float_fight_qt_to_float_loop2",
+    "MCCombatRollToTarget1",
+    "ground_fight_qt_roll_toa2",
+    "CheckLittleForwardJump",
+    "StartLittleForwardJump",
+    "JumpFromIdleStart",
+    "jump_from_idle_start",
+    "FromIdle",
+    "JumpFromIdle",
+    "FallToWall",
+    "AirToWallJudge",
+    "AirToWall",
+    "OnWall",
+    "OnWallTurn",
+    "OnWallChangeSide",
+    "LeaveClimbToGround",
+    "Idle",
+    "LandToDockPoint",
+    "Run",
+    "RunBrake",
+    "run_stop",
+    "CheckLittleForwardJumpHold",
+    "SwingFromStand",
+    "PlayThrowSilkAnim",
+    "FailSwing",
+    "swing_basic_fail",
+    "DiveToRun",
+    "swing_dive_to_ground_roll",
+    "DiveToStand",
+    "swing_dive_to_ground_straight",
+    "DiveToRunStand",
+    "SwingToDivePara",
+    "SwingToDiveParaToDive",
+    "Dive",
+    "swing_dive",
+    "Dive",
+    "DiveToWall",
+    "StraightUp",
+    "swing_straight_up1",
+    "StraightUp_2",
+    "swing_straight_up2",
+    "SwingToDive",
+    "StartSwing",
+    "unnamed6",
+    "Swing",
+    "CheckSwingOutType",
+    "PlaySwingOutAnim",
+    "PlaySwingOutAnim2",
+    "SwingToDive2",
+    "JumpToFall",
+    "FallToDive",
+    "jump_from_idle_high_to_dive",
+    "FallToDive",
+    "Falling",
+    "jump_from_idle_high",
+    "Falling",
+    "FallingEnd",
+    "Falling",
+    "JumpEndRun",
+    "jump_from_run_end",
+    "JumpFromRunEnd",
+    "JumpEndRunRun",
+    "JumpFromRunEnd",
+    "CheckRunJumpHold1",
+    "SwingFromRun",
+    "DashJump",
+    "unnamed8",
+    "DashJumpStart",
+    "jump_from_run_start",
+    "Dash",
+    "JumpFromDash",
+    "JumpFromDash",
+    "jump_from_run",
+    "JumpFromDash",
+    "JumpFromDashEnd",
+    "JumpFromDash",
+    "JumpEndIdle",
+    "jump_from_idle_end",
+    "JumpFromIdle",
+    "JumpEndIdleStand",
+    "JumpFromDashFalling",
+    "JumpFromDash",
+    "DashJumpToFall",
+    "DashFalling",
+    "jump_from_idle_high",
+    "Falling",
+    "DashFallingEnd",
+    "Falling",
+    "StartRunForwardHoldJump",
+    "JumpFromRunHoldStart",
+    "jump_from_run_start",
+    "FromRunHold",
+    "JumpFromRunHold",
+    "JumpFromRunHold",
+    "jump_from_run",
+    "JumpFromRunHold",
+    "JumpFromRunHoldEnd",
+    "JumpFromRunHold",
+    "JumpFromRunHoldFalling",
+    "JumpFromRunHold",
+    "CheckRunJump1",
+    "StartRunForwardJump",
+    "JumpFromRunStart",
+    "jump_from_run_start",
+    "FromRun",
+    "JumpFromRun",
+    "JumpFromRun",
+    "jump_from_run",
+    "JumpFromRun",
+    "JumpFromRunEnd",
+    "JumpFromRun",
+    "JumpFromRunFalling",
+    "JumpFromRun",
+    "SwingToWall",
+    "DoSwingToWall",
+    "SwingStuck",
+    "StartLittleForwardJumpHold",
+    "JumpFromIdleHoldStart",
+    "jump_from_idle_start",
+    "FromIdleHold",
+    "JumpFromIdleHold",
+    "JumpFromIdleHold",
+    "jump_from_idle",
+    "JumpFromIdleHold",
+    "JumpFromIdleHoldEnd",
+    "JumpFromIdle",
+    "JumpFromIdleHoldFalling",
+    "JumpFromIdleHold",
+    "AutoEdgeJump",
+    "wall_run_to_roof_air",
+    "RunOutToPara",
+    "swing_parachute",
+    "JumpFromIdle",
+    "jump_from_idle",
+    "JumpFromIdle",
+    "JumpFromIdleEnd",
+    "JumpFromIdle",
+    "JumpFromIdleFalling",
+    "JumpFromIdle",
+    "GroundToWall",
+    "StandToWall",
+    "NearWall",
+    "idle_to_wall_idle",
+    "ClimbToWall",
+    "Turning",
+    "DoFreeRunStunt",
+    "RunStunt",
+    "OnWallToGround",
+    "WallRunToRoof",
+    "unnamed1",
+    "WallRunToRoofAir",
+    "RunToRoofLand",
+    "wall_run_to_roof_down",
+    "RunToRoofLandEnd",
+    "RunToRoofLandRun",
+    "wall_run_to_roof_down_run",
+    "RunToRoofLandRunRun",
+    "JumpFromRunEnd",
+    "RunToRoofLandIdle",
+    "wall_run_to_roof_land",
+    "RunToRoofLandIdleStand",
+    "RunToRoofLandFalling",
+    "TurnOutOfWall",
+    "onwall_idle_jump_enter",
+    "WaitJumpOutOfWall",
+    "onwall_idle_jump",
+    "JumpOutOfWall",
+    "jumptowall_out",
+    "LeaveClimbToAir",
+    "RunOutOfWall",
+    "unnamed3",
+    "RunOutOfWallAir",
+    "WallClimbToRoof",
+    "unnamed0",
+    "OnWallJump",
+    "CrossOverDockPoint",
+    "InstantToWebDrag",
+    "WebDrag",
+    "InstantToDive",
+    "InstantToLaunch",
+    "ReadyLaunch",
+    "LaunchDir",
+    "unnamed5",
+    "spiderman_catapult_cance",
+    "LaunchOnAir",
+    "Launch",
+    "LaunchEnd",
+    "spiderman_catapult_shoot_in_air_to_jump_from_idle_high",
+    "InstantAction",
+    "ToDockPoint",
+    "NeedMoveToDock",
+    "WebDrag",
+    "ToDive",
+    "ReadyLaunch",
+    "parkour_run",
+    "swing_basic_idle_to_jump"
+   ],
+   "f32_payloads": [
+    {
+     "off": 89,
+     "value": -1.0,
+     "near_off": 16,
+     "near_name": "dummy"
+    },
+    {
+     "off": 210,
+     "value": -1.0,
+     "near_off": 109,
+     "near_name": "start"
+    },
+    {
+     "off": 243,
+     "value": 15.276948,
+     "near_off": 230,
+     "near_name": "CheckInstantAction"
+    },
+    {
+     "off": 436,
+     "value": -1.0,
+     "near_off": 230,
+     "near_name": "CheckInstantAction"
+    },
+    {
+     "off": 561,
+     "value": -1.0,
+     "near_off": 456,
+     "near_name": "InstantToDock"
+    },
+    {
+     "off": 573,
+     "value": 15.276948,
+     "near_off": 456,
+     "near_name": "InstantToDock"
+    },
+    {
+     "off": 579,
+     "value": 0.058212,
+     "near_off": 456,
+     "near_name": "InstantToDock"
+    },
+    {
+     "off": 669,
+     "value": -1.0,
+     "near_off": 596,
+     "near_name": "InstantToDockMove"
+    },
+    {
+     "off": 688,
+     "value": 0.057468,
+     "near_off": 596,
+     "near_name": "InstantToDockMove"
+    },
+    {
+     "off": 761,
+     "value": 0.0,
+     "near_off": 705,
+     "near_name": "FallToDockPoint"
+    },
+    {
+     "off": 1117,
+     "value": -1.0,
+     "near_off": 990,
+     "near_name": "StayOnDockPoint"
+    },
+    {
+     "off": 1193,
+     "value": 0.0,
+     "near_off": 1137,
+     "near_name": "DockToDockPoint"
+    },
+    {
+     "off": 1320,
+     "value": -1.0,
+     "near_off": 1228,
+     "near_name": "MCCombat"
+    },
+    {
+     "off": 1340,
+     "value": 55.815723,
+     "near_off": 1336,
+     "near_name": "MC_BossFight_Electri.graphml"
+    },
+    {
+     "off": 1371,
+     "value": 48.825195,
+     "near_off": 1368,
+     "near_name": "MCBossElecCombat"
+    },
+    {
+     "off": 1472,
+     "value": -1.0,
+     "near_off": 1368,
+     "near_name": "MCBossElecCombat"
+    },
+    {
+     "off": 1500,
+     "value": 0.0,
+     "near_off": 1492,
+     "near_name": "unnamed2"
+    },
+    {
+     "off": 1604,
+     "value": 1.4e-05,
+     "near_off": 1596,
+     "near_name": "unnamed7"
+    },
+    {
+     "off": 1691,
+     "value": -1.0,
+     "near_off": 1628,
+     "near_name": "ground_fight_idle_to_normalidle"
+    },
+    {
+     "off": 1724,
+     "value": 15.273775,
+     "near_off": 1711,
+     "near_name": "MCElecCombatAvoid"
+    },
+    {
+     "off": 2093,
+     "value": -1.0,
+     "near_off": 1839,
+     "near_name": "MCNormalCombat"
+    },
+    {
+     "off": 2116,
+     "value": 12.206299,
+     "near_off": 2113,
+     "near_name": "MCAvoidPreState"
+    },
+    {
+     "off": 2442,
+     "value": 0.0,
+     "near_off": 2376,
+     "near_name": "ground_fight_pre_counter_back"
+    },
+    {
+     "off": 2469,
+     "value": 15.276961,
+     "near_off": 2461,
+     "near_name": "MCFrontAvoidState"
+    },
+    {
+     "off": 2573,
+     "value": 0.0,
+     "near_off": 2510,
+     "near_name": "ground_fight_counter_front"
+    },
+    {
+     "off": 2599,
+     "value": 15.274999,
+     "near_off": 2592,
+     "near_name": "MCLeftAvoidState"
+    },
+    {
+     "off": 2702,
+     "value": 0.0,
+     "near_off": 2640,
+     "near_name": "ground_fight_counter_left"
+    },
+    {
+     "off": 2729,
+     "value": 15.275489,
+     "near_off": 2721,
+     "near_name": "MCRightAvoidState"
+    },
+    {
+     "off": 2833,
+     "value": 8e-06,
+     "near_off": 2770,
+     "near_name": "ground_fight_counter_right"
+    },
+    {
+     "off": 2863,
+     "value": 15.148748,
+     "near_off": 2852,
+     "near_name": "MCFrontFarAvoidState"
+    },
+    {
+     "off": 2973,
+     "value": 3.1e-05,
+     "near_off": 2904,
+     "near_name": "ground_fight_counter_front_range"
+    },
+    {
+     "off": 2995,
+     "value": 48.825195,
+     "near_off": 2992,
+     "near_name": "MCBackFarAvoidState"
+    },
+    {
+     "off": 3002,
+     "value": 15.148748,
+     "near_off": 2992,
+     "near_name": "MCBackFarAvoidState"
+    },
+    {
+     "off": 3111,
+     "value": 0.000488,
+     "near_off": 3043,
+     "near_name": "ground_fight_counter_back_range"
+    },
+    {
+     "off": 3141,
+     "value": 15.148748,
+     "near_off": 3130,
+     "near_name": "MCRightFarAvoidState"
+    },
+    {
+     "off": 3251,
+     "value": 0.001953,
+     "near_off": 3182,
+     "near_name": "ground_fight_counter_right_range"
+    },
+    {
+     "off": 3280,
+     "value": 15.148748,
+     "near_off": 3270,
+     "near_name": "MCLeftFarAvoidState"
+    },
+    {
+     "off": 3389,
+     "value": 0.000122,
+     "near_off": 3321,
+     "near_name": "ground_fight_counter_left_range"
+    },
+    {
+     "off": 3416,
+     "value": 15.149765,
+     "near_off": 3408,
+     "near_name": "MCSuperAvoidState"
+    },
+    {
+     "off": 3521,
+     "value": 0.007812,
+     "near_off": 3457,
+     "near_name": "ground_fight_counter_direct"
+    },
+    {
+     "off": 3543,
+     "value": 48.825195,
+     "near_off": 3540,
+     "near_name": "MCBackAvoidState"
+    },
+    {
+     "off": 3547,
+     "value": 14.711762,
+     "near_off": 3540,
+     "near_name": "MCBackAvoidState"
+    },
+    {
+     "off": 3654,
+     "value": 2e-06,
+     "near_off": 3588,
+     "near_name": "ground_fight_counter_back_new"
+    },
+    {
+     "off": 3683,
+     "value": 15.149769,
+     "near_off": 3673,
+     "near_name": "MCCounterAvoidState"
+    },
+    {
+     "off": 3830,
+     "value": 0.0,
+     "near_off": 3764,
+     "near_name": "ground_fight_pre_counter_back"
+    },
+    {
+     "off": 3859,
+     "value": 15.149769,
+     "near_off": 3849,
+     "near_name": "MCCounterAvoidVenomState"
+    },
+    {
+     "off": 3958,
+     "value": 0.0,
+     "near_off": 3897,
+     "near_name": "ground_fight_dodge_front"
+    },
+    {
+     "off": 3980,
+     "value": 12.206299,
+     "near_off": 3977,
+     "near_name": "MCAirAvoidState"
+    },
+    {
+     "off": 3983,
+     "value": 15.150697,
+     "near_off": 3977,
+     "near_name": "MCAirAvoidState"
+    },
+    {
+     "off": 4037,
+     "value": 0.0,
+     "near_off": 4016,
+     "near_name": "float_fight_counter02"
+    },
+    {
+     "off": 4078,
+     "value": 0.0,
+     "near_off": 4016,
+     "near_name": "float_fight_counter02"
+    },
+    {
+     "off": 4194,
+     "value": 0.0,
+     "near_off": 4186,
+     "near_name": "unnamed4"
+    },
+    {
+     "off": 4262,
+     "value": -1.0,
+     "near_off": 4186,
+     "near_name": "unnamed4"
+    },
+    {
+     "off": 4298,
+     "value": 14.894403,
+     "near_off": 4282,
+     "near_name": "MCChangeEnemyOnAir"
+    },
+    {
+     "off": 4353,
+     "value": 0.0,
+     "near_off": 4324,
+     "near_name": "float_fight_qt_to_float_loop2"
+    },
+    {
+     "off": 4394,
+     "value": 0.0,
+     "near_off": 4324,
+     "near_name": "float_fight_qt_to_float_loop2"
+    },
+    {
+     "off": 4503,
+     "value": 0.0,
+     "near_off": 4478,
+     "near_name": "ground_fight_qt_roll_toa2"
+    },
+    {
+     "off": 4534,
+     "value": -0.003906,
+     "near_off": 4478,
+     "near_name": "ground_fight_qt_roll_toa2"
+    },
+    {
+     "off": 4641,
+     "value": -1.0,
+     "near_off": 4563,
+     "near_name": "CheckLittleForwardJump"
+    },
+    {
+     "off": 4739,
+     "value": -1.0,
+     "near_off": 4661,
+     "near_name": "StartLittleForwardJump"
+    },
+    {
+     "off": 4896,
+     "value": -1.0,
+     "near_off": 4844,
+     "near_name": "jump_from_idle_start"
+    },
+    {
+     "off": 5026,
+     "value": -1.0,
+     "near_off": 4960,
+     "near_name": "FallToWall"
+    },
+    {
+     "off": 5047,
+     "value": 8.0,
+     "near_off": 5046,
+     "near_name": "AirToWallJudge"
+    },
+    {
+     "off": 5116,
+     "value": -1.0,
+     "near_off": 5046,
+     "near_name": "AirToWallJudge"
+    },
+    {
+     "off": 5137,
+     "value": 8.0,
+     "near_off": 5136,
+     "near_name": "AirToWall"
+    },
+    {
+     "off": 5214,
+     "value": -127.999992,
+     "near_off": 5136,
+     "near_name": "AirToWall"
+    },
+    {
+     "off": 5221,
+     "value": -1.0,
+     "near_off": 5136,
+     "near_name": "AirToWall"
+    },
+    {
+     "off": 5713,
+     "value": -1.0,
+     "near_off": 5641,
+     "near_name": "OnWallChangeSide"
+    },
+    {
+     "off": 5811,
+     "value": -1.0,
+     "near_off": 5737,
+     "near_name": "LeaveClimbToGround"
+    },
+    {
+     "off": 5964,
+     "value": 0.0,
+     "near_off": 5831,
+     "near_name": "Idle"
+    },
+    {
+     "off": 5984,
+     "value": 0.0,
+     "near_off": 5831,
+     "near_name": "Idle"
+    },
+    {
+     "off": 6183,
+     "value": 0.0,
+     "near_off": 6127,
+     "near_name": "LandToDockPoint"
+    },
+    {
+     "off": 6585,
+     "value": 59.614571,
+     "near_off": 6581,
+     "near_name": "RunBrake"
+    },
+    {
+     "off": 6919,
+     "value": -1.0,
+     "near_off": 6825,
+     "near_name": "CheckLittleForwardJumpHold"
+    },
+    {
+     "off": 7009,
+     "value": -1.0,
+     "near_off": 6939,
+     "near_name": "SwingFromStand"
+    },
+    {
+     "off": 7043,
+     "value": 14.713967,
+     "near_off": 7029,
+     "near_name": "PlayThrowSilkAnim"
+    },
+    {
+     "off": 7063,
+     "value": 0.0,
+     "near_off": 7029,
+     "near_name": "PlayThrowSilkAnim"
+    },
+    {
+     "off": 7075,
+     "value": 0.03125,
+     "near_off": 7029,
+     "near_name": "PlayThrowSilkAnim"
+    },
+    {
+     "off": 7114,
+     "value": -1.0,
+     "near_off": 7029,
+     "near_name": "PlayThrowSilkAnim"
+    },
+    {
+     "off": 7188,
+     "value": 0.0,
+     "near_off": 7134,
+     "near_name": "FailSwing"
+    },
+    {
+     "off": 7204,
+     "value": 0.0,
+     "near_off": 7134,
+     "near_name": "FailSwing"
+    },
+    {
+     "off": 7228,
+     "value": 2e-06,
+     "near_off": 7134,
+     "near_name": "FailSwing"
+    },
+    {
+     "off": 7240,
+     "value": 0.000122,
+     "near_off": 7134,
+     "near_name": "FailSwing"
+    },
+    {
+     "off": 7295,
+     "value": -1.0,
+     "near_off": 7247,
+     "near_name": "swing_basic_fail"
+    },
+    {
+     "off": 7365,
+     "value": 0.0,
+     "near_off": 7339,
+     "near_name": "DiveToRun"
+    },
+    {
+     "off": 7401,
+     "value": 0.0,
+     "near_off": 7339,
+     "near_name": "DiveToRun"
+    },
+    {
+     "off": 7465,
+     "value": -1.0,
+     "near_off": 7408,
+     "near_name": "swing_dive_to_ground_roll"
+    },
+    {
+     "off": 7855,
+     "value": 0.0,
+     "near_off": 7795,
+     "near_name": "SwingToDivePara"
+    },
+    {
+     "off": 7871,
+     "value": 0.0,
+     "near_off": 7795,
+     "near_name": "SwingToDivePara"
+    },
+    {
+     "off": 7883,
+     "value": 8e-06,
+     "near_off": 7795,
+     "near_name": "SwingToDivePara"
+    },
+    {
+     "off": 7907,
+     "value": 0.000488,
+     "near_off": 7795,
+     "near_name": "SwingToDivePara"
+    },
+    {
+     "off": 7955,
+     "value": 0.000122,
+     "near_off": 7795,
+     "near_name": "SwingToDivePara"
+    },
+    {
+     "off": 7994,
+     "value": -1.0,
+     "near_off": 7795,
+     "near_name": "SwingToDivePara"
+    },
+    {
+     "off": 8011,
+     "value": -3.1e-05,
+     "near_off": 7795,
+     "near_name": "SwingToDivePara"
+    },
+    {
+     "off": 8100,
+     "value": 0.0,
+     "near_off": 8034,
+     "near_name": "SwingToDiveParaToDive"
+    },
+    {
+     "off": 8116,
+     "value": 0.0,
+     "near_off": 8034,
+     "near_name": "SwingToDiveParaToDive"
+    },
+    {
+     "off": 8128,
+     "value": 3.1e-05,
+     "near_off": 8034,
+     "near_name": "SwingToDiveParaToDive"
+    },
+    {
+     "off": 8152,
+     "value": 0.000488,
+     "near_off": 8034,
+     "near_name": "SwingToDiveParaToDive"
+    },
+    {
+     "off": 8200,
+     "value": 0.000122,
+     "near_off": 8034,
+     "near_name": "SwingToDiveParaToDive"
+    },
+    {
+     "off": 8239,
+     "value": -1.0,
+     "near_off": 8034,
+     "near_name": "SwingToDiveParaToDive"
+    },
+    {
+     "off": 8256,
+     "value": -3.1e-05,
+     "near_off": 8034,
+     "near_name": "SwingToDiveParaToDive"
+    },
+    {
+     "off": 8332,
+     "value": 0.0,
+     "near_off": 8283,
+     "near_name": "Dive"
+    },
+    {
+     "off": 8348,
+     "value": 0.0,
+     "near_off": 8283,
+     "near_name": "Dive"
+    },
+    {
+     "off": 8372,
+     "value": 0.000122,
+     "near_off": 8283,
+     "near_name": "Dive"
+    },
+    {
+     "off": 8457,
+     "value": -1.0,
+     "near_off": 8415,
+     "near_name": "swing_dive"
+    },
+    {
+     "off": 8571,
+     "value": -1.0,
+     "near_off": 8505,
+     "near_name": "DiveToWall"
+    },
+    {
+     "off": 8638,
+     "value": 0.001953,
+     "near_off": 8591,
+     "near_name": "StraightUp"
+    },
+    {
+     "off": 8650,
+     "value": 0.007812,
+     "near_off": 8591,
+     "near_name": "StraightUp"
+    },
+    {
+     "off": 8707,
+     "value": -1.0,
+     "near_off": 8657,
+     "near_name": "swing_straight_up1"
+    },
+    {
+     "off": 8763,
+     "value": 0.0,
+     "near_off": 8751,
+     "near_name": "StraightUp_2"
+    },
+    {
+     "off": 8800,
+     "value": 0.001953,
+     "near_off": 8751,
+     "near_name": "StraightUp_2"
+    },
+    {
+     "off": 8812,
+     "value": 0.007812,
+     "near_off": 8751,
+     "near_name": "StraightUp_2"
+    },
+    {
+     "off": 8837,
+     "value": 0.0,
+     "near_off": 8819,
+     "near_name": "swing_straight_up2"
+    },
+    {
+     "off": 8869,
+     "value": -1.0,
+     "near_off": 8819,
+     "near_name": "swing_straight_up2"
+    },
+    {
+     "off": 8969,
+     "value": 0.0,
+     "near_off": 8913,
+     "near_name": "SwingToDive"
+    },
+    {
+     "off": 8985,
+     "value": 0.0,
+     "near_off": 8913,
+     "near_name": "SwingToDive"
+    },
+    {
+     "off": 8997,
+     "value": 2e-06,
+     "near_off": 8913,
+     "near_name": "SwingToDive"
+    },
+    {
+     "off": 9021,
+     "value": 0.000488,
+     "near_off": 8913,
+     "near_name": "SwingToDive"
+    },
+    {
+     "off": 9069,
+     "value": 0.000122,
+     "near_off": 8913,
+     "near_name": "SwingToDive"
+    },
+    {
+     "off": 9108,
+     "value": -1.0,
+     "near_off": 8913,
+     "near_name": "SwingToDive"
+    },
+    {
+     "off": 9125,
+     "value": -3.1e-05,
+     "near_off": 8913,
+     "near_name": "SwingToDive"
+    },
+    {
+     "off": 9187,
+     "value": 0.000488,
+     "near_off": 9148,
+     "near_name": "StartSwing"
+    },
+    {
+     "off": 9199,
+     "value": 0.125,
+     "near_off": 9148,
+     "near_name": "StartSwing"
+    },
+    {
+     "off": 9211,
+     "value": 0.5,
+     "near_off": 9148,
+     "near_name": "StartSwing"
+    },
+    {
+     "off": 9250,
+     "value": -1.0,
+     "near_off": 9148,
+     "near_name": "StartSwing"
+    },
+    {
+     "off": 9278,
+     "value": 3e-06,
+     "near_off": 9270,
+     "near_name": "unnamed6"
+    },
+    {
+     "off": 9295,
+     "value": 0.000122,
+     "near_off": 9270,
+     "near_name": "unnamed6"
+    },
+    {
+     "off": 9334,
+     "value": -1.0,
+     "near_off": 9270,
+     "near_name": "unnamed6"
+    },
+    {
+     "off": 9376,
+     "value": 2.0,
+     "near_off": 9354,
+     "near_name": "Swing"
+    },
+    {
+     "off": 9439,
+     "value": -1.0,
+     "near_off": 9354,
+     "near_name": "Swing"
+    },
+    {
+     "off": 9505,
+     "value": 8.0,
+     "near_off": 9459,
+     "near_name": "CheckSwingOutType"
+    },
+    {
+     "off": 9529,
+     "value": 32.0,
+     "near_off": 9459,
+     "near_name": "CheckSwingOutType"
+    },
+    {
+     "off": 9592,
+     "value": -1.0,
+     "near_off": 9459,
+     "near_name": "CheckSwingOutType"
+    },
+    {
+     "off": 9625,
+     "value": 15.27864,
+     "near_off": 9612,
+     "near_name": "PlaySwingOutAnim"
+    },
+    {
+     "off": 9681,
+     "value": 0.007812,
+     "near_off": 9612,
+     "near_name": "PlaySwingOutAnim"
+    },
+    {
+     "off": 9705,
+     "value": 0.000488,
+     "near_off": 9612,
+     "near_name": "PlaySwingOutAnim"
+    },
+    {
+     "off": 9737,
+     "value": 0.000122,
+     "near_off": 9612,
+     "near_name": "PlaySwingOutAnim"
+    },
+    {
+     "off": 9776,
+     "value": -1.0,
+     "near_off": 9612,
+     "near_name": "PlaySwingOutAnim"
+    },
+    {
+     "off": 9793,
+     "value": -3.1e-05,
+     "near_off": 9612,
+     "near_name": "PlaySwingOutAnim"
+    },
+    {
+     "off": 9829,
+     "value": 15.27864,
+     "near_off": 9816,
+     "near_name": "PlaySwingOutAnim2"
+    },
+    {
+     "off": 9833,
+     "value": 0.0,
+     "near_off": 9816,
+     "near_name": "PlaySwingOutAnim2"
+    },
+    {
+     "off": 9934,
+     "value": 0.000122,
+     "near_off": 9816,
+     "near_name": "PlaySwingOutAnim2"
+    },
+    {
+     "off": 9950,
+     "value": 3.1e-05,
+     "near_off": 9816,
+     "near_name": "PlaySwingOutAnim2"
+    },
+    {
+     "off": 9974,
+     "value": 0.000488,
+     "near_off": 9816,
+     "near_name": "PlaySwingOutAnim2"
+    },
+    {
+     "off": 10013,
+     "value": -1.0,
+     "near_off": 9816,
+     "near_name": "PlaySwingOutAnim2"
+    },
+    {
+     "off": 10065,
+     "value": 0.0,
+     "near_off": 10053,
+     "near_name": "SwingToDive2"
+    },
+    {
+     "off": 10082,
+     "value": 3.1e-05,
+     "near_off": 10053,
+     "near_name": "SwingToDive2"
+    },
+    {
+     "off": 10130,
+     "value": 0.000122,
+     "near_off": 10053,
+     "near_name": "SwingToDive2"
+    },
+    {
+     "off": 10146,
+     "value": 3.1e-05,
+     "near_off": 10053,
+     "near_name": "SwingToDive2"
+    },
+    {
+     "off": 10170,
+     "value": 0.000488,
+     "near_off": 10053,
+     "near_name": "SwingToDive2"
+    },
+    {
+     "off": 10209,
+     "value": -1.0,
+     "near_off": 10053,
+     "near_name": "SwingToDive2"
+    },
+    {
+     "off": 10339,
+     "value": -1.0,
+     "near_off": 10249,
+     "near_name": "JumpToFall"
+    },
+    {
+     "off": 10410,
+     "value": 0.0,
+     "near_off": 10359,
+     "near_name": "FallToDive"
+    },
+    {
+     "off": 10426,
+     "value": 0.0,
+     "near_off": 10359,
+     "near_name": "FallToDive"
+    },
+    {
+     "off": 10438,
+     "value": 3.1e-05,
+     "near_off": 10359,
+     "near_name": "FallToDive"
+    },
+    {
+     "off": 10462,
+     "value": 0.000122,
+     "near_off": 10359,
+     "near_name": "FallToDive"
+    },
+    {
+     "off": 10564,
+     "value": -1.0,
+     "near_off": 10505,
+     "near_name": "jump_from_idle_high_to_dive"
+    },
+    {
+     "off": 10840,
+     "value": -1.0,
+     "near_off": 10789,
+     "near_name": "jump_from_idle_high"
+    },
+    {
+     "off": 11183,
+     "value": -1.0,
+     "near_off": 11134,
+     "near_name": "jump_from_run_end"
+    },
+    {
+     "off": 11490,
+     "value": -1.0,
+     "near_off": 11241,
+     "near_name": "JumpEndRunRun"
+    },
+    {
+     "off": 11661,
+     "value": -1.0,
+     "near_off": 11548,
+     "near_name": "CheckRunJumpHold1"
+    },
+    {
+     "off": 11749,
+     "value": -1.0,
+     "near_off": 11681,
+     "near_name": "SwingFromRun"
+    },
+    {
+     "off": 11833,
+     "value": -1.0,
+     "near_off": 11769,
+     "near_name": "DashJump"
+    },
+    {
+     "off": 11861,
+     "value": 5.4e-05,
+     "near_off": 11853,
+     "near_name": "unnamed8"
+    },
+    {
+     "off": 11917,
+     "value": -1.0,
+     "near_off": 11853,
+     "near_name": "unnamed8"
+    },
+    {
+     "off": 12125,
+     "value": -1.0,
+     "near_off": 12074,
+     "near_name": "jump_from_run_start"
+    },
+    {
+     "off": 12422,
+     "value": -1.0,
+     "near_off": 12377,
+     "near_name": "jump_from_run"
+    },
+    {
+     "off": 12577,
+     "value": -1.0,
+     "near_off": 12478,
+     "near_name": "JumpFromDashEnd"
+    },
+    {
+     "off": 13149,
+     "value": -1.0,
+     "near_off": 12966,
+     "near_name": "JumpFromDashFalling"
+    },
+    {
+     "off": 13299,
+     "value": -1.0,
+     "near_off": 13205,
+     "near_name": "DashJumpToFall"
+    },
+    {
+     "off": 13545,
+     "value": -1.0,
+     "near_off": 13494,
+     "near_name": "jump_from_idle_high"
+    },
+    {
+     "off": 13824,
+     "value": -1.0,
+     "near_off": 13745,
+     "near_name": "StartRunForwardHoldJump"
+    },
+    {
+     "off": 14039,
+     "value": -1.0,
+     "near_off": 13988,
+     "near_name": "jump_from_run_start"
+    },
+    {
+     "off": 14349,
+     "value": -1.0,
+     "near_off": 14304,
+     "near_name": "jump_from_run"
+    },
+    {
+     "off": 14510,
+     "value": -1.0,
+     "near_off": 14408,
+     "near_name": "JumpFromRunHoldEnd"
+    },
+    {
+     "off": 14755,
+     "value": -1.0,
+     "near_off": 14569,
+     "near_name": "JumpFromRunHoldFalling"
+    },
+    {
+     "off": 14911,
+     "value": -1.0,
+     "near_off": 14814,
+     "near_name": "CheckRunJump1"
+    },
+    {
+     "off": 15006,
+     "value": -1.0,
+     "near_off": 14931,
+     "near_name": "StartRunForwardJump"
+    },
+    {
+     "off": 15217,
+     "value": -1.0,
+     "near_off": 15166,
+     "near_name": "jump_from_run_start"
+    },
+    {
+     "off": 15515,
+     "value": -1.0,
+     "near_off": 15470,
+     "near_name": "jump_from_run"
+    },
+    {
+     "off": 15668,
+     "value": -1.0,
+     "near_off": 15570,
+     "near_name": "JumpFromRunEnd"
+    },
+    {
+     "off": 15905,
+     "value": -1.0,
+     "near_off": 15723,
+     "near_name": "JumpFromRunFalling"
+    },
+    {
+     "off": 16027,
+     "value": -1.0,
+     "near_off": 15960,
+     "near_name": "SwingToWall"
+    },
+    {
+     "off": 16136,
+     "value": -1.0,
+     "near_off": 16047,
+     "near_name": "DoSwingToWall"
+    },
+    {
+     "off": 16195,
+     "value": 32.0,
+     "near_off": 16156,
+     "near_name": "SwingStuck"
+    },
+    {
+     "off": 16234,
+     "value": -1.0,
+     "near_off": 16156,
+     "near_name": "SwingStuck"
+    },
+    {
+     "off": 16356,
+     "value": -1.0,
+     "near_off": 16274,
+     "near_name": "StartLittleForwardJumpHold"
+    },
+    {
+     "off": 16573,
+     "value": -1.0,
+     "near_off": 16521,
+     "near_name": "jump_from_idle_start"
+    },
+    {
+     "off": 16847,
+     "value": -1.0,
+     "near_off": 16801,
+     "near_name": "jump_from_idle"
+    },
+    {
+     "off": 17253,
+     "value": -1.0,
+     "near_off": 17066,
+     "near_name": "JumpFromIdleHoldFalling"
+    },
+    {
+     "off": 17314,
+     "value": 8.0,
+     "near_off": 17313,
+     "near_name": "AutoEdgeJump"
+    },
+    {
+     "off": 17437,
+     "value": -1.0,
+     "near_off": 17385,
+     "near_name": "wall_run_to_roof_air"
+    },
+    {
+     "off": 17538,
+     "value": 0.0,
+     "near_off": 17481,
+     "near_name": "RunOutToPara"
+    },
+    {
+     "off": 17554,
+     "value": 0.0,
+     "near_off": 17481,
+     "near_name": "RunOutToPara"
+    },
+    {
+     "off": 17602,
+     "value": 0.000122,
+     "near_off": 17481,
+     "near_name": "RunOutToPara"
+    },
+    {
+     "off": 17614,
+     "value": 8e-06,
+     "near_off": 17481,
+     "near_name": "RunOutToPara"
+    },
+    {
+     "off": 17668,
+     "value": -1.0,
+     "near_off": 17621,
+     "near_name": "swing_parachute"
+    },
+    {
+     "off": 17910,
+     "value": -1.0,
+     "near_off": 17864,
+     "near_name": "jump_from_idle"
+    },
+    {
+     "off": 18304,
+     "value": -1.0,
+     "near_off": 18121,
+     "near_name": "JumpFromIdleFalling"
+    },
+    {
+     "off": 18452,
+     "value": -1.0,
+     "near_off": 18360,
+     "near_name": "GroundToWall"
+    },
+    {
+     "off": 18539,
+     "value": 100.0,
+     "near_off": 18472,
+     "near_name": "StandToWall"
+    },
+    {
+     "off": 18756,
+     "value": -8.0,
+     "near_off": 18696,
+     "near_name": "ClimbToWall"
+    },
+    {
+     "off": 18858,
+     "value": -1.0,
+     "near_off": 18783,
+     "near_name": "Turning"
+    },
+    {
+     "off": 18948,
+     "value": -1.0,
+     "near_off": 18878,
+     "near_name": "DoFreeRunStunt"
+    },
+    {
+     "off": 19032,
+     "value": -1.0,
+     "near_off": 18968,
+     "near_name": "RunStunt"
+    },
+    {
+     "off": 19115,
+     "value": -31.999998,
+     "near_off": 19052,
+     "near_name": "OnWallToGround"
+    },
+    {
+     "off": 19122,
+     "value": -1.0,
+     "near_off": 19052,
+     "near_name": "OnWallToGround"
+    },
+    {
+     "off": 19211,
+     "value": -1.0,
+     "near_off": 19142,
+     "near_name": "WallRunToRoof"
+    },
+    {
+     "off": 19299,
+     "value": -1.0,
+     "near_off": 19235,
+     "near_name": "unnamed1"
+    },
+    {
+     "off": 19333,
+     "value": 14.402205,
+     "near_off": 19319,
+     "near_name": "WallRunToRoofAir"
+    },
+    {
+     "off": 20221,
+     "value": -1.0,
+     "near_off": 20082,
+     "near_name": "RunToRoofLandRunRun"
+    },
+    {
+     "off": 20787,
+     "value": -1.0,
+     "near_off": 20615,
+     "near_name": "RunToRoofLandFalling"
+    },
+    {
+     "off": 21185,
+     "value": -0.003906,
+     "near_off": 21140,
+     "near_name": "jumptowall_out"
+    },
+    {
+     "off": 21243,
+     "value": 14.958101,
+     "near_off": 21230,
+     "near_name": "LeaveClimbToAir"
+    },
+    {
+     "off": 21301,
+     "value": -1.0,
+     "near_off": 21230,
+     "near_name": "LeaveClimbToAir"
+    },
+    {
+     "off": 21389,
+     "value": -1.0,
+     "near_off": 21321,
+     "near_name": "RunOutOfWall"
+    },
+    {
+     "off": 21421,
+     "value": 0.0,
+     "near_off": 21413,
+     "near_name": "unnamed3"
+    },
+    {
+     "off": 21477,
+     "value": -1.0,
+     "near_off": 21413,
+     "near_name": "unnamed3"
+    },
+    {
+     "off": 21510,
+     "value": 14.77646,
+     "near_off": 21497,
+     "near_name": "RunOutOfWallAir"
+    },
+    {
+     "off": 21755,
+     "value": -1.0,
+     "near_off": 21648,
+     "near_name": "WallClimbToRoof"
+    },
+    {
+     "off": 21843,
+     "value": -1.0,
+     "near_off": 21779,
+     "near_name": "unnamed0"
+    },
+    {
+     "off": 21953,
+     "value": -1.0,
+     "near_off": 21863,
+     "near_name": "OnWallJump"
+    },
+    {
+     "off": 22047,
+     "value": -1.0,
+     "near_off": 21973,
+     "near_name": "CrossOverDockPoint"
+    },
+    {
+     "off": 22139,
+     "value": -1.0,
+     "near_off": 22067,
+     "near_name": "InstantToWebDrag"
+    },
+    {
+     "off": 22151,
+     "value": 15.276948,
+     "near_off": 22067,
+     "near_name": "InstantToWebDrag"
+    },
+    {
+     "off": 22157,
+     "value": 0.058212,
+     "near_off": 22067,
+     "near_name": "InstantToWebDrag"
+    },
+    {
+     "off": 22237,
+     "value": -1.0,
+     "near_off": 22174,
+     "near_name": "WebDrag"
+    },
+    {
+     "off": 22287,
+     "value": 3.1e-05,
+     "near_off": 22257,
+     "near_name": "InstantToDive"
+    },
+    {
+     "off": 22326,
+     "value": -1.0,
+     "near_off": 22257,
+     "near_name": "InstantToDive"
+    },
+    {
+     "off": 22338,
+     "value": 15.276948,
+     "near_off": 22257,
+     "near_name": "InstantToDive"
+    },
+    {
+     "off": 22344,
+     "value": 0.058212,
+     "near_off": 22257,
+     "near_name": "InstantToDive"
+    },
+    {
+     "off": 22432,
+     "value": -1.0,
+     "near_off": 22361,
+     "near_name": "InstantToLaunch"
+    },
+    {
+     "off": 22444,
+     "value": 15.276948,
+     "near_off": 22361,
+     "near_name": "InstantToLaunch"
+    },
+    {
+     "off": 22450,
+     "value": 0.058212,
+     "near_off": 22361,
+     "near_name": "InstantToLaunch"
+    },
+    {
+     "off": 22519,
+     "value": 0.0,
+     "near_off": 22467,
+     "near_name": "ReadyLaunch"
+    },
+    {
+     "off": 22639,
+     "value": -1.0,
+     "near_off": 22554,
+     "near_name": "LaunchDir"
+    },
+    {
+     "off": 22667,
+     "value": 1e-06,
+     "near_off": 22659,
+     "near_name": "unnamed5"
+    },
+    {
+     "off": 22747,
+     "value": -1.0,
+     "near_off": 22691,
+     "near_name": "spiderman_catapult_cance"
+    },
+    {
+     "off": 22776,
+     "value": 14.894386,
+     "near_off": 22767,
+     "near_name": "LaunchOnAir"
+    },
+    {
+     "off": 22831,
+     "value": 3.1e-05,
+     "near_off": 22767,
+     "near_name": "LaunchOnAir"
+    },
+    {
+     "off": 22843,
+     "value": 0.000122,
+     "near_off": 22767,
+     "near_name": "LaunchOnAir"
+    },
+    {
+     "off": 22882,
+     "value": -1.0,
+     "near_off": 22767,
+     "near_name": "LaunchOnAir"
+    },
+    {
+     "off": 22962,
+     "value": 3.1e-05,
+     "near_off": 22932,
+     "near_name": "LaunchEnd"
+    },
+    {
+     "off": 22974,
+     "value": 0.000122,
+     "near_off": 22932,
+     "near_name": "LaunchEnd"
+    },
+    {
+     "off": 22978,
+     "value": 2e-06,
+     "near_off": 22932,
+     "near_name": "LaunchEnd"
+    },
+    {
+     "off": 23067,
+     "value": -1.0,
+     "near_off": 22981,
+     "near_name": "spiderman_catapult_shoot_in_air_to_jump_from_idle_high"
+    },
+    {
+     "off": 23111,
+     "value": 15.276948,
+     "near_off": 23103,
+     "near_name": "InstantAction"
+    }
+   ]
+  },
+  "MCAerialCombo.graphml": {
+   "bytes": 1607,
+   "anchor_names": [
+    "unnamed7",
+    "MCAirCombat",
+    "unnamed1",
+    "spiderman_float_fight_attack01",
+    "unnamed2",
+    "spiderman_float_fight_attack02",
+    "unnamed3",
+    "spiderman_float_fight_attack03",
+    "unnamed4",
+    "spiderman_float_fight_attack04",
+    "unnamed5",
+    "Falling",
+    "spiderman_float_fall",
+    "unnamed8",
+    "MCCombatIdle",
+    "spiderman_ground_fight_idle",
+    "Exit",
+    "unnamed6",
+    "spiderman_float_fight_attack05"
+   ],
+   "f32_payloads": [
+    {
+     "off": 24,
+     "value": 1.4e-05,
+     "near_off": 16,
+     "near_name": "unnamed7"
+    },
+    {
+     "off": 103,
+     "value": 12.206299,
+     "near_off": 100,
+     "near_name": "MCAirCombat"
+    },
+    {
+     "off": 203,
+     "value": -1.0,
+     "near_off": 100,
+     "near_name": "MCAirCombat"
+    },
+    {
+     "off": 413,
+     "value": 0.0,
+     "near_off": 405,
+     "near_name": "unnamed2"
+    },
+    {
+     "off": 531,
+     "value": 0.0,
+     "near_off": 501,
+     "near_name": "spiderman_float_fight_attack02"
+    },
+    {
+     "off": 563,
+     "value": -1.0,
+     "near_off": 501,
+     "near_name": "spiderman_float_fight_attack02"
+    },
+    {
+     "off": 591,
+     "value": 0.0,
+     "near_off": 583,
+     "near_name": "unnamed3"
+    },
+    {
+     "off": 709,
+     "value": 0.0,
+     "near_off": 679,
+     "near_name": "spiderman_float_fight_attack03"
+    },
+    {
+     "off": 741,
+     "value": -1.0,
+     "near_off": 679,
+     "near_name": "spiderman_float_fight_attack03"
+    },
+    {
+     "off": 769,
+     "value": 0.0,
+     "near_off": 761,
+     "near_name": "unnamed4"
+    },
+    {
+     "off": 915,
+     "value": 0.0,
+     "near_off": 885,
+     "near_name": "spiderman_float_fight_attack04"
+    },
+    {
+     "off": 947,
+     "value": -1.0,
+     "near_off": 885,
+     "near_name": "spiderman_float_fight_attack04"
+    },
+    {
+     "off": 975,
+     "value": 1e-06,
+     "near_off": 967,
+     "near_name": "unnamed5"
+    },
+    {
+     "off": 1031,
+     "value": -1.0,
+     "near_off": 967,
+     "near_name": "unnamed5"
+    },
+    {
+     "off": 1162,
+     "value": 5.4e-05,
+     "near_off": 1154,
+     "near_name": "unnamed8"
+    },
+    {
+     "off": 1242,
+     "value": -1.0,
+     "near_off": 1154,
+     "near_name": "unnamed8"
+    },
+    {
+     "off": 1425,
+     "value": -1.0,
+     "near_off": 1377,
+     "near_name": "Exit"
+    },
+    {
+     "off": 1453,
+     "value": 3e-06,
+     "near_off": 1445,
+     "near_name": "unnamed6"
+    },
+    {
+     "off": 1563,
+     "value": 1e-06,
+     "near_off": 1533,
+     "near_name": "spiderman_float_fight_attack05"
+    },
+    {
+     "off": 1595,
+     "value": -1.0,
+     "near_off": 1533,
+     "near_name": "spiderman_float_fight_attack05"
+    }
+   ]
+  },
+  "MCCombat.graphml": {
+   "bytes": 8956,
+   "anchor_names": [
+    "unnamed0",
+    "MCShootToAir",
+    "float_fight_to_float_loop2",
+    "MCAirAttackA1",
+    "float_fight_to_float_loop2_to_end2_fb1",
+    "MCAirAttackA4",
+    "float_fight_twistattack_fb3tofb4",
+    "MCAirAttackA5",
+    "float_fight_twistattack_fb4tofb5",
+    "MCFalling",
+    "jump_from_idle_high",
+    "MCCombatIdle",
+    "ground_fight_idle",
+    "MCCombatMove",
+    "MCRunToIdle",
+    "ground_fight_run_to_idle",
+    "MCCombatMeleeStart",
+    "MCCheckLandAndAirEnemy",
+    "unnamed1",
+    "MCShootToAirStart",
+    "float_fight_to_float2",
+    "MCBasicAttackC1",
+    "ground_fight_basic_attack_c1",
+    "ShowFinishQTE",
+    "unnamed3",
+    "state1",
+    "105",
+    "MCSuperAttackA1",
+    "ground_fight_finishmove01_a1",
+    "MCSuperAttackA2",
+    "ground_fight_finishmove01_a2",
+    "MCSuperAttackA3",
+    "ground_fight_finishmove01_a3",
+    "HideFinishQTE",
+    "unnamed2",
+    "state3",
+    "unnamed4",
+    "state2",
+    "unnamed5",
+    "state1",
+    "MCBasicAttackC3",
+    "ground_fight_basic_attack_c3",
+    "ChoiceSealEnemy",
+    "SealShootEnemyToWall",
+    "ground_fight_seal_onwall01_a1",
+    "SealEnemyOnWall",
+    "ground_fight_seal_onwall01_a2",
+    "SealLongKickEnemy",
+    "ground_fight_seal_onground01_a1",
+    "SealJumpToEnemy",
+    "ground_fight_seal_onground01_a2",
+    "SealEnemy",
+    "ground_fight_seal_onground01_a3",
+    "MCBasicAttackC4",
+    "ground_fight_basic_attack_c4",
+    "MCBasicAttackC5",
+    "ground_fight_basic_attack_c5",
+    "MCBasicAttackC6",
+    "ground_fight_basic_attack_c6",
+    "MCBasicAttackC7",
+    "ground_fight_basic_attack_c7",
+    "MCBasicAttackD4",
+    "ground_fight_skill_attack_speed1_d4",
+    "MCPunchAttackE5",
+    "ground_fight_skill_attack_range1_e5",
+    "MCPunchAttackE6",
+    "ground_fight_skill_attack_range2_e6",
+    "MCBasicAttackD7",
+    "ground_fight_special_skill_attack_heavy1_d7",
+    "MCPunchAttackF6",
+    "ground_fighT_skill_attack_float1_f6",
+    "MCPunchAttackF7",
+    "ground_fight_special_skill_attack_blow1_f7",
+    "MCPunchAttackG7",
+    "ground_fight_special_skill_attack_ultimate1_g7_pre",
+    "MCBasicAttackD5",
+    "ground_fight_skill_attack_speed2_d5_2",
+    "MCBasicAttackD5_1",
+    "ground_fight_skill_attack_speed2_d5_3",
+    "MCBasicAttackD5_2",
+    "ground_fight_skill_attack_speed2_d5_4",
+    "MCBasicAttackD6",
+    "ground_fight_skill_attack_heavy1_d6",
+    "MCPunchAttackE7",
+    "ground_fight_special_skill_attack_range1_e7",
+    "MCCombatRangeStart",
+    "MCLanuchBullet",
+    "ground_fight_shoot_ball_loop",
+    "MCCombatIdleTricky",
+    "ground_fight_idle_tricky",
+    "MCSuperSeal",
+    "SuperSeal",
+    "ground_fight_seal_onground_hold",
+    "MCAirAttackB1",
+    "float_fight_twistattack_fb5tofb6_b",
+    "unnamed6",
+    "MCAirAvoidStatea",
+    "float_fight_counter02",
+    "unnamed7",
+    "float_fight_twistattack_fb5tofb6_b_part2",
+    "MCAirAttackA6",
+    "float_fight_twistattack_fb5tofb6_a",
+    "unnamed8",
+    "MCAirAvoidStateb",
+    "float_fight_counter02",
+    "unnamed9",
+    "float_fight_twistattack_fb5tofb6_a_part2"
+   ],
+   "f32_payloads": [
+    {
+     "off": 100,
+     "value": -1.0,
+     "near_off": 16,
+     "near_name": "unnamed0"
+    },
+    {
+     "off": 105,
+     "value": 0.0,
+     "near_off": 16,
+     "near_name": "unnamed0"
+    },
+    {
+     "off": 130,
+     "value": 14.958118,
+     "near_off": 120,
+     "near_name": "MCShootToAir"
+    },
+    {
+     "off": 218,
+     "value": 0.0,
+     "near_off": 192,
+     "near_name": "float_fight_to_float_loop2"
+    },
+    {
+     "off": 249,
+     "value": 0.003906,
+     "near_off": 192,
+     "near_name": "float_fight_to_float_loop2"
+    },
+    {
+     "off": 281,
+     "value": 12.206299,
+     "near_off": 278,
+     "near_name": "MCAirAttackA1"
+    },
+    {
+     "off": 284,
+     "value": 15.150697,
+     "near_off": 278,
+     "near_name": "MCAirAttackA1"
+    },
+    {
+     "off": 290,
+     "value": 14.711762,
+     "near_off": 278,
+     "near_name": "MCAirAttackA1"
+    },
+    {
+     "off": 353,
+     "value": 0.0,
+     "near_off": 327,
+     "near_name": "float_fight_to_float_loop2_to_end2_fb1"
+    },
+    {
+     "off": 361,
+     "value": 0.0,
+     "near_off": 327,
+     "near_name": "float_fight_to_float_loop2_to_end2_fb1"
+    },
+    {
+     "off": 424,
+     "value": 12.206299,
+     "near_off": 421,
+     "near_name": "MCAirAttackA4"
+    },
+    {
+     "off": 427,
+     "value": 15.150697,
+     "near_off": 421,
+     "near_name": "MCAirAttackA4"
+    },
+    {
+     "off": 433,
+     "value": 14.711762,
+     "near_off": 421,
+     "near_name": "MCAirAttackA4"
+    },
+    {
+     "off": 434,
+     "value": 0.0,
+     "near_off": 421,
+     "near_name": "MCAirAttackA4"
+    },
+    {
+     "off": 497,
+     "value": 0.0,
+     "near_off": 470,
+     "near_name": "float_fight_twistattack_fb3tofb4"
+    },
+    {
+     "off": 502,
+     "value": 0.0,
+     "near_off": 470,
+     "near_name": "float_fight_twistattack_fb3tofb4"
+    },
+    {
+     "off": 561,
+     "value": 12.206299,
+     "near_off": 558,
+     "near_name": "MCAirAttackA5"
+    },
+    {
+     "off": 564,
+     "value": 15.150697,
+     "near_off": 558,
+     "near_name": "MCAirAttackA5"
+    },
+    {
+     "off": 570,
+     "value": 14.711762,
+     "near_off": 558,
+     "near_name": "MCAirAttackA5"
+    },
+    {
+     "off": 571,
+     "value": 1e-06,
+     "near_off": 558,
+     "near_name": "MCAirAttackA5"
+    },
+    {
+     "off": 636,
+     "value": 0.0,
+     "near_off": 558,
+     "near_name": "MCAirAttackA5"
+    },
+    {
+     "off": 648,
+     "value": 3.1e-05,
+     "near_off": 558,
+     "near_name": "MCAirAttackA5"
+    },
+    {
+     "off": 682,
+     "value": 0.0,
+     "near_off": 655,
+     "near_name": "float_fight_twistattack_fb4tofb5"
+    },
+    {
+     "off": 687,
+     "value": 1e-06,
+     "near_off": 655,
+     "near_name": "float_fight_twistattack_fb4tofb5"
+    },
+    {
+     "off": 728,
+     "value": 0.03125,
+     "near_off": 655,
+     "near_name": "float_fight_twistattack_fb4tofb5"
+    },
+    {
+     "off": 992,
+     "value": 0.0,
+     "near_off": 867,
+     "near_name": "MCCombatIdle"
+    },
+    {
+     "off": 1223,
+     "value": -0.003906,
+     "near_off": 1072,
+     "near_name": "MCCombatMove"
+    },
+    {
+     "off": 1529,
+     "value": 14.276948,
+     "near_off": 1517,
+     "near_name": "MCCheckLandAndAirEnemy"
+    },
+    {
+     "off": 1532,
+     "value": 14.276917,
+     "near_off": 1517,
+     "near_name": "MCCheckLandAndAirEnemy"
+    },
+    {
+     "off": 1607,
+     "value": -1.0,
+     "near_off": 1517,
+     "near_name": "MCCheckLandAndAirEnemy"
+    },
+    {
+     "off": 1731,
+     "value": -1.0,
+     "near_off": 1627,
+     "near_name": "unnamed1"
+    },
+    {
+     "off": 1761,
+     "value": 14.958118,
+     "near_off": 1751,
+     "near_name": "MCShootToAirStart"
+    },
+    {
+     "off": 1821,
+     "value": 0.0,
+     "near_off": 1800,
+     "near_name": "float_fight_to_float2"
+    },
+    {
+     "off": 1880,
+     "value": 48.825195,
+     "near_off": 1877,
+     "near_name": "MCBasicAttackC1"
+    },
+    {
+     "off": 1885,
+     "value": 14.213244,
+     "near_off": 1877,
+     "near_name": "MCBasicAttackC1"
+    },
+    {
+     "off": 1949,
+     "value": 0.5,
+     "near_off": 1877,
+     "near_name": "MCBasicAttackC1"
+    },
+    {
+     "off": 2071,
+     "value": -0.003906,
+     "near_off": 2012,
+     "near_name": "ground_fight_basic_attack_c1"
+    },
+    {
+     "off": 2077,
+     "value": 0.03125,
+     "near_off": 2012,
+     "near_name": "ground_fight_basic_attack_c1"
+    },
+    {
+     "off": 2254,
+     "value": 32.0,
+     "near_off": 2096,
+     "near_name": "ShowFinishQTE"
+    },
+    {
+     "off": 2397,
+     "value": 0.0,
+     "near_off": 2389,
+     "near_name": "unnamed3"
+    },
+    {
+     "off": 2453,
+     "value": -1.0,
+     "near_off": 2389,
+     "near_name": "unnamed3"
+    },
+    {
+     "off": 2482,
+     "value": 1e-06,
+     "near_off": 2479,
+     "near_name": "105"
+    },
+    {
+     "off": 2622,
+     "value": -1.0,
+     "near_off": 2479,
+     "near_name": "105"
+    },
+    {
+     "off": 2650,
+     "value": 15.149765,
+     "near_off": 2642,
+     "near_name": "MCSuperAttackA1"
+    },
+    {
+     "off": 2656,
+     "value": 14.711762,
+     "near_off": 2642,
+     "near_name": "MCSuperAttackA1"
+    },
+    {
+     "off": 2694,
+     "value": 32.0,
+     "near_off": 2642,
+     "near_name": "MCSuperAttackA1"
+    },
+    {
+     "off": 2730,
+     "value": 32.0,
+     "near_off": 2642,
+     "near_name": "MCSuperAttackA1"
+    },
+    {
+     "off": 2833,
+     "value": 15.149765,
+     "near_off": 2825,
+     "near_name": "MCSuperAttackA2"
+    },
+    {
+     "off": 2839,
+     "value": 14.711762,
+     "near_off": 2825,
+     "near_name": "MCSuperAttackA2"
+    },
+    {
+     "off": 2840,
+     "value": 0.0,
+     "near_off": 2825,
+     "near_name": "MCSuperAttackA2"
+    },
+    {
+     "off": 2952,
+     "value": 0.0,
+     "near_off": 2924,
+     "near_name": "ground_fight_finishmove01_a2"
+    },
+    {
+     "off": 3016,
+     "value": 15.149765,
+     "near_off": 3008,
+     "near_name": "MCSuperAttackA3"
+    },
+    {
+     "off": 3022,
+     "value": 14.711762,
+     "near_off": 3008,
+     "near_name": "MCSuperAttackA3"
+    },
+    {
+     "off": 3023,
+     "value": 0.0,
+     "near_off": 3008,
+     "near_name": "MCSuperAttackA3"
+    },
+    {
+     "off": 3083,
+     "value": 0.0,
+     "near_off": 3055,
+     "near_name": "ground_fight_finishmove01_a3"
+    },
+    {
+     "off": 3236,
+     "value": 0.0,
+     "near_off": 3228,
+     "near_name": "unnamed2"
+    },
+    {
+     "off": 3292,
+     "value": -1.0,
+     "near_off": 3228,
+     "near_name": "unnamed2"
+    },
+    {
+     "off": 3302,
+     "value": 0.0,
+     "near_off": 3296,
+     "near_name": "state3"
+    },
+    {
+     "off": 3326,
+     "value": 0.0,
+     "near_off": 3318,
+     "near_name": "unnamed4"
+    },
+    {
+     "off": 3382,
+     "value": -1.0,
+     "near_off": 3318,
+     "near_name": "unnamed4"
+    },
+    {
+     "off": 3392,
+     "value": 0.0,
+     "near_off": 3386,
+     "near_name": "state2"
+    },
+    {
+     "off": 3416,
+     "value": 1e-06,
+     "near_off": 3408,
+     "near_name": "unnamed5"
+    },
+    {
+     "off": 3472,
+     "value": -1.0,
+     "near_off": 3408,
+     "near_name": "unnamed5"
+    },
+    {
+     "off": 3501,
+     "value": 48.825195,
+     "near_off": 3498,
+     "near_name": "MCBasicAttackC3"
+    },
+    {
+     "off": 3506,
+     "value": 14.213244,
+     "near_off": 3498,
+     "near_name": "MCBasicAttackC3"
+    },
+    {
+     "off": 3513,
+     "value": 0.0,
+     "near_off": 3498,
+     "near_name": "MCBasicAttackC3"
+    },
+    {
+     "off": 3598,
+     "value": 2.0,
+     "near_off": 3498,
+     "near_name": "MCBasicAttackC3"
+    },
+    {
+     "off": 3689,
+     "value": 0.0,
+     "near_off": 3661,
+     "near_name": "ground_fight_basic_attack_c3"
+    },
+    {
+     "off": 3726,
+     "value": 0.5,
+     "near_off": 3661,
+     "near_name": "ground_fight_basic_attack_c3"
+    },
+    {
+     "off": 3860,
+     "value": -1.0,
+     "near_off": 3745,
+     "near_name": "ChoiceSealEnemy"
+    },
+    {
+     "off": 3984,
+     "value": -0.003906,
+     "near_off": 3924,
+     "near_name": "ground_fight_seal_onwall01_a1"
+    },
+    {
+     "off": 4077,
+     "value": 0.0,
+     "near_off": 4048,
+     "near_name": "ground_fight_seal_onwall01_a2"
+    },
+    {
+     "off": 4108,
+     "value": -0.003906,
+     "near_off": 4048,
+     "near_name": "ground_fight_seal_onwall01_a2"
+    },
+    {
+     "off": 4236,
+     "value": -0.003906,
+     "near_off": 4174,
+     "near_name": "ground_fight_seal_onground01_a1"
+    },
+    {
+     "off": 4331,
+     "value": 0.0,
+     "near_off": 4300,
+     "near_name": "ground_fight_seal_onground01_a2"
+    },
+    {
+     "off": 4362,
+     "value": -0.003906,
+     "near_off": 4300,
+     "near_name": "ground_fight_seal_onground01_a2"
+    },
+    {
+     "off": 4451,
+     "value": 0.0,
+     "near_off": 4420,
+     "near_name": "ground_fight_seal_onground01_a3"
+    },
+    {
+     "off": 4482,
+     "value": -0.003906,
+     "near_off": 4420,
+     "near_name": "ground_fight_seal_onground01_a3"
+    },
+    {
+     "off": 4510,
+     "value": 48.825195,
+     "near_off": 4507,
+     "near_name": "MCBasicAttackC4"
+    },
+    {
+     "off": 4515,
+     "value": 14.213244,
+     "near_off": 4507,
+     "near_name": "MCBasicAttackC4"
+    },
+    {
+     "off": 4522,
+     "value": 0.0,
+     "near_off": 4507,
+     "near_name": "MCBasicAttackC4"
+    },
+    {
+     "off": 4551,
+     "value": 8.0,
+     "near_off": 4507,
+     "near_name": "MCBasicAttackC4"
+    },
+    {
+     "off": 4642,
+     "value": 0.0,
+     "near_off": 4614,
+     "near_name": "ground_fight_basic_attack_c4"
+    },
+    {
+     "off": 4673,
+     "value": -0.003906,
+     "near_off": 4614,
+     "near_name": "ground_fight_basic_attack_c4"
+    },
+    {
+     "off": 4679,
+     "value": 2.0,
+     "near_off": 4614,
+     "near_name": "ground_fight_basic_attack_c4"
+    },
+    {
+     "off": 4701,
+     "value": 48.825195,
+     "near_off": 4698,
+     "near_name": "MCBasicAttackC5"
+    },
+    {
+     "off": 4706,
+     "value": 14.213244,
+     "near_off": 4698,
+     "near_name": "MCBasicAttackC5"
+    },
+    {
+     "off": 4713,
+     "value": 1e-06,
+     "near_off": 4698,
+     "near_name": "MCBasicAttackC5"
+    },
+    {
+     "off": 4742,
+     "value": 32.0,
+     "near_off": 4698,
+     "near_name": "MCBasicAttackC5"
+    },
+    {
+     "off": 4833,
+     "value": 1e-06,
+     "near_off": 4805,
+     "near_name": "ground_fight_basic_attack_c5"
+    },
+    {
+     "off": 4863,
+     "value": 2.015625,
+     "near_off": 4805,
+     "near_name": "ground_fight_basic_attack_c5"
+    },
+    {
+     "off": 4870,
+     "value": 8.0,
+     "near_off": 4805,
+     "near_name": "ground_fight_basic_attack_c5"
+    },
+    {
+     "off": 4892,
+     "value": 48.825195,
+     "near_off": 4889,
+     "near_name": "MCBasicAttackC6"
+    },
+    {
+     "off": 4897,
+     "value": 14.213244,
+     "near_off": 4889,
+     "near_name": "MCBasicAttackC6"
+    },
+    {
+     "off": 4904,
+     "value": 3e-06,
+     "near_off": 4889,
+     "near_name": "MCBasicAttackC6"
+    },
+    {
+     "off": 5024,
+     "value": 3e-06,
+     "near_off": 4996,
+     "near_name": "ground_fight_basic_attack_c6"
+    },
+    {
+     "off": 5055,
+     "value": -0.003906,
+     "near_off": 4996,
+     "near_name": "ground_fight_basic_attack_c6"
+    },
+    {
+     "off": 5061,
+     "value": 32.0,
+     "near_off": 4996,
+     "near_name": "ground_fight_basic_attack_c6"
+    },
+    {
+     "off": 5083,
+     "value": 48.825195,
+     "near_off": 5080,
+     "near_name": "MCBasicAttackC7"
+    },
+    {
+     "off": 5088,
+     "value": 14.213244,
+     "near_off": 5080,
+     "near_name": "MCBasicAttackC7"
+    },
+    {
+     "off": 5095,
+     "value": 1.2e-05,
+     "near_off": 5080,
+     "near_name": "MCBasicAttackC7"
+    },
+    {
+     "off": 5159,
+     "value": 1.4e-05,
+     "near_off": 5131,
+     "near_name": "ground_fight_basic_attack_c7"
+    },
+    {
+     "off": 5218,
+     "value": 48.825195,
+     "near_off": 5215,
+     "near_name": "MCBasicAttackD4"
+    },
+    {
+     "off": 5223,
+     "value": 14.213244,
+     "near_off": 5215,
+     "near_name": "MCBasicAttackD4"
+    },
+    {
+     "off": 5230,
+     "value": 0.0,
+     "near_off": 5215,
+     "near_name": "MCBasicAttackD4"
+    },
+    {
+     "off": 5357,
+     "value": 0.0,
+     "near_off": 5322,
+     "near_name": "ground_fight_skill_attack_speed1_d4"
+    },
+    {
+     "off": 5421,
+     "value": 14.524275,
+     "near_off": 5413,
+     "near_name": "MCPunchAttackE5"
+    },
+    {
+     "off": 5428,
+     "value": 1e-06,
+     "near_off": 5413,
+     "near_name": "MCPunchAttackE5"
+    },
+    {
+     "off": 5555,
+     "value": 1e-06,
+     "near_off": 5520,
+     "near_name": "ground_fight_skill_attack_range1_e5"
+    },
+    {
+     "off": 5619,
+     "value": 14.524275,
+     "near_off": 5611,
+     "near_name": "MCPunchAttackE6"
+    },
+    {
+     "off": 5626,
+     "value": 3e-06,
+     "near_off": 5611,
+     "near_name": "MCPunchAttackE6"
+    },
+    {
+     "off": 5750,
+     "value": 0.0,
+     "near_off": 5718,
+     "near_name": "ground_fight_skill_attack_range2_e6"
+    },
+    {
+     "off": 5753,
+     "value": 3e-06,
+     "near_off": 5718,
+     "near_name": "ground_fight_skill_attack_range2_e6"
+    },
+    {
+     "off": 5812,
+     "value": 48.825195,
+     "near_off": 5809,
+     "near_name": "MCBasicAttackD7"
+    },
+    {
+     "off": 5817,
+     "value": 14.213244,
+     "near_off": 5809,
+     "near_name": "MCBasicAttackD7"
+    },
+    {
+     "off": 5824,
+     "value": 1.2e-05,
+     "near_off": 5809,
+     "near_name": "MCBasicAttackD7"
+    },
+    {
+     "off": 5903,
+     "value": 1.4e-05,
+     "near_off": 5860,
+     "near_name": "ground_fight_special_skill_attack_heavy1_d7"
+    },
+    {
+     "off": 5967,
+     "value": 14.524275,
+     "near_off": 5959,
+     "near_name": "MCPunchAttackF6"
+    },
+    {
+     "off": 5974,
+     "value": 3e-06,
+     "near_off": 5959,
+     "near_name": "MCPunchAttackF6"
+    },
+    {
+     "off": 6101,
+     "value": 3e-06,
+     "near_off": 6066,
+     "near_name": "ground_fighT_skill_attack_float1_f6"
+    },
+    {
+     "off": 6165,
+     "value": 14.524275,
+     "near_off": 6157,
+     "near_name": "MCPunchAttackF7"
+    },
+    {
+     "off": 6172,
+     "value": 1.2e-05,
+     "near_off": 6157,
+     "near_name": "MCPunchAttackF7"
+    },
+    {
+     "off": 6250,
+     "value": 1.4e-05,
+     "near_off": 6208,
+     "near_name": "ground_fight_special_skill_attack_blow1_f7"
+    },
+    {
+     "off": 6314,
+     "value": 14.524275,
+     "near_off": 6306,
+     "near_name": "MCPunchAttackG7"
+    },
+    {
+     "off": 6321,
+     "value": 1.2e-05,
+     "near_off": 6306,
+     "near_name": "MCPunchAttackG7"
+    },
+    {
+     "off": 6354,
+     "value": 0.0,
+     "near_off": 6306,
+     "near_name": "MCPunchAttackG7"
+    },
+    {
+     "off": 6403,
+     "value": 1.4e-05,
+     "near_off": 6357,
+     "near_name": "ground_fight_special_skill_attack_ultimate1_g7_pre"
+    },
+    {
+     "off": 6470,
+     "value": 48.825195,
+     "near_off": 6467,
+     "near_name": "MCBasicAttackD5"
+    },
+    {
+     "off": 6475,
+     "value": 14.213244,
+     "near_off": 6467,
+     "near_name": "MCBasicAttackD5"
+    },
+    {
+     "off": 6482,
+     "value": 1e-06,
+     "near_off": 6467,
+     "near_name": "MCBasicAttackD5"
+    },
+    {
+     "off": 6606,
+     "value": 0.0,
+     "near_off": 6574,
+     "near_name": "ground_fight_skill_attack_speed2_d5_2"
+    },
+    {
+     "off": 6609,
+     "value": 1e-06,
+     "near_off": 6574,
+     "near_name": "ground_fight_skill_attack_speed2_d5_2"
+    },
+    {
+     "off": 6611,
+     "value": 0.0,
+     "near_off": 6574,
+     "near_name": "ground_fight_skill_attack_speed2_d5_2"
+    },
+    {
+     "off": 6670,
+     "value": 48.825195,
+     "near_off": 6667,
+     "near_name": "MCBasicAttackD5_1"
+    },
+    {
+     "off": 6675,
+     "value": 14.213244,
+     "near_off": 6667,
+     "near_name": "MCBasicAttackD5_1"
+    },
+    {
+     "off": 6682,
+     "value": 1e-06,
+     "near_off": 6667,
+     "near_name": "MCBasicAttackD5_1"
+    },
+    {
+     "off": 6808,
+     "value": 0.0,
+     "near_off": 6776,
+     "near_name": "ground_fight_skill_attack_speed2_d5_3"
+    },
+    {
+     "off": 6811,
+     "value": 1e-06,
+     "near_off": 6776,
+     "near_name": "ground_fight_skill_attack_speed2_d5_3"
+    },
+    {
+     "off": 6813,
+     "value": 0.0,
+     "near_off": 6776,
+     "near_name": "ground_fight_skill_attack_speed2_d5_3"
+    },
+    {
+     "off": 6872,
+     "value": 48.825195,
+     "near_off": 6869,
+     "near_name": "MCBasicAttackD5_2"
+    },
+    {
+     "off": 6877,
+     "value": 14.213244,
+     "near_off": 6869,
+     "near_name": "MCBasicAttackD5_2"
+    },
+    {
+     "off": 6884,
+     "value": 1e-06,
+     "near_off": 6869,
+     "near_name": "MCBasicAttackD5_2"
+    },
+    {
+     "off": 6886,
+     "value": 0.0,
+     "near_off": 6869,
+     "near_name": "MCBasicAttackD5_2"
+    },
+    {
+     "off": 7010,
+     "value": 0.0,
+     "near_off": 6978,
+     "near_name": "ground_fight_skill_attack_speed2_d5_4"
+    },
+    {
+     "off": 7013,
+     "value": 1e-06,
+     "near_off": 6978,
+     "near_name": "ground_fight_skill_attack_speed2_d5_4"
+    },
+    {
+     "off": 7015,
+     "value": 0.0,
+     "near_off": 6978,
+     "near_name": "ground_fight_skill_attack_speed2_d5_4"
+    },
+    {
+     "off": 7074,
+     "value": 48.825195,
+     "near_off": 7071,
+     "near_name": "MCBasicAttackD6"
+    },
+    {
+     "off": 7079,
+     "value": 14.213244,
+     "near_off": 7071,
+     "near_name": "MCBasicAttackD6"
+    },
+    {
+     "off": 7086,
+     "value": 3e-06,
+     "near_off": 7071,
+     "near_name": "MCBasicAttackD6"
+    },
+    {
+     "off": 7213,
+     "value": 3e-06,
+     "near_off": 7178,
+     "near_name": "ground_fight_skill_attack_heavy1_d6"
+    },
+    {
+     "off": 7277,
+     "value": 14.524275,
+     "near_off": 7269,
+     "near_name": "MCPunchAttackE7"
+    },
+    {
+     "off": 7284,
+     "value": 1.2e-05,
+     "near_off": 7269,
+     "near_name": "MCPunchAttackE7"
+    },
+    {
+     "off": 7363,
+     "value": 1.4e-05,
+     "near_off": 7320,
+     "near_name": "ground_fight_special_skill_attack_range1_e7"
+    },
+    {
+     "off": 7522,
+     "value": 58.097126,
+     "near_off": 7513,
+     "near_name": "MCLanuchBullet"
+    },
+    {
+     "off": 7841,
+     "value": 0.0,
+     "near_off": 7813,
+     "near_name": "MCSuperSeal"
+    },
+    {
+     "off": 7880,
+     "value": -1.0,
+     "near_off": 7813,
+     "near_name": "MCSuperSeal"
+    },
+    {
+     "off": 8023,
+     "value": 12.206299,
+     "near_off": 8020,
+     "near_name": "MCAirAttackB1"
+    },
+    {
+     "off": 8026,
+     "value": 15.150697,
+     "near_off": 8020,
+     "near_name": "MCAirAttackB1"
+    },
+    {
+     "off": 8032,
+     "value": 58.84705,
+     "near_off": 8020,
+     "near_name": "MCAirAttackB1"
+    },
+    {
+     "off": 8050,
+     "value": 0.0,
+     "near_off": 8020,
+     "near_name": "MCAirAttackB1"
+    },
+    {
+     "off": 8084,
+     "value": 1e-06,
+     "near_off": 8057,
+     "near_name": "float_fight_twistattack_fb5tofb6_b"
+    },
+    {
+     "off": 8089,
+     "value": 3e-06,
+     "near_off": 8057,
+     "near_name": "float_fight_twistattack_fb5tofb6_b"
+    },
+    {
+     "off": 8155,
+     "value": 3e-06,
+     "near_off": 8147,
+     "near_name": "unnamed6"
+    },
+    {
+     "off": 8180,
+     "value": 2e-06,
+     "near_off": 8147,
+     "near_name": "unnamed6"
+    },
+    {
+     "off": 8192,
+     "value": 8e-06,
+     "near_off": 8147,
+     "near_name": "unnamed6"
+    },
+    {
+     "off": 8231,
+     "value": -1.0,
+     "near_off": 8147,
+     "near_name": "unnamed6"
+    },
+    {
+     "off": 8254,
+     "value": 12.206299,
+     "near_off": 8251,
+     "near_name": "MCAirAvoidStatea"
+    },
+    {
+     "off": 8257,
+     "value": 15.150697,
+     "near_off": 8251,
+     "near_name": "MCAirAvoidStatea"
+    },
+    {
+     "off": 8312,
+     "value": 0.0,
+     "near_off": 8291,
+     "near_name": "float_fight_counter02"
+    },
+    {
+     "off": 8376,
+     "value": 1.4e-05,
+     "near_off": 8368,
+     "near_name": "unnamed7"
+    },
+    {
+     "off": 8427,
+     "value": 1e-06,
+     "near_off": 8400,
+     "near_name": "float_fight_twistattack_fb5tofb6_b_part2"
+    },
+    {
+     "off": 8432,
+     "value": 3e-06,
+     "near_off": 8400,
+     "near_name": "float_fight_twistattack_fb5tofb6_b_part2"
+    },
+    {
+     "off": 8440,
+     "value": 0.0,
+     "near_off": 8400,
+     "near_name": "float_fight_twistattack_fb5tofb6_b_part2"
+    },
+    {
+     "off": 8495,
+     "value": 12.206299,
+     "near_off": 8492,
+     "near_name": "MCAirAttackA6"
+    },
+    {
+     "off": 8498,
+     "value": 15.150697,
+     "near_off": 8492,
+     "near_name": "MCAirAttackA6"
+    },
+    {
+     "off": 8504,
+     "value": 14.711762,
+     "near_off": 8492,
+     "near_name": "MCAirAttackA6"
+    },
+    {
+     "off": 8505,
+     "value": 3e-06,
+     "near_off": 8492,
+     "near_name": "MCAirAttackA6"
+    },
+    {
+     "off": 8522,
+     "value": 0.000122,
+     "near_off": 8492,
+     "near_name": "MCAirAttackA6"
+    },
+    {
+     "off": 8556,
+     "value": 1e-06,
+     "near_off": 8529,
+     "near_name": "float_fight_twistattack_fb5tofb6_a"
+    },
+    {
+     "off": 8561,
+     "value": 3e-06,
+     "near_off": 8529,
+     "near_name": "float_fight_twistattack_fb5tofb6_a"
+    },
+    {
+     "off": 8627,
+     "value": 5.4e-05,
+     "near_off": 8619,
+     "near_name": "unnamed8"
+    },
+    {
+     "off": 8652,
+     "value": 0.000488,
+     "near_off": 8619,
+     "near_name": "unnamed8"
+    },
+    {
+     "off": 8664,
+     "value": 0.001953,
+     "near_off": 8619,
+     "near_name": "unnamed8"
+    },
+    {
+     "off": 8703,
+     "value": -1.0,
+     "near_off": 8619,
+     "near_name": "unnamed8"
+    },
+    {
+     "off": 8726,
+     "value": 12.206299,
+     "near_off": 8723,
+     "near_name": "MCAirAvoidStateb"
+    },
+    {
+     "off": 8729,
+     "value": 15.150697,
+     "near_off": 8723,
+     "near_name": "MCAirAvoidStateb"
+    },
+    {
+     "off": 8784,
+     "value": 0.0,
+     "near_off": 8763,
+     "near_name": "float_fight_counter02"
+    },
+    {
+     "off": 8848,
+     "value": 0.000218,
+     "near_off": 8840,
+     "near_name": "unnamed9"
+    },
+    {
+     "off": 8899,
+     "value": 1e-06,
+     "near_off": 8872,
+     "near_name": "float_fight_twistattack_fb5tofb6_a_part2"
+    },
+    {
+     "off": 8904,
+     "value": 3e-06,
+     "near_off": 8872,
+     "near_name": "float_fight_twistattack_fb5tofb6_a_part2"
+    },
+    {
+     "off": 8912,
+     "value": 0.0,
+     "near_off": 8872,
+     "near_name": "float_fight_twistattack_fb5tofb6_a_part2"
+    }
+   ]
+  }
+ }
+}

@@ -20,7 +20,10 @@ Regenerate:
 ```bash
 python3 scripts/asm2_portdata_distill.py      # port_data/*.json from decoded layers
 python3 scripts/capstone_disasm.py            # JNI bridges + swing-state xrefs
+python3 scripts/graphml_floats.py             # numeric payloads with state attribution
+python3 scripts/bdae_schema.py                # BRES container schema scan
 python3 scripts/build_texture_web_kit.py      # assets/web_textures/ from OBB records
+python3 scripts/build_audio_web_kit.py        # audio catalog + OGG verify subset (--all for full)
 python3 -m http.server -d site                # viewer (models + textures tabs)
 ```
 
@@ -32,7 +35,19 @@ python3 -m http.server -d site                # viewer (models + textures tabs)
 | `behavior_graphs.json` | **427 compiled .graphml behavior graphs** with `(u32 len, name)` record extraction — per-graph state/action names. `MC.graphml` (player controller): 244 records (`start`, `CheckInstantAction`, `InstantToDock`, `FallToDockPoint`…), 23 graph-side swing names. Edge/float payloads stay binary (schema §7 `[I]`) | `decoded_logic/*.graphml` |
 | `missions_scenes.json` | **161 .lvc mission/scene descriptors**: TCID section counts + readable strings per scene | `decoded_logic/*.lvc` |
 | `native_state_bindings.json` | Engine-side evidence: 92 JNI bridges disassembled, **56 `swing_*` state names in libtasm2.so rodata** (mirror of the graph vocabulary), 1,248 state-name-region code refs → 462 consumer functions | `code/ghidra_project/` |
+| `graphml_payloads.json` | **Numeric payload scan over all 427 graphs** (43,126 plausible f32 fields, 16,958 name anchors); detail for `MC.graphml` (247 f32, 65 swing-attributed), `MCCombat.graphml`, `MCAerialCombo.graphml`; heuristic nearest-name attribution (`scripts/graphml_floats.py`) — exact node/field schema §7 `[I]` | `decoded_logic/*.graphml` |
+| `bdae_schema.json` | **BRES container reverse**: header verified (size == file size), section table at +0x14 `(u32 flags, u32 offset)` pairs, uniform 4-chunk layout across the shader `.bdae` of decoded_logic (`scripts/bdae_schema.py`); same container family for `spiderman_anim.bdae` (2,183 sections) — mesh/anim chunk schemas §7 `[I]` | `decoded_logic/*.bdae`, `obb_main_extracted/*.bdae` |
 | `gameplay_constants.json` | Merged highlights + provenance + open items | all of the above |
+
+## assets/web_audio_kit/
+
+**Audio port feed** (`scripts/build_audio_web_kit.py`): `audio_catalog.json`
+covers all **5,445 soundpack files** (MUSIC 58 / SFX 877 / VO 4,510, 240 MB
+Musepack SV8), **5,439 matched** to the committed soundbank descriptor
+`tasm2_vox_sdd.xml` (bank/group/gain/loop metadata). Browsers have no MPC
+decoder → `verify_subset/` carries 48 pre-converted OGG (q4) samples
+(0 failures); the **full set converts locally** in one command
+(`build_audio_web_kit.py --all`, ffmpeg `mpc8` → `libvorbis`).
 
 ## assets/web_textures/
 

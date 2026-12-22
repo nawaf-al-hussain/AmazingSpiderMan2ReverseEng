@@ -1,0 +1,819 @@
+{
+ "_provenance": ".bdae BRES container reverse (2026-12-22). Header BRES | u16 0xFFFE | u16 0 | u32 0x40 | u32 size (== file size verified) | u32 section count. Section table at +0x14: (u32 flags, u32 offset) 8-byte entries, monotonic offsets; chunk kinds heuristic (csv_text = material/shader param vectors like '0,0,0,911'). Corpus: 95 files, 0 MB; mesh/anim chunk schemas remain open (spiderman_anim.bdae 2,183 sections).",
+ "corpus": {
+  "files": 95,
+  "mb": 0,
+  "kind_census": {
+   "u32_24": 95,
+   "u32_9": 95,
+   "single": 95,
+   "u32_244": 7,
+   "u32_444": 7,
+   "u32_212": 6,
+   "u32_292": 5,
+   "u32_308": 5,
+   "u32_196": 4,
+   "u32_340": 4,
+   "u32_228": 4,
+   "u32_276": 4,
+   "u32_204": 3,
+   "u32_180": 3,
+   "u32_252": 3,
+   "u32_164": 3
+  }
+ },
+ "detail_small_files": [
+  {
+   "file": "AlphaTest.bdae",
+   "bytes": 2624,
+   "ver": 65534,
+   "unk": 0,
+   "base": 64,
+   "size": 2624,
+   "size_ok": true,
+   "sections": [
+    {
+     "off": 64,
+     "first_u32": 24,
+     "kind": "u32_24"
+    },
+    {
+     "off": 344,
+     "first_u32": 9,
+     "kind": "u32_9"
+    },
+    {
+     "off": 720,
+     "first_u32": 348,
+     "kind": "u32_348"
+    },
+    {
+     "off": 1008,
+     "first_u32": 1,
+     "kind": "single"
+    }
+   ],
+   "table_entries": 4,
+   "table_end": 52
+  },
+  {
+   "file": "DirectIndirectCombine.bdae",
+   "bytes": 1376,
+   "ver": 65534,
+   "unk": 0,
+   "base": 64,
+   "size": 1376,
+   "size_ok": true,
+   "sections": [
+    {
+     "off": 64,
+     "first_u32": 24,
+     "kind": "u32_24"
+    },
+    {
+     "off": 192,
+     "first_u32": 9,
+     "kind": "u32_9"
+    },
+    {
+     "off": 392,
+     "first_u32": 196,
+     "kind": "u32_196"
+    },
+    {
+     "off": 680,
+     "first_u32": 1,
+     "kind": "single"
+    }
+   ],
+   "table_entries": 4,
+   "table_end": 52
+  },
+  {
+   "file": "GIAlphaAsset.bdae",
+   "bytes": 1448,
+   "ver": 65534,
+   "unk": 0,
+   "base": 64,
+   "size": 1448,
+   "size_ok": true,
+   "sections": [
+    {
+     "off": 64,
+     "first_u32": 24,
+     "kind": "u32_24"
+    },
+    {
+     "off": 200,
+     "first_u32": 9,
+     "kind": "u32_9"
+    },
+    {
+     "off": 416,
+     "first_u32": 204,
+     "kind": "u32_204"
+    },
+    {
+     "off": 704,
+     "first_u32": 1,
+     "kind": "single"
+    }
+   ],
+   "table_entries": 4,
+   "table_end": 52
+  },
+  {
+   "file": "GIAsset.bdae",
+   "bytes": 1296,
+   "ver": 65534,
+   "unk": 0,
+   "base": 64,
+   "size": 1296,
+   "size_ok": true,
+   "sections": [
+    {
+     "off": 64,
+     "first_u32": 24,
+     "kind": "u32_24"
+    },
+    {
+     "off": 176,
+     "first_u32": 9,
+     "kind": "u32_9"
+    },
+    {
+     "off": 344,
+     "first_u32": 180,
+     "kind": "u32_180"
+    },
+    {
+     "off": 632,
+     "first_u32": 1,
+     "kind": "single"
+    }
+   ],
+   "table_entries": 4,
+   "table_end": 52
+  },
+  {
+   "file": "GIBaker.bdae",
+   "bytes": 1960,
+   "ver": 65534,
+   "unk": 0,
+   "base": 64,
+   "size": 1960,
+   "size_ok": true,
+   "sections": [
+    {
+     "off": 64,
+     "first_u32": 24,
+     "kind": "u32_24"
+    },
+    {
+     "off": 288,
+     "first_u32": 9,
+     "kind": "u32_9"
+    },
+    {
+     "off": 688,
+     "first_u32": 292,
+     "kind": "u32_292"
+    },
+    {
+     "off": 976,
+     "first_u32": 1,
+     "kind": "single"
+    }
+   ],
+   "table_entries": 4,
+   "table_end": 52
+  },
+  {
+   "file": "GIObjectAsset.bdae",
+   "bytes": 1304,
+   "ver": 65534,
+   "unk": 0,
+   "base": 64,
+   "size": 1304,
+   "size_ok": true,
+   "sections": [
+    {
+     "off": 64,
+     "first_u32": 24,
+     "kind": "u32_24"
+    },
+    {
+     "off": 176,
+     "first_u32": 9,
+     "kind": "u32_9"
+    },
+    {
+     "off": 352,
+     "first_u32": 180,
+     "kind": "u32_180"
+    },
+    {
+     "off": 640,
+     "first_u32": 1,
+     "kind": "single"
+    }
+   ],
+   "table_entries": 4,
+   "table_end": 52
+  },
+  {
+   "file": "GIStaticAsset.bdae",
+   "bytes": 1304,
+   "ver": 65534,
+   "unk": 0,
+   "base": 64,
+   "size": 1304,
+   "size_ok": true,
+   "sections": [
+    {
+     "off": 64,
+     "first_u32": 24,
+     "kind": "u32_24"
+    },
+    {
+     "off": 176,
+     "first_u32": 9,
+     "kind": "u32_9"
+    },
+    {
+     "off": 352,
+     "first_u32": 180,
+     "kind": "u32_180"
+    },
+    {
+     "off": 640,
+     "first_u32": 1,
+     "kind": "single"
+    }
+   ],
+   "table_entries": 4,
+   "table_end": 52
+  },
+  {
+   "file": "GL_GenericLighting.bdae",
+   "bytes": 2048,
+   "ver": 65534,
+   "unk": 0,
+   "base": 64,
+   "size": 2048,
+   "size_ok": true,
+   "sections": [
+    {
+     "off": 64,
+     "first_u32": 24,
+     "kind": "u32_24"
+    },
+    {
+     "off": 336,
+     "first_u32": 9,
+     "kind": "u32_9"
+    },
+    {
+     "off": 704,
+     "first_u32": 340,
+     "kind": "u32_340"
+    },
+    {
+     "off": 992,
+     "first_u32": 1,
+     "kind": "single"
+    }
+   ],
+   "table_entries": 4,
+   "table_end": 52
+  },
+  {
+   "file": "LiSPShadow.bdae",
+   "bytes": 3888,
+   "ver": 65534,
+   "unk": 0,
+   "base": 64,
+   "size": 3888,
+   "size_ok": true,
+   "sections": [
+    {
+     "off": 64,
+     "first_u32": 24,
+     "kind": "u32_24"
+    },
+    {
+     "off": 968,
+     "first_u32": 9,
+     "kind": "u32_9"
+    },
+    {
+     "off": 1456,
+     "first_u32": 972,
+     "kind": "u32_972"
+    },
+    {
+     "off": 1744,
+     "first_u32": 1,
+     "kind": "single"
+    }
+   ],
+   "table_entries": 4,
+   "table_end": 52
+  },
+  {
+   "file": "LiSPShadow_debug.bdae",
+   "bytes": 3920,
+   "ver": 65534,
+   "unk": 0,
+   "base": 64,
+   "size": 3920,
+   "size_ok": true,
+   "sections": [
+    {
+     "off": 64,
+     "first_u32": 24,
+     "kind": "u32_24"
+    },
+    {
+     "off": 968,
+     "first_u32": 9,
+     "kind": "u32_9"
+    },
+    {
+     "off": 1488,
+     "first_u32": 972,
+     "kind": "u32_972"
+    },
+    {
+     "off": 1776,
+     "first_u32": 1,
+     "kind": "single"
+    }
+   ],
+   "table_entries": 4,
+   "table_end": 52
+  },
+  {
+   "file": "LightMapCubeMapShadow.bdae",
+   "bytes": 1728,
+   "ver": 65534,
+   "unk": 0,
+   "base": 64,
+   "size": 1728,
+   "size_ok": true,
+   "sections": [
+    {
+     "off": 64,
+     "first_u32": 24,
+     "kind": "u32_24"
+    },
+    {
+     "off": 248,
+     "first_u32": 9,
+     "kind": "u32_9"
+    },
+    {
+     "off": 592,
+     "first_u32": 252,
+     "kind": "u32_252"
+    },
+    {
+     "off": 880,
+     "first_u32": 1,
+     "kind": "single"
+    }
+   ],
+   "table_entries": 4,
+   "table_end": 52
+  },
+  {
+   "file": "LightMapDirectionalShadow.bdae",
+   "bytes": 1752,
+   "ver": 65534,
+   "unk": 0,
+   "base": 64,
+   "size": 1752,
+   "size_ok": true,
+   "sections": [
+    {
+     "off": 64,
+     "first_u32": 24,
+     "kind": "u32_24"
+    },
+    {
+     "off": 240,
+     "first_u32": 9,
+     "kind": "u32_9"
+    },
+    {
+     "off": 576,
+     "first_u32": 244,
+     "kind": "u32_244"
+    },
+    {
+     "off": 864,
+     "first_u32": 1,
+     "kind": "single"
+    }
+   ],
+   "table_entries": 4,
+   "table_end": 52
+  },
+  {
+   "file": "PVSTest.bdae",
+   "bytes": 1368,
+   "ver": 65534,
+   "unk": 0,
+   "base": 64,
+   "size": 1368,
+   "size_ok": true,
+   "sections": [
+    {
+     "off": 64,
+     "first_u32": 24,
+     "kind": "u32_24"
+    },
+    {
+     "off": 200,
+     "first_u32": 9,
+     "kind": "u32_9"
+    },
+    {
+     "off": 344,
+     "first_u32": 204,
+     "kind": "u32_204"
+    },
+    {
+     "off": 632,
+     "first_u32": 1,
+     "kind": "single"
+    }
+   ],
+   "table_entries": 4,
+   "table_end": 52
+  },
+  {
+   "file": "QueryPassThrough.bdae",
+   "bytes": 2232,
+   "ver": 65534,
+   "unk": 0,
+   "base": 64,
+   "size": 2232,
+   "size_ok": true,
+   "sections": [
+    {
+     "off": 64,
+     "first_u32": 24,
+     "kind": "u32_24"
+    },
+    {
+     "off": 320,
+     "first_u32": 9,
+     "kind": "u32_9"
+    },
+    {
+     "off": 552,
+     "first_u32": 324,
+     "kind": "u32_324"
+    },
+    {
+     "off": 840,
+     "first_u32": 1,
+     "kind": "single"
+    }
+   ],
+   "table_entries": 4,
+   "table_end": 52
+  },
+  {
+   "file": "RadialBlur.bdae",
+   "bytes": 1624,
+   "ver": 65534,
+   "unk": 0,
+   "base": 64,
+   "size": 1624,
+   "size_ok": true,
+   "sections": [
+    {
+     "off": 64,
+     "first_u32": 24,
+     "kind": "u32_24"
+    },
+    {
+     "off": 240,
+     "first_u32": 9,
+     "kind": "u32_9"
+    },
+    {
+     "off": 400,
+     "first_u32": 244,
+     "kind": "u32_244"
+    },
+    {
+     "off": 688,
+     "first_u32": 1,
+     "kind": "single"
+    }
+   ],
+   "table_entries": 4,
+   "table_end": 52
+  },
+  {
+   "file": "SSAODeferred.bdae",
+   "bytes": 3408,
+   "ver": 65534,
+   "unk": 0,
+   "base": 64,
+   "size": 3408,
+   "size_ok": true,
+   "sections": [
+    {
+     "off": 64,
+     "first_u32": 24,
+     "kind": "u32_24"
+    },
+    {
+     "off": 760,
+     "first_u32": 9,
+     "kind": "u32_9"
+    },
+    {
+     "off": 1296,
+     "first_u32": 764,
+     "kind": "u32_764"
+    },
+    {
+     "off": 1584,
+     "first_u32": 1,
+     "kind": "single"
+    }
+   ],
+   "table_entries": 4,
+   "table_end": 52
+  },
+  {
+   "file": "SetAlpha.bdae",
+   "bytes": 1120,
+   "ver": 65534,
+   "unk": 0,
+   "base": 64,
+   "size": 1120,
+   "size_ok": true,
+   "sections": [
+    {
+     "off": 64,
+     "first_u32": 24,
+     "kind": "u32_24"
+    },
+    {
+     "off": 160,
+     "first_u32": 9,
+     "kind": "u32_9"
+    },
+    {
+     "off": 296,
+     "first_u32": 164,
+     "kind": "u32_164"
+    },
+    {
+     "off": 584,
+     "first_u32": 1,
+     "kind": "single"
+    }
+   ],
+   "table_entries": 4,
+   "table_end": 52
+  },
+  {
+   "file": "ShadowMapDepth.bdae",
+   "bytes": 1624,
+   "ver": 65534,
+   "unk": 0,
+   "base": 64,
+   "size": 1624,
+   "size_ok": true,
+   "sections": [
+    {
+     "off": 64,
+     "first_u32": 24,
+     "kind": "u32_24"
+    },
+    {
+     "off": 240,
+     "first_u32": 9,
+     "kind": "u32_9"
+    },
+    {
+     "off": 400,
+     "first_u32": 244,
+     "kind": "u32_244"
+    },
+    {
+     "off": 688,
+     "first_u32": 1,
+     "kind": "single"
+    }
+   ],
+   "table_entries": 4,
+   "table_end": 52
+  },
+  {
+   "file": "ShadowMapNoDepth.bdae",
+   "bytes": 2248,
+   "ver": 65534,
+   "unk": 0,
+   "base": 64,
+   "size": 2248,
+   "size_ok": true,
+   "sections": [
+    {
+     "off": 64,
+     "first_u32": 24,
+     "kind": "u32_24"
+    },
+    {
+     "off": 312,
+     "first_u32": 9,
+     "kind": "u32_9"
+    },
+    {
+     "off": 560,
+     "first_u32": 316,
+     "kind": "u32_316"
+    },
+    {
+     "off": 848,
+     "first_u32": 1,
+     "kind": "single"
+    }
+   ],
+   "table_entries": 4,
+   "table_end": 52
+  },
+  {
+   "file": "StreamDebug.bdae",
+   "bytes": 2552,
+   "ver": 65534,
+   "unk": 0,
+   "base": 64,
+   "size": 2552,
+   "size_ok": true,
+   "sections": [
+    {
+     "off": 64,
+     "first_u32": 24,
+     "kind": "u32_24"
+    },
+    {
+     "off": 480,
+     "first_u32": 9,
+     "kind": "u32_9"
+    },
+    {
+     "off": 768,
+     "first_u32": 484,
+     "kind": "u32_484"
+    },
+    {
+     "off": 1056,
+     "first_u32": 1,
+     "kind": "single"
+    }
+   ],
+   "table_entries": 4,
+   "table_end": 52
+  },
+  {
+   "file": "TextureCombine.bdae",
+   "bytes": 2144,
+   "ver": 65534,
+   "unk": 0,
+   "base": 64,
+   "size": 2144,
+   "size_ok": true,
+   "sections": [
+    {
+     "off": 64,
+     "first_u32": 24,
+     "kind": "u32_24"
+    },
+    {
+     "off": 288,
+     "first_u32": 9,
+     "kind": "u32_9"
+    },
+    {
+     "off": 680,
+     "first_u32": 292,
+     "kind": "u32_292"
+    },
+    {
+     "off": 968,
+     "first_u32": 1,
+     "kind": "single"
+    }
+   ],
+   "table_entries": 4,
+   "table_end": 52
+  },
+  {
+   "file": "UnlitCubeMapReflection.bdae",
+   "bytes": 2304,
+   "ver": 65534,
+   "unk": 0,
+   "base": 64,
+   "size": 2304,
+   "size_ok": true,
+   "sections": [
+    {
+     "off": 64,
+     "first_u32": 24,
+     "kind": "u32_24"
+    },
+    {
+     "off": 336,
+     "first_u32": 9,
+     "kind": "u32_9"
+    },
+    {
+     "off": 648,
+     "first_u32": 340,
+     "kind": "u32_340"
+    },
+    {
+     "off": 936,
+     "first_u32": 1,
+     "kind": "single"
+    }
+   ],
+   "table_entries": 4,
+   "table_end": 52
+  },
+  {
+   "file": "UnlitTextureAddDepth.bdae",
+   "bytes": 1544,
+   "ver": 65534,
+   "unk": 0,
+   "base": 64,
+   "size": 1544,
+   "size_ok": true,
+   "sections": [
+    {
+     "off": 64,
+     "first_u32": 24,
+     "kind": "u32_24"
+    },
+    {
+     "off": 200,
+     "first_u32": 9,
+     "kind": "u32_9"
+    },
+    {
+     "off": 456,
+     "first_u32": 204,
+     "kind": "u32_204"
+    },
+    {
+     "off": 744,
+     "first_u32": 1,
+     "kind": "single"
+    }
+   ],
+   "table_entries": 4,
+   "table_end": 52
+  },
+  {
+   "file": "UnlitTextured3D.bdae",
+   "bytes": 3432,
+   "ver": 65534,
+   "unk": 0,
+   "base": 64,
+   "size": 3432,
+   "size_ok": true,
+   "sections": [
+    {
+     "off": 64,
+     "first_u32": 24,
+     "kind": "u32_24"
+    },
+    {
+     "off": 536,
+     "first_u32": 9,
+     "kind": "u32_9"
+    },
+    {
+     "off": 1024,
+     "first_u32": 540,
+     "kind": "u32_540"
+    },
+    {
+     "off": 1312,
+     "first_u32": 1,
+     "kind": "single"
+    }
+   ],
+   "table_entries": 4,
+   "table_end": 52
+  }
+ ]
+}

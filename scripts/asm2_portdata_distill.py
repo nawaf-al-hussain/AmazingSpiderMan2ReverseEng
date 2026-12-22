@@ -185,9 +185,15 @@ def main():
                      "swing_states_engine_side": len(x["swing_strings"]),
                      "side_missions": 97, "bosses": 9, "unlockable_suits": 8},
         "models_resource": stats,
-        "open_items": ["graphml binary node schema (partially mapped)",
+        "open_items": ["graphml binary node schema (partially mapped; "
+                       "payloads extracted with heuristic attribution)",
                        "lvc binary tables", "OBB crc32 slot semantics",
-                       "native swing-physics float constants [I]"],
+                       "bdae mesh/anim chunk schemas (shader chunks closed)",
+                       "native swing-physics constants: closed-off — no "
+                       "static refs into the state-name rodata (Ghidra "
+                       "2-pass + capstone negative evidence, "
+                       "code/ghidra_project/ghidra_repro.md); data layer "
+                       "graphml_payloads.json is the tuning source"],
     }
     json.dump(doc, open(os.path.join(OUT, "gameplay_constants.json"), "w"), indent=1)
     print(f"gameplay_constants.json: engine {stats.get('models', '?')} models / "

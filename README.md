@@ -42,17 +42,22 @@ Reverse engineering of **The Amazing Spider-Man 2** (Gameloft, 2014, Android) �
 │   ├── build_texture_web_kit.py # bulk decode OBB records -> assets/web_textures (WebP)
 │   ├── make_texture_viewer.py   # static texture browser for the web kit
 │   ├── asm2_portdata_distill.py # distill port_data/ machine-readable feeds
+│   ├── graphml_floats.py        # numeric payloads of behavior graphs (state-attributed)
+│   ├── bdae_schema.py           # BRES container reverse (section table + chunk census)
+│   ├── build_audio_web_kit.py   # audio catalog + MPC→OGG verify subset
 │   ├── capstone_disasm.py       # native pass: 92 JNI bridges + swing-state xrefs
 │   ├── survey_obb.py, survey2_obb.py, study_obb.py, study2_obb.py   # format reverse-engineering steps
 │   ├── analyze_data.py          # lang/sub/graphml/lvc text extraction
 │   └── export_repo_artifacts.py # dex/symbols/capstone/verify-subset build
 ├── port_data/                   # machine-readable web-port feed (docs/PORT_DATA.md)
+├── web_audio_kit/               # (under assets/) audio catalog + OGG verify subset
 ├── code/
 │   ├── mono_dump/               # dex class descriptors, dynsyms, JNI symbols, behavior-string dumps, decode manifests, libtasm2.so
 │   └── ghidra_project/          # capstone native pass: 92 JNI bridges, swing-state xrefs, spot-check (regenerated 2026-12-22)
 ├── assets/
 │   ├── textures/verify_subset/  # 2 tiny decoded previews (format verification only)
 │   ├── web_textures/            # bulk-decoded game textures: 843 WebP + textures_index.json + browser
+│   ├── web_audio_kit/           # audio_catalog.json (5,445 files) + 48 OGG verify subset
 │   ├── audio/                   # 1 short decoded OGG preview (format verification only)
 │   └── animations/              # (empty — see ANIMATIONS.md; no committed game data)
 ├── site/                        # 3D model & animation viewer (gh-pages) + serve_local.sh
@@ -81,7 +86,7 @@ python3 scripts/make_texture_viewer.py        # texture browser
 ## Limitations
 
 - Ghidra headless unavailable → capstone native pass (92 JNI bridges + swing-state rodata xrefs, 2026-12-22) instead of full decompilation; swing-physics float constants remain `[I]` (state vocabulary is `[D-disasm]` — see docs/GAMEPLAY_LOGIC §6).
-- `.bdae` section schemas, `.vxn` audio, `.nav` vertex schema = open items (docs/ASSETS.md §4, docs/FILE_FORMATS.md); **bare-PVR decoding is CLOSED** (they are uncompressed RGBA8888 — the earlier "PVRTC-family" hypothesis was wrong; all 843 committed textures now decoded to `assets/web_textures/`).
+- `.bdae` mesh/anim chunk schemas (container + shader chunks CLOSED), `.vxn` audio, `.nav` vertex schema = open items (docs/ASSETS.md §4, docs/FILE_FORMATS.md §4, port_data/bdae_schema.json); **bare-PVR decoding is CLOSED** (they are uncompressed RGBA8888 — the earlier "PVRTC-family" hypothesis was wrong; all 843 committed textures now decoded to `assets/web_textures/`).
 - OBB `crc32` slot encoding unresolved (not needed for extraction).
 - Original dlvr.sh APK source expired; `libtasm2.so` recovered from the APKPure base APK (versionName 1.2.7d / versionCode 12723 — same versionCode, byte-identical 20,241,296 B) and committed at `code/mono_dump/libtasm2.so` for reproducibility.
 

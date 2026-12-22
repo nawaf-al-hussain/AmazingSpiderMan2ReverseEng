@@ -13,7 +13,7 @@ is not the port itself.
 | Physics entities | `[D]` committed scenes | `decoded_logic/*.bullet` (standard Bullet v281 — loads in ammo.js directly) |
 | Materials/shaders | `[D]` | `decoded_logic/*.mat` (XML) + `decoded_logic/*.glsl` (plaintext GLSL) |
 | Textures | `[D]` **fully decoded to WebP** | `assets/web_textures/` (843/843, index + viewer) |
-| Audio | `[S]` committed as Musepack SV8 | `audio_soundpack_unpacked/` (5,445 tracks) — needs offline MPC→OGG/MP3 conversion; browsers have no MPC decoder |
+| Audio | `[S]` catalog + verify subset converted | `assets/web_audio_kit/` — `audio_catalog.json` (5,445 files, 5,439 sdd-matched) + 48 OGG (q4) samples; full set converts locally (`build_audio_web_kit.py --all`, ffmpeg mpc8→libvorbis — verified) |
 | Models (showcase) | `[D]` community rips | `models_resource/` (73 glTF/DAE, 3,371 clips) — already in the deployed viewer |
 | Models (game-native) | `[I]` | `.bdae` payloads (BRES-like containers) not yet decoded to glTF |
 | Swing physics constants | `[I]` | native integrators unnamed in the stripped binary; state vocabulary is `[D-disasm]` (`port_data/native_state_bindings.json`) |
@@ -26,7 +26,7 @@ is not the port itself.
 - Behavior: embed the graph names as a state machine; the binary edge tables
   still need the schema work (`GAMEPLAY_LOGIC` §7) — port the structure from
   GAMEPLAY_LOGIC §2-§5 first.
-- Audio pipeline: `mpcdec`/`ffmpeg` batch MPC SV8 → OGG (one-time offline
+- Audio pipeline: DONE for the feed — `scripts/build_audio_web_kit.py` wrote the catalog; run `--all` for the full OGG set (one-time offline
   step, ~55 MB-class output), then WebAudio.
 - Textures: load `assets/web_textures/*.webp` directly (atlas rects come
   from `.mat` XML + graph/bdae payloads).
