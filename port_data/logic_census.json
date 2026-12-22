@@ -1,0 +1,74 @@
+{
+ "_provenance": "analysis/decoded_manifest.csv (4,751 OBB records) + decoded_logic/ (2,826 decoded files). 'valid=False' means the decoded output did not match a known container magic / printable heuristic \u2014 NOT a decode failure (out_size > in_size proves inflate ran).",
+ "obb_records": {
+  "total": 4750,
+  "by_source": {
+   "main": 2100,
+   "patch": 2650
+  },
+  "by_extension": {
+   "and": 905,
+   "ttf": 16,
+   "graphml": 427,
+   "bdae": 1163,
+   "xml": 83,
+   "bin": 53,
+   "xxx": 35,
+   "glsl": 112,
+   "csv": 10,
+   "json": 22,
+   "dat": 1,
+   "pak": 14,
+   "otf": 3,
+   "conf": 1,
+   "sub": 1440,
+   "config": 1,
+   "docc": 1,
+   "lvc": 161,
+   "soc": 1,
+   "bullet": 84,
+   "mat": 84,
+   "nav": 109,
+   "tga": 6,
+   "in": 1,
+   "bar": 1,
+   "lang": 15,
+   "txt": 1
+  },
+  "by_transform": {
+   "plain+stored": 1924,
+   "inflate^0xAB": 2255,
+   "xor0xAB+stored": 360,
+   "inflate^0x00": 211
+  },
+  "valid_flag": {
+   "True": 2395,
+   "False": 2355
+  }
+ },
+ "decoded_logic": {
+  "total": 2826,
+  "by_extension": {
+   "mat": 84,
+   "nav": 109,
+   "sub": 1440,
+   "and": 180,
+   "bullet": 84,
+   "json": 17,
+   "lvc": 161,
+   "graphml": 427,
+   "xml": 82,
+   "glsl": 68,
+   "bdae": 95,
+   "csv": 10,
+   "lang": 15,
+   "bin": 48,
+   "soc": 1,
+   "dat": 1,
+   "xxx": 1,
+   "conf": 1,
+   "bar": 1,
+   "docc": 1
+  }
+ }
+}

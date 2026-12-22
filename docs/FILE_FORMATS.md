@@ -24,8 +24,8 @@ Rule used by `scripts/decode_asset.py`: try {plain, xor0xAB} × {raw inflate, zl
 
 Two `.and` variants:
 1. **ZIP atlas** (plain or XOR-0xAB zip): members `SPLIT` (marker), `rgb.pvr`, `alpha.pvr`.
-   - Legacy PVR header (52 B): `u32 hdrSize=0x34, height, width, mipMapCount, pfFlags=0x36, pixelType` — `rgb.pvr`: `ptype=0x80000`, data == w×h/2 → **ETC1 RGB**; `alpha.pvr`: `ptype=0x20000`, half-res (w/2×h/2), 0.5 B/px → **ETC1 alpha**. Combined = RGBA8888 (verified visually).
-2. **Bare PVR** (`Iphone5_*`): `pfFlags=0x12, ptype=0x400000`, 1 B/px — **[I]** PVRTC-family (iOS leftovers); not decoded (no PVRTC decoder available).
+   - Legacy PVR header (52 B), field map **corrected 2026-12-22** against datalen arithmetics: `u32 hdrSize=0x34, height(+4), width(+8), mipMapCount(+12), pfFlags(+16), dwDataSize(+20), dwBPP(+24)` — the earlier note misread +20 as `pixelType` (the values `0x80000`/`0x20000` are byte counts: 1024²/2 and a half-res alpha's 131,072). `rgb.pvr`: 4 B/px ETC1 (w×h/2); `alpha.pvr`: half-res alpha channel, composed back (bilinear upscale) → RGBA. Combined = RGBA8888 (verified visually 2026-12-19; bulk-verified in `assets/web_textures/`, 843/843 decoded 2026-12-22).
+2. **Bare PVR** (`Iphone5_*`): `dwBPP=32` → **uncompressed RGBA8888** — the earlier "PVRTC-family, not decoded" hypothesis was wrong (`ptype=0x400000` was again dwDataSize == 1024²×4). Decoded 2026-12-22 (20 atlases, e.g. `Iphone5_Ingame_atlas0..4`) in `assets/web_textures/` via `scripts/build_texture_web_kit.py`. Full-kit census: 816 ETC1 (`.and` rgb, bare 4-bpp), 20 RGBA8888, 1 ARGB4444 (`NA_Map_mask` 1024×2048, nibble-expanded), 6 TGA LUTs.
 
 ## 4. Model/rig/anim: `.bdae` ("BRES" binary resource) — partially mapped
 

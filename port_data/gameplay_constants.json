@@ -1,0 +1,35 @@
+{
+ "_provenance": "Merged highlights; full feeds in the sibling JSONs + docs/GAMEPLAY_LOGIC.md (data-driven [D] findings) and code/ghidra_project/capstone_spotcheck.md (native [D-disasm] evidence, [I] gaps).",
+ "engine": {
+  "lib": "libtasm2.so",
+  "arch": "ARMv7",
+  "bytes": 20241296,
+  "dynsym_exports": 839,
+  "jni_bridges": 92
+ },
+ "game": {
+  "package": "com.gameloft.android.ANMP.GloftASHM",
+  "version": "1.2.8d (repo) / 1.2.7d (APKPure manifest)",
+  "version_code": 12723
+ },
+ "behavior": {
+  "graphs": 427,
+  "lvc_scenes": 161,
+  "swing_states_engine_side": 56,
+  "side_missions": 97,
+  "bosses": 9,
+  "unlockable_suits": 8
+ },
+ "models_resource": {
+  "models": 73,
+  "totalAnimations": 3371,
+  "gltfModels": 61,
+  "daeOnly": 12
+ },
+ "open_items": [
+  "graphml binary node schema (partially mapped)",
+  "lvc binary tables",
+  "OBB crc32 slot semantics",
+  "native swing-physics float constants [I]"
+ ]
+}

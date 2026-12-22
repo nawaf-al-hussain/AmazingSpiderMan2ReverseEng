@@ -1,0 +1,237 @@
+{
+ "_provenance": "code/ghidra_project/ native pass (2026-12-22): capstone ARMv7 over libtasm2.so (byte-identical 20,241,296 B; APKPure base APK, versionName 1.2.7d / versionCode 12723 \u2014 repo pinned 1.2.8d/12723, same versionCode; dlvr.sh source expired). Swing-physics float constants remain [I]; state vocabulary is [D-disasm].",
+ "jni_bridges": {
+  "count": 92,
+  "manifest": "code/ghidra_project/_manifest_jni.tsv",
+  "disasm_dir": "code/ghidra_project/jni_bridges/"
+ },
+ "swing_state_names": [
+  {
+   "va": 18440508,
+   "name": "swing_out_headdown2_to_parachute"
+  },
+  {
+   "va": 18440544,
+   "name": "swing_out_headdown3_to_parachute"
+  },
+  {
+   "va": 18440580,
+   "name": "swing_out_headdown4_to_parachute"
+  },
+  {
+   "va": 18440616,
+   "name": "swing_parachute"
+  },
+  {
+   "va": 18440632,
+   "name": "swing_out_headdown1_to_parachute"
+  },
+  {
+   "va": 18440668,
+   "name": "swing_air_jump_to_dive"
+  },
+  {
+   "va": 18440692,
+   "name": "swing_out_parachute_to_dive"
+  },
+  {
+   "va": 18440720,
+   "name": "swing_out_headdown1"
+  },
+  {
+   "va": 18440740,
+   "name": "swing_out_headdown2"
+  },
+  {
+   "va": 18440760,
+   "name": "swing_out_headdown3"
+  },
+  {
+   "va": 18440780,
+   "name": "swing_out_headdown4"
+  },
+  {
+   "va": 18440800,
+   "name": "swing_basic_fail"
+  },
+  {
+   "va": 18440820,
+   "name": "swing_out_headdown_to_parachute"
+  },
+  {
+   "va": 18440852,
+   "name": "swing_air_jump"
+  },
+  {
+   "va": 18440868,
+   "name": "swing_straight_up1"
+  },
+  {
+   "va": 18440888,
+   "name": "swing_straight_up2"
+  },
+  {
+   "va": 18440944,
+   "name": "swing_idle"
+  },
+  {
+   "va": 18448112,
+   "name": "swing_basic_start_to_headdown"
+  },
+  {
+   "va": 18448248,
+   "name": "swing_start_ground_up"
+  },
+  {
+   "va": 18448272,
+   "name": "swing_start_ground_front_righthand_new"
+  },
+  {
+   "va": 18448312,
+   "name": "swing_start_left_lefthand"
+  },
+  {
+   "va": 18448340,
+   "name": "swing_start_right_righthand"
+  },
+  {
+   "va": 18448368,
+   "name": "swing_dive"
+  },
+  {
+   "va": 18448380,
+   "name": "swing_basic_hedgehop"
+  },
+  {
+   "va": 18448404,
+   "name": "swing_basic_up"
+  },
+  {
+   "va": 18448452,
+   "name": "swing_basic_headup_to_swing_out"
+  },
+  {
+   "va": 18448576,
+   "name": "swing_movedown_to_swing_idle"
+  },
+  {
+   "va": 18448608,
+   "name": "swing_basic_idle"
+  },
+  {
+   "va": 18448628,
+   "name": "swing_basic_idle_to_jump"
+  },
+  {
+   "va": 18448656,
+   "name": "swing_end_quit"
+  },
+  {
+   "va": 18449224,
+   "name": "ev_sfx_sm_swing_out_3"
+  },
+  {
+   "va": 18450824,
+   "name": "swing_start_front_righthand_2"
+  },
+  {
+   "va": 18450856,
+   "name": "swing_start_bothhands"
+  },
+  {
+   "va": 18450880,
+   "name": "swing_start_front_righthand_1"
+  },
+  {
+   "va": 18450912,
+   "name": "swing_start_front_parachute"
+  },
+  {
+   "va": 18450940,
+   "name": "swing_start_basic"
+  },
+  {
+   "va": 18450960,
+   "name": "swing_start_front_righthand_4"
+  },
+  {
+   "va": 18450992,
+   "name": "swing_start_front_righthand_3"
+  },
+  {
+   "va": 18451280,
+   "name": "swing_out_headdown_to_dive_new"
+  },
+  {
+   "va": 18451312,
+   "name": "swing_quit_flip_right_to_dive"
+  },
+  {
+   "va": 18451344,
+   "name": "swing_quit_flip_left_to_dive"
+  },
+  {
+   "va": 18451376,
+   "name": "swing_out_headdown_to_dive_old"
+  },
+  {
+   "va": 18451692,
+   "name": "swing_wall_run_right"
+  },
+  {
+   "va": 18451716,
+   "name": "swing_wall_run_left"
+  },
+  {
+   "va": 18452008,
+   "name": "swing_basic_new"
+  },
+  {
+   "va": 18452024,
+   "name": "swing_basic_new_up"
+  },
+  {
+   "va": 18452044,
+   "name": "swing_basic_headdown"
+  },
+  {
+   "va": 18452068,
+   "name": "swing_basic_headdown_to_headup"
+  },
+  {
+   "va": 18452100,
+   "name": "swing_basic_headup"
+  },
+  {
+   "va": 18452120,
+   "name": "swing_moveuptodown"
+  },
+  {
+   "va": 18452140,
+   "name": "swing_movedown"
+  },
+  {
+   "va": 18452156,
+   "name": "swing_basic_idle_to_movedown"
+  },
+  {
+   "va": 18452188,
+   "name": "swing_basic_new_down"
+  },
+  {
+   "va": 18455160,
+   "name": "swingstart"
+  },
+  {
+   "va": 18455172,
+   "name": "swing_web_shoot"
+  },
+  {
+   "va": 18455900,
+   "name": "play_attack_swing_sfx"
+  }
+ ],
+ "state_name_region_code_refs": 1248,
+ "consumer_functions": 462,
+ "note": "Swing names are not consumed via absolute pointers; the engine likely walks the length-prefixed name table (FILE_FORMATS (u32 len, name) records) \u2014 per-name binding open."
+}
