@@ -134,6 +134,7 @@
       <button class="tbtn" id="bSkel">skeleton</button>
       <button class="tbtn on" id="bGrid">grid</button>
       <button class="tbtn" id="bRot">auto-rotate</button>
+      <button class="tbtn" id="bFollow">follow hips</button>
       <button class="tbtn" id="bReset">reset view</button>
     </div>
     <div id="hud"></div>
@@ -230,7 +231,7 @@ let grid = null, skelHelper = null, modelRoot = null, mixer = null, clipActions 
 let current = {entry:null, part:-1, activeClip:-1, playing:false, speed:1, loop:true};
 // retarget support: rest pose of the displayed model + its height (for hip-motion scaling)
 let tgtRest = null, modelHeight = 0;
-const _q = new THREE.Quaternion(), _v = new THREE.Vector3(), _qs = new THREE.Quaternion();
+const _q = new THREE.Quaternion(), _v = new THREE.Vector3(), _v2 = new THREE.Vector3(), _qs = new THREE.Quaternion();
 const _IDQ = new THREE.Quaternion(); // never mutated — identity fallback for chain walks
 function captureRest(root){
   const map = new Map();
@@ -257,7 +258,31 @@ function resize(){
 addEventListener('resize', resize);
 
 const clock = new THREE.Clock();
-renderer.setAnimationLoop(() => { mixer && mixer.update(clock.getDelta()); controls.update(); renderer.render(scene, camera); });
+// follow-hips camera: pan camera+target by the pelvis's per-frame world motion so
+// root-motion clips (leaps, dashes) stay in frame; snaps silently across teleports
+let followHipsNode = null, followHipsPrev = null;
+function hipsFollowNode(){
+  if (followHipsNode && followHipsNode.parent) return followHipsNode;
+  followHipsNode = null;
+  if (modelRoot) modelRoot.traverse(n => { if (!followHipsNode && /pelvis/i.test(n.name)) followHipsNode = n; });
+  followHipsPrev = null;
+  return followHipsNode;
+}
+renderer.setAnimationLoop(() => {
+  mixer && mixer.update(clock.getDelta());
+  if ($('bFollow').classList.contains('on') && modelRoot){
+    const n = hipsFollowNode();
+    if (n){
+      const p = n.getWorldPosition(_v);
+      if (followHipsPrev){
+        const d = _v2.copy(p).sub(followHipsPrev);
+        if (d.length() < 2){ controls.target.add(d); camera.position.add(d); }
+      }
+      followHipsPrev = followHipsPrev ? followHipsPrev.copy(p) : p.clone();
+    }
+  } else followHipsPrev = null;
+  controls.update(); renderer.render(scene, camera);
+});
 
 function disposeTree(o){
   o.traverse(n => {
@@ -482,6 +507,7 @@ $('bWire').onclick = () => tgl('bWire');
 $('bSkel').onclick = () => tgl('bSkel');
 $('bGrid').onclick = () => { $('bGrid').classList.toggle('on'); grid && (grid.visible = $('bGrid').classList.contains('on')); };
 $('bRot').onclick = () => { $('bRot').classList.toggle('on'); controls.autoRotate = $('bRot').classList.contains('on'); controls.autoRotateSpeed = 2; };
+$('bFollow').onclick = () => { $('bFollow').classList.toggle('on'); followHipsPrev = null; };
 $('bReset').onclick = () => modelRoot && fitCamera();
 
 /* ---------- overlay ---------- */
