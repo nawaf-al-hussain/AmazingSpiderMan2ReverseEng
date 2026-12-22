@@ -327,23 +327,45 @@ function fitCamera(){
 }
 
 /* ---------- loaders ---------- */
+// dae loads create a FRESH ColladaLoader per call (below) with an ISOLATED
+// LoadingManager: a reused singleton keeps internal loader state across loads
+// and its manager can complete without the dae item ever finishing, leaving
+// loadAsync pending forever (measured: fresh loader parses the same file in
+// 81 ms, the singleton hangs). gltf/obj keep the default manager — they were
+// never affected and sharing their manager is fine.
 const gltfLoader = new GLTFLoader();
 const draco = new DRACOLoader().setDecoderPath('https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/libs/draco/');
 gltfLoader.setDRACOLoader(draco);
 const objLoader = new OBJLoader();
-const daeLoader = new ColladaLoader();
+// dae loads create a FRESH ColladaLoader per call (below) — a reused singleton
+// keeps internal loader state across loads and its manager completes without the
+// dae item ever finishing, leaving loadAsync pending forever (measured: fresh
+// loader parses the same file in 81 ms, the singleton hangs)
+// watchdog: any model load that stalls this long reports an error instead of
+// spinning forever (network stalls, CDN hiccups, pathological files)
+const LOAD_WATCHDOG = 90000;
+function withWatchdog(p, label){
+  return Promise.race([p, new Promise((_, rej) => setTimeout(
+    () => rej(new Error(label + ' timed out after 90 s — check your connection and try again')), LOAD_WATCHDOG))]);
+}
 
 function loadGLTF(url){
   return new Promise((res, rej) => gltfLoader.load(url, g => res(g), ev => {
     if (ev.total) { const p = Math.round(ev.loaded/ev.total*100); ovBar.style.width = p+'%'; ovMsg.textContent = 'Downloading '+p+'%'; }
   }, rej));
 }
+// load generation guard: when a model is clicked while another is still loading,
+// the last CLICKED one must win — a slower older load that resolves later must
+// not overwrite the scene (last-resolved-wins race)
+let loadGen = 0;
 async function loadPart(entry, gi){
   const g = entry.gltfs[gi];
   if (!g) return loadStatic(entry);
+  const myGen = ++loadGen;
   showOv('Loading '+g.path);
   try {
-    const gltf = await loadGLTF(entry.dir + '/' + g.path);
+    const gltf = await withWatchdog(loadGLTF(entry.dir + '/' + g.path), 'Loading ' + g.path);
+    if (myGen !== loadGen) return; // superseded by a newer click
     clearModel();
     modelRoot = gltf.scene; scene.add(modelRoot);
     tgtRest = captureRest(modelRoot);
@@ -359,30 +381,32 @@ async function loadPart(entry, gi){
       if (xState.on && xState.srcEntry) xPlayClip(0); else playClip(0);
     }
     updateHash(entry, gi);
-  } catch(e){ showError('Failed to load '+g.path+' — '+e.message); }
+  } catch(e){ if (myGen === loadGen) showError('Failed to load '+g.path+' — '+e.message); }
 }
 async function loadStatic(entry){
+  const myGen = ++loadGen;
   showOv('Loading '+ (entry.dae || entry.obj));
   try {
     clearModel();
     if (entry.obj) {
       if (entry.mtl) {
-        const mtl = await new MTLLoader().setPath(entry.dir + '/').loadAsync(entry.mtl);
+        const mtl = await withWatchdog(new MTLLoader().setPath(entry.dir + '/').loadAsync(entry.mtl), 'Loading ' + entry.mtl);
         mtl.preload(); objLoader.setMaterials(mtl);
       }
-      const obj = await objLoader.setPath(entry.dir + '/').loadAsync(entry.obj);
+      const obj = await withWatchdog(objLoader.setPath(entry.dir + '/').loadAsync(entry.obj), 'Loading ' + entry.obj);
       modelRoot = obj;
     } else {
-      const col = await daeLoader.loadAsync(entry.dir + '/' + entry.dae);
+      const col = await withWatchdog(new ColladaLoader(new THREE.LoadingManager()).loadAsync(entry.dir + '/' + entry.dae), 'Loading ' + entry.dae);
       modelRoot = col.scene;
     }
+    if (myGen !== loadGen) return; // superseded by a newer click
     scene.add(modelRoot);
     tgtRest = captureRest(modelRoot);
     // statics need a mixer too — so cross-model retarget can drive them
     mixer = new THREE.AnimationMixer(modelRoot); clipActions = []; ownClips = [];
     fitCamera(); buildClipList([], []); current.entry = entry; current.part = -1;
     applyToggles(); hideOv(); updateHash(entry, -1);
-  } catch(e){ showError('Failed to load static model — '+e.message); }
+  } catch(e){ if (myGen === loadGen) showError('Failed to load static model — '+e.message); }
 }
 
 /* ---------- playback ---------- */
@@ -533,7 +557,7 @@ const xSyn = new Map([
 // generic Left/Right) drive the Bip001 animation set. Both source tracks and
 // target bones are reduced to the same role vocabulary.
 const XPREFIX = ['mixamorig', 'bip001', 'bip01', 'bip', 'jbipc', 'jbip', 'vrmc', 'def'];
-const SIDE_STEMS = /^(clavicle|shoulder|upperarm|uparm|arm|forearm|lowerarm|hand|thigh|upleg|leg|calf|shin|foot|toe|toebase|ball)\d*$/;
+const SIDE_STEMS = /^(clavicle|shoulder|upperarm|uparm|arm|forearm|lowerarm|hand|thigh|upleg|leg|calf|shin|foot|toe|toebase|ball|foretwist|uppertwist)\d*$/;
 function stemRole(s){
   if (/^(hips|pelvis)$/.test(s)) return 'hips';
   let m;
@@ -549,6 +573,8 @@ function stemRole(s){
   if (/^(upperarm|uparm)\d*$/.test(s)) return 'uparm';
   if (/^arm\d*$/.test(s)) return 'uparm';
   if (/^(forearm|lowerarm)\d*$/.test(s)) return 'forearm';
+  if (/^(foretwist|forearmtwist|forearmtwist)\d*$/.test(s)) return 'ftwist';
+  if (/^(uppertwist|upperarmtwist|uparmtwist)\d*$/.test(s)) return 'utwist';
   if (/^hand\d*$/.test(s)) return 'hand';
   if (/^(thigh|upleg)\d*$/.test(s)) return 'thigh';
   if (/^(leg|calf|shin)\d*$/.test(s)) return 'calf';
@@ -571,6 +597,8 @@ function boneRole(name){
     if (m) return m[1] + '_' + ({'1':'thigh','2':'calf',ankle:'foot'}[m[2]] || 'toe');
     m = n.match(/^clown\d*(l|r)arm(collarbone|1|2|palm)$/);
     if (m) return m[1] + '_' + ({collarbone:'clav','1':'uparm','2':'forearm',palm:'hand'}[m[2]]);
+    m = n.match(/^clown\d*(l|r)arm(1|2)twist$/);
+    if (m) return m[1] + (m[2] === '1' ? '_utwist' : '_ftwist'); // arm twist bones
     if (/^clown\d*spine1$/.test(n)) return 'spine';
     if (/^clown\d*spine2$/.test(n)) return 'spine1';
     if (/^clown\d*spine3$/.test(n)) return 'chest';
@@ -742,7 +770,12 @@ function retargetClip(srcClip, srcInfo){
     const role = boneRole(m[1]);
     if (!role || !roles.has(role)) continue;
     const tName = roles.get(role);
-    if (m[2] === 'quaternion') qmaps.push({tr, nn, tName});
+    if (m[2] === 'quaternion'){
+      // two source bones may share one role (e.g. ForeTwist + ForeTwist1) — the
+      // target property can only be driven by one track; keep the first
+      if (qmaps.some(q => q.tName === tName)) continue;
+      qmaps.push({tr, nn, tName});
+    }
     else if (m[2] === 'position' && role === 'hips' && !hips){
       // no rest data available: fall back to plain scaling of the raw values
       const t2 = tr.clone(); t2.name = tName + '.position';
@@ -806,7 +839,7 @@ function retargetClip(srcClip, srcInfo){
 async function xLoadSource(entry){
   if (xState.cache.has(entry.dir)) return xState.cache.get(entry.dir);
   showOv('Loading animations from ' + entry.name + '…');
-  const g = await loadGLTF(entry.dir + '/' + entry.gltfs[0].path);
+  const g = await withWatchdog(loadGLTF(entry.dir + '/' + entry.gltfs[0].path), 'Loading ' + entry.name + ' animations');
   const box = new THREE.Box3().setFromObject(g.scene);
   const data = {clips: g.animations, names: entry.gltfs[0].anims, rest: captureRest(g.scene), height: (box.max.y - box.min.y) || 0};
   hideOv();
@@ -1413,6 +1446,215 @@ window.__ext = {
     return {clip: clip0.name, srcChain: chain, srcPos: pos, srcQuat: quat, tgtPos: tgt};
   },
   // unit-scale forensics for the hips transfer
+  // full transfer coverage: which source tracks map where, which are dropped,
+  // and which target bones get no incoming track at all
+  coverage: () => {
+    let s = (xState.srcEntry && xState.cache.get(xState.srcEntry.dir)) || null;
+    if (!s || !s.rest) for (const v of xState.cache.values()) if (v.rest){ s = v; break; }
+    if (!s || !s.rest || !modelRoot) return {err: 'load source+target first'};
+    const clip0 = s.clips.find(c => /bosselectro_run_left/.test(c.name)) || s.clips[0];
+    const dst = dstNameIndex(), roles = roleIndex();
+    const srest = s.rest;
+    const mapped = [], dropped = [], tgtGot = new Set();
+    const hipsChain = new Set();
+    if (srest.get('bip001pelvis')){
+      let cur = 'bip001pelvis', g = 0;
+      while (cur && srest.get(cur) && srest.get(cur).pn && g++ < 24){
+        cur = srest.get(cur).pn;
+        if (hipsChain.has(cur)) break;
+        hipsChain.add(cur);
+      }
+      hipsChain.add('bip001pelvis');
+    }
+    for (const tr of clip0.tracks){
+      const m = tr.name.match(/^(.*)\.(position|quaternion|scale)$/);
+      if (!m) continue;
+      const nn = xNorm(m[1]);
+      const key = dst.has(nn) ? nn : (xSyn.has(nn) && dst.has(xSyn.get(nn)) ? xSyn.get(nn) : null);
+      if (key){ mapped.push(nn + '.' + m[2] + ' → ' + dst.get(key)); tgtGot.add(xNorm(key)); continue; }
+      if (m[2] === 'position' && hipsChain.has(nn)){ mapped.push(nn + '.' + m[2] + ' → hips-composed'); continue; }
+      const role = boneRole(m[1]);
+      if (!role){ dropped.push(nn + '.' + m[2] + ' (no role)'); continue; }
+      if (!roles.has(role)){ dropped.push(nn + '.' + m[2] + ' (no tgt for role ' + role + ')'); continue; }
+      mapped.push(nn + '.' + m[2] + ' → ' + roles.get(role) + ' (' + role + ')');
+      tgtGot.add(xNorm(roles.get(role)));
+    }
+    // target bones with skinning influence but no incoming track
+    const skinBones = new Set();
+    modelRoot.traverse(n => {
+      if (n.isSkinnedMesh && n.geometry && n.geometry.attributes.skinIndex){
+        const si = n.geometry.attributes.skinIndex.array;
+        const bones = n.skeleton ? n.skeleton.bones : null;
+        for (let i = 0; i < si.length; i++){
+          const b = bones ? bones[si[i]] : null;
+          if (b && b.name) skinBones.add(xNorm(b.name));
+        }
+      }
+    });
+    const tgtIdle = [...skinBones].filter(nb => !tgtGot.has(nb)).map(nb => dst.get(nb) || nb);
+    const qCount = clip0.tracks.filter(t => t.name.endsWith('.quaternion')).length;
+    return {clip: clip0.name, srcTracks: clip0.tracks.length, quats: qCount,
+      mapped: mapped.length, dropped, tgtIdle: [...new Set(tgtIdle)]};
+  },
+  // twist-bone anatomy: source twist hierarchy + motion, target twist hierarchy,
+  // and how the SMU's OWN native clips drive its twist bones relative to the arms
+  twistDiag: () => {
+    let s = (xState.srcEntry && xState.cache.get(xState.srcEntry.dir)) || null;
+    if (!s || !s.rest) for (const v of xState.cache.values()) if (v.rest){ s = v; break; }
+    if (!s || !s.rest || !tgtRest) return {err: 'load source+target first'};
+    const out = {src: {}, tgt: {}};
+    for (const nn of ['bip001lforetwist', 'bip001lforetwist1', 'bip001lforearm', 'bip001lupperarm']){
+      const e = s.rest.get(nn);
+      out.src[nn] = e ? {pn: e.pn, q: e.q.toArray().map(v => +v.toFixed(2))} : null;
+    }
+    for (const nn of ['clown001larm1_twist', 'clown001larm2_twist', 'clown001larm1', 'clown001larm2']){
+      const e = tgtRest.get(nn);
+      out.tgt[nn] = e ? {pn: e.pn, q: e.q.toArray().map(v => +v.toFixed(2))} : null;
+    }
+    // source foretwist motion spans in the current clip
+    const clip0 = s.clips.find(c => /bosselectro_run_left/.test(c.name)) || s.clips[0];
+    out.srcSpans = {};
+    for (const tr of clip0.tracks){
+      const m = tr.name.match(/^(bip001lforetwist\d?|bip001lupperarm|bip001lforearm)\.quaternion$/);
+      if (!m) continue;
+      const n = tr.values.length / 4;
+      let mx = 0;
+      const q0 = new THREE.Quaternion(tr.values[0], tr.values[1], tr.values[2], tr.values[3]);
+      for (let i = 0; i < n; i++){
+        _q.set(tr.values[i*4], tr.values[i*4+1], tr.values[i*4+2], tr.values[i*4+3]);
+        mx = Math.max(mx, THREE.MathUtils.radToDeg(q0.angleTo(_q)));
+      }
+      out.srcSpans[m[1]] = {keys: n, spanDeg: +mx.toFixed(1)};
+    }
+    // native clip relationship: twist world-delta vs arm world-delta
+    const nat = ownClips && ownClips.length ? ownClips.find(c => c.tracks.some(t => /larm2_twist\.quaternion/i.test(t.name))) : null;
+    if (!nat) return {...out, native: 'no native clip with arm2_twist'};
+    const qTrack = nn => {
+      for (const tr of nat.tracks){
+        const m = tr.name.match(/^(.*)\.quaternion$/);
+        if (m && xNorm(m[1]) === nn && tr.ValueTypeName === 'quaternion') return tr;
+      }
+      return null;
+    };
+    const wd = (nn, t) => chainDelta(nn, tgtRest, a => qTrack(a), t);
+    const armT = qTrack('clown001larm2'), twT = qTrack('clown001larm2_twist'),
+      tw1T = qTrack('clown001larm1_twist'), arm1T = qTrack('clown001larm1');
+    out.native = {clip: nat.name.slice(0, 30), samples: []};
+    if (armT && twT){
+      const times = armT.times;
+      for (let k = 0; k < 5; k++){
+        const t = times[Math.floor((k + 0.5) * times.length / 5)];
+        const ra = wd('clown001larm2', t), rt = wd('clown001larm2_twist', t);
+        const rel = ra.clone().invert().multiply(rt);
+        const relArm1 = wd('clown001larm1', t), relTw1 = wd('clown001larm1_twist', t);
+        const rel1 = relArm1.clone().invert().multiply(relTw1);
+        out.native.samples.push({t: +t.toFixed(2),
+          armDeg: +THREE.MathUtils.radToDeg(ra.angleTo(_IDQ)).toFixed(1),
+          twRelDeg: +THREE.MathUtils.radToDeg(rel.angleTo(_IDQ)).toFixed(1),
+          arm1Deg: +THREE.MathUtils.radToDeg(relArm1.angleTo(_IDQ)).toFixed(1),
+          tw1RelDeg: +THREE.MathUtils.radToDeg(rel1.angleTo(_IDQ)).toFixed(1)});
+      }
+    }
+    return out;
+  },
+  // where do the twist bones actually live, and do they exist scene-wide?
+  twistWhere: () => {
+    const out = {inRoot: [], outside: []};
+    const inRootNames = new Set();
+    modelRoot && modelRoot.traverse(n => { if (n.name) inRootNames.add(xNorm(n.name)); });
+    scene.traverse(n => {
+      if (!n.name || !/twist/i.test(n.name) || !n.isBone) return;
+      const chain = [];
+      let cur = n, g = 0;
+      while (cur && cur.parent && g++ < 6){ chain.push(cur.name + (cur.name === n.name ? '' : '')); cur = cur.parent; }
+      const rec = {name: n.name, up: chain.slice(0, 4).map(x => x), inModelRoot: inRootNames.has(xNorm(n.name)),
+        hasQuat: !!n.quaternion, pos: n.position.toArray().map(v => +v.toFixed(3))};
+      (rec.inModelRoot ? out.inRoot : out.outside).push(rec);
+    });
+    out.skeletons = [];
+    modelRoot && modelRoot.traverse(n => {
+      if (n.isSkinnedMesh && n.skeleton) out.skeletons.push({mesh: n.name.slice(0, 24),
+        bones: n.skeleton.bones.length,
+        twists: n.skeleton.bones.filter(b => /twist/i.test(b.name)).map(b => b.name)});
+    });
+    return out;
+  },
+  // resolve the pelvis off contradiction: local rest quats, off angle, and the
+  // two invariant forms at a few times of one clip
+  offDiag: () => {
+    let s = (xState.srcEntry && xState.cache.get(xState.srcEntry.dir)) || null;
+    if (!s || !s.rest) for (const v of xState.cache.values()) if (v.rest){ s = v; break; }
+    if (!s || !s.rest || !tgtRest) return {err: 'load first'};
+    const srest = s.rest;
+    const sq = srest.get('bip001pelvis'), tq = tgtRest.get('clown001pelvis');
+    const off = tq.q.clone().multiply(sq.q.clone().invert());
+    const out = {sqQ: sq.q.toArray().map(v => +v.toFixed(3)), tqQ: tq.q.toArray().map(v => +v.toFixed(3)),
+      offDeg: +THREE.MathUtils.radToDeg(off.angleTo(_IDQ)).toFixed(1)};
+    const clip0 = s.clips.find(c => /bosselectro_run_left/.test(c.name)) || s.clips[0];
+    const qTrack = nn => {
+      for (const tr of clip0.tracks){
+        const m = tr.name.match(/^(.*)\.quaternion$/);
+        if (m && xNorm(m[1]) === nn && tr.ValueTypeName === 'quaternion') return tr;
+      }
+      return null;
+    };
+    const {clip} = retargetClip(clip0, s);
+    const corr = nn => {
+      for (const tr of clip.tracks){
+        const m = tr.name.match(/^(.*)\.quaternion$/);
+        if (m && xNorm(m[1]) === nn) return tr;
+      }
+      return null;
+    };
+    const worldDelta = (nn, rest, qOf, t) => chainDelta(nn, rest, qOf, t);
+    const wd = worldDelta('bip001pelvis', srest, qTrack, 0.5);
+    const td = worldDelta('clown001pelvis', tgtRest, corr, 0.5);
+    out.t = 0.5;
+    out.tdVsWdDeg = +THREE.MathUtils.radToDeg(td.angleTo(wd)).toFixed(1);
+    out.tdVsOffWdDeg = +THREE.MathUtils.radToDeg(td.angleTo(_q.copy(off).multiply(wd))).toFixed(1);
+    out.wd = wd.toArray().map(v => +v.toFixed(2));
+    out.td = td.toArray().map(v => +v.toFixed(2));
+    // pinpoint: actual corrected pelvis value vs candidate compositions at a key time
+    const srcT = qTrack('bip001pelvis');
+    const t = srcT.times[Math.min(5, srcT.times.length - 1)];
+    const Lraw = evalQ(srcT, t);
+    const D = chainDelta('bip001pelvis', srest, qTrack, t);
+    const Ed = chainDelta('clown001pelvis', tgtRest, corr, t);
+    const actual = evalQ(corr('clown001pelvis'), t);
+    const cand = {
+      offDL: off.clone().multiply(D.clone().multiply(Lraw)),
+      DoffL: D.clone().multiply(off.clone().multiply(Lraw)),
+      DL: D.clone().multiply(Lraw),
+      Lraw: Lraw.clone()
+    };
+    out.tKey = +t.toFixed(3);
+    out.actual = actual.toArray().map(v => +v.toFixed(2));
+    out.candDeg = {};
+    for (const [k, cq] of Object.entries(cand))
+      out.candDeg[k] = +THREE.MathUtils.radToDeg(actual.angleTo(cq)).toFixed(1);
+    out.EdDeg = +THREE.MathUtils.radToDeg(Ed.angleTo(_IDQ)).toFixed(1);
+    out.DDeg = +THREE.MathUtils.radToDeg(D.angleTo(_IDQ)).toFixed(1);
+    return out;
+  },
+  // surgical dae diagnosis: same loader config, two URL forms (probe vs app)
+  daeProbe: url => new Promise(res => {
+    const events = [];
+    const mgr = new THREE.LoadingManager();
+    mgr.onLoad = () => events.push('mgr.onLoad');
+    mgr.onError = u => events.push('mgr.onError:' + u.slice(-40));
+    const ld = new ColladaLoader(mgr);
+    const t0 = performance.now();
+    const done = out => res(JSON.stringify({url: String(url).slice(-40), events: events.slice(0, 12), ms: Math.round(performance.now() - t0), out}));
+    const timer = setTimeout(() => done('TIMEOUT-30s'), 30000);
+    ld.load(url, c => { events.push('parsed:' + (c.scene ? c.scene.children.length : '?')); clearTimeout(timer); done('resolved'); },
+      ev => { if (ev.loaded) events.push('progress:' + ev.loaded); },
+      err => { events.push('loadError:' + (err.message || err)); clearTimeout(timer); done('rejected'); });
+  }),
+  daeProbeAppUrl: () => {
+    const e = MAN.models.find(m => m.dae && /Soria/i.test(m.dae));
+    if (!e) return JSON.stringify({err: 'entry not found'});
+    return JSON.stringify({dir: e.dir, dae: e.dae, full: e.dir + '/' + e.dae});
+  },
   unitDiag: () => {
     let s = (xState.srcEntry && xState.cache.get(xState.srcEntry.dir)) || null;
     if (!s || !s.rest) for (const v of xState.cache.values()) if (v.rest){ s = v; break; }
@@ -1447,7 +1689,9 @@ window.__ext = {
     const pairs = [['clown001pelvis','bip001pelvis'], ['clown001spine2','bip001spine1'],
       ['clown001larm1','bip001lupperarm'], ['clown001larm2','bip001lforearm'],
       ['clown001rarm2','bip001rforearm'], ['clown001lleg1','bip001lthigh'],
-      ['clown001lleg2','bip001lcalf'], ['clown001head','bip001head']];
+      ['clown001lleg2','bip001lcalf'], ['clown001head','bip001head'],
+      ['clown001larm2twist','bip001lforetwist'], ['clown001rarm2twist','bip001rforetwist'],
+      ['clown001larm3palm','bip001lhand'], ['clown001llegankle','bip001lfoot']];
     const worldDelta = (nn, rest, qOf, t) => {
       const ch = [nn];
       let cur = nn, g = 0;
@@ -1477,6 +1721,8 @@ window.__ext = {
       for (const [tn, sn] of pairs){
         const tCtr = corr.get(tn);
         if (!tCtr || !tgtRest.get(tn) || !srest.get(sn)) continue;
+        // worldDelta normalizes by each bone's own rest frame, so the local rest
+        // offset cancels exactly: target delta must equal the source delta
         for (const t of tCtr.times){
           const wd = worldDelta(sn, srest, a => sqT2.get(a), t);
           const td = worldDelta(tn, tgtRest, a => corr.get(a), t);
