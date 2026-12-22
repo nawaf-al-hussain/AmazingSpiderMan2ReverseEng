@@ -1,8 +1,7 @@
-# Extracted game assets are NOT committed (copyright; see README).
-assets/**
-!assets/README.md
-!assets/textures/verify_subset/**
-code/ghidra_project/**
+# Copyright policy: narrow commits (see README + the 2026-12-21 bulk-restore
+# precedent for decoded data layers: OBB records, decoded logic, soundpack,
+# and since 2026-12-22 the web-port kit under assets/web_textures/).
+code/ghidra_project/scratch*
 work/
 *.obb
 *.apk
