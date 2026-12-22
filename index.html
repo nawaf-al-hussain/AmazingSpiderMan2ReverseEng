@@ -237,15 +237,15 @@ function captureRest(root){
   root.updateMatrixWorld(true);
   root.traverse(n => {
     if (!n.name || !n.quaternion) return;
-    const wp = new THREE.Vector3(), wq = new THREE.Quaternion(), ws = new THREE.Vector3();
-    n.matrixWorld.decompose(wp, wq, ws);
+    const wp = new THREE.Vector3(), wq = new THREE.Quaternion(), wsc = new THREE.Vector3();
+    n.matrixWorld.decompose(wp, wq, wsc);
     let pq = null, pp = null, pn = null;
     if (n.parent){
       const pwp = new THREE.Vector3(), pwq = new THREE.Quaternion(), pws = new THREE.Vector3();
       n.parent.matrixWorld.decompose(pwp, pwq, pws);
       pq = pwq; pp = pwp; pn = xNorm(n.parent.name || '');
     }
-    map.set(xNorm(n.name), {q:n.quaternion.clone(), p:n.position.clone(), wq, wp, pq, pp, pn});
+    map.set(xNorm(n.name), {q:n.quaternion.clone(), p:n.position.clone(), wq, wp, pq, pp, pn, ws: wsc.x});
   });
   return map;
 }
@@ -592,6 +592,29 @@ function evalQ(tr, t){
   const r = itp.evaluate(t);
   return new THREE.Quaternion(r[0], r[1], r[2], r[3]);
 }
+function evalV(tr, t){
+  let itp = _itpCache.get(tr);
+  if (!itp){ itp = tr.createInterpolant(); _itpCache.set(tr, itp); }
+  const r = itp.evaluate(t);
+  return new THREE.Vector3(r[0], r[1], r[2]);
+}
+// compose a named bone chain's world pose (positions + rotations, scale-free —
+// caller applies the captured world scale separately). chain = [bone, parent,
+// ..., topmost]; walk top → down, animated nodes ride their track values.
+function composePose(chain, rest, qTracks, pTracks, t){
+  let P = null, Q = null;
+  for (let i = chain.length - 1; i >= 0; i--){
+    const ra = rest.get(chain[i]);
+    if (!ra) break;
+    const pt = pTracks && pTracks.get(chain[i]);
+    const lp = pt ? evalV(pt, t) : ra.p;
+    const qt = qTracks && qTracks.get(chain[i]);
+    const lq = qt ? evalQ(qt, t) : ra.q;
+    if (P === null){ P = lp.clone(); Q = lq.clone(); }
+    else { P.add(_v.copy(lp).applyQuaternion(Q)); Q.multiply(lq); }
+  }
+  return {p: P || new THREE.Vector3(), q: Q || new THREE.Quaternion()};
+}
 // world delta from rest accumulated down `name`'s parent chain (top → parent).
 // Animated ancestors contribute their track value (corrected one for the target
 // side), static ancestors just conjugate — this yields the parent's true world
@@ -631,6 +654,49 @@ function retargetClip(srcClip, srcInfo){
   }
   const corrected = new Map(); // normalized target bone -> its corrected track
   const qmaps = [];
+  // hips world-motion setup: biped rigs ride root motion on an ancestor (Bip001)
+  // while the pelvis's own position track is often constant — compose the hips'
+  // true world path from every animated node in its parent chain and transfer
+  // that (scaled, into the target hips' local frame) as one position track
+  let hips = null;
+  if (srest && trest){
+    let srcHips = (srcInfo && srcInfo.hipsSrc) || null;
+    if (!srcHips){
+      for (const tr of srcClip.tracks){
+        const m = tr.name.match(/^(.*)\.(position|quaternion)$/);
+        if (m && boneRole(m[1]) === 'hips'){ srcHips = xNorm(m[1]); break; }
+      }
+      if (srcHips && srcInfo) srcInfo.hipsSrc = srcHips; // remember across clips
+    }
+    const tHips = roles.get('hips');
+    if (srcHips && tHips){
+      const chain = [srcHips];
+      let cur = srcHips, g = 0;
+      while (cur && srest.get(cur) && srest.get(cur).pn && g++ < 24){
+        cur = srest.get(cur).pn;
+        if (chain.includes(cur)) break; // phantom parent cycle
+        chain.push(cur);
+      }
+      const sqH = srest.get(srcHips), tqH = trest.get(xNorm(tHips));
+      if (sqH && tqH && sqH.pq && tqH.pq){
+        const restPose = composePose(chain, srest, null, null, 0);
+        const posTracks = new Map();
+        let grid = null;
+        for (const tr of srcClip.tracks){
+          const m = tr.name.match(/^(.*)\.position$/);
+          if (!m) continue;
+          const nn = xNorm(m[1]);
+          if (chain.includes(nn)){
+            posTracks.set(nn, tr);
+            if (!grid || tr.times.length > grid.length) grid = tr.times;
+          }
+        }
+        if (grid) hips = {src: srcHips, tName: tHips, chain, restP: restPose.p,
+          Ru: sqH.wq.clone().multiply(restPose.q.clone().invert()), ws: sqH.ws || 1,
+          ratio, qInv: tqH.pq.clone().invert(), restLP: tqH.p, grid, posTracks};
+      }
+    }
+  }
   for (const tr of srcClip.tracks){
     const m = tr.name.match(/^(.*)\.(position|quaternion|scale)$/);
     if (!m) continue;
@@ -638,32 +704,23 @@ function retargetClip(srcClip, srcInfo){
     // 1) same-rig family: exact (or synonym) name match — copy all channels
     const key = dst.has(nn) ? nn : (xSyn.has(nn) && dst.has(xSyn.get(nn)) ? xSyn.get(nn) : null);
     if (key){
+      // same rig: every channel stays raw — disable the composed hips track
+      if (hips && m[2] === 'position' && hips.chain.includes(nn)) hips = null;
       const t2 = tr.clone(); t2.name = dst.get(key) + '.' + m[2];
       kept.push(t2); bound++;
       continue;
     }
+    // hips chain positions are consumed by the composed world-motion track below
+    if (hips && m[2] === 'position' && hips.chain.includes(nn)) continue;
     // 2) foreign rig: map via canonical roles
     const role = boneRole(m[1]);
     if (!role || !roles.has(role)) continue;
     const tName = roles.get(role);
     if (m[2] === 'quaternion') qmaps.push({tr, nn, tName});
-    else if (m[2] === 'position' && role === 'hips'){
+    else if (m[2] === 'position' && role === 'hips' && !hips){
+      // no rest data available: fall back to plain scaling of the raw values
       const t2 = tr.clone(); t2.name = tName + '.position';
-      const sq = srest && srest.get(nn);
-      const tq = trest && trest.get(xNorm(tName));
-      if (sq && tq && sq.pq && tq.pq){
-        // transfer the source hips' world-space motion (scaled) into the target
-        // hips' own local frame — rigs may store hips along different local axes
-        // (e.g. SMU's Z-along-body locals), so raw value scaling would displace it.
-        const restW = sq.wp, restLP = tq.p, qInv = tq.pq.clone().invert();
-        const v = t2.values;
-        for (let i = 0; i < v.length; i += 3){
-          _v.set(v[i], v[i+1], v[i+2]).applyQuaternion(sq.pq).add(sq.pp); // source world at t
-          _v.sub(restW).multiplyScalar(ratio);                            // scaled delta from rest
-          _v.applyQuaternion(qInv).add(restLP);                           // target local
-          v[i] = _v.x; v[i+1] = _v.y; v[i+2] = _v.z;
-        }
-      } else if (ratio !== 1){
+      if (ratio !== 1){
         const v = t2.values; for (let i = 0; i < v.length; i += 3){ v[i] *= ratio; v[i+1] *= ratio; v[i+2] *= ratio; }
       }
       kept.push(t2); bound++;
@@ -702,6 +759,21 @@ function retargetClip(srcClip, srcInfo){
     }
     corrected.set(xNorm(qm.tName), t2);
     kept.push(t2); bound++;
+  }
+  // synthesized hips world-motion track (see setup above): source chain pose
+  // delta from rest, scaled into the target's units and local frame
+  if (hips){
+    const vals = new Float32Array(hips.grid.length * 3);
+    for (let k = 0; k < hips.grid.length; k++){
+      const t = hips.grid[k];
+      const pose = composePose(hips.chain, srest, qTracks, hips.posTracks, t);
+      _v.copy(pose.p).sub(hips.restP).applyQuaternion(hips.Ru)
+        .multiplyScalar(hips.ws * hips.ratio);
+      _v.applyQuaternion(hips.qInv).add(hips.restLP);
+      vals[k*3] = _v.x; vals[k*3+1] = _v.y; vals[k*3+2] = _v.z;
+    }
+    kept.push(new THREE.VectorKeyframeTrack(hips.tName + '.position', hips.grid, vals));
+    bound++;
   }
   return {clip: new THREE.AnimationClip(`${srcClip.name} ⟶ ${xTargetLabel()}`, srcClip.duration, kept), bound, total: srcClip.tracks.length};
 }
@@ -964,7 +1036,8 @@ window.__ext = {
   // invariant check: for mapped pairs the retargeted target world delta from rest
   // must equal A × sourceWorldDelta × A⁻¹ (mesh-space motion transferred exactly)
   chainCheck: () => {
-    let s = null; for (const v of xState.cache.values()) if (v.rest){ s = v; break; }
+    let s = (xState.srcEntry && xState.cache.get(xState.srcEntry.dir)) || null;
+    if (!s || !s.rest) for (const v of xState.cache.values()) if (v.rest){ s = v; break; }
     if (!s || !tgtRest) return {err: 'load source+target first'};
     const clip0 = s.clips.find(c => /run/.test(c.name)) || s.clips[0];
     const {clip} = retargetClip(clip0, s);
@@ -1022,7 +1095,8 @@ window.__ext = {
   },
   // dump normalized parent chains for both rigs (walk debugging)
   chains: () => {
-    let s = null; for (const v of xState.cache.values()) if (v.rest){ s = v; break; }
+    let s = (xState.srcEntry && xState.cache.get(xState.srcEntry.dir)) || null;
+    if (!s || !s.rest) for (const v of xState.cache.values()) if (v.rest){ s = v; break; }
     if (!s || !tgtRest) return {err: 'load source+target first'};
     const walk = (nn, rest) => {
       const c = [nn]; let cur = nn, g = 0;
@@ -1044,7 +1118,8 @@ window.__ext = {
   },
   // component-level diagnosis for one pair at one key time
   debug1: () => {
-    let s = null; for (const v of xState.cache.values()) if (v.rest){ s = v; break; }
+    let s = (xState.srcEntry && xState.cache.get(xState.srcEntry.dir)) || null;
+    if (!s || !s.rest) for (const v of xState.cache.values()) if (v.rest){ s = v; break; }
     if (!s || !tgtRest) return {err: 'load first'};
     const clip0 = s.clips.find(c => /run/.test(c.name)) || s.clips[0];
     const {clip} = retargetClip(clip0, s);
@@ -1115,7 +1190,8 @@ window.__ext = {
   },
   // walk-vs-walk comparison + name-collision census
   debug2: () => {
-    let s = null; for (const v of xState.cache.values()) if (v.rest){ s = v; break; }
+    let s = (xState.srcEntry && xState.cache.get(xState.srcEntry.dir)) || null;
+    if (!s || !s.rest) for (const v of xState.cache.values()) if (v.rest){ s = v; break; }
     if (!s || !tgtRest) return {err: 'load first'};
     const countNames = root => {
       const m = new Map();
@@ -1175,7 +1251,8 @@ window.__ext = {
   // identity forensics: for each pair, at each key of its corrected track,
   // check TD ?= Tc⁻¹·Ed·L*, WD ?= Lc_rest⁻¹·D·L, and TD ?= WD
   debug3: () => {
-    let s = null; for (const v of xState.cache.values()) if (v.rest){ s = v; break; }
+    let s = (xState.srcEntry && xState.cache.get(xState.srcEntry.dir)) || null;
+    if (!s || !s.rest) for (const v of xState.cache.values()) if (v.rest){ s = v; break; }
     if (!s || !tgtRest) return {err: 'load first'};
     const clip0 = s.clips.find(c => /run/.test(c.name)) || s.clips[0];
     const {clip} = retargetClip(clip0, s);
@@ -1258,6 +1335,133 @@ window.__ext = {
       out[sn] = rows;
     }
     return out;
+  },
+  // where does the hip motion live? pelvis track vs animated ancestors (root motion)
+  hipsDiag: () => {
+    let s = (xState.srcEntry && xState.cache.get(xState.srcEntry.dir)) || null;
+    if (!s || !s.rest) for (const v of xState.cache.values()) if (v.rest){ s = v; break; }
+    if (!s || !tgtRest) return {err: 'load first'};
+    const clip0 = s.clips.find(c => /run_left/.test(c.name)) || s.clips[0];
+    const srest = s.rest;
+    const hipsSrc = 'bip001pelvis';
+    // ancestor chain of the source hips (cycle-guarded)
+    const chain = [hipsSrc];
+    let cur = hipsSrc, g = 0;
+    while (cur && srest.get(cur) && srest.get(cur).pn && g++ < 24){
+      cur = srest.get(cur).pn;
+      if (chain.includes(cur)) break;
+      chain.push(cur);
+    }
+    const pos = {}, quat = {};
+    for (const tr of clip0.tracks){
+      const m = tr.name.match(/^(.*)\.(position|quaternion)$/);
+      if (!m) continue;
+      const nn = xNorm(m[1]);
+      if (!chain.includes(nn)) continue;
+      const n = tr.values.length / (m[2] === 'position' ? 3 : 4);
+      const mins = [Infinity, Infinity, Infinity], maxs = [-Infinity, -Infinity, -Infinity];
+      const st = m[2] === 'position' ? 3 : 4;
+      for (let i = 0; i < n; i++) for (let c = 0; c < 3; c++){
+        const val = tr.values[i * st + c];
+        if (val < mins[c]) mins[c] = val;
+        if (val > maxs[c]) maxs[c] = val;
+      }
+      const rec = {keys: n, span: mins.map((v, c) => +(maxs[c] - v).toFixed(3)),
+        min: mins.map(v => +v.toFixed(2)), max: maxs.map(v => +v.toFixed(2))};
+      (m[2] === 'position' ? pos : quat)[nn] = rec;
+    }
+    // what did the current retarget produce for the target hips?
+    const {clip} = retargetClip(clip0, s);
+    const tp = clip.tracks.find(t => t.name === 'Clown001Pelvis.position');
+    let tgt = null;
+    if (tp){
+      const n = tp.values.length / 3;
+      const mins = [Infinity, Infinity, Infinity], maxs = [-Infinity, -Infinity, -Infinity];
+      for (let i = 0; i < n; i++) for (let c = 0; c < 3; c++){
+        const val = tp.values[i * 3 + c];
+        if (val < mins[c]) mins[c] = val;
+        if (val > maxs[c]) maxs[c] = val;
+      }
+      tgt = {keys: n, span: mins.map((v, c) => +(maxs[c] - v).toFixed(3))};
+    }
+    return {clip: clip0.name, srcChain: chain, srcPos: pos, srcQuat: quat, tgtPos: tgt};
+  },
+  // unit-scale forensics for the hips transfer
+  unitDiag: () => {
+    let s = (xState.srcEntry && xState.cache.get(xState.srcEntry.dir)) || null;
+    if (!s || !s.rest) for (const v of xState.cache.values()) if (v.rest){ s = v; break; }
+    if (!s || !tgtRest) return {err: 'load first'};
+    const r = s.rest;
+    const g = n => r.get(n);
+    const out = {srcHeight: +s.height.toFixed(3), tgtHeight: +modelHeight.toFixed(3),
+      ratio: +(modelHeight / s.height).toFixed(4)};
+    for (const n of ['bip001pelvis', 'bip001', 'spiderman', 'bindorigin']){
+      const e = g(n);
+      if (e) out[n] = {p: e.p.toArray().map(v => +v.toFixed(2)), wp: e.wp.toArray().map(v => +v.toFixed(2)),
+        pp: e.pp ? e.pp.toArray().map(v => +v.toFixed(2)) : null};
+    }
+    const tp = tgtRest.get('clown001pelvis');
+    out.tgtPelvis = tp ? {p: tp.p.toArray().map(v => +v.toFixed(3)), wp: tp.wp.toArray().map(v => +v.toFixed(3))} : null;
+    return out;
+  },
+  // sweep the world-delta invariant across ALL source clips; report the worst
+  sweep: () => {
+    let s = (xState.srcEntry && xState.cache.get(xState.srcEntry.dir)) || null;
+    if (!s || !s.rest) for (const v of xState.cache.values()) if (v.rest){ s = v; break; }
+    if (!s || !tgtRest) return {err: 'load first'};
+    const srest = s.rest;
+    const sqT = () => {
+      const m = new Map();
+      for (const tr of this_clip.tracks){
+        const mm = tr.name.match(/^(.*)\.quaternion$/);
+        if (mm && tr.ValueTypeName === 'quaternion') m.set(xNorm(mm[1]), tr);
+      }
+      return m;
+    };
+    const pairs = [['clown001pelvis','bip001pelvis'], ['clown001spine2','bip001spine1'],
+      ['clown001larm1','bip001lupperarm'], ['clown001larm2','bip001lforearm'],
+      ['clown001rarm2','bip001rforearm'], ['clown001lleg1','bip001lthigh'],
+      ['clown001lleg2','bip001lcalf'], ['clown001head','bip001head']];
+    const worldDelta = (nn, rest, qOf, t) => {
+      const ch = [nn];
+      let cur = nn, g = 0;
+      while (cur && rest.get(cur) && rest.get(cur).pn && g++ < 24){ cur = rest.get(cur).pn; ch.push(cur); }
+      let W = null;
+      for (let i = ch.length - 1; i >= 0; i--){
+        const ra = rest.get(ch[i]);
+        if (!ra) break;
+        const tr = qOf(ch[i]);
+        const la = tr ? evalQ(tr, t) : ra.q.clone();
+        W = ra.q.clone().invert().multiply(W || _IDQ).multiply(la);
+      }
+      return W || new THREE.Quaternion();
+    };
+    const res = [];
+    let this_clip = null;
+    for (const clip0 of s.clips){
+      this_clip = clip0;
+      const {clip} = retargetClip(clip0, s);
+      const corr = new Map();
+      for (const tr of clip.tracks){
+        const m = tr.name.match(/^(.*)\.quaternion$/);
+        if (m) corr.set(xNorm(m[1]), tr);
+      }
+      const sqT2 = sqT();
+      let worst = 0, worstPair = '';
+      for (const [tn, sn] of pairs){
+        const tCtr = corr.get(tn);
+        if (!tCtr || !tgtRest.get(tn) || !srest.get(sn)) continue;
+        for (const t of tCtr.times){
+          const wd = worldDelta(sn, srest, a => sqT2.get(a), t);
+          const td = worldDelta(tn, tgtRest, a => corr.get(a), t);
+          const ang = THREE.MathUtils.radToDeg(td.angleTo(wd));
+          if (ang > worst){ worst = ang; worstPair = sn; }
+        }
+      }
+      if (worst > 2) res.push({clip: clip0.name.slice(0, 40), worst: +worst.toFixed(1), pair: worstPair});
+    }
+    res.sort((a, b) => b.worst - a.worst);
+    return {checked: s.clips.length, bad: res.length, worst: res.slice(0, 12)};
   }
 };
 
