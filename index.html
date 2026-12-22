@@ -230,7 +230,8 @@ let grid = null, skelHelper = null, modelRoot = null, mixer = null, clipActions 
 let current = {entry:null, part:-1, activeClip:-1, playing:false, speed:1, loop:true};
 // retarget support: rest pose of the displayed model + its height (for hip-motion scaling)
 let tgtRest = null, modelHeight = 0;
-const _q = new THREE.Quaternion(), _v = new THREE.Vector3();
+const _q = new THREE.Quaternion(), _v = new THREE.Vector3(), _qs = new THREE.Quaternion();
+const _IDQ = new THREE.Quaternion(); // never mutated — identity fallback for chain walks
 function captureRest(root){
   const map = new Map();
   root.updateMatrixWorld(true);
@@ -238,13 +239,13 @@ function captureRest(root){
     if (!n.name || !n.quaternion) return;
     const wp = new THREE.Vector3(), wq = new THREE.Quaternion(), ws = new THREE.Vector3();
     n.matrixWorld.decompose(wp, wq, ws);
-    let pq = null, pp = null;
+    let pq = null, pp = null, pn = null;
     if (n.parent){
       const pwp = new THREE.Vector3(), pwq = new THREE.Quaternion(), pws = new THREE.Vector3();
       n.parent.matrixWorld.decompose(pwp, pwq, pws);
-      pq = pwq; pp = pwp;
+      pq = pwq; pp = pwp; pn = xNorm(n.parent.name || '');
     }
-    map.set(xNorm(n.name), {q:n.quaternion.clone(), p:n.position.clone(), wq, wp, pq, pp});
+    map.set(xNorm(n.name), {q:n.quaternion.clone(), p:n.position.clone(), wq, wp, pq, pp, pn});
   });
   return map;
 }
@@ -581,11 +582,55 @@ function restOffset(srcInfo, srcNorm, tgtName){
 }
 const xTargetLabel = () => extState.name ? extState.name : (current.entry ? current.entry.name : 'model');
 let lastBind = null;
+// sample a quaternion track at time t — via the track's OWN interpolant, i.e.
+// exactly what the mixer samples (game clips carry duplicate key times; a
+// hand-rolled binary search picks the wrong segment and breaks the math)
+const _itpCache = new WeakMap();
+function evalQ(tr, t){
+  let itp = _itpCache.get(tr);
+  if (!itp){ itp = tr.createInterpolant(); _itpCache.set(tr, itp); }
+  const r = itp.evaluate(t);
+  return new THREE.Quaternion(r[0], r[1], r[2], r[3]);
+}
+// world delta from rest accumulated down `name`'s parent chain (top → parent).
+// Animated ancestors contribute their track value (corrected one for the target
+// side), static ancestors just conjugate — this yields the parent's true world
+// delta from rest at time t, which local-frame deltas must ride through.
+function chainDelta(name, restMap, qTrackOf, t){
+  const chain = [];
+  let cur = xNorm(name), guard = 0;
+  while (guard++ < 24){
+    const ra = restMap.get(cur);
+    if (!ra || !ra.pn) break;          // top of the named hierarchy
+    cur = ra.pn;
+    if (chain.includes(cur)) break;    // phantom parent cycle (duplicate node names)
+    chain.push(cur);
+  }
+  let D = null;
+  for (let i = chain.length - 1; i >= 0; i--){
+    const ra = restMap.get(chain[i]);
+    if (!ra) break; // unknown ancestor — treat everything above as static
+    const tr = qTrackOf(chain[i]);
+    const la = tr ? evalQ(tr, t) : ra.q.clone();
+    D = ra.q.clone().invert().multiply(D || _IDQ).multiply(la);
+  }
+  return D || new THREE.Quaternion();
+}
 function retargetClip(srcClip, srcInfo){
   const dst = dstNameIndex();
   const roles = roleIndex();
   const ratio = (srcInfo && srcInfo.height && modelHeight) ? Math.min(100, Math.max(.01, modelHeight / srcInfo.height)) : 1;
+  const srest = (srcInfo && srcInfo.rest) || null, trest = tgtRest;
   const kept = []; let bound = 0;
+  // every source quaternion track, by normalized node name — chain walks need
+  // the whole animated hierarchy, not just mapped bones
+  const qTracks = new Map();
+  for (const tr of srcClip.tracks){
+    const m = tr.name.match(/^(.*)\.quaternion$/);
+    if (m && tr.ValueTypeName === 'quaternion') qTracks.set(xNorm(m[1]), tr);
+  }
+  const corrected = new Map(); // normalized target bone -> its corrected track
+  const qmaps = [];
   for (const tr of srcClip.tracks){
     const m = tr.name.match(/^(.*)\.(position|quaternion|scale)$/);
     if (!m) continue;
@@ -601,21 +646,11 @@ function retargetClip(srcClip, srcInfo){
     const role = boneRole(m[1]);
     if (!role || !roles.has(role)) continue;
     const tName = roles.get(role);
-    if (m[2] === 'quaternion'){
-      const t2 = tr.clone(); t2.name = tName + '.quaternion';
-      const off = restOffset(srcInfo, nn, tName);
-      if (off && tr.ValueTypeName === 'quaternion'){
-        const v = t2.values;
-        for (let i = 0; i < v.length; i += 4){
-          _q.set(v[i], v[i+1], v[i+2], v[i+3]).premultiply(off);
-          v[i] = _q.x; v[i+1] = _q.y; v[i+2] = _q.z; v[i+3] = _q.w;
-        }
-      }
-      kept.push(t2); bound++;
-    } else if (m[2] === 'position' && role === 'hips'){
+    if (m[2] === 'quaternion') qmaps.push({tr, nn, tName});
+    else if (m[2] === 'position' && role === 'hips'){
       const t2 = tr.clone(); t2.name = tName + '.position';
-      const sq = srcInfo && srcInfo.rest && srcInfo.rest.get(nn);
-      const tq = tgtRest && tgtRest.get(xNorm(tName));
+      const sq = srest && srest.get(nn);
+      const tq = trest && trest.get(xNorm(tName));
       if (sq && tq && sq.pq && tq.pq){
         // transfer the source hips' world-space motion (scaled) into the target
         // hips' own local frame — rigs may store hips along different local axes
@@ -633,6 +668,40 @@ function retargetClip(srcClip, srcInfo){
       }
       kept.push(t2); bound++;
     } // translations/scales of limb bones differ per rig — skipped
+  }
+  // parents before children: correction of a child rides its target ancestors'
+  // corrected world deltas, so process in target-chain-depth order
+  const tDepth = tn => { let d = 0, cur = xNorm(tn), g = 0;
+    while (cur && trest && trest.get(cur) && trest.get(cur).pn && g++ < 24){ cur = trest.get(cur).pn; d++; }
+    return d; };
+  qmaps.sort((a, b) => tDepth(a.tName) - tDepth(b.tName));
+  for (const qm of qmaps){
+    const t2 = qm.tr.clone(); t2.name = qm.tName + '.quaternion';
+    const off = restOffset(srcInfo, qm.nn, qm.tName);
+    if (off && trest && srest && qm.tr.ValueTypeName === 'quaternion'){
+      // exact transfer: L*(t) = Ed_parent(t)⁻¹ × off × D_parent(t) × L(t)
+      // D  = source parent chain's world delta from rest at t
+      // Ed = target parent chain's actual world delta from rest at t
+      // (the old plain `off × L` was exact only under static parents — with the
+      // SMU's 180°-flipped arm frames the cross-terms mirrored joint motion)
+      const v = t2.values, times = t2.times;
+      for (let k = 0; k < times.length; k++){
+        const i = k * 4;
+        _q.copy(evalQ(qm.tr, times[k]));
+        _q.premultiply(chainDelta(qm.nn, srest, nn => qTracks.get(nn), times[k]));
+        _q.premultiply(off);
+        _q.premultiply(chainDelta(qm.tName, trest, nn => corrected.get(nn), times[k]).invert());
+        _q.toArray(v, i);
+      }
+    } else if (off && qm.tr.ValueTypeName === 'quaternion'){
+      const v = t2.values;
+      for (let i = 0; i < v.length; i += 4){
+        _q.set(v[i], v[i+1], v[i+2], v[i+3]).premultiply(off);
+        v[i] = _q.x; v[i+1] = _q.y; v[i+2] = _q.z; v[i+3] = _q.w;
+      }
+    }
+    corrected.set(xNorm(qm.tName), t2);
+    kept.push(t2); bound++;
   }
   return {clip: new THREE.AnimationClip(`${srcClip.name} ⟶ ${xTargetLabel()}`, srcClip.duration, kept), bound, total: srcClip.tracks.length};
 }
@@ -869,7 +938,327 @@ window.__ext = {
       res(out);
     };
     requestAnimationFrame(cb);
-  })
+  }),
+  // world rest-orientation difference per mapped pair (target vs source rig):
+  // A = tgtWorldRest × srcWorldRest⁻¹ — angles reveal T-pose vs A-pose style mismatches
+  restDiff: () => {
+    const src = null;
+    for (const v of xState.cache.values()) if (v.rest){ var s = v; break; }
+    if (!s || !tgtRest) return {err: 'load source+target first'};
+    const pairs = [['clown001pelvis','bip001pelvis'], ['clown001spine1','bip001spine'],
+      ['clown001spine2','bip001spine1'], ['clown001spine3','bip001spine2'],
+      ['clown001ribcage','bip001spine2'], ['clown001larmcollarbone','bip001lclavicle'],
+      ['clown001larm1','bip001lupperarm'], ['clown001larm2','bip001lforearm'],
+      ['clown001rarm1','bip001rupperarm'], ['clown001lleg1','bip001lthigh'],
+      ['clown001lleg2','bip001lcalf'], ['clown001neck','bip001neck'], ['clown001head','bip001head']];
+    const out = {};
+    for (const [t, sn] of pairs){
+      const tq = tgtRest.get(t), sq = s.rest.get(sn);
+      if (!tq || !sq){ out[t] = 'missing'; continue; }
+      const A = tq.wq.clone().multiply(sq.wq.clone().invert());
+      const ang = THREE.MathUtils.radToDeg(2 * Math.acos(Math.min(1, Math.abs(A.w))));
+      out[sn] = {ang: +ang.toFixed(1), axis: [A.x, A.y, A.z].map(v => +v.toFixed(2))};
+    }
+    return out;
+  },
+  // invariant check: for mapped pairs the retargeted target world delta from rest
+  // must equal A × sourceWorldDelta × A⁻¹ (mesh-space motion transferred exactly)
+  chainCheck: () => {
+    let s = null; for (const v of xState.cache.values()) if (v.rest){ s = v; break; }
+    if (!s || !tgtRest) return {err: 'load source+target first'};
+    const clip0 = s.clips.find(c => /run/.test(c.name)) || s.clips[0];
+    const {clip} = retargetClip(clip0, s);
+    const corr = new Map();
+    for (const tr of clip.tracks){
+      const m = tr.name.match(/^(.*)\.quaternion$/);
+      if (m) corr.set(xNorm(m[1]), tr);
+    }
+    const srest = s.rest;
+    const sqTracks = new Map();
+    for (const tr of clip0.tracks){
+      const m = tr.name.match(/^(.*)\.quaternion$/);
+      if (m && tr.ValueTypeName === 'quaternion') sqTracks.set(xNorm(m[1]), tr);
+    }
+    // world delta from rest of ONE bone (its full chain, itself included)
+    // chain = [bone, parent, ..., topmost] — backward iteration = top-down ✓
+    const worldDelta = (nn, rest, qOf, t) => {
+      const chain = [nn];
+      let cur = nn, g = 0;
+      while (cur && rest.get(cur) && rest.get(cur).pn && g++ < 24){ cur = rest.get(cur).pn; chain.push(cur); }
+      let W = null;
+      for (let i = chain.length - 1; i >= 0; i--){
+        const a = chain[i];
+        const ra = rest.get(a);
+        if (!ra) break;
+        const tr = qOf(a);
+        const la = tr ? evalQ(tr, t) : ra.q.clone();
+        W = ra.q.clone().invert().multiply(W || _IDQ).multiply(la);
+      }
+      return W || new THREE.Quaternion();
+    };
+    const pairs = [['clown001pelvis','bip001pelvis'], ['clown001spine2','bip001spine1'],
+      ['clown001larmcollarbone','bip001lclavicle'], ['clown001larm1','bip001lupperarm'],
+      ['clown001larm2','bip001lforearm'], ['clown001rarm2','bip001rforearm'],
+      ['clown001lleg1','bip001lthigh'], ['clown001lleg2','bip001lcalf'],
+      ['clown001neck','bip001neck'], ['clown001head','bip001head']];
+    const out = {clip: clip.name, errs: {}};
+    const tol = 1.0; // degrees
+    for (const [tn, sn] of pairs){
+      const tCtr = corr.get(tn);
+      if (!tCtr || !tgtRest.get(tn) || !srest.get(sn)){ out.errs[sn] = 'missing'; continue; }
+      // left-hand world deltas: the exact retarget makes them IDENTICAL per pair
+      // (each bone rotates the same way relative to its own rest) — exactness
+      // holds at the corrected track's key times, so sample there
+      let worst = 0;
+      for (const t of tCtr.times){
+        const wd = worldDelta(sn, srest, a => sqTracks.get(a), t);
+        const td = worldDelta(tn, tgtRest, a => corr.get(a), t);
+        worst = Math.max(worst, THREE.MathUtils.radToDeg(td.angleTo(wd)));
+      }
+      out.errs[sn] = +worst.toFixed(2);
+    }
+    out.ok = Object.values(out.errs).every(v => typeof v !== 'number' || v <= tol);
+    return out;
+  },
+  // dump normalized parent chains for both rigs (walk debugging)
+  chains: () => {
+    let s = null; for (const v of xState.cache.values()) if (v.rest){ s = v; break; }
+    if (!s || !tgtRest) return {err: 'load source+target first'};
+    const walk = (nn, rest) => {
+      const c = [nn]; let cur = nn, g = 0;
+      while (cur && rest.get(cur) && rest.get(cur).pn && g++ < 24){ cur = rest.get(cur).pn; c.push(cur); }
+      return c;
+    };
+    const names = ['clown001pelvis', 'clown001spine2', 'clown001larmcollarbone', 'clown001larm1',
+      'clown001larm2', 'clown001lleg1', 'clown001lleg2', 'clown001neck', 'clown001head'];
+    const out = {};
+    for (const n of names){
+      out[n] = {tgt: walk(n, tgtRest), srcKnown: !!s.rest.get(n)};
+    }
+    out.srcBip = {};
+    for (const n of ['bip001pelvis', 'bip001spine', 'bip001spine1', 'bip001lclavicle',
+      'bip001lupperarm', 'bip001lforearm', 'bip001lthigh', 'bip001lcalf', 'bip001neck', 'bip001head']){
+      out.srcBip[n] = s.rest.get(n) ? walk(n, s.rest) : 'missing';
+    }
+    return out;
+  },
+  // component-level diagnosis for one pair at one key time
+  debug1: () => {
+    let s = null; for (const v of xState.cache.values()) if (v.rest){ s = v; break; }
+    if (!s || !tgtRest) return {err: 'load first'};
+    const clip0 = s.clips.find(c => /run/.test(c.name)) || s.clips[0];
+    const {clip} = retargetClip(clip0, s);
+    const corr = new Map();
+    for (const tr of clip.tracks){
+      const m = tr.name.match(/^(.*)\.quaternion$/);
+      if (m) corr.set(xNorm(m[1]), tr);
+    }
+    const srest = s.rest;
+    const sqT = new Map();
+    for (const tr of clip0.tracks){
+      const m = tr.name.match(/^(.*)\.quaternion$/);
+      if (m && tr.ValueTypeName === 'quaternion') sqT.set(xNorm(m[1]), tr);
+    }
+    // absolute world rotation (full chain, itself included; unnamed static roots = identity)
+    const absWorld = (nn, rest, qOf, t) => {
+      const chain = [];
+      let cur = nn, g = 0;
+      while (cur && rest.get(cur) && rest.get(cur).pn && g++ < 24){ cur = rest.get(cur).pn; chain.push(cur); }
+      chain.push(nn);
+      let W = null;
+      for (let i = chain.length - 1; i >= 0; i--){
+        const ra = rest.get(chain[i]);
+        if (!ra) return null;
+        const tr = qOf(chain[i]);
+        const la = tr ? evalQ(tr, t) : ra.q.clone();
+        W = (W || _IDQ).clone().multiply(la);
+      }
+      return W;
+    };
+    const deg = q => +THREE.MathUtils.radToDeg(q).toFixed(2);
+    const tn = 'clown001spine2', sn = 'bip001spine1';
+    const tCtr = corr.get(tn);
+    if (!tCtr) return {err: 'no corrected track for ' + tn};
+    const k = Math.min(5, tCtr.times.length - 1), t = tCtr.times[k];
+    const pn = tgtRest.get(tn) && tgtRest.get(tn).pn;
+    const spn = srest.get(sn) && srest.get(sn).pn;
+    const TWp = absWorld(pn, tgtRest, a => corr.get(a), t);        // target parent actual world
+    const Wc = absWorld(sn, srest, a => sqT.get(a), t);            // source bone actual world
+    const A = tgtRest.get(tn).wq.clone().multiply(srest.get(sn).wq.clone().invert());
+    const Lshould = TWp.clone().invert().multiply(A).multiply(Wc); // exact L* by definition
+    const Limpl = new THREE.Quaternion().fromArray(tCtr.values, k * 4);
+    // walk outputs vs directly composed parent deltas
+    const Dwalk = chainDelta(sn, srest, a => sqT.get(a), t);
+    const Wp = absWorld(spn, srest, a => sqT.get(a), t);
+    const Ddirect = srest.get(spn).wq.clone().invert().multiply(Wp);
+    const Ewalk = chainDelta(tn, tgtRest, a => corr.get(a), t);
+    const Edirect = tgtRest.get(pn).wq.clone().invert().multiply(TWp);
+    // rest sanity: rest-only composed chain vs captured world rest
+    const restSan = nn => {
+      const w = absWorld(nn, tgtRest, () => null, 0);
+      return w ? deg(w.angleTo(tgtRest.get(nn).wq)) : null;
+    };
+    const restSanS = nn => {
+      const w = absWorld(nn, srest, () => null, 0);
+      return w ? deg(w.angleTo(srest.get(nn).wq)) : null;
+    };
+    return {
+      t: +t.toFixed(3), parentTgt: pn, parentSrc: spn,
+      restSanTgt: restSan(tn), restSanSrc: restSanS(sn),
+      restSanTgtParent: restSan(pn), restSanSrcParent: restSanS(spn),
+      LimplVsLshouldDeg: deg(Limpl.angleTo(Lshould)),
+      DwalkVsDdirectDeg: deg(Dwalk.angleTo(Ddirect)),
+      EwalkVsEdirectDeg: deg(Ewalk.angleTo(Edirect)),
+      td: tgtRest.get(tn).wq.clone().invert().multiply(absWorld(tn, tgtRest, a => corr.get(a), t)).toArray().map(v => +v.toFixed(2)),
+      wd: srest.get(sn).wq.clone().invert().multiply(Wc).toArray().map(v => +v.toFixed(2))
+    };
+  },
+  // walk-vs-walk comparison + name-collision census
+  debug2: () => {
+    let s = null; for (const v of xState.cache.values()) if (v.rest){ s = v; break; }
+    if (!s || !tgtRest) return {err: 'load first'};
+    const countNames = root => {
+      const m = new Map();
+      root.traverse(n => { if (n.name){ const k = xNorm(n.name); m.set(k, (m.get(k) || 0) + 1); } });
+      const dups = {};
+      m.forEach((v, k) => { if (v > 1) dups[k] = v; });
+      return dups;
+    };
+    const clip0 = s.clips.find(c => /run/.test(c.name)) || s.clips[0];
+    const {clip} = retargetClip(clip0, s);
+    const corr = new Map();
+    for (const tr of clip.tracks){
+      const m = tr.name.match(/^(.*)\.quaternion$/);
+      if (m) corr.set(xNorm(m[1]), tr);
+    }
+    const srest = s.rest;
+    const sqT = new Map();
+    for (const tr of clip0.tracks){
+      const m = tr.name.match(/^(.*)\.quaternion$/);
+      if (m && tr.ValueTypeName === 'quaternion') sqT.set(xNorm(m[1]), tr);
+    }
+    const deg = q => +THREE.MathUtils.radToDeg(q).toFixed(2);
+    const parentDelta = (nn, rest, qOf, t) => {
+      const chain = [];
+      let cur = nn, g = 0;
+      while (cur && rest.get(cur) && rest.get(cur).pn && g++ < 24){ cur = rest.get(cur).pn; chain.push(cur); }
+      let W = null;
+      for (let i = chain.length - 1; i >= 0; i--){
+        const ra = rest.get(chain[i]);
+        if (!ra) break;
+        const tr = qOf(chain[i]);
+        const la = tr ? evalQ(tr, t) : ra.q.clone();
+        W = ra.q.clone().invert().multiply(W || _IDQ).multiply(la);
+      }
+      return W || new THREE.Quaternion();
+    };
+    const tn = 'clown001spine2', sn = 'bip001spine1';
+    const tCtr = corr.get(tn);
+    if (!tCtr) return {err: 'no track'};
+    const k = Math.min(5, tCtr.times.length - 1), t = tCtr.times[k];
+    const Dimpl = chainDelta(sn, srest, a => sqT.get(a), t);
+    const Dcheck = parentDelta(sn, srest, a => sqT.get(a), t);
+    const Eimpl = chainDelta(tn, tgtRest, a => corr.get(a), t);
+    const Echeck = parentDelta(tn, tgtRest, a => corr.get(a), t);
+    const off = restOffset(s, sn, 'Clown001Spine2');
+    const Lraw = evalQ(sqT.get(sn), t);
+    const Lshould = Echeck.clone().invert().multiply(off).multiply(Dcheck).multiply(Lraw);
+    const Limpl = new THREE.Quaternion().fromArray(tCtr.values, k * 4);
+    return {
+      tgtDups: countNames(modelRoot),
+      DimplVsDcheck: deg(Dimpl.angleTo(Dcheck)),
+      EimplVsEcheck: deg(Eimpl.angleTo(Echeck)),
+      LimplVsLshould: deg(Limpl.angleTo(Lshould)),
+      keyT: +t.toFixed(3), keys: tCtr.times.length
+    };
+  },
+  // identity forensics: for each pair, at each key of its corrected track,
+  // check TD ?= Tc⁻¹·Ed·L*, WD ?= Lc_rest⁻¹·D·L, and TD ?= WD
+  debug3: () => {
+    let s = null; for (const v of xState.cache.values()) if (v.rest){ s = v; break; }
+    if (!s || !tgtRest) return {err: 'load first'};
+    const clip0 = s.clips.find(c => /run/.test(c.name)) || s.clips[0];
+    const {clip} = retargetClip(clip0, s);
+    const corr = new Map();
+    for (const tr of clip.tracks){
+      const m = tr.name.match(/^(.*)\.quaternion$/);
+      if (m) corr.set(xNorm(m[1]), tr);
+    }
+    const srest = s.rest;
+    const sqT = new Map();
+    for (const tr of clip0.tracks){
+      const m = tr.name.match(/^(.*)\.quaternion$/);
+      if (m && tr.ValueTypeName === 'quaternion') sqT.set(xNorm(m[1]), tr);
+    }
+    const deg = q => +THREE.MathUtils.radToDeg(q).toFixed(2);
+    const pairs = [['clown001pelvis','bip001pelvis'], ['clown001spine2','bip001spine1'], ['clown001lleg1','bip001lthigh']];
+    const out = {};
+    for (const [tn, sn] of pairs){
+      const tCtr = corr.get(tn);
+      if (!tCtr) { out[tn] = 'notrack'; continue; }
+      const Tc = tgtRest.get(tn).q, Lc = srest.get(sn).q;
+      const rows = [];
+      for (let k = 0; k < tCtr.times.length; k += Math.max(1, Math.floor(tCtr.times.length / 4))){
+        const t = tCtr.times[k];
+        const Ed = chainDelta(tn, tgtRest, a => corr.get(a), t);
+        const D = chainDelta(sn, srest, a => sqT.get(a), t);
+        const Lstar = new THREE.Quaternion().fromArray(tCtr.values, k * 4);
+        const Lraw = evalQ(sqT.get(sn), t);
+        const off = restOffset(s, sn, roleIndex().get(boneRole(sn)) || tn);
+        const tdCheck = Tc.clone().invert().multiply(Ed).multiply(Lstar);
+        const wdCheck = Lc.clone().invert().multiply(D).multiply(Lraw);
+        // actual composed deltas via top-down named walks INCLUDING the node itself
+        const tdWalk = (() => {
+          const chain = [];
+          let cur = tn, g = 0;
+          while (cur && tgtRest.get(cur) && tgtRest.get(cur).pn && g++ < 24){ cur = tgtRest.get(cur).pn; chain.push(cur); }
+          chain.push(tn);
+          let W = null;
+          for (let i = chain.length - 1; i >= 0; i--){
+            const ra = tgtRest.get(chain[i]);
+            const tr = corr.get(chain[i]);
+            const la = tr ? evalQ(tr, t) : ra.q.clone();
+            W = ra.q.clone().invert().multiply(W || _IDQ).multiply(la);
+          }
+          return W;
+        })();
+        const wdWalk = (() => {
+          const chain = [];
+          let cur = sn, g = 0;
+          while (cur && srest.get(cur) && srest.get(cur).pn && g++ < 24){ cur = srest.get(cur).pn; chain.push(cur); }
+          chain.push(sn);
+          let W = null;
+          for (let i = chain.length - 1; i >= 0; i--){
+            const ra = srest.get(chain[i]);
+            const tr = sqT.get(chain[i]);
+            const la = tr ? evalQ(tr, t) : ra.q.clone();
+            W = ra.q.clone().invert().multiply(W || _IDQ).multiply(la);
+          }
+          return W;
+        })();
+        rows.push({
+          t: +t.toFixed(3),
+          EdChain: (() => {
+            const c = [];
+            let cur = tn, g = 0;
+            while (cur && tgtRest.get(cur) && tgtRest.get(cur).pn && g++ < 24){
+              cur = tgtRest.get(cur).pn;
+              c.push(cur + (corr.get(cur) ? '*' : ''));
+            }
+            return c;
+          })(),
+          EdAngle: deg(Ed.angleTo(_IDQ)),
+          DAngle: deg(D.angleTo(_IDQ)),
+          tdVsIdentity: deg(tdWalk.angleTo(tdCheck)),
+          wdVsIdentity: deg(wdWalk.angleTo(wdCheck)),
+          tdVsWd: deg(tdWalk.angleTo(wdWalk)),
+          LstarVsFormula: deg(Lstar.angleTo(Ed.clone().invert().multiply(off).multiply(D).multiply(Lraw)))
+        });
+      }
+      out[sn] = rows;
+    }
+    return out;
+  }
 };
 
 /* ---------- hash deep link ---------- */
