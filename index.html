@@ -81,6 +81,22 @@
   .xbadge.mid{background:rgba(255,176,32,.15);color:#ffb020}
   .xbadge.bad{background:rgba(226,54,54,.18);color:var(--acc2)}
   .xnote{margin:0 12px 8px;color:var(--txt2);font-size:10.5px;line-height:1.5}
+  /* external model loading */
+  .extwrap{border-top:1px dashed var(--line);margin-top:8px;padding:8px 0 4px}
+  .efile{display:inline-block;background:var(--bg3);border:1px solid var(--line);color:var(--txt);border-radius:8px;padding:7px 10px;font-size:12px;cursor:pointer;margin:0 12px 6px}
+  .efile:hover{border-color:var(--acc)}
+  .ehint{color:var(--txt2);font-size:10.5px;margin:0 12px 6px;line-height:1.5}
+  .ebadge{margin:0 12px 6px;font-family:var(--mono);font-size:11px;border-radius:8px;padding:4px 8px;background:rgba(62,207,111,.15);color:var(--ok);line-height:1.4}
+  .ebadge.noskel{background:rgba(255,176,32,.15);color:#ffb020}
+  .eguide{margin:4px 12px 8px;font-size:11px;line-height:1.6;color:var(--txt2)}
+  .eguide summary{cursor:pointer;color:var(--txt);font-size:11.5px;user-select:none}
+  .eguide summary:hover{color:var(--acc2)}
+  .eguide b{color:var(--txt)}
+  .eguide .mono{font-family:var(--mono);font-size:10.5px;background:var(--bg3);border-radius:4px;padding:0 4px}
+  .eguide table{border-collapse:collapse;margin:6px 0;width:100%}
+  .eguide td{border:1px solid var(--line);padding:3px 6px;vertical-align:top;font-size:10.5px}
+  .eguide ul{margin:4px 0 4px 16px}
+  #stage.drag::after{content:'⬇ drop model files — glb / gltf / fbx / dae / obj / zip';position:absolute;inset:10px;border:2px dashed var(--acc);border-radius:12px;display:flex;align-items:center;justify-content:center;color:var(--acc);font-size:14px;background:rgba(226,54,54,.08);z-index:4;pointer-events:none}
   ::-webkit-scrollbar{width:9px;height:9px}
   ::-webkit-scrollbar-thumb{background:var(--bg3);border-radius:5px}
   ::-webkit-scrollbar-thumb:hover{background:#2f2f3a}
@@ -142,6 +158,34 @@
         <select id="xSrc" disabled><option value="">— enable above, then pick a source —</option></select>
         <div id="xBind" class="xbadge" hidden></div>
         <div class="xnote">Retargets clips onto the current rig by bone name — all rigs share the Bip001 skeleton, so e.g. Black Cat's <span style="font-family:var(--mono)">walk_loop</span> can drive Spider-Man. Unmatched tracks (extra fingers, twists, helper bones) are skipped. Different proportions → expect some sliding or clipping.</div>
+        <div class="extwrap">
+          <div class="secT" style="padding-top:4px">External character (your own files)</div>
+          <input type="file" id="extFile" multiple accept=".glb,.gltf,.bin,.fbx,.dae,.obj,.mtl,.png,.jpg,.jpeg,.webp,.zip" hidden>
+          <button class="efile" id="bExt">📂 Load external model…</button>
+          <div class="ehint">…or drag &amp; drop files onto the viewport. <span style="font-family:var(--mono)">.zip</span> archives are opened automatically. The loaded character replaces the current model and can play <b>every</b> animation from all 73 rigs.</div>
+          <div class="ebadge" id="extBadge" hidden></div>
+          <details class="eguide">
+            <summary>❓ Which external models work — and what files to look for?</summary>
+            <div style="margin-top:6px">
+              <b>Rule of thumb: it needs a skeleton (bones) to animate.</b> Any rigged humanoid character can drive — or be driven by — this animation system. Un-rigged models can only be viewed statically.<br>
+              <table>
+                <tr><td><b>Works — use these</b></td><td><span class="mono">.glb</span> · <span class="mono">.gltf</span> (+ its <span class="mono">.bin</span> + texture files) · <span class="mono">.fbx</span> (embedded or separate textures) · <span class="mono">.dae</span> (Collada) — and <span class="mono">.zip</span> archives that contain any of these</td></tr>
+                <tr><td><b>Static only</b></td><td><span class="mono">.obj</span> (+ <span class="mono">.mtl</span>) — loads for viewing, but has no bones, so no animation</td></tr>
+                <tr><td><b>Convert first</b></td><td><span class="mono">.blend</span> → in Blender: File → Export → glTF 2.0 (<span class="mono">.glb</span>) · <span class="mono">.psk/.pskx</span>, <span class="mono">.3ds</span>, <span class="mono">.max</span>, <span class="mono">.ma/.mb</span> → convert to glTF/FBX first</td></tr>
+              </table>
+              <b>Bone auto-mapping</b> recognizes these rig conventions and connects them to the Bip001 animation set automatically:
+              <ul>
+                <li>3ds Max Biped — <span class="mono">Bip001_*</span>, <span class="mono">Bip01_*</span>, <span class="mono">Bip001LThigh…</span> (the native game rig — perfect match)</li>
+                <li>Mixamo — <span class="mono">mixamorig:*</span>, <span class="mono">Hips / Spine / LeftArm / RightUpLeg…</span></li>
+                <li>Unreal-style — <span class="mono">spine_01</span>, <span class="mono">upperarm_l</span>, <span class="mono">clavicle_r…</span></li>
+                <li>Generic left/right — <span class="mono">LeftForeArm</span>, <span class="mono">l_hand</span>, <span class="mono">FootR…</span></li>
+              </ul>
+              Fingers, twist and helper bones without a counterpart are skipped — that is fine. Rest-pose differences (T-pose vs A-pose) are compensated automatically, and hip motion is scaled to the loaded character's height.<br><br>
+              <b>Known limits:</b> foreign rigs animate in place (the game's forward root-motion isn't transferred), and very different proportions may cause some sliding/clipping.<br><br>
+              <b>Where to get models:</b> Models Resource and similar sites — choose downloads marked <i>rigged</i> / <i>with bones</i> and prefer <span class="mono">.glb/.gltf/.fbx/.dae</span> entries. Then just drop the zip or the files here.
+            </div>
+          </details>
+        </div>
       </div>
     </div>
     <div class="secT">Animations <span id="animCnt" style="text-transform:none"></span></div>
@@ -163,6 +207,9 @@ import {GLTFLoader} from 'three/addons/loaders/GLTFLoader.js';
 import {OBJLoader} from 'three/addons/loaders/OBJLoader.js';
 import {MTLLoader} from 'three/addons/loaders/MTLLoader.js';
 import {ColladaLoader} from 'three/addons/loaders/ColladaLoader.js';
+import {FBXLoader} from 'three/addons/loaders/FBXLoader.js';
+import {DRACOLoader} from 'three/addons/loaders/DRACOLoader.js';
+import {unzipSync} from 'three/addons/libs/fflate.module.js';
 
 const $ = id => document.getElementById(id);
 const ov = $('overlay'), ovMsg = $('ovMsg'), ovBar = $('ovBar');
@@ -181,6 +228,14 @@ const d1 = new THREE.DirectionalLight(0xffffff, 2.2); d1.position.set(3, 6, 4); 
 const d2 = new THREE.DirectionalLight(0x88aaff, .8); d2.position.set(-4, 2, -5); scene.add(d2);
 let grid = null, skelHelper = null, modelRoot = null, mixer = null, clipActions = [], ownClips = [];
 let current = {entry:null, part:-1, activeClip:-1, playing:false, speed:1, loop:true};
+// retarget support: rest pose of the displayed model + its height (for hip-motion scaling)
+let tgtRest = null, modelHeight = 0;
+const _q = new THREE.Quaternion();
+function captureRest(root){
+  const map = new Map();
+  root.traverse(n => { if (n.name && n.quaternion) map.set(xNorm(n.name), {q:n.quaternion.clone(), p:n.position.clone()}); });
+  return map;
+}
 
 function resize(){
   const w = $('stage').clientWidth, h = $('stage').clientHeight;
@@ -209,6 +264,7 @@ function clearModel(){
 function fitCamera(){
   const box = new THREE.Box3().setFromObject(modelRoot);
   const c = box.getCenter(new THREE.Vector3()), s = box.getSize(new THREE.Vector3());
+  modelHeight = s.y || Math.max(s.x, s.y, s.z) || 0;
   const r = Math.max(s.x, s.y, s.z) * .5 || 1;
   camera.position.copy(c).add(new THREE.Vector3(r*2.2, r*1.4, r*2.6));
   controls.target.copy(c);
@@ -220,6 +276,8 @@ function fitCamera(){
 
 /* ---------- loaders ---------- */
 const gltfLoader = new GLTFLoader();
+const draco = new DRACOLoader().setDecoderPath('https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/libs/draco/');
+gltfLoader.setDRACOLoader(draco);
 const objLoader = new OBJLoader();
 const daeLoader = new ColladaLoader();
 
@@ -236,6 +294,7 @@ async function loadPart(entry, gi){
     const gltf = await loadGLTF(entry.dir + '/' + g.path);
     clearModel();
     modelRoot = gltf.scene; scene.add(modelRoot);
+    tgtRest = captureRest(modelRoot);
     mixer = new THREE.AnimationMixer(modelRoot);
     clipActions = gltf.animations.map(c => mixer.clipAction(c));
     ownClips = gltf.animations;
@@ -266,6 +325,7 @@ async function loadStatic(entry){
       modelRoot = col.scene;
     }
     scene.add(modelRoot);
+    tgtRest = captureRest(modelRoot);
     fitCamera(); buildClipList([], []); ownClips = []; current.entry = entry; current.part = -1;
     applyToggles(); hideOv(); updateHash(entry, -1);
   } catch(e){ showError('Failed to load static model — '+e.message); }
@@ -353,11 +413,12 @@ function selectModel(m){
 }
 $('partSel').onchange = e => {
   const v = e.target.value;
+  if (!current.entry) return; // external model: nothing to switch
   if (v === 'static') loadStatic(current.entry); else loadPart(current.entry, +v);
 };
 function buildClipList(names, clips, external = false){
   const box = $('clips'); box.innerHTML = '';
-  $('animCnt').textContent = names.length ? `(${names.length})` + (external ? ` · from ${xState.srcEntry.name}` : '') : '';
+  $('animCnt').textContent = names.length ? `(${names.length})` + (external ? ` · from ${xState.srcLabel || 'external file'}` : '') : '';
   if (!names.length) { box.innerHTML = '<div id="empty">This part has no animation clips.</div>'; return; }
   names.forEach((nm, i) => {
     const el = document.createElement('div');
@@ -404,7 +465,7 @@ $('btnSidebar').onclick = () => { $('sidebar').classList.toggle('open'); $('anim
 $('btnAnims').onclick = () => { $('anims').classList.toggle('open'); $('sidebar').classList.remove('open'); };
 
 /* ---------- experimental: cross-model retarget ---------- */
-const xState = {on:false, srcEntry:null, clips:null, cache:new Map()};
+const xState = {on:false, srcEntry:null, clips:null, cache:new Map(), extSource:null, srcInfo:null};
 const xNorm = s => s.toLowerCase().replace(/[^a-z0-9]/g, '');
 // biped variants: source bone -> target synonym (normalized). Forearms in some
 // rigs are called ForeTwist on others; extend as needed.
@@ -413,33 +474,113 @@ const xSyn = new Map([
   ['bip001lforearm1', 'bip001lforetwist1'], ['bip001rforearm1', 'bip001rforetwist1'],
   ['bip001lcalf1', 'bip001lcalf'], ['bip001rcalf1', 'bip001rcalf'],
 ]);
+// canonical humanoid bone roles — lets foreign rigs (Mixamo, Unreal-style,
+// generic Left/Right) drive the Bip001 animation set. Both source tracks and
+// target bones are reduced to the same role vocabulary.
+const XPREFIX = ['mixamorig', 'bip001', 'bip01', 'bip', 'jbipc', 'jbip', 'vrmc', 'def'];
+const SIDE_STEMS = /^(clavicle|shoulder|upperarm|uparm|arm|forearm|lowerarm|hand|thigh|upleg|leg|calf|shin|foot|toe|toebase|ball)\d*$/;
+function stemRole(s){
+  if (/^(hips|pelvis)$/.test(s)) return 'hips';
+  let m;
+  if ((m = s.match(/^spine(\d*)$/))){
+    const d = m[1];
+    if (d === '') return 'spine';
+    if (d.length >= 2){ const i = +d; return i <= 1 ? 'spine' : i === 2 ? 'spine1' : 'chest'; } // UE spine_01…
+    return ['spine', 'spine1', 'chest'][+d] || 'chest';                                        // biped Spine1…
+  }
+  if (/^neck\d*$/.test(s)) return 'neck';
+  if (/^head$/.test(s)) return 'head';
+  if (/^(clavicle|shoulder)\d*$/.test(s)) return 'clav';
+  if (/^(upperarm|uparm)\d*$/.test(s)) return 'uparm';
+  if (/^arm\d*$/.test(s)) return 'uparm';
+  if (/^(forearm|lowerarm)\d*$/.test(s)) return 'forearm';
+  if (/^hand\d*$/.test(s)) return 'hand';
+  if (/^(thigh|upleg)\d*$/.test(s)) return 'thigh';
+  if (/^(leg|calf|shin)\d*$/.test(s)) return 'calf';
+  if (/^foot\d*$/.test(s)) return 'foot';
+  if (/^(toe|ball)\d*$|^toebase$/.test(s)) return 'toe';
+  return null;
+}
+function boneRole(name){
+  let n = xNorm(name);
+  for (const p of XPREFIX) if (n.startsWith(p) && n.length > p.length){ n = n.slice(p.length); break; }
+  if (!n || n === 'footsteps') return null;
+  let m = n.match(/^(l|r)finger(\d)(\d?)$/);
+  if (m) return 'f_' + m[1] + m[2] + m[3];
+  let side = null, s = n;
+  if ((m = n.match(/^(l|r)(.+)$/)) && SIDE_STEMS.test(m[2])){ side = m[1]; s = m[2]; }
+  else if (/left/.test(n)){ side = 'l'; s = n.replace(/left/g, ''); }
+  else if (/right/.test(n)){ side = 'r'; s = n.replace(/right/g, ''); }
+  else if ((m = n.match(/^(.+?)(l|r)$/)) && SIDE_STEMS.test(m[1])){ side = m[2]; s = m[1]; }
+  const r = stemRole(s);
+  return r ? (side ? side + '_' + r : r) : null;
+}
 function dstNameIndex(){
   const map = new Map();
   modelRoot && modelRoot.traverse(n => { if (n.name) map.set(xNorm(n.name), n.name); });
   return map;
 }
-function retargetClip(srcClip){
+function roleIndex(){
+  const map = new Map();
+  modelRoot && modelRoot.traverse(n => { if (n.name){ const r = boneRole(n.name); if (r && !map.has(r)) map.set(r, n.name); } });
+  return map;
+}
+// rotation offset between the two rigs' rest poses (local space) — applied to
+// every keyframe so a T-pose rig can play an A-pose rig's clip correctly.
+function restOffset(srcInfo, srcNorm, tgtName){
+  if (!srcInfo || !srcInfo.rest || !tgtRest) return null;
+  const sq = srcInfo.rest.get(srcNorm), tq = tgtRest.get(xNorm(tgtName));
+  if (!sq || !tq) return null;
+  return tq.q.clone().multiply(sq.q.clone().invert());
+}
+const xTargetLabel = () => extState.name ? extState.name : (current.entry ? current.entry.name : 'model');
+let lastBind = null;
+function retargetClip(srcClip, srcInfo){
   const dst = dstNameIndex();
+  const roles = roleIndex();
+  const ratio = (srcInfo && srcInfo.height && modelHeight) ? Math.min(100, Math.max(.01, modelHeight / srcInfo.height)) : 1;
   const kept = []; let bound = 0;
   for (const tr of srcClip.tracks){
     const m = tr.name.match(/^(.*)\.(position|quaternion|scale)$/);
     if (!m) continue;
     const nn = xNorm(m[1]);
+    // 1) same-rig family: exact (or synonym) name match — copy all channels
     const key = dst.has(nn) ? nn : (xSyn.has(nn) && dst.has(xSyn.get(nn)) ? xSyn.get(nn) : null);
     if (key){
-      const t2 = tr.clone();
-      t2.name = dst.get(key) + '.' + m[2];
+      const t2 = tr.clone(); t2.name = dst.get(key) + '.' + m[2];
       kept.push(t2); bound++;
+      continue;
     }
+    // 2) foreign rig: map via canonical roles
+    const role = boneRole(m[1]);
+    if (!role || !roles.has(role)) continue;
+    const tName = roles.get(role);
+    if (m[2] === 'quaternion'){
+      const t2 = tr.clone(); t2.name = tName + '.quaternion';
+      const off = restOffset(srcInfo, nn, tName);
+      if (off && tr.ValueTypeName === 'quaternion'){
+        const v = t2.values;
+        for (let i = 0; i < v.length; i += 4){
+          _q.set(v[i], v[i+1], v[i+2], v[i+3]).premultiply(off);
+          v[i] = _q.x; v[i+1] = _q.y; v[i+2] = _q.z; v[i+3] = _q.w;
+        }
+      }
+      kept.push(t2); bound++;
+    } else if (m[2] === 'position' && role === 'hips'){
+      const t2 = tr.clone(); t2.name = tName + '.position';
+      if (ratio !== 1){ const v = t2.values; for (let i = 0; i < v.length; i += 3){ v[i] *= ratio; v[i+1] *= ratio; v[i+2] *= ratio; } }
+      kept.push(t2); bound++;
+    } // translations/scales of limb bones differ per rig — skipped
   }
-  return {clip: new THREE.AnimationClip(`${srcClip.name} ⟶ ${current.entry.name}`, srcClip.duration, kept), bound, total: srcClip.tracks.length};
+  return {clip: new THREE.AnimationClip(`${srcClip.name} ⟶ ${xTargetLabel()}`, srcClip.duration, kept), bound, total: srcClip.tracks.length};
 }
 async function xLoadSource(entry){
   if (xState.cache.has(entry.dir)) return xState.cache.get(entry.dir);
   showOv('Loading animations from ' + entry.name + '…');
   const g = await loadGLTF(entry.dir + '/' + entry.gltfs[0].path);
+  const box = new THREE.Box3().setFromObject(g.scene);
+  const data = {clips: g.animations, names: entry.gltfs[0].anims, rest: captureRest(g.scene), height: (box.max.y - box.min.y) || 0};
   hideOv();
-  const data = {clips: g.animations, names: entry.gltfs[0].anims};
   xState.cache.set(entry.dir, data);
   disposeTree(g.scene); // discard source mesh — we only keep the clips
   return data;
@@ -452,7 +593,7 @@ function showBind(b, total){
 }
 async function xPlayClip(i){
   if (!mixer || !modelRoot || !xState.clips || !xState.clips[i]) return;
-  const {clip, bound, total} = retargetClip(xState.clips[i]);
+  const {clip, bound, total} = retargetClip(xState.clips[i], xState.srcInfo);
   mixer.stopAllAction();
   const a = mixer.clipAction(clip);
   a.reset().setEffectiveWeight(1)
@@ -461,10 +602,17 @@ async function xPlayClip(i){
   current.activeClip = i; current.playing = true; current.xAction = a; setPlayBtn(true);
   mixer.timeScale = current.speed;
   markClips();
+  lastBind = {bound, total};
   showBind(bound, total);
 }
 function buildXSrcOptions(){
   const s = $('xSrc'); s.innerHTML = '<option value="">— pick source model —</option>';
+  if (xState.extSource){
+    const og = document.createElement('optgroup'); og.label = 'External file';
+    const o = document.createElement('option');
+    o.value = 'ext:'; o.textContent = `${xState.extSource.name} (${xState.extSource.clips.length} clips)`;
+    og.appendChild(o); s.appendChild(og);
+  }
   MAN.categories.forEach(c => {
     const items = MAN.models.filter(m => m.category === c.name && m.gltfs.length && m.gltfs[0].anims.length);
     if (!items.length) return;
@@ -488,23 +636,134 @@ $('xCross').onchange = e => {
   if (!xState.on){
     xState.clips = null; $('xBind').hidden = true; $('xSrc').value = '';
     // restore the model's own clip list
-    if (current.entry && current.part >= 0 && current.entry.gltfs[current.part])
-      buildClipList(current.entry.gltfs[current.part].anims, ownClips);
-    else if (current.entry) buildClipList([], []);
-    if (mixer && ownClips.length) playClip(0);
+      if (current.entry && current.part >= 0 && current.entry.gltfs[current.part])
+        buildClipList(current.entry.gltfs[current.part].anims, ownClips);
+      else if (current.entry) buildClipList([], []);
+      else buildClipList(ownClips.map(c => c.name), ownClips); // external target
+      if (mixer && ownClips.length) playClip(0);
   }
 };
 $('xSrc').onchange = async e => {
   const nm = e.target.value; if (!nm || !xState.on) return;
+  if (nm === 'ext:'){
+    if (!xState.extSource) return;
+    xState.srcEntry = null; xState.srcLabel = xState.extSource.name;
+    xState.clips = xState.extSource.clips;
+    xState.srcInfo = {rest: xState.extSource.rest, height: xState.extSource.height};
+    buildClipList(xState.clips.map(c => c.name), xState.clips, true);
+    if (xState.clips.length) xPlayClip(0);
+    return;
+  }
   const entry = MAN.models.find(m => m.name === nm);
   if (!entry) return;
   xState.srcEntry = entry;
   try {
     const data = await xLoadSource(entry);
     xState.clips = data.clips;
+    xState.srcLabel = entry.name;
+    xState.srcInfo = {rest: data.rest, height: data.height};
     buildClipList(data.names, data.clips, true);
     if (data.clips.length) xPlayClip(0);
   } catch(err){ showError('Failed to load source animations — ' + err.message); }
+};
+
+/* ---------- external model loading ---------- */
+const extState = {name:null};
+function makeManager(blobs){
+  const mgr = new THREE.LoadingManager();
+  mgr.setURLModifier(url => {
+    const clean = decodeURIComponent(url.replace(/^blob:.*\//, '')).split(/[?#]/)[0].split(/[\/\\]/).pop().toLowerCase();
+    return blobs.get(clean) || url;
+  });
+  return mgr;
+}
+function setExternalModel(root, clips, name){
+  clearModel();
+  modelRoot = root; scene.add(modelRoot);
+  extState.name = name; tgtRest = captureRest(modelRoot);
+  mixer = new THREE.AnimationMixer(modelRoot);
+  clipActions = clips.map(c => mixer.clipAction(c)); ownClips = clips;
+  fitCamera(); applyToggles();
+  current.entry = null; current.part = -1; current.activeClip = -1;
+  const ps = $('partSel'); ps.innerHTML = '';
+  const o = document.createElement('option'); o.value = 'ext'; o.textContent = 'External: ' + name; ps.appendChild(o);
+  document.querySelectorAll('.model.active').forEach(el => el.classList.remove('active'));
+  buildClipList(clips.map(c => c.name), clips);
+  let hasSkel = false;
+  root.traverse(n => { if (n.isBone || n.isSkinnedMesh) hasSkel = true; });
+  const el = $('extBadge'); el.hidden = false;
+  el.className = 'ebadge' + (hasSkel ? '' : ' noskel');
+  el.textContent = '✓ ' + name
+    + (clips.length ? ` · ${clips.length} own clips` : ' · no own clips — pick a source model below')
+    + (hasSkel ? '' : ' · no skeleton — static only');
+  if (clips.length){ xState.extSource = {name, clips, rest: tgtRest, height: modelHeight}; buildXSrcOptions(); }
+  if (!clips.length && !xState.on){ xState.on = true; $('xCross').checked = true; $('xSrc').disabled = false; }
+  history.replaceState(null, '', '#external');
+}
+async function loadExternalFromBlob(modelKey, blobs){
+  const ext = modelKey.split('.').pop();
+  const url = blobs.get(modelKey);
+  if (!url){ showError('Internal: model blob missing'); return; }
+  const mgr = makeManager(blobs);
+  showOv('Loading ' + modelKey + '…'); ov.querySelector('.spin').style.display = '';
+  try{
+    let root, clips = [];
+    if (ext === 'glb' || ext === 'gltf'){
+      const g = await new GLTFLoader(mgr).setDRACOLoader(draco).loadAsync(url);
+      root = g.scene; clips = g.animations || [];
+    } else if (ext === 'fbx'){
+      root = await new FBXLoader(mgr).loadAsync(url);
+      clips = root.animations || [];
+    } else if (ext === 'dae'){
+      const c = await new ColladaLoader(mgr).loadAsync(url);
+      root = c.scene; clips = c.scene.animations || [];
+    } else if (ext === 'obj'){
+      root = await new OBJLoader(mgr).loadAsync(url);
+    } else throw new Error('unsupported format .' + ext);
+    setExternalModel(root, clips, modelKey);
+    for (const u of blobs.values()) setTimeout(() => URL.revokeObjectURL(u), 60000);
+    hideOv();
+  } catch(e){ showError('Could not load external model — ' + e.message); hideOv(); }
+}
+async function loadExternalFiles(fileList){
+  const files = [...fileList]; if (!files.length) return;
+  showOv('Reading ' + files.length + ' file(s)…'); ov.querySelector('.spin').style.display = '';
+  try{
+    const blobs = new Map();
+    for (const f of files) blobs.set(f.name.toLowerCase(), URL.createObjectURL(f));
+    const zip = files.find(f => /\.zip$/i.test(f.name));
+    if (zip){
+      const entries = unzipSync(new Uint8Array(await zip.arrayBuffer()));
+      for (const [nm, data] of Object.entries(entries))
+        if (!nm.includes('__MACOSX') && !nm.endsWith('/'))
+          blobs.set(nm.split('/').pop().toLowerCase(), URL.createObjectURL(new Blob([data])));
+    }
+    let model = null;
+    for (const e of ['glb', 'gltf', 'fbx', 'dae', 'obj']){
+      model = [...blobs.keys()].find(k => k.endsWith('.' + e) && !k.includes('__macosx'));
+      if (model) break;
+    }
+    if (!model){ showError('No model file found — need .glb / .gltf / .fbx / .dae / .obj (a .zip is opened automatically)'); hideOv(); return; }
+    await loadExternalFromBlob(model, blobs);
+  } catch(e){ showError('Could not read files — ' + e.message); hideOv(); }
+}
+$('bExt').onclick = () => $('extFile').click();
+$('extFile').onchange = e => { loadExternalFiles(e.target.files); e.target.value = ''; };
+['dragover', 'dragenter'].forEach(ev => $('stage').addEventListener(ev, e => { e.preventDefault(); $('stage').classList.add('drag'); }));
+$('stage').addEventListener('dragleave', e => { if (e.target === $('stage')) $('stage').classList.remove('drag'); });
+$('stage').addEventListener('drop', e => {
+  e.preventDefault(); $('stage').classList.remove('drag');
+  if (e.dataTransfer && e.dataTransfer.files.length) loadExternalFiles(e.dataTransfer.files);
+});
+// test/debug hook: load an external model from URLs (used by automated checks)
+window.__ext = {
+  load: async manifest => {
+    const blobs = new Map(Object.entries(manifest.files).map(([k, v]) => [k.toLowerCase(), v]));
+    await loadExternalFromBlob(manifest.model.toLowerCase(), blobs);
+  },
+  bind: () => lastBind,
+  boneRole: n => boneRole(n),
+  roles: () => { const m = roleIndex(); const out = {}; m.forEach((v, k) => out[k] = v); return out; }
 };
 
 /* ---------- hash deep link ---------- */
@@ -540,7 +799,8 @@ async function fromHash(){
     $('stats').textContent = `${MAN.stats.models} models · ${MAN.stats.totalAnimations.toLocaleString()} animation clips · ${MAN.stats.gltfModels} rigged`;
     buildTree();
     buildXSrcOptions();
-    if (!(await fromHash())) {
+    if (location.hash === '#external') { hideOv(); }
+    else if (!(await fromHash())) {
       // default: Spider-Man
       selectModel(MAN.models.find(m => m.name === 'Spider-Man'));
     }
