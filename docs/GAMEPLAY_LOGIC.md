@@ -49,8 +49,8 @@ Ghidra headless was unavailable in the original sandbox; the capstone (ARMv7/Thu
 
 ## 7. Open questions
 
-- Exact .graphml binary node schema (fields decode as `(u32 len, name)` records with int/float/string payloads — schema partially mapped in `code/mono_dump/graphml_behavior_strings.txt`). **2026-12-22 progress:** numeric payloads extracted corpus-wide with heuristic nearest-name attribution (`port_data/graphml_payloads.json`: 43,126 plausible f32 fields across 427 graphs, 16,958 anchors; `MC.graphml` carries 247 f32, 65 swing-attributed — `-1.0` sentinels and sub-millisecond timer-scale constants dominate the swing block). The exact node/field boundaries remain **[I]**.
-- `.lvc` full schema (header `TCID…` sections; string tables readable, binary tables not fully mapped).
-- crc32 slot semantics in the OBB container (docs/OBB_FORMAT.md §5).
-- `.bdae` **mesh/anim chunk schemas** — the container and the shader-technique chunk layout are closed (`port_data/bdae_schema.json`: section table `(u32 flags, u32 offset)` at +0x14, uniform 4-chunk shader layout); the mesh/clip payload chunks of `spiderman_anim.bdae` (2,183 sections) remain **[I]**.
+- Exact .graphml binary node schema — **framing layer PROVEN 2026-12-22** (`port_data/graphml_frames.json`: header `[u32][1][0][0]` + strictly alternating (len,name)/typed-block stream, byte-exact on 318/427 graphs, 26-root include map; numeric payloads with heuristic attribution in `graphml_payloads.json`, 43,126 f32). Field-level semantics (node ids vs edge types vs tunables) remain **[I]**.
+- `.lvc` full schema — header field-mapped (`port_data/lvc_sections.json`: TCID magic, per-file ids at +4..+11, unit-scale vector at +52; string tables readable); binary tables beyond strings **[I]**.
+- crc32 slot semantics in the OBB container — **BLOCKED 2026-12-22**: original container bytes not retained (dlvr.sh bundle expired); unblocks on re-acquiring a `main.*.obb` of the same build (docs/OBB_FORMAT.md §5).
+- `.bdae` **mesh/anim inner-record schema** — container refined (`port_data/bdae_anim_census.json`): big game containers carry only **4-5 outer chunks** (same 24/9/BIG/1 layout family as the shader `.bdae`); the declared section count (e.g. 2,183 for `spiderman_anim.bdae`) is the **inner record count** of the payload chunk. Inner-record schemas remain **[I]**.
 - `.vxn` audio containers (the soundpack payloads themselves are Musepack SV8 and are catalogued in `port_data/../assets/web_audio_kit/audio_catalog.json`); `.nav` vertex schema.

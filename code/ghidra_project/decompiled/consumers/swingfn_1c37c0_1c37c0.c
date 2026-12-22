@@ -1,0 +1,95 @@
+// libtasm2.so swingfn_1c37c0 @ 0x1c37c0
+
+void swingfn_1c37c0(undefined4 param_1,undefined1 param_2,undefined1 param_3,int param_4)
+
+{
+  undefined1 uVar1;
+  undefined1 uVar2;
+  undefined1 uVar3;
+  undefined1 uVar4;
+  undefined1 uVar5;
+  undefined1 uVar6;
+  undefined1 uVar7;
+  undefined1 unaff_r4;
+  undefined1 unaff_r5;
+  undefined1 unaff_r6;
+  undefined1 unaff_r7;
+  undefined1 unaff_r8;
+  undefined1 unaff_r10;
+  undefined1 unaff_r11;
+  undefined1 in_r12;
+  
+  uVar1 = *(undefined1 *)(param_4 + 0x36);
+  *(undefined1 *)(param_4 + 0x28) = unaff_r5;
+  *(undefined1 *)(param_4 + 0x2a) = unaff_r4;
+  uVar2 = *(undefined1 *)(param_4 + 0x3a);
+  *(undefined1 *)(param_4 + 0x29) = in_r12;
+  *(undefined1 *)(param_4 + 0x2f) = param_2;
+  uVar3 = *(undefined1 *)(param_4 + 0x3f);
+  uVar4 = *(undefined1 *)(param_4 + 0x3d);
+  *(undefined1 *)(param_4 + 0x32) = unaff_r8;
+  *(undefined1 *)(param_4 + 0x31) = unaff_r7;
+  uVar5 = *(undefined1 *)(param_4 + 0x3b);
+  *(undefined1 *)(param_4 + 0x34) = unaff_r6;
+  *(undefined1 *)(param_4 + 0x37) = unaff_r10;
+  *(undefined1 *)(param_4 + 0x36) = unaff_r11;
+  uVar6 = *(undefined1 *)(param_4 + 0x43);
+  *(undefined1 *)(param_4 + 0x35) = uVar1;
+  uVar1 = *(undefined1 *)(param_4 + 0x42);
+  *(undefined1 *)(param_4 + 0x3b) = *(undefined1 *)(param_4 + 0x38);
+  *(undefined1 *)(param_4 + 0x3d) = param_3;
+  *(undefined1 *)(param_4 + 0x38) = uVar5;
+  *(undefined1 *)(param_4 + 0x43) = *(undefined1 *)(param_4 + 0x40);
+  uVar5 = *(undefined1 *)(param_4 + 0x47);
+  *(undefined1 *)(param_4 + 0x3a) = *(undefined1 *)(param_4 + 0x39);
+  *(undefined1 *)(param_4 + 0x39) = uVar2;
+  *(undefined1 *)(param_4 + 0x3f) = *(undefined1 *)(param_4 + 0x3c);
+  uVar2 = *(undefined1 *)(param_4 + 0x4f);
+  *(undefined1 *)(param_4 + 0x3c) = uVar3;
+  *(undefined1 *)(param_4 + 0x3e) = uVar4;
+  uVar3 = *(undefined1 *)(param_4 + 0x4e);
+  uVar4 = *(undefined1 *)(param_4 + 0x50);
+  *(undefined1 *)(param_4 + 0x40) = uVar6;
+  *(undefined1 *)(param_4 + 0x42) = *(undefined1 *)(param_4 + 0x41);
+  uVar6 = *(undefined1 *)(param_4 + 0x45);
+  *(undefined1 *)(param_4 + 0x41) = uVar1;
+  *(undefined1 *)(param_4 + 0x47) = *(undefined1 *)(param_4 + 0x44);
+  uVar1 = *(undefined1 *)(param_4 + 0x4b);
+  uVar7 = *(undefined1 *)(param_4 + 0x49);
+  *(undefined1 *)(param_4 + 0x44) = uVar5;
+  *(undefined1 *)(param_4 + 0x45) = *(undefined1 *)(param_4 + 0x46);
+  *(undefined1 *)(param_4 + 0x49) = *(undefined1 *)(param_4 + 0x4a);
+  *(undefined1 *)(param_4 + 0x4f) = *(undefined1 *)(param_4 + 0x4c);
+  *(undefined1 *)(param_4 + 0x50) = *(undefined1 *)(param_4 + 0x53);
+  *(undefined1 *)(param_4 + 0x46) = uVar6;
+  *(undefined1 *)(param_4 + 0x4b) = *(undefined1 *)(param_4 + 0x48);
+  uVar5 = *(undefined1 *)(param_4 + 0x52);
+  *(undefined1 *)(param_4 + 0x48) = uVar1;
+  *(undefined1 *)(param_4 + 0x4a) = uVar7;
+  uVar1 = *(undefined1 *)(param_4 + 0x57);
+  uVar6 = *(undefined1 *)(param_4 + 0x55);
+  *(undefined1 *)(param_4 + 0x4c) = uVar2;
+  *(undefined1 *)(param_4 + 0x4e) = *(undefined1 *)(param_4 + 0x4d);
+  *(undefined1 *)(param_4 + 0x4d) = uVar3;
+  *(undefined1 *)(param_4 + 0x53) = uVar4;
+  *(undefined1 *)(param_4 + 0x52) = *(undefined1 *)(param_4 + 0x51);
+  *(undefined1 *)(param_4 + 0x55) = *(undefined1 *)(param_4 + 0x56);
+  uVar2 = *(undefined1 *)(param_4 + 0x5a);
+  uVar3 = *(undefined1 *)(param_4 + 0x58);
+  *(undefined1 *)(param_4 + 0x58) = *(undefined1 *)(param_4 + 0x5b);
+  uVar4 = *(undefined1 *)(param_4 + 0x5f);
+  uVar7 = *(undefined1 *)(param_4 + 0x5e);
+  *(undefined1 *)(param_4 + 0x51) = uVar5;
+  *(undefined1 *)(param_4 + 0x57) = *(undefined1 *)(param_4 + 0x54);
+  *(undefined1 *)(param_4 + 0x54) = uVar1;
+  *(undefined1 *)(param_4 + 0x56) = uVar6;
+  *(undefined1 *)(param_4 + 0x5b) = uVar3;
+  *(undefined1 *)(param_4 + 0x5a) = *(undefined1 *)(param_4 + 0x59);
+  *(undefined1 *)(param_4 + 0x59) = uVar2;
+  *(undefined1 *)(param_4 + 0x5f) = *(undefined1 *)(param_4 + 0x5c);
+  *(undefined1 *)(param_4 + 0x5c) = uVar4;
+  *(undefined1 *)(param_4 + 0x5e) = *(undefined1 *)(param_4 + 0x5d);
+  *(undefined1 *)(param_4 + 0x5d) = uVar7;
+  return;
+}
+

@@ -37,6 +37,8 @@ Header (verified byte-level): `BRES` | u16 `0xFFFE` | u16 0 | u32 `0x40` | u32 f
 
 XOR-0xAB + raw deflate → binary: `(u32 len, name)` records (`unnamed0…`, `Exit`, state names), typed payloads (u32/i32/floats), cross-references to other `.graphml` and clip names. Not XML despite the extension. Vocabulary dump: `code/mono_dump/graphml_behavior_strings.txt`.
 
+**Framing PROVEN (2026-12-22, `scripts/graphml_frames.py` → `port_data/graphml_frames.json`):** 16-byte header `[u32 A][1][0][0]`, then a strictly alternating stream of `(u32 len, ascii name)` records and binary typed-field blocks (u32/i32/f32, `-1` sentinels, `-1.0f`, cross-graph `*.graphml` name records), **byte-exact to EOF on 318/427 graphs** (the remaining 109 parse with the same stream but a variant tail — per-graph flag in the JSON). Field-level semantics (node ids vs edge types vs tunables) remain the open item. The `*.graphml` name records form the engine graph include tree (26 roots in the JSON include-map).
+
 ## 6. Physics: `.bullet` — verified as standard Bullet serialization
 
 Raw deflate → `BULLETf_v281` + chunk tags (`SHAP`, `ARAY`, …). Compatible with Bullet's `.bullet` serializer (version 281) **[I]** reader side.

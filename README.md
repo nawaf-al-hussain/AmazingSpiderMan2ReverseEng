@@ -32,7 +32,7 @@ Reverse engineering of **The Amazing Spider-Man 2** (Gameloft, 2014, Android) �
 ├── decoded_logic/              # decoded game logic layer (2826 files: graphml/lvc/sub/bdae/bullet/mat/glsl)
 ├── analysis/                   # analysis reports, decoded_manifest.csv, format census, texture previews, BUNDLE_PROVENANCE.txt
 ├── audio_check/                # audio format verification samples
-├── docs/{APK_RECON, OBB_FORMAT, ASSETS, ANIMATIONS, GAMEPLAY_LOGIC, FILE_FORMATS}.md
+├── docs/{APK_RECON, OBB_FORMAT, ASSETS, ANIMATIONS, GAMEPLAY_LOGIC, FILE_FORMATS, PORT_DATA, BROWSER_PORT, PORT_SUITE_ASSESSMENT}.md
 ├── scripts/                     # full reproducible pipeline (Python)
 │   ├── unpack_obb.py            # verified OBB container unpacker
 │   ├── unpack_obb.bms           # community QuickBMS reference script
@@ -43,6 +43,9 @@ Reverse engineering of **The Amazing Spider-Man 2** (Gameloft, 2014, Android) �
 │   ├── make_texture_viewer.py   # static texture browser for the web kit
 │   ├── asm2_portdata_distill.py # distill port_data/ machine-readable feeds
 │   ├── graphml_floats.py        # numeric payloads of behavior graphs (state-attributed)
+│   ├── graphml_frames.py        # framing parse + graph include map (318/427 byte-exact)
+│   ├── bdae_anim_census.py      # outer-chunk census of game .bdae containers
+│   ├── lvc_sections.py          # lvc header field map + string census
 │   ├── bdae_schema.py           # BRES container reverse (section table + chunk census)
 │   ├── build_audio_web_kit.py   # audio catalog + MPC→OGG verify subset
 │   ├── capstone_disasm.py       # native pass: 92 JNI bridges + swing-state xrefs

@@ -1,0 +1,48 @@
+// libtasm2.so swingfn_13b270 @ 0x13b270
+
+void swingfn_13b270(void *param_1)
+
+{
+  bool bVar1;
+  int iVar2;
+  int *piVar3;
+  void *unaff_r7;
+  int *unaff_r9;
+  int in_stack_00000020;
+  int in_stack_00000028;
+  int in_stack_00000234;
+  
+  operator_delete(param_1);
+  if ((void *)(in_stack_00000028 + -0xc) != unaff_r7) {
+    piVar3 = (int *)(in_stack_00000028 + -4);
+    DataMemoryBarrier(0xf);
+    do {
+      iVar2 = *piVar3;
+      bVar1 = (bool)hasExclusiveAccess(piVar3);
+    } while (!bVar1);
+    *piVar3 = iVar2 + -1;
+    DataMemoryBarrier(0xf);
+    if (iVar2 < 1) {
+      operator_delete((void *)(in_stack_00000028 + -0xc));
+    }
+  }
+  if ((void *)(in_stack_00000020 + -0xc) != unaff_r7) {
+    piVar3 = (int *)(in_stack_00000020 + -4);
+    DataMemoryBarrier(0xf);
+    do {
+      iVar2 = *piVar3;
+      bVar1 = (bool)hasExclusiveAccess(piVar3);
+    } while (!bVar1);
+    *piVar3 = iVar2 + -1;
+    DataMemoryBarrier(0xf);
+    if (iVar2 < 1) {
+      operator_delete((void *)(in_stack_00000020 + -0xc));
+    }
+  }
+  if (in_stack_00000234 != *unaff_r9) {
+                    /* WARNING: Subroutine does not return */
+    __stack_chk_fail();
+  }
+  return;
+}
+

@@ -1,0 +1,2799 @@
+{
+ "_provenance": "lvc header field map + string census (2026-12-22, scripts/lvc_sections.py). Header verified: 'TCID' | u16 version tag at +4 | u16 at +6 | 'VN' marker at +10 | unit scale 1.0f x3 at +52. Binary tables beyond strings remain open (GAMEPLAY_LOGIC \u00a77); extraction of scene strings/graph refs does not depend on them.",
+ "header_consensus": [
+  {
+   "ver": "\u0016\u0001",
+   "w6": 0,
+   "vn": "N\u0003",
+   "files": 6
+  },
+  {
+   "ver": "\u00d2\u0001",
+   "w6": 0,
+   "vn": "N\u0003",
+   "files": 5
+  },
+  {
+   "ver": "\u0015\u0000",
+   "w6": 0,
+   "vn": "N\u0003",
+   "files": 4
+  },
+  {
+   "ver": "Y\u0002",
+   "w6": 0,
+   "vn": "N\u0003",
+   "files": 4
+  },
+  {
+   "ver": "\u0083\u0001",
+   "w6": 0,
+   "vn": "N\u0003",
+   "files": 4
+  },
+  {
+   "ver": "w\u0001",
+   "w6": 0,
+   "vn": "N\u0003",
+   "files": 3
+  }
+ ],
+ "per_file": [
+  {
+   "file": "level_01.lvc",
+   "bytes": 806643,
+   "magic_ok": true,
+   "header": [
+    "C9",
+    12,
+    "N\u0003",
+    -0.0
+   ],
+   "strings_after_hdr": 144,
+   "graphml_refs": [
+    "questplace_script.graphml",
+    "clashmobentertrigger.graphml",
+    "clashmobradar.graphml",
+    "triggerzone_scriptlst.graphml"
+   ]
+  },
+  {
+   "file": "level_01_CityFire_250671.lvc",
+   "bytes": 449,
+   "magic_ok": true,
+   "header": [
+    "w\u0001",
+    0,
+    "N\u0003",
+    -0.0
+   ],
+   "strings_after_hdr": 1,
+   "graphml_refs": [
+    "triggerzone_scriptlst.graphml"
+   ]
+  },
+  {
+   "file": "level_01_CityFire_250674.lvc",
+   "bytes": 449,
+   "magic_ok": true,
+   "header": [
+    "w\u0001",
+    0,
+    "N\u0003",
+    -0.0
+   ],
+   "strings_after_hdr": 1,
+   "graphml_refs": [
+    "triggerzone_scriptlst.graphml"
+   ]
+  },
+  {
+   "file": "level_01_CityFire_702677.lvc",
+   "bytes": 389,
+   "magic_ok": true,
+   "header": [
+    "s\u0001",
+    0,
+    "N\u0003",
+    -0.0
+   ],
+   "strings_after_hdr": 0,
+   "graphml_refs": []
+  },
+  {
+   "file": "level_01_CityFire_702681.lvc",
+   "bytes": 545,
+   "magic_ok": true,
+   "header": [
+    "\u00f8\u0001",
+    0,
+    "N\u0003",
+    -0.0
+   ],
+   "strings_after_hdr": 2,
+   "graphml_refs": []
+  },
+  {
+   "file": "level_01_CityFire_702685.lvc",
+   "bytes": 412,
+   "magic_ok": true,
+   "header": [
+    "s\u0001",
+    0,
+    "N\u0003",
+    -0.0
+   ],
+   "strings_after_hdr": 0,
+   "graphml_refs": []
+  },
+  {
+   "file": "level_01_CityFire_702688.lvc",
+   "bytes": 449,
+   "magic_ok": true,
+   "header": [
+    "w\u0001",
+    0,
+    "N\u0003",
+    -0.0
+   ],
+   "strings_after_hdr": 1,
+   "graphml_refs": [
+    "triggerzone_scriptlst.graphml"
+   ]
+  },
+  {
+   "file": "level_01_CityFire_702691.lvc",
+   "bytes": 412,
+   "magic_ok": true,
+   "header": [
+    "s\u0001",
+    0,
+    "N\u0003",
+    -0.0
+   ],
+   "strings_after_hdr": 0,
+   "graphml_refs": []
+  },
+  {
+   "file": "level_01_CollectionMission001MysteryItem.lvc",
+   "bytes": 2900,
+   "magic_ok": true,
+   "header": [
+    "`\n",
+    0,
+    "N\u0003",
+    -1.273
+   ],
+   "strings_after_hdr": 7,
+   "graphml_refs": [
+    "questiconforkeysidequestactiveatonce.graphml",
+    "worldcollection_script.graphml"
+   ]
+  },
+  {
+   "file": "level_01_CollectionMission002DestoyBox.lvc",
+   "bytes": 2522,
+   "magic_ok": true,
+   "header": [
+    "x\b",
+    0,
+    "N\u0003",
+    -5.981525347206821e+36
+   ],
+   "strings_after_hdr": 13,
+   "graphml_refs": [
+    "questiconforkeysidequestactiveatonce.graphml",
+    "collectionobjectbox.graphml"
+   ]
+  },
+  {
+   "file": "level_01_CollectionMission003CollectDailyBugle.lvc",
+   "bytes": 2917,
+   "magic_ok": true,
+   "header": [
+    "`\n",
+    0,
+    "N\u0003",
+    -6.355370721021329e+36
+   ],
+   "strings_after_hdr": 7,
+   "graphml_refs": [
+    "questiconforkeysidequestactiveatonce.graphml",
+    "worldcollection_script.graphml"
+   ]
+  },
+  {
+   "file": "level_01_CollectionMission004CollectionRihino.lvc",
+   "bytes": 1694,
+   "magic_ok": true,
+   "header": [
+    "J\u0004",
+    0,
+    "N\u0003",
+    0.0
+   ],
+   "strings_after_hdr": 20,
+   "graphml_refs": [
+    "questiconforpseudorandomquest.graphml",
+    "worldcollection_elcbox.graphml"
+   ]
+  },
+  {
+   "file": "level_01_CollectionMission005CollectionPumpkin.lvc",
+   "bytes": 2622,
+   "magic_ok": true,
+   "header": [
+    "x\b",
+    0,
+    "N\u0003",
+    -6.646139345099279e+36
+   ],
+   "strings_after_hdr": 15,
+   "graphml_refs": [
+    "questiconforpseudorandomquest.graphml",
+    "worldcollection_script.graphml"
+   ]
+  },
+  {
+   "file": "level_01_CollectionMission006DamageElecBox.lvc",
+   "bytes": 4206,
+   "magic_ok": true,
+   "header": [
+    "\u00b2\u000e",
+    0,
+    "N\u0003",
+    0.0
+   ],
+   "strings_after_hdr": 10,
+   "graphml_refs": [
+    "obj_facetomc.graphml",
+    "damageelec.graphml"
+   ]
+  },
+  {
+   "file": "level_01_CollectionMission007BlackCatPhoto.lvc",
+   "bytes": 3160,
+   "magic_ok": true,
+   "header": [
+    "\u00ee\n",
+    0,
+    "N\u0003",
+    0.0
+   ],
+   "strings_after_hdr": 8,
+   "graphml_refs": [
+    "questiconforkeysidequestactiveatonce.graphml",
+    "worldcollection_script.graphml"
+   ]
+  },
+  {
+   "file": "level_01_CollectionMission008Venom.lvc",
+   "bytes": 3202,
+   "magic_ok": true,
+   "header": [
+    "\u00ee\n",
+    0,
+    "N\u0003",
+    0.0
+   ],
+   "strings_after_hdr": 13,
+   "graphml_refs": [
+    "questicon.graphml",
+    "worldcollection_script.graphml"
+   ]
+  },
+  {
+   "file": "level_01_CollectionMission009Screwball.lvc",
+   "bytes": 554,
+   "magic_ok": true,
+   "header": [
+    "\u0016\u0001",
+    0,
+    "N\u0003",
+    0.0
+   ],
+   "strings_after_hdr": 8,
+   "graphml_refs": [
+    "questicon.graphml"
+   ]
+  },
+  {
+   "file": "level_01_FirstAid_400316.lvc",
+   "bytes": 412,
+   "magic_ok": true,
+   "header": [
+    "\u001c\u0001",
+    0,
+    "N\u0003",
+    0.0
+   ],
+   "strings_after_hdr": 6,
+   "graphml_refs": []
+  },
+  {
+   "file": "level_01_KeyCollectionMission001MechanicalPart.lvc",
+   "bytes": 619,
+   "magic_ok": true,
+   "header": [
+    "\u001a\u0001",
+    0,
+    "N\u0003",
+    -1.195
+   ],
+   "strings_after_hdr": 4,
+   "graphml_refs": [
+    "obj_facetomc.graphml"
+   ]
+  },
+  {
+   "file": "level_01_Lighting_01.lvc",
+   "bytes": 25,
+   "magic_ok": true,
+   "header": [
+    "\u0015\u0000",
+    0,
+    "N\u0003",
+    0
+   ],
+   "strings_after_hdr": 0,
+   "graphml_refs": []
+  },
+  {
+   "file": "level_01_MainMission001.lvc",
+   "bytes": 17783,
+   "magic_ok": true,
+   "header": [
+    "G:",
+    0,
+    "N\u0003",
+    -0.0
+   ],
+   "strings_after_hdr": 82,
+   "graphml_refs": [
+    "enemy_fist_passive.graphml",
+    "enemy_fist_move.graphml",
+    "enemy_fist_fight.graphml",
+    "enemy_fist_fakeattack.graphml",
+    "conditionzone.graphml",
+    "questplace_script.graphml"
+   ]
+  },
+  {
+   "file": "level_01_MainMission002.lvc",
+   "bytes": 6693,
+   "magic_ok": true,
+   "header": [
+    "u\u0017",
+    0,
+    "N\u0003",
+    0.0
+   ],
+   "strings_after_hdr": 21,
+   "graphml_refs": [
+    "bosselectricman_passive.graphml",
+    "bosselectricman_move.graphml",
+    "bosselectricman_fight.graphml",
+    "questiconboss.graphml",
+    "conditionzone.graphml",
+    "bosselectro_car.graphml"
+   ]
+  },
+  {
+   "file": "level_01_MainMission003.lvc",
+   "bytes": 6534,
+   "magic_ok": true,
+   "header": [
+    "\u00a0\u0017",
+    0,
+    "N\u0003",
+    -0.0
+   ],
+   "strings_after_hdr": 19,
+   "graphml_refs": [
+    "questiconboss.graphml",
+    "alexsei_boss.graphml",
+    "enemy_fist_passive.graphml",
+    "enemy_fist_move.graphml",
+    "enemy_electric_fight.graphml",
+    "enemy_fist_fakeattack.graphml"
+   ]
+  },
+  {
+   "file": "level_01_MainMission004.lvc",
+   "bytes": 2008,
+   "magic_ok": true,
+   "header": [
+    "\u00ed\u0005",
+    0,
+    "N\u0003",
+    -5.358449724182642e+36
+   ],
+   "strings_after_hdr": 14,
+   "graphml_refs": [
+    "questiconboss.graphml",
+    "enemy_boss_goblin_passive.graphml",
+    "enemy_boss_templet_active.graphml"
+   ]
+  },
+  {
+   "file": "level_01_MainMission005.lvc",
+   "bytes": 5660,
+   "magic_ok": true,
+   "header": [
+    "\u0016\u0012",
+    0,
+    "N\u0003",
+    -5.3169116662270134e+36
+   ],
+   "strings_after_hdr": 34,
+   "graphml_refs": [
+    "questiconboss.graphml",
+    "enemy_boss_karlven_passive.graphml",
+    "enemy_boss_templet_active.graphml",
+    "enemy_boss_karlven_chaseai.graphml",
+    "chase_hammarheadheli.graphml"
+   ]
+  },
+  {
+   "file": "level_01_MainMission006.lvc",
+   "bytes": 11032,
+   "magic_ok": true,
+   "header": [
+    "\u00a8$",
+    0,
+    "N\u0003",
+    0.0
+   ],
+   "strings_after_hdr": 49,
+   "graphml_refs": [
+    "enemy_boss_templet_passive.graphml",
+    "enemy_boss_templet_active.graphml",
+    "enemy_boss_venom_chaseai.graphml",
+    "conditionzone.graphml",
+    "questiconboss.graphml",
+    "bossvenom_corruptingai.graphml"
+   ]
+  },
+  {
+   "file": "level_01_MainMission007.lvc",
+   "bytes": 8330,
+   "magic_ok": true,
+   "header": [
+    "\u00b0\u001d",
+    0,
+    "N\u0003",
+    0.0
+   ],
+   "strings_after_hdr": 23,
+   "graphml_refs": [
+    "questiconboss.graphml",
+    "goblinring.graphml",
+    "enemy_boss_goblin_passive.graphml",
+    "enemy_boss_templet_active.graphml",
+    "enemy_boss_goblin_chaseai.graphml",
+    "goblin_instrument.graphml"
+   ]
+  },
+  {
+   "file": "level_01_MainMission008.lvc",
+   "bytes": 4003,
+   "magic_ok": true,
+   "header": [
+    "\u0086\u000b",
+    0,
+    "N\u0003",
+    0.0
+   ],
+   "strings_after_hdr": 35,
+   "graphml_refs": [
+    "enemy_fist_passive.graphml",
+    "enemy_fist_move.graphml",
+    "enemy_knife_fight.graphml",
+    "enemy_fist_fakeattack.graphml",
+    "enemy_handgun_passive.graphml",
+    "enemy_handgun_move.graphml"
+   ]
+  },
+  {
+   "file": "level_01_MainMission009.lvc",
+   "bytes": 15032,
+   "magic_ok": true,
+   "header": [
+    "p5",
+    0,
+    "N\u0003",
+    0.0
+   ],
+   "strings_after_hdr": 44,
+   "graphml_refs": [
+    "enemy_boss_rhino_passive.graphml",
+    "enemy_boss_templet_active.graphml",
+    "enemy_boss_rhinop2_passive.graphml",
+    "questiconboss.graphml",
+    "enemy_fist_passive.graphml",
+    "enemy_fist_move.graphml"
+   ]
+  },
+  {
+   "file": "level_01_MysterioArena.lvc",
+   "bytes": 234,
+   "magic_ok": true,
+   "header": [
+    "\u0092\u0000",
+    0,
+    "N\u0003",
+    0.0
+   ],
+   "strings_after_hdr": 2,
+   "graphml_refs": [
+    "conditionzone.graphml"
+   ]
+  },
+  {
+   "file": "level_01_QuestConfig.lvc",
+   "bytes": 69596,
+   "magic_ok": true,
+   "header": [
+    "\u00bb\u008b",
+    0,
+    "N\u0003",
+    0.0
+   ],
+   "strings_after_hdr": 959,
+   "graphml_refs": [
+    "mainmission002.graphml",
+    "mainmission003.graphml",
+    "mainmission005.graphml",
+    "MainMission006.graphml",
+    "mainmission004.graphml",
+    "mainmission007.graphml"
+   ]
+  },
+  {
+   "file": "level_01_RandomQuest15_CarryToHospital2_120031.lvc",
+   "bytes": 1707,
+   "magic_ok": true,
+   "header": [
+    "T\u0004",
+    0,
+    "N\u0003",
+    0.0
+   ],
+   "strings_after_hdr": 23,
+   "graphml_refs": [
+    "questpullpointforrandom.graphml"
+   ]
+  },
+  {
+   "file": "level_01_RandomQuest15_CarryToHospital2_250733.lvc",
+   "bytes": 1667,
+   "magic_ok": true,
+   "header": [
+    "T\u0004",
+    0,
+    "N\u0003",
+    0.0
+   ],
+   "strings_after_hdr": 22,
+   "graphml_refs": [
+    "questpullpointforrandom.graphml"
+   ]
+  },
+  {
+   "file": "level_01_RandomQuest15_CarryToHospital2_250734.lvc",
+   "bytes": 1513,
+   "magic_ok": true,
+   "header": [
+    "\u00d2\u0003",
+    0,
+    "N\u0003",
+    0.0
+   ],
+   "strings_after_hdr": 19,
+   "graphml_refs": [
+    "questpullpointforrandom.graphml"
+   ]
+  },
+  {
+   "file": "level_01_RandomQuest15_CarryToHospital2_250735.lvc",
+   "bytes": 1897,
+   "magic_ok": true,
+   "header": [
+    "\u00d9\u0004",
+    0,
+    "N\u0003",
+    0.0
+   ],
+   "strings_after_hdr": 20,
+   "graphml_refs": [
+    "questpullpointforrandom.graphml"
+   ]
+  },
+  {
+   "file": "level_01_RandomQuest15_CarryToHospital2_250737.lvc",
+   "bytes": 1277,
+   "magic_ok": true,
+   "header": [
+    "P\u0003",
+    0,
+    "N\u0003",
+    0.0
+   ],
+   "strings_after_hdr": 17,
+   "graphml_refs": [
+    "questpullpointforrandom.graphml"
+   ]
+  },
+  {
+   "file": "level_01_RandomQuest15_CarryToHospital2_250738.lvc",
+   "bytes": 1251,
+   "magic_ok": true,
+   "header": [
+    "P\u0003",
+    0,
+    "N\u0003",
+    0.0
+   ],
+   "strings_after_hdr": 16,
+   "graphml_refs": [
+    "questpullpointforrandom.graphml"
+   ]
+  },
+  {
+   "file": "level_01_RandomQuest2_Aid_400315.lvc",
+   "bytes": 433,
+   "magic_ok": true,
+   "header": [
+    "\u0080\u0001",
+    0,
+    "N\u0003",
+    -0.0
+   ],
+   "strings_after_hdr": 2,
+   "graphml_refs": []
+  },
+  {
+   "file": "level_01_RandomQuest2_Aid_400317.lvc",
+   "bytes": 623,
+   "magic_ok": true,
+   "header": [
+    "\u009e\u0001",
+    0,
+    "N\u0003",
+    0.0
+   ],
+   "strings_after_hdr": 7,
+   "graphml_refs": []
+  },
+  {
+   "file": "level_01_RandomQuest2_Aid_400318.lvc",
+   "bytes": 420,
+   "magic_ok": true,
+   "header": [
+    "\u001c\u0001",
+    0,
+    "N\u0003",
+    0.0
+   ],
+   "strings_after_hdr": 6,
+   "graphml_refs": []
+  },
+  {
+   "file": "level_01_RandomQuest2_Aid_400327.lvc",
+   "bytes": 248,
+   "magic_ok": true,
+   "header": [
+    "\u0097\u0000",
+    0,
+    "N\u0003",
+    0.0
+   ],
+   "strings_after_hdr": 4,
+   "graphml_refs": []
+  },
+  {
+   "file": "level_01_RandomQuest2_Aid_400328.lvc",
+   "bytes": 586,
+   "magic_ok": true,
+   "header": [
+    "\u009e\u0001",
+    0,
+    "N\u0003",
+    0.0
+   ],
+   "strings_after_hdr": 5,
+   "graphml_refs": []
+  },
+  {
+   "file": "level_01_RandomQuest2_Aid_400342.lvc",
+   "bytes": 630,
+   "magic_ok": true,
+   "header": [
+    "\u009e\u0001",
+    0,
+    "N\u0003",
+    0.0
+   ],
+   "strings_after_hdr": 7,
+   "graphml_refs": []
+  },
+  {
+   "file": "level_01_RandomQuest2_Aid_400343.lvc",
+   "bytes": 360,
+   "magic_ok": true,
+   "header": [
+    "\u0007\u0001",
+    0,
+    "N\u0003",
+    -0.0
+   ],
+   "strings_after_hdr": 0,
+   "graphml_refs": []
+  },
+  {
+   "file": "level_01_RandomQuest2_Aid_400344.lvc",
+   "bytes": 172,
+   "magic_ok": true,
+   "header": [
+    "\u009a\u0000",
+    0,
+    "N\u0003",
+    -0.0
+   ],
+   "strings_after_hdr": 0,
+   "graphml_refs": []
+  },
+  {
+   "file": "level_01_RandomQuest2_Aid_400345.lvc",
+   "bytes": 529,
+   "magic_ok": true,
+   "header": [
+    "}\u0001",
+    0,
+    "N\u0003",
+    0.0
+   ],
+   "strings_after_hdr": 0,
+   "graphml_refs": []
+  },
+  {
+   "file": "level_01_RandomQuest2_Aid_400346.lvc",
+   "bytes": 25,
+   "magic_ok": true,
+   "header": [
+    "\u0015\u0000",
+    0,
+    "N\u0003",
+    0
+   ],
+   "strings_after_hdr": 0,
+   "graphml_refs": []
+  },
+  {
+   "file": "level_01_RandomQuest2_Aid_400347.lvc",
+   "bytes": 25,
+   "magic_ok": true,
+   "header": [
+    "\u0015\u0000",
+    0,
+    "N\u0003",
+    0
+   ],
+   "strings_after_hdr": 0,
+   "graphml_refs": []
+  },
+  {
+   "file": "level_01_RandomQuest3_StealCar_250176.lvc",
+   "bytes": 1081,
+   "magic_ok": true,
+   "header": [
+    "Y\u0002",
+    0,
+    "N\u0003",
+    0.0
+   ],
+   "strings_after_hdr": 8,
+   "graphml_refs": [
+    "enemy_bat_fight.graphml"
+   ]
+  },
+  {
+   "file": "level_01_RandomQuest3_StealCar_250195.lvc",
+   "bytes": 1302,
+   "magic_ok": true,
+   "header": [
+    ":\u0003",
+    0,
+    "N\u0003",
+    0.0
+   ],
+   "strings_after_hdr": 17,
+   "graphml_refs": [
+    "enemy_fist_passive.graphml",
+    "enemy_fist_move.graphml",
+    "enemy_fist_fight.graphml",
+    "enemy_fist_fakeattack.graphml",
+    "enemy_knife_fight.graphml"
+   ]
+  },
+  {
+   "file": "level_01_RandomQuest3_StealCar_250211.lvc",
+   "bytes": 1500,
+   "magic_ok": true,
+   "header": [
+    "\u00bc\u0003",
+    0,
+    "N\u0003",
+    0.0
+   ],
+   "strings_after_hdr": 21,
+   "graphml_refs": [
+    "enemy_fist_passive.graphml",
+    "enemy_fist_move.graphml",
+    "enemy_fist_fight.graphml",
+    "enemy_fist_fakeattack.graphml",
+    "enemy_bat_fight.graphml"
+   ]
+  },
+  {
+   "file": "level_01_RandomQuest3_StealCar_250224.lvc",
+   "bytes": 1270,
+   "magic_ok": true,
+   "header": [
+    "\u00db\u0002",
+    0,
+    "N\u0003",
+    0.0
+   ],
+   "strings_after_hdr": 20,
+   "graphml_refs": [
+    "enemy_fist_passive.graphml",
+    "enemy_fist_move.graphml",
+    "enemy_fist_fight.graphml",
+    "enemy_fist_fakeattack.graphml",
+    "enemy_bat_fight.graphml"
+   ]
+  },
+  {
+   "file": "level_01_RandomQuest3_StealCar_250225.lvc",
+   "bytes": 1054,
+   "magic_ok": true,
+   "header": [
+    "Y\u0002",
+    0,
+    "N\u0003",
+    0.0
+   ],
+   "strings_after_hdr": 8,
+   "graphml_refs": [
+    "enemy_knife_fight.graphml"
+   ]
+  },
+  {
+   "file": "level_01_RandomQuest3_StealCar_250238.lvc",
+   "bytes": 1302,
+   "magic_ok": true,
+   "header": [
+    ":\u0003",
+    0,
+    "N\u0003",
+    0.0
+   ],
+   "strings_after_hdr": 17,
+   "graphml_refs": [
+    "enemy_fist_passive.graphml",
+    "enemy_fist_move.graphml",
+    "enemy_fist_fight.graphml",
+    "enemy_fist_fakeattack.graphml",
+    "enemy_knife_fight.graphml"
+   ]
+  },
+  {
+   "file": "level_01_RandomQuest3_StealCar_250623.lvc",
+   "bytes": 1915,
+   "magic_ok": true,
+   "header": [
+    "\u009d\u0004",
+    0,
+    "N\u0003",
+    0.0
+   ],
+   "strings_after_hdr": 23,
+   "graphml_refs": [
+    "enemy_fist_passive.graphml",
+    "enemy_fist_move.graphml",
+    "enemy_fist_fight.graphml",
+    "enemy_fist_fakeattack.graphml",
+    "enemy_handgun_passive.graphml",
+    "enemy_handgun_move.graphml"
+   ]
+  },
+  {
+   "file": "level_01_RandomQuest3_StealCar_250624.lvc",
+   "bytes": 2252,
+   "magic_ok": true,
+   "header": [
+    "\u00a1\u0005",
+    0,
+    "N\u0003",
+    0.0
+   ],
+   "strings_after_hdr": 24,
+   "graphml_refs": [
+    "enemy_fist_passive.graphml",
+    "enemy_fist_move.graphml",
+    "enemy_bat_fight.graphml",
+    "enemy_fist_fakeattack.graphml",
+    "enemy_fist_fight.graphml"
+   ]
+  },
+  {
+   "file": "level_01_RandomQuest3_StealCar_250625.lvc",
+   "bytes": 2165,
+   "magic_ok": true,
+   "header": [
+    "~\u0005",
+    0,
+    "N\u0003",
+    0.0
+   ],
+   "strings_after_hdr": 26,
+   "graphml_refs": [
+    "enemy_fist_passive.graphml",
+    "enemy_fist_move.graphml",
+    "enemy_fist_fight.graphml",
+    "enemy_fist_fakeattack.graphml",
+    "enemy_bat_fight.graphml",
+    "enemy_handgun_passive.graphml"
+   ]
+  },
+  {
+   "file": "level_01_RandomQuest3_StealCar_250626.lvc",
+   "bytes": 1057,
+   "magic_ok": true,
+   "header": [
+    "Y\u0002",
+    0,
+    "N\u0003",
+    0.0
+   ],
+   "strings_after_hdr": 13,
+   "graphml_refs": [
+    "enemy_fist_passive.graphml",
+    "enemy_fist_move.graphml",
+    "enemy_fist_fight.graphml",
+    "enemy_fist_fakeattack.graphml",
+    "enemy_knife_fight.graphml"
+   ]
+  },
+  {
+   "file": "level_01_RandomQuest5_HelpHelicopter_130049.lvc",
+   "bytes": 962,
+   "magic_ok": true,
+   "header": [
+    "Y\u0002",
+    0,
+    "N\u0003",
+    0.0
+   ],
+   "strings_after_hdr": 10,
+   "graphml_refs": [
+    "enemy_air_passive.graphml",
+    "enemy_air_move.graphml",
+    "enemy_air_fight.graphml",
+    "enemy_air_fakeattack.graphml"
+   ]
+  },
+  {
+   "file": "level_01_RandomQuest5_HelpHelicopter_400398.lvc",
+   "bytes": 1187,
+   "magic_ok": true,
+   "header": [
+    ":\u0003",
+    0,
+    "N\u0003",
+    0.0
+   ],
+   "strings_after_hdr": 12,
+   "graphml_refs": [
+    "enemy_air_passive.graphml",
+    "enemy_air_move.graphml",
+    "enemy_air_fight.graphml",
+    "enemy_air_fakeattack.graphml"
+   ]
+  },
+  {
+   "file": "level_01_RandomQuest5_HelpHelicopter_400405.lvc",
+   "bytes": 1412,
+   "magic_ok": true,
+   "header": [
+    "\u001b\u0004",
+    0,
+    "N\u0003",
+    0.0
+   ],
+   "strings_after_hdr": 13,
+   "graphml_refs": [
+    "enemy_air_passive.graphml",
+    "enemy_air_move.graphml",
+    "enemy_air_fight.graphml",
+    "enemy_air_fakeattack.graphml"
+   ]
+  },
+  {
+   "file": "level_01_RandomQuest5_HelpHelicopter_400415.lvc",
+   "bytes": 1394,
+   "magic_ok": true,
+   "header": [
+    "\u001b\u0004",
+    0,
+    "N\u0003",
+    0.0
+   ],
+   "strings_after_hdr": 12,
+   "graphml_refs": [
+    "enemy_air_passive.graphml",
+    "enemy_air_move.graphml",
+    "enemy_air_fight.graphml",
+    "enemy_air_fakeattack.graphml"
+   ]
+  },
+  {
+   "file": "level_01_SideMission001Collection.lvc",
+   "bytes": 3303,
+   "magic_ok": true,
+   "header": [
+    "s\t",
+    0,
+    "N\u0003",
+    0.0
+   ],
+   "strings_after_hdr": 26,
+   "graphml_refs": [
+    "questcollectiontutorial.graphml",
+    "questiconforkeysidequestactiveatonce.graphml",
+    "conditionpoint.graphml"
+   ]
+  },
+  {
+   "file": "level_01_SideMission002DamageElectricity.lvc",
+   "bytes": 2859,
+   "magic_ok": true,
+   "header": [
+    "\u00d8\u0007",
+    0,
+    "N\u0003",
+    0.0
+   ],
+   "strings_after_hdr": 29,
+   "graphml_refs": [
+    "questicondamageelec.graphml",
+    "questelectricityleak_002.graphml",
+    "questplace_script.graphml",
+    "electricitybox.graphml",
+    "enemy_fist_passive.graphml",
+    "enemy_fist_move.graphml"
+   ]
+  },
+  {
+   "file": "level_01_SideMission003MysteryPerson.lvc",
+   "bytes": 2144,
+   "magic_ok": true,
+   "header": [
+    "\u001b\u0005",
+    0,
+    "N\u0003",
+    0.0
+   ],
+   "strings_after_hdr": 24,
+   "graphml_refs": [
+    "mysterypersonaidwoman_script.graphml",
+    "questiconforkeysidequestactiveatonce.graphml",
+    "conditionpoint.graphml",
+    "enemy_fist_passive.graphml",
+    "enemy_fist_move.graphml",
+    "enemy_fist_fight.graphml"
+   ]
+  },
+  {
+   "file": "level_01_SideMission004AttemptedRobbery.lvc",
+   "bytes": 3275,
+   "magic_ok": true,
+   "header": [
+    "d\b",
+    0,
+    "N\u0003",
+    -2.4611485524891833e+36
+   ],
+   "strings_after_hdr": 35,
+   "graphml_refs": [
+    "questiconforkeysidequestactiveatonce.graphml",
+    "chasevehicleforsidequest004.graphml",
+    "enemy_fist_passive.graphml",
+    "enemy_fist_move.graphml",
+    "enemy_bat_fight.graphml",
+    "enemy_fist_fakeattack.graphml"
+   ]
+  },
+  {
+   "file": "level_01_SideMission005ChaseFight.lvc",
+   "bytes": 2400,
+   "magic_ok": true,
+   "header": [
+    "U\u0006",
+    0,
+    "N\u0003",
+    0.0
+   ],
+   "strings_after_hdr": 19,
+   "graphml_refs": [
+    "enemy_fist_passive.graphml",
+    "enemy_fist_move.graphml",
+    "enemy_fist_fight.graphml",
+    "enemy_fist_fakeattack.graphml",
+    "enemy_escape_controller.graphml",
+    "questiconforpseudorandomquest.graphml"
+   ]
+  },
+  {
+   "file": "level_01_SideMission006Accident.lvc",
+   "bytes": 3568,
+   "magic_ok": true,
+   "header": [
+    "z\u000b",
+    0,
+    "N\u0003",
+    0.0
+   ],
+   "strings_after_hdr": 23,
+   "graphml_refs": [
+    "questiconforkeysidequestactiveatonce.graphml",
+    "obj_facetomc.graphml",
+    "damagetrigger_scriptlst.graphml"
+   ]
+  },
+  {
+   "file": "level_01_SideMission007ElectricBox.lvc",
+   "bytes": 1750,
+   "magic_ok": true,
+   "header": [
+    "\u00aa\u0004",
+    0,
+    "N\u0003",
+    0.0
+   ],
+   "strings_after_hdr": 17,
+   "graphml_refs": [
+    "questiconforkeysidequestactiveatonce.graphml",
+    "enemy_fist_passive.graphml",
+    "enemy_fist_move.graphml",
+    "enemy_fist_fight.graphml",
+    "enemy_fist_fakeattack.graphml"
+   ]
+  },
+  {
+   "file": "level_01_SideMission008ElectricBox.lvc",
+   "bytes": 2330,
+   "magic_ok": true,
+   "header": [
+    "\u0098\u0006",
+    0,
+    "N\u0003",
+    0.0
+   ],
+   "strings_after_hdr": 24,
+   "graphml_refs": [
+    "questiconforkeysidequestactiveatonce.graphml",
+    "damagebox.graphml",
+    "qusetnpc.graphml",
+    "enemy_fist_passive.graphml",
+    "enemy_fist_move.graphml",
+    "enemy_fist_fight.graphml"
+   ]
+  },
+  {
+   "file": "level_01_SideMission009ElectricBox.lvc",
+   "bytes": 1266,
+   "magic_ok": true,
+   "header": [
+    "\t\u0003",
+    0,
+    "N\u0003",
+    0.0
+   ],
+   "strings_after_hdr": 11,
+   "graphml_refs": [
+    "questiconforpseudorandomquest.graphml"
+   ]
+  },
+  {
+   "file": "level_01_SideMission010ElectricBox.lvc",
+   "bytes": 2507,
+   "magic_ok": true,
+   "header": [
+    "\u0005\b",
+    0,
+    "N\u0003",
+    0.0
+   ],
+   "strings_after_hdr": 15,
+   "graphml_refs": [
+    "questiconforpseudorandomquest.graphml",
+    "conditionpoint.graphml",
+    "damagetrigger_scriptlst.graphml"
+   ]
+  },
+  {
+   "file": "level_01_SideMission011ElectricBox.lvc",
+   "bytes": 2132,
+   "magic_ok": true,
+   "header": [
+    "x\u0005",
+    0,
+    "N\u0003",
+    -0.0
+   ],
+   "strings_after_hdr": 26,
+   "graphml_refs": [
+    "questiconforpseudorandomquest.graphml",
+    "enemy_fist_passive.graphml",
+    "enemy_fist_move.graphml",
+    "enemy_fist_fight.graphml",
+    "enemy_fist_fakeattack.graphml",
+    "enemy_bat_fight.graphml"
+   ]
+  },
+  {
+   "file": "level_01_SideMission012LimitAidNpc.lvc",
+   "bytes": 2606,
+   "magic_ok": true,
+   "header": [
+    ",\b",
+    0,
+    "N\u0003",
+    0.0
+   ],
+   "strings_after_hdr": 19,
+   "graphml_refs": [
+    "questiconforkeysidequestactiveatonce.graphml",
+    "conditionpoint.graphml",
+    "damagetrigger_scriptlst.graphml"
+   ]
+  },
+  {
+   "file": "level_01_SideMission013LimitAidCop.lvc",
+   "bytes": 2125,
+   "magic_ok": true,
+   "header": [
+    "d\u0006",
+    0,
+    "N\u0003",
+    0.0
+   ],
+   "strings_after_hdr": 18,
+   "graphml_refs": [
+    "questiconforkeysidequestactiveatonce.graphml",
+    "conditionpoint.graphml",
+    "damagetrigger_scriptlst.graphml"
+   ]
+  },
+  {
+   "file": "level_01_SideMission014DefBomb.lvc",
+   "bytes": 471,
+   "magic_ok": true,
+   "header": [
+    "\n\u0001",
+    0,
+    "N\u0003",
+    -2.741532424393739e+36
+   ],
+   "strings_after_hdr": 4,
+   "graphml_refs": []
+  },
+  {
+   "file": "level_01_SideMission015EddieBrock2.lvc",
+   "bytes": 5130,
+   "magic_ok": true,
+   "header": [
+    "\u00a7\u0010",
+    0,
+    "N\u0003",
+    -3.61383829662759e+36
+   ],
+   "strings_after_hdr": 19,
+   "graphml_refs": [
+    "questiconforkeysidequestactiveatonce.graphml",
+    "enemy_knife_fight.graphml",
+    "enemy_fist_fakeattack.graphml",
+    "enemy_chase_target.graphml",
+    "enemy_fist_fight.graphml",
+    "enemy_bat_fight.graphml"
+   ]
+  },
+  {
+   "file": "level_01_SideMission016Racing.lvc",
+   "bytes": 4169,
+   "magic_ok": true,
+   "header": [
+    "j\r",
+    0,
+    "N\u0003",
+    0.0
+   ],
+   "strings_after_hdr": 14,
+   "graphml_refs": [
+    "obj_facetomc.graphml"
+   ]
+  },
+  {
+   "file": "level_01_SideMission017Aleksei_Robbery.lvc",
+   "bytes": 7433,
+   "magic_ok": true,
+   "header": [
+    "\u00cb\u0016",
+    0,
+    "N\u0003",
+    -132070236160.0
+   ],
+   "strings_after_hdr": 39,
+   "graphml_refs": [
+    "questiconforkeysidequestactiveatonce.graphml",
+    "enemy_fist_passive.graphml",
+    "enemy_fist_move.graphml",
+    "enemy_fist_fight.graphml",
+    "enemy_fist_fakeattack.graphml",
+    "enemy_bat_fight.graphml"
+   ]
+  },
+  {
+   "file": "level_01_SideMission018MadFlyEnemies.lvc",
+   "bytes": 3085,
+   "magic_ok": true,
+   "header": [
+    "i\t",
+    0,
+    "N\u0003",
+    6.43728744870534e+29
+   ],
+   "strings_after_hdr": 19,
+   "graphml_refs": [
+    "questiconforkeysidequestactiveatonce.graphml",
+    "conditionzone.graphml",
+    "enemy_air_fight.graphml",
+    "enemy_air_fakeattack.graphml",
+    "damagetrigger_scriptlst.graphml"
+   ]
+  },
+  {
+   "file": "level_01_SideMission019EddieBrock.lvc",
+   "bytes": 4366,
+   "magic_ok": true,
+   "header": [
+    "\u0006\r",
+    0,
+    "N\u0003",
+    0.0
+   ],
+   "strings_after_hdr": 20,
+   "graphml_refs": [
+    "enemy_fist_passive.graphml",
+    "enemy_fist_move.graphml",
+    "enemy_fist_fight.graphml",
+    "enemy_fist_fakeattack.graphml"
+   ]
+  },
+  {
+   "file": "level_01_SideMission020OscorpAttackedTalk.lvc",
+   "bytes": 1918,
+   "magic_ok": true,
+   "header": [
+    "d\u0005",
+    0,
+    "N\u0003",
+    -4.070760420178655e+36
+   ],
+   "strings_after_hdr": 20,
+   "graphml_refs": [
+    "questiconforkeysidequestactiveatonce.graphml",
+    "obj_facetomc.graphml"
+   ]
+  },
+  {
+   "file": "level_01_SideMission021OscorpAttackedSkillRequired.lvc",
+   "bytes": 2442,
+   "magic_ok": true,
+   "header": [
+    "`\u0006",
+    0,
+    "N\u0003",
+    -4.153837169915212e+36
+   ],
+   "strings_after_hdr": 27,
+   "graphml_refs": [
+    "questiconforkeysidequestactiveatonce.graphml",
+    "enemy_fist_passive.graphml",
+    "enemy_fist_move.graphml",
+    "enemy_fist_fight.graphml",
+    "enemy_fist_fakeattack.graphml",
+    "dragcar.graphml"
+   ]
+  },
+  {
+   "file": "level_01_SideMission022GangWar.lvc",
+   "bytes": 5211,
+   "magic_ok": true,
+   "header": [
+    "\u0017\u0011",
+    0,
+    "N\u0003",
+    7.180051472276568e+29
+   ],
+   "strings_after_hdr": 28,
+   "graphml_refs": [
+    "questicon.graphml",
+    "conditionzone.graphml",
+    "questplace_script.graphml",
+    "enemy_fist_passive.graphml",
+    "enemy_fist_move.graphml",
+    "enemy_fist_fight.graphml"
+   ]
+  },
+  {
+   "file": "level_01_SideMission023BankRobbery.lvc",
+   "bytes": 5891,
+   "magic_ok": true,
+   "header": [
+    "p\u0012",
+    0,
+    "N\u0003",
+    -0.641
+   ],
+   "strings_after_hdr": 40,
+   "graphml_refs": [
+    "questiconforkeysidequestactiveatonce.graphml",
+    "enemy_fist_passive.graphml",
+    "enemy_fist_move.graphml",
+    "enemy_fist_fight.graphml",
+    "enemy_fist_fakeattack.graphml",
+    "enemy_bat_fight.graphml"
+   ]
+  },
+  {
+   "file": "level_01_SideMission024BankRobbery.lvc",
+   "bytes": 3961,
+   "magic_ok": true,
+   "header": [
+    "O\f",
+    0,
+    "N\u0003",
+    -0.0
+   ],
+   "strings_after_hdr": 25,
+   "graphml_refs": [
+    "enemy_fist_passive.graphml",
+    "enemy_fist_move.graphml",
+    "enemy_fist_fight.graphml",
+    "enemy_fist_fakeattack.graphml",
+    "questiconforkeysidequestactiveatonce.graphml",
+    "enemy_bat_fight.graphml"
+   ]
+  },
+  {
+   "file": "level_01_SideMission025BankRobbery.lvc",
+   "bytes": 3736,
+   "magic_ok": true,
+   "header": [
+    "m\n",
+    0,
+    "N\u0003",
+    -0.664
+   ],
+   "strings_after_hdr": 34,
+   "graphml_refs": [
+    "conditionpoint.graphml",
+    "obj_facetomc.graphml",
+    "forpullcar.graphml"
+   ]
+  },
+  {
+   "file": "level_01_SideMission026GangFight.lvc",
+   "bytes": 2124,
+   "magic_ok": true,
+   "header": [
+    "U\u0005",
+    0,
+    "N\u0003",
+    -0.738
+   ],
+   "strings_after_hdr": 26,
+   "graphml_refs": [
+    "questiconforkeysidequestactiveatonce.graphml",
+    "enemy_fist_passive.graphml",
+    "enemy_fist_move.graphml",
+    "enemy_fist_fight.graphml",
+    "enemy_fist_fakeattack.graphml",
+    "enemy_bat_fight.graphml"
+   ]
+  },
+  {
+   "file": "level_01_SideMission027AnswerPhone.lvc",
+   "bytes": 707,
+   "magic_ok": true,
+   "header": [
+    "\u00d2\u0001",
+    0,
+    "N\u0003",
+    -0.244
+   ],
+   "strings_after_hdr": 5,
+   "graphml_refs": [
+    "questtelephonepos_main.graphml",
+    "questiconforkeysidequestactiveatonce.graphml"
+   ]
+  },
+  {
+   "file": "level_01_SideMission028OscorpAttackedFight.lvc",
+   "bytes": 2175,
+   "magic_ok": true,
+   "header": [
+    "\u0019\u0005",
+    0,
+    "N\u0003",
+    -4.236913919651769e+36
+   ],
+   "strings_after_hdr": 24,
+   "graphml_refs": [
+    "obj_facetomc.graphml",
+    "conditionpoint.graphml",
+    "enemy_fist_passive.graphml",
+    "enemy_fist_move.graphml",
+    "enemy_fist_fight.graphml",
+    "enemy_fist_fakeattack.graphml"
+   ]
+  },
+  {
+   "file": "level_01_SideMission029OscorpAttackedRescue.lvc",
+   "bytes": 1875,
+   "magic_ok": true,
+   "header": [
+    "\u00ec\u0004",
+    0,
+    "N\u0003",
+    0.0
+   ],
+   "strings_after_hdr": 21,
+   "graphml_refs": [
+    "obj_facetomc.graphml",
+    "conditionpoint.graphml",
+    "questiconforkeysidequestactiveatonce.graphml"
+   ]
+  },
+  {
+   "file": "level_01_SideMission030GangDeal.lvc",
+   "bytes": 3935,
+   "magic_ok": true,
+   "header": [
+    "\t\u000b",
+    0,
+    "N\u0003",
+    -0.777
+   ],
+   "strings_after_hdr": 30,
+   "graphml_refs": [
+    "questiconforkeysidequestactiveatonce.graphml",
+    "enemy_fist_passive.graphml",
+    "enemy_fist_move.graphml",
+    "enemy_fist_fight.graphml",
+    "enemy_fist_fakeattack.graphml",
+    "enemy_bat_fight.graphml"
+   ]
+  },
+  {
+   "file": "level_01_SideMission031ConvoyMotorcade.lvc",
+   "bytes": 17618,
+   "magic_ok": true,
+   "header": [
+    "\u009f=",
+    0,
+    "N\u0003",
+    -0.0
+   ],
+   "strings_after_hdr": 55,
+   "graphml_refs": [
+    "enemy_fist_passive.graphml",
+    "enemy_fist_move.graphml",
+    "enemy_bat_fight.graphml",
+    "enemy_fist_fakeattack.graphml",
+    "enemy_knife_fight.graphml",
+    "questiconforkeysidequestactiveatonce.graphml"
+   ]
+  },
+  {
+   "file": "level_01_SideMission032Ambush.lvc",
+   "bytes": 2326,
+   "magic_ok": true,
+   "header": [
+    "\u00a3\u0005",
+    0,
+    "N\u0003",
+    -4.5899901060321376e+36
+   ],
+   "strings_after_hdr": 21,
+   "graphml_refs": [
+    "questiconforkeysidequestactiveatonce.graphml",
+    "enemy_fist_fight.graphml",
+    "enemy_fist_fakeattack.graphml",
+    "enemy_bat_fight.graphml",
+    "enemy_shotgun_fight.graphml"
+   ]
+  },
+  {
+   "file": "level_01_SideMission033MenkenDead.lvc",
+   "bytes": 712,
+   "magic_ok": true,
+   "header": [
+    "\u0091\u0001",
+    0,
+    "N\u0003",
+    -0.0
+   ],
+   "strings_after_hdr": 7,
+   "graphml_refs": [
+    "chasevehicleforsidemission033.graphml",
+    "questiconforkeysidequestactiveatonce.graphml"
+   ]
+  },
+  {
+   "file": "level_01_SideMission034SearchBlackCat.lvc",
+   "bytes": 2551,
+   "magic_ok": true,
+   "header": [
+    "\u00a6\u0006",
+    0,
+    "N\u0003",
+    -0.0
+   ],
+   "strings_after_hdr": 23,
+   "graphml_refs": [
+    "obj_facetomc.graphml",
+    "enemy_fist_passive.graphml",
+    "enemy_fist_move.graphml",
+    "enemy_bat_fight.graphml",
+    "enemy_fist_fakeattack.graphml",
+    "enemy_electric_fight.graphml"
+   ]
+  },
+  {
+   "file": "level_01_SideMission035VenomWave.lvc",
+   "bytes": 4657,
+   "magic_ok": true,
+   "header": [
+    "\u0091\u000e",
+    0,
+    "N\u0003",
+    0.0
+   ],
+   "strings_after_hdr": 21,
+   "graphml_refs": [
+    "enemy_bat_fight.graphml",
+    "enemy_fist_fakeattack.graphml",
+    "enemy_fist_fight.graphml",
+    "enemy_knife_fight.graphml",
+    "enemy_shield_fight.graphml",
+    "questiconforkeysidequestactiveatonce.graphml"
+   ]
+  },
+  {
+   "file": "level_01_SideMission036UndercoverTutorial.lvc",
+   "bytes": 2278,
+   "magic_ok": true,
+   "header": [
+    "\u007f\u0005",
+    0,
+    "N\u0003",
+    -283467808768.0
+   ],
+   "strings_after_hdr": 24,
+   "graphml_refs": [
+    "enemy_fist_passive.graphml",
+    "enemy_fist_move.graphml",
+    "enemy_bat_fight.graphml",
+    "enemy_fist_fakeattack.graphml",
+    "obj_facetomc.graphml",
+    "enemy_fist_fight.graphml"
+   ]
+  },
+  {
+   "file": "level_01_SideMission037AmbushUpgrade.lvc",
+   "bytes": 3328,
+   "magic_ok": true,
+   "header": [
+    "s\t",
+    0,
+    "N\u0003",
+    0.0
+   ],
+   "strings_after_hdr": 31,
+   "graphml_refs": [
+    "enemy_fist_passive.graphml",
+    "enemy_fist_move.graphml",
+    "enemy_fist_fight.graphml",
+    "enemy_fist_fakeattack.graphml",
+    "enemy_bat_fight.graphml",
+    "questiconforkeysidequestactiveatonce.graphml"
+   ]
+  },
+  {
+   "file": "level_01_SideMission038AmbushAdvance.lvc",
+   "bytes": 4341,
+   "magic_ok": true,
+   "header": [
+    "Q\u000b",
+    0,
+    "N\u0003",
+    0.0
+   ],
+   "strings_after_hdr": 46,
+   "graphml_refs": [
+    "enemy_handgun_passive.graphml",
+    "enemy_handgun_move.graphml",
+    "enemy_handgun_fight.graphml",
+    "enemy_fist_fakeattack.graphml",
+    "enemy_fist_passive.graphml",
+    "enemy_fist_move.graphml"
+   ]
+  },
+  {
+   "file": "level_01_SideMission039AmbushLast.lvc",
+   "bytes": 1564,
+   "magic_ok": true,
+   "header": [
+    "\u00b9\u0003",
+    0,
+    "N\u0003",
+    0.0
+   ],
+   "strings_after_hdr": 10,
+   "graphml_refs": [
+    "enemy_fist_fakeattack.graphml",
+    "questiconforkeysidequestactiveatonce.graphml"
+   ]
+  },
+  {
+   "file": "level_01_SideMission040EddieBrock3.lvc",
+   "bytes": 2494,
+   "magic_ok": true,
+   "header": [
+    "\u00a2\u0006",
+    0,
+    "N\u0003",
+    0.0
+   ],
+   "strings_after_hdr": 23,
+   "graphml_refs": [
+    "enemy_shield_fight.graphml",
+    "enemy_fist_fakeattack.graphml",
+    "questenemy_controlenable.graphml",
+    "obj_facetomc.graphml",
+    "conditionpoint.graphml",
+    "questiconemailquest.graphml"
+   ]
+  },
+  {
+   "file": "level_01_SideMission041BlackcatHelp.lvc",
+   "bytes": 2552,
+   "magic_ok": true,
+   "header": [
+    "G\u0006",
+    0,
+    "N\u0003",
+    0.0
+   ],
+   "strings_after_hdr": 25,
+   "graphml_refs": [
+    "qusetnpc_blackcat.graphml",
+    "enemy_fist_passive.graphml",
+    "enemy_fist_move.graphml",
+    "enemy_fist_fight.graphml",
+    "enemy_fist_fakeattack.graphml",
+    "enemy_bat_fight.graphml"
+   ]
+  },
+  {
+   "file": "level_01_SideMission042Struggle.lvc",
+   "bytes": 1278,
+   "magic_ok": true,
+   "header": [
+    "\u009c\u0003",
+    0,
+    "N\u0003",
+    -0.0
+   ],
+   "strings_after_hdr": 12,
+   "graphml_refs": [
+    "conditionpoint.graphml",
+    "questiconforkeysidequestactiveatonce.graphml",
+    "gothroughyposition.graphml"
+   ]
+  },
+  {
+   "file": "level_01_SideMission043BlackCat001.lvc",
+   "bytes": 6566,
+   "magic_ok": true,
+   "header": [
+    "\u00b5\u0014",
+    0,
+    "N\u0003",
+    0.0
+   ],
+   "strings_after_hdr": 31,
+   "graphml_refs": [
+    "goldring.graphml",
+    "enemy_fist_passive.graphml",
+    "enemy_fist_move.graphml",
+    "enemy_shield_fight.graphml",
+    "enemy_fist_fakeattack.graphml",
+    "questiconemailquest.graphml"
+   ]
+  },
+  {
+   "file": "level_01_SideMission044BlackCatMail001.lvc",
+   "bytes": 7398,
+   "magic_ok": true,
+   "header": [
+    "\u00be\u0017",
+    0,
+    "N\u0003",
+    0.0
+   ],
+   "strings_after_hdr": 38,
+   "graphml_refs": [
+    "questgroupfight.graphml",
+    "questgroupfightrescue.graphml",
+    "enemy_fist_passive.graphml",
+    "enemy_fist_move.graphml",
+    "enemy_bat_fight.graphml",
+    "enemy_fist_fakeattack.graphml"
+   ]
+  },
+  {
+   "file": "level_01_SideMission045BlackCatSlime.lvc",
+   "bytes": 1842,
+   "magic_ok": true,
+   "header": [
+    "8\u0004",
+    0,
+    "N\u0003",
+    0.0
+   ],
+   "strings_after_hdr": 27,
+   "graphml_refs": [
+    "questiconforkeysidequestactiveatonce.graphml",
+    "conditionpoint.graphml",
+    "enemy_fist_passive.graphml",
+    "enemy_fist_move.graphml",
+    "enemy_fist_fight.graphml",
+    "enemy_fist_fakeattack.graphml"
+   ]
+  },
+  {
+   "file": "level_01_SideMission046BlackCatDefeatWave002.lvc",
+   "bytes": 3936,
+   "magic_ok": true,
+   "header": [
+    "\\\f",
+    0,
+    "N\u0003",
+    0.0
+   ],
+   "strings_after_hdr": 29,
+   "graphml_refs": [
+    "obj_facetomc.graphml",
+    "questcollectionre.graphml",
+    "jammerinstall.graphml",
+    "enemy_fist_passive.graphml",
+    "enemy_fist_move.graphml",
+    "enemy_shield_fight.graphml"
+   ]
+  },
+  {
+   "file": "level_01_SideMission047DefeatWave.lvc",
+   "bytes": 6357,
+   "magic_ok": true,
+   "header": [
+    "@\u0015",
+    0,
+    "N\u0003",
+    0.0
+   ],
+   "strings_after_hdr": 30,
+   "graphml_refs": [
+    "questiconforkeysidequestactiveatonce.graphml",
+    "groupfight.graphml",
+    "enemy_fist_passive.graphml",
+    "enemy_fist_move.graphml",
+    "enemy_shield_fight.graphml",
+    "enemy_fist_fakeattack.graphml"
+   ]
+  },
+  {
+   "file": "level_01_SideMission048BlackCatAppear.lvc",
+   "bytes": 8941,
+   "magic_ok": true,
+   "header": [
+    "Y\u001e",
+    0,
+    "N\u0003",
+    0.0
+   ],
+   "strings_after_hdr": 36,
+   "graphml_refs": [
+    "obj_facetomc.graphml",
+    "qusetnpc_blackcat.graphml",
+    "questiconforkeysidequestactiveatonce.graphml",
+    "smallitem.graphml"
+   ]
+  },
+  {
+   "file": "level_01_SideMission049SaveHostage.lvc",
+   "bytes": 3896,
+   "magic_ok": true,
+   "header": [
+    "\u008c\n",
+    0,
+    "N\u0003",
+    0.0
+   ],
+   "strings_after_hdr": 42,
+   "graphml_refs": [
+    "questiconforkeysidequestactiveatonce.graphml",
+    "enemy_fist_passive.graphml",
+    "enemy_fist_move.graphml",
+    "enemy_knife_fight.graphml",
+    "enemy_fist_fakeattack.graphml",
+    "enemy_shield_fight.graphml"
+   ]
+  },
+  {
+   "file": "level_01_SideMission050FlyingmachinesAttack.lvc",
+   "bytes": 5260,
+   "magic_ok": true,
+   "header": [
+    "\u00cf\u000f",
+    0,
+    "N\u0003",
+    -0.789
+   ],
+   "strings_after_hdr": 29,
+   "graphml_refs": [
+    "enemy_air_passive.graphml",
+    "enemy_air_move.graphml",
+    "enemy_air_fight.graphml",
+    "enemy_air_fakeattack.graphml",
+    "conditionpointeffect.graphml",
+    "qusetnpc_moveto_target_controller.graphml"
+   ]
+  },
+  {
+   "file": "level_01_SideMission051Iso8investigation.lvc",
+   "bytes": 3761,
+   "magic_ok": true,
+   "header": [
+    "U\n",
+    0,
+    "N\u0003",
+    -0.805
+   ],
+   "strings_after_hdr": 37,
+   "graphml_refs": [
+    "questiconforkeysidequestactiveatonce.graphml"
+   ]
+  },
+  {
+   "file": "level_01_SideMission052CollectIso8Clues.lvc",
+   "bytes": 2297,
+   "magic_ok": true,
+   "header": [
+    "\u00c7\u0005",
+    0,
+    "N\u0003",
+    -0.809
+   ],
+   "strings_after_hdr": 13,
+   "graphml_refs": [
+    "enemy_electric_fight.graphml",
+    "enemy_fist_fight.graphml"
+   ]
+  },
+  {
+   "file": "level_01_SideMission053CollectIso8Clues2.lvc",
+   "bytes": 2991,
+   "magic_ok": true,
+   "header": [
+    "\u001f\b",
+    0,
+    "N\u0003",
+    -0.871
+   ],
+   "strings_after_hdr": 29,
+   "graphml_refs": [
+    "questiconforkeysidequestactiveatonce.graphml",
+    "enemy_fist_passive.graphml",
+    "enemy_fist_move.graphml",
+    "enemy_bat_fight.graphml",
+    "enemy_fist_fakeattack.graphml",
+    "enemy_fist_fight.graphml"
+   ]
+  },
+  {
+   "file": "level_01_SideMission054CollectIso8Clues3.lvc",
+   "bytes": 2211,
+   "magic_ok": true,
+   "header": [
+    "\u00ce\u0005",
+    0,
+    "N\u0003",
+    -0.875
+   ],
+   "strings_after_hdr": 21,
+   "graphml_refs": [
+    "enemy_fist_passive.graphml",
+    "enemy_fist_move.graphml",
+    "enemy_fist_fight.graphml",
+    "enemy_fist_fakeattack.graphml",
+    "enemy_knife_fight.graphml",
+    "enemy_boss_giant_passive.graphml"
+   ]
+  },
+  {
+   "file": "level_01_SideMission055CollectIso8Clues4.lvc",
+   "bytes": 2695,
+   "magic_ok": true,
+   "header": [
+    "<\u0007",
+    0,
+    "N\u0003",
+    -0.879
+   ],
+   "strings_after_hdr": 28,
+   "graphml_refs": [
+    "questiconforkeysidequestactiveatonce.graphml",
+    "enemy_fist_passive.graphml",
+    "enemy_fist_move.graphml",
+    "enemy_fist_fight.graphml",
+    "enemy_fist_fakeattack.graphml",
+    "enemy_bat_fight.graphml"
+   ]
+  },
+  {
+   "file": "level_01_SideMission056CluesofEddie1.lvc",
+   "bytes": 710,
+   "magic_ok": true,
+   "header": [
+    "\u0083\u0001",
+    0,
+    "N\u0003",
+    -0.0
+   ],
+   "strings_after_hdr": 10,
+   "graphml_refs": [
+    "questiconforkeysidequestactiveatonce.graphml"
+   ]
+  },
+  {
+   "file": "level_01_SideMission057CluesofEddie2.lvc",
+   "bytes": 501,
+   "magic_ok": true,
+   "header": [
+    "\u0016\u0001",
+    0,
+    "N\u0003",
+    -0.0
+   ],
+   "strings_after_hdr": 6,
+   "graphml_refs": []
+  },
+  {
+   "file": "level_01_SideMission058CluesofEddie3.lvc",
+   "bytes": 832,
+   "magic_ok": true,
+   "header": [
+    "\u00f0\u0001",
+    0,
+    "N\u0003",
+    -0.0
+   ],
+   "strings_after_hdr": 12,
+   "graphml_refs": [
+    "questiconforkeysidequestactiveatonce.graphml"
+   ]
+  },
+  {
+   "file": "level_01_SideMission059CluesofEddie4.lvc",
+   "bytes": 843,
+   "magic_ok": true,
+   "header": [
+    "\u00f0\u0001",
+    0,
+    "N\u0003",
+    -0.0
+   ],
+   "strings_after_hdr": 14,
+   "graphml_refs": [
+    "questicon.graphml"
+   ]
+  },
+  {
+   "file": "level_01_SideMission060CluesofEddie5.lvc",
+   "bytes": 705,
+   "magic_ok": true,
+   "header": [
+    "\u0083\u0001",
+    0,
+    "N\u0003",
+    -0.0
+   ],
+   "strings_after_hdr": 10,
+   "graphml_refs": [
+    "questicon.graphml"
+   ]
+  },
+  {
+   "file": "level_01_SideMission061CluesofEddie6.lvc",
+   "bytes": 1444,
+   "magic_ok": true,
+   "header": [
+    "\u0004\u0004",
+    0,
+    "N\u0003",
+    -0.0
+   ],
+   "strings_after_hdr": 16,
+   "graphml_refs": [
+    "questiconforkeysidequestactiveatonce.graphml"
+   ]
+  },
+  {
+   "file": "level_01_SideMission062CluesofEddie7.lvc",
+   "bytes": 666,
+   "magic_ok": true,
+   "header": [
+    "\u0083\u0001",
+    0,
+    "N\u0003",
+    -0.0
+   ],
+   "strings_after_hdr": 9,
+   "graphml_refs": [
+    "questicon.graphml"
+   ]
+  },
+  {
+   "file": "level_01_SideMission063CluesofEddie8.lvc",
+   "bytes": 708,
+   "magic_ok": true,
+   "header": [
+    "\u0083\u0001",
+    0,
+    "N\u0003",
+    -0.0
+   ],
+   "strings_after_hdr": 10,
+   "graphml_refs": [
+    "questicon.graphml"
+   ]
+  },
+  {
+   "file": "level_01_SideMission064CluesofEddie9.lvc",
+   "bytes": 507,
+   "magic_ok": true,
+   "header": [
+    "\u0016\u0001",
+    0,
+    "N\u0003",
+    -0.0
+   ],
+   "strings_after_hdr": 6,
+   "graphml_refs": []
+  },
+  {
+   "file": "level_01_SideMission065CluesofEddie10.lvc",
+   "bytes": 2250,
+   "magic_ok": true,
+   "header": [
+    "%\u0006",
+    0,
+    "N\u0003",
+    -0.001
+   ],
+   "strings_after_hdr": 24,
+   "graphml_refs": [
+    "questicon.graphml"
+   ]
+  },
+  {
+   "file": "level_01_SideMission066InfectedGangsters.lvc",
+   "bytes": 2319,
+   "magic_ok": true,
+   "header": [
+    "t\u0005",
+    0,
+    "N\u0003",
+    -0.001
+   ],
+   "strings_after_hdr": 31,
+   "graphml_refs": [
+    "questicon.graphml",
+    "enemy_fist_passive.graphml",
+    "enemy_fist_move.graphml",
+    "enemy_fist_fight.graphml",
+    "enemy_fist_fakeattack.graphml",
+    "enemy_bat_fight.graphml"
+   ]
+  },
+  {
+   "file": "level_01_SideMission067InfectedGangsters2.lvc",
+   "bytes": 3249,
+   "magic_ok": true,
+   "header": [
+    "b\b",
+    0,
+    "N\u0003",
+    -0.001
+   ],
+   "strings_after_hdr": 29,
+   "graphml_refs": [
+    "enemy_fist_passive.graphml",
+    "enemy_fist_move.graphml",
+    "enemy_fist_fight.graphml",
+    "enemy_fist_fakeattack.graphml",
+    "enemy_knife_fight.graphml",
+    "enemy_boss_giant_passive.graphml"
+   ]
+  },
+  {
+   "file": "level_01_SideMission068InfectedGangsters3.lvc",
+   "bytes": 2732,
+   "magic_ok": true,
+   "header": [
+    "S\u0007",
+    0,
+    "N\u0003",
+    -0.001
+   ],
+   "strings_after_hdr": 20,
+   "graphml_refs": [
+    "enemy_fist_passive.graphml",
+    "enemy_fist_move.graphml",
+    "enemy_fist_fight.graphml",
+    "enemy_fist_fakeattack.graphml",
+    "enemy_bat_fight.graphml",
+    "enemy_knife_fight.graphml"
+   ]
+  },
+  {
+   "file": "level_01_SideMission069InfectedGangsters4.lvc",
+   "bytes": 2371,
+   "magic_ok": true,
+   "header": [
+    "\u00ce\u0005",
+    0,
+    "N\u0003",
+    -0.001
+   ],
+   "strings_after_hdr": 23,
+   "graphml_refs": [
+    "enemy_fist_passive.graphml",
+    "enemy_fist_move.graphml",
+    "enemy_fist_fight.graphml",
+    "enemy_fist_fakeattack.graphml",
+    "enemy_bat_fight.graphml",
+    "enemy_knife_fight.graphml"
+   ]
+  },
+  {
+   "file": "level_01_SideMission070InfectedGangsters5.lvc",
+   "bytes": 4564,
+   "magic_ok": true,
+   "header": [
+    "(\r",
+    0,
+    "N\u0003",
+    -0.001
+   ],
+   "strings_after_hdr": 41,
+   "graphml_refs": [
+    "questiconforpseudorandomquest.graphml",
+    "enemy_fist_passive.graphml",
+    "enemy_fist_move.graphml",
+    "enemy_bat_fight.graphml",
+    "enemy_fist_fakeattack.graphml",
+    "enemy_fist_fight.graphml"
+   ]
+  },
+  {
+   "file": "level_01_SideMission071MenkenCrime.lvc",
+   "bytes": 5764,
+   "magic_ok": true,
+   "header": [
+    "\f\u0011",
+    0,
+    "N\u0003",
+    -0.001
+   ],
+   "strings_after_hdr": 50,
+   "graphml_refs": [
+    "conditionpoint.graphml",
+    "questiconforkeysidequestactiveatonce.graphml"
+   ]
+  },
+  {
+   "file": "level_01_SideMission072Terminal1.lvc",
+   "bytes": 723,
+   "magic_ok": true,
+   "header": [
+    "\u00ba\u0001",
+    0,
+    "N\u0003",
+    0.0
+   ],
+   "strings_after_hdr": 6,
+   "graphml_refs": [
+    "questiconemailquest.graphml"
+   ]
+  },
+  {
+   "file": "level_01_SideMission073Terminal2.lvc",
+   "bytes": 506,
+   "magic_ok": true,
+   "header": [
+    ",\u0001",
+    0,
+    "N\u0003",
+    0.0
+   ],
+   "strings_after_hdr": 7,
+   "graphml_refs": [
+    "questiconforkeysidequestactiveatonce.graphml"
+   ]
+  },
+  {
+   "file": "level_01_SideMission074Terminal3.lvc",
+   "bytes": 925,
+   "magic_ok": true,
+   "header": [
+    "c\u0002",
+    0,
+    "N\u0003",
+    0.0
+   ],
+   "strings_after_hdr": 11,
+   "graphml_refs": [
+    "qusetnpc_aleksei.graphml",
+    "questiconforkeysidequest.graphml"
+   ]
+  },
+  {
+   "file": "level_01_SideMission075Code1Collect.lvc",
+   "bytes": 585,
+   "magic_ok": true,
+   "header": [
+    "\u0016\u0001",
+    0,
+    "N\u0003",
+    -0.002
+   ],
+   "strings_after_hdr": 10,
+   "graphml_refs": [
+    "questiconforkeysidequest.graphml",
+    "questcollectiontutorial.graphml"
+   ]
+  },
+  {
+   "file": "level_01_SideMission076Code2oscorpVSpolice.lvc",
+   "bytes": 3074,
+   "magic_ok": true,
+   "header": [
+    "\u00f9\u0007",
+    0,
+    "N\u0003",
+    -0.002
+   ],
+   "strings_after_hdr": 27,
+   "graphml_refs": [
+    "enemy_fist_passive.graphml",
+    "enemy_fist_move.graphml",
+    "enemy_shield_fight.graphml",
+    "enemy_fist_fakeattack.graphml"
+   ]
+  },
+  {
+   "file": "level_01_SideMission077Code3SaveScientist.lvc",
+   "bytes": 1294,
+   "magic_ok": true,
+   "header": [
+    "\u00f2\u0002",
+    0,
+    "N\u0003",
+    -0.002
+   ],
+   "strings_after_hdr": 10,
+   "graphml_refs": [
+    "conditionpoint.graphml"
+   ]
+  },
+  {
+   "file": "level_01_SideMission078Code4Suitman.lvc",
+   "bytes": 548,
+   "magic_ok": true,
+   "header": [
+    "\u0016\u0001",
+    0,
+    "N\u0003",
+    -0.002
+   ],
+   "strings_after_hdr": 9,
+   "graphml_refs": [
+    "questiconforkeysidequest.graphml"
+   ]
+  },
+  {
+   "file": "level_01_SideMission079FakeCode1OscorpVSPolice.lvc",
+   "bytes": 2143,
+   "magic_ok": true,
+   "header": [
+    "\u00ce\u0005",
+    0,
+    "N\u0003",
+    -0.002
+   ],
+   "strings_after_hdr": 18,
+   "graphml_refs": [
+    "enemy_fist_passive.graphml",
+    "enemy_fist_move.graphml",
+    "enemy_shield_fight.graphml",
+    "enemy_fist_fakeattack.graphml",
+    "enemy_fist_fight.graphml",
+    "enemy_knife_fight.graphml"
+   ]
+  },
+  {
+   "file": "level_01_SideMission080FakeCode2Collect.lvc",
+   "bytes": 597,
+   "magic_ok": true,
+   "header": [
+    "\u0016\u0001",
+    0,
+    "N\u0003",
+    -0.002
+   ],
+   "strings_after_hdr": 10,
+   "graphml_refs": [
+    "questiconforkeysidequest.graphml",
+    "questcollectiontutorial.graphml"
+   ]
+  },
+  {
+   "file": "level_01_SideMission081FakeCode3SaveScientist2.lvc",
+   "bytes": 3021,
+   "magic_ok": true,
+   "header": [
+    "!\b",
+    0,
+    "N\u0003",
+    -0.002
+   ],
+   "strings_after_hdr": 26,
+   "graphml_refs": [
+    "enemy_fist_passive.graphml",
+    "enemy_fist_move.graphml",
+    "enemy_shield_fight.graphml",
+    "enemy_fist_fakeattack.graphml"
+   ]
+  },
+  {
+   "file": "level_01_SideMission082SaveNPCfromCar.lvc",
+   "bytes": 2830,
+   "magic_ok": true,
+   "header": [
+    "\u000b\u0007",
+    0,
+    "N\u0003",
+    -0.003
+   ],
+   "strings_after_hdr": 32,
+   "graphml_refs": [
+    "conditionpoint.graphml",
+    "questnearlight082.graphml",
+    "enemy_fist_passive.graphml",
+    "enemy_fist_move.graphml",
+    "enemy_bat_fight.graphml",
+    "enemy_fist_fakeattack.graphml"
+   ]
+  },
+  {
+   "file": "level_01_SideMission083SaveNPCfromElectricity1.lvc",
+   "bytes": 3964,
+   "magic_ok": true,
+   "header": [
+    "\u00ba\u000b",
+    0,
+    "N\u0003",
+    -0.003
+   ],
+   "strings_after_hdr": 29,
+   "graphml_refs": [
+    "questiconforkeysidequestactiveatonce.graphml",
+    "damageelecbox.graphml",
+    "obj_facetomc.graphml",
+    "damagetrigger_scriptlst.graphml"
+   ]
+  },
+  {
+   "file": "level_01_SideMission084SaveNPCfromElectricity2.lvc",
+   "bytes": 2145,
+   "magic_ok": true,
+   "header": [
+    "(\u0006",
+    0,
+    "N\u0003",
+    -1.102
+   ],
+   "strings_after_hdr": 20,
+   "graphml_refs": [
+    "conditionpoint.graphml",
+    "questiconforkeysidequestactiveatonce.graphml"
+   ]
+  },
+  {
+   "file": "level_01_SideMission085EnemyAndBomb.lvc",
+   "bytes": 5618,
+   "magic_ok": true,
+   "header": [
+    "r\u0010",
+    0,
+    "N\u0003",
+    -0.003
+   ],
+   "strings_after_hdr": 42,
+   "graphml_refs": [
+    "questiconforkeysidequestactiveatonce.graphml",
+    "enemy_fist_passive.graphml",
+    "enemy_fist_move.graphml",
+    "enemy_fist_fight.graphml",
+    "enemy_fist_fakeattack.graphml",
+    "enemy_bat_fight.graphml"
+   ]
+  },
+  {
+   "file": "level_01_SideMission086OscorpAttackedSkillRequired.lvc",
+   "bytes": 25,
+   "magic_ok": true,
+   "header": [
+    "\u0015\u0000",
+    0,
+    "N\u0003",
+    0
+   ],
+   "strings_after_hdr": 0,
+   "graphml_refs": []
+  },
+  {
+   "file": "level_01_SideMission086TakePhotoForEvidence.lvc",
+   "bytes": 4242,
+   "magic_ok": true,
+   "header": [
+    "A\f",
+    0,
+    "N\u0003",
+    0.0
+   ],
+   "strings_after_hdr": 32,
+   "graphml_refs": [
+    "questiconforkeysidequestactiveatonce.graphml",
+    "enemy_fist_passive.graphml",
+    "enemy_fist_move.graphml",
+    "enemy_fist_fight.graphml",
+    "enemy_fist_fakeattack.graphml",
+    "enemy_bat_fight.graphml"
+   ]
+  },
+  {
+   "file": "level_01_SideMission087ShopTutorial.lvc",
+   "bytes": 1332,
+   "magic_ok": true,
+   "header": [
+    "\u001e\u0003",
+    0,
+    "N\u0003",
+    0.0
+   ],
+   "strings_after_hdr": 16,
+   "graphml_refs": [
+    "questiconforkeysidequestactiveatonce.graphml"
+   ]
+  },
+  {
+   "file": "level_01_SideMission090AnswerPhoneSecond.lvc",
+   "bytes": 715,
+   "magic_ok": true,
+   "header": [
+    "\u00d2\u0001",
+    0,
+    "N\u0003",
+    -667996480.0
+   ],
+   "strings_after_hdr": 5,
+   "graphml_refs": [
+    "questtelephonepos.graphml",
+    "questiconforpseudorandomquest.graphml"
+   ]
+  },
+  {
+   "file": "level_01_SideMission091AnswerPhoneThird.lvc",
+   "bytes": 712,
+   "magic_ok": true,
+   "header": [
+    "\u00d2\u0001",
+    0,
+    "N\u0003",
+    -559436160.0
+   ],
+   "strings_after_hdr": 7,
+   "graphml_refs": [
+    "questtelephonepos.graphml",
+    "questiconforpseudorandomquest.graphml"
+   ]
+  },
+  {
+   "file": "level_01_SideMission092AnswerPhoneFouth.lvc",
+   "bytes": 712,
+   "magic_ok": true,
+   "header": [
+    "\u00d2\u0001",
+    0,
+    "N\u0003",
+    0.0
+   ],
+   "strings_after_hdr": 7,
+   "graphml_refs": [
+    "questtelephonepos.graphml",
+    "questiconforpseudorandomquest.graphml"
+   ]
+  },
+  {
+   "file": "level_01_SideMission093AnswerPhoneFifth.lvc",
+   "bytes": 712,
+   "magic_ok": true,
+   "header": [
+    "\u00d2\u0001",
+    0,
+    "N\u0003",
+    -37186.773
+   ],
+   "strings_after_hdr": 7,
+   "graphml_refs": [
+    "questtelephonepos.graphml",
+    "questiconforpseudorandomquest.graphml"
+   ]
+  },
+  {
+   "file": "level_01_SideMission094BlackCatSlime02.lvc",
+   "bytes": 1060,
+   "magic_ok": true,
+   "header": [
+    "\u001d\u0002",
+    0,
+    "N\u0003",
+    0.0
+   ],
+   "strings_after_hdr": 9,
+   "graphml_refs": [
+    "enemy_fist_passive.graphml",
+    "enemy_fist_move.graphml",
+    "enemy_bat_fight.graphml",
+    "enemy_fist_fakeattack.graphml",
+    "questenemy_controlenable.graphml"
+   ]
+  },
+  {
+   "file": "level_01_SideMission095BlackCatSlime03.lvc",
+   "bytes": 1046,
+   "magic_ok": true,
+   "header": [
+    "\u001d\u0002",
+    0,
+    "N\u0003",
+    0.0
+   ],
+   "strings_after_hdr": 13,
+   "graphml_refs": [
+    "enemy_fist_passive.graphml",
+    "enemy_fist_move.graphml",
+    "enemy_fist_fight.graphml",
+    "enemy_fist_fakeattack.graphml",
+    "questenemy_controlenable.graphml",
+    "conditionpoint.graphml"
+   ]
+  },
+  {
+   "file": "level_01_SideMission096BlackCatSlime04.lvc",
+   "bytes": 1072,
+   "magic_ok": true,
+   "header": [
+    "\u001d\u0002",
+    0,
+    "N\u0003",
+    0.0
+   ],
+   "strings_after_hdr": 1,
+   "graphml_refs": [
+    "questenemy_controlenable.graphml"
+   ]
+  },
+  {
+   "file": "level_01_SideMission097BlackCatSlime05.lvc",
+   "bytes": 988,
+   "magic_ok": true,
+   "header": [
+    "\u00e6\u0001",
+    0,
+    "N\u0003",
+    0.0
+   ],
+   "strings_after_hdr": 11,
+   "graphml_refs": [
+    "enemy_fist_move.graphml",
+    "enemy_fist_fight.graphml",
+    "enemy_fist_fakeattack.graphml",
+    "questenemy_controlenable.graphml",
+    "questiconforpseudorandomquest.graphml",
+    "conditionpoint.graphml"
+   ]
+  },
+  {
+   "file": "level_01_SideMission098TakePhoto.lvc",
+   "bytes": 660,
+   "magic_ok": true,
+   "header": [
+    "M\u0001",
+    0,
+    "N\u0003",
+    -5.815371847733707e+36
+   ],
+   "strings_after_hdr": 9,
+   "graphml_refs": [
+    "questiconforkeysidequestactiveatonce.graphml"
+   ]
+  },
+  {
+   "file": "level_01_SideMission100BlackCatFinalTalk.lvc",
+   "bytes": 535,
+   "magic_ok": true,
+   "header": [
+    "\u001a\u0001",
+    0,
+    "N\u0003",
+    0.0
+   ],
+   "strings_after_hdr": 6,
+   "graphml_refs": [
+    "obj_facetomc.graphml",
+    "questiconforkeysidequestactiveatonce.graphml"
+   ]
+  },
+  {
+   "file": "level_01_limitAid_01.lvc",
+   "bytes": 964,
+   "magic_ok": true,
+   "header": [
+    "\u00eb\u0002",
+    0,
+    "N\u0003",
+    -0.0
+   ],
+   "strings_after_hdr": 3,
+   "graphml_refs": []
+  }
+ ]
+}

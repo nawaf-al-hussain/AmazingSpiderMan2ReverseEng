@@ -70,7 +70,7 @@ The aluigi script (saved as `scripts/unpack_obb.bms`) extracts `SIZE = next_sig 
 
 ## 5. Unresolved: crc32 slot
 
-The u32 at +14 does not equal `crc32(record data)` for any of 1,035 plaintext-verified records, nor under XOR decodes 0xC2C2C2C2 / 0x42424242 / byte-reversal / 16-bit-halves-XOR-0xC242. Candidates left open: CRC of the original (pre-flattening) pak member, position-keyed obfuscation, or garbage from the repacker. **Extraction does not depend on it** (tiling + magic-byte verification is used instead). Listed in `docs/FILE_FORMATS.md` as an open item.
+The u32 at +14 does not equal `crc32(record data)` for any of 1,035 plaintext-verified records, nor under XOR decodes 0xC2C2C2C2 / 0x42424242 / byte-reversal / 16-bit-halves-XOR-0xC242. Candidates left open: CRC of the original (pre-flattening) pak member, position-keyed obfuscation, or garbage from the repacker. **Extraction does not depend on it** (tiling + magic-byte verification is used instead). Listed in `docs/FILE_FORMATS.md` as an open item. **2026-12-22: marked BLOCKED** — the original container bytes are not retained (dlvr.sh bundle expired; only extracted outputs + manifests kept), so no further hypothesis is testable until a `main.*.obb` of the same build is re-acquired.
 
 ## 6. Extraction results (verified)
 

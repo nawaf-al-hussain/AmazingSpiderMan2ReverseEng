@@ -1,0 +1,691 @@
+{
+ "_provenance": "Section-table census of the largest game .bdae containers (2026-12-22, scripts/bdae_anim_census.py; container layout closed in bdae_schema.json). first_u32 = per-section kind discriminator (raw census; semantics open, GAMEPLAY_LOGIC \u00a77).",
+ "kind_census_top": [
+  [
+   24,
+   12
+  ],
+  [
+   9,
+   12
+  ],
+  [
+   1,
+   12
+  ],
+  [
+   0,
+   3
+  ],
+  [
+   981467093,
+   2
+  ],
+  [
+   17532,
+   1
+  ],
+  [
+   37908,
+   1
+  ],
+  [
+   26132,
+   1
+  ],
+  [
+   81636,
+   1
+  ],
+  [
+   998244352,
+   1
+  ],
+  [
+   25228,
+   1
+  ],
+  [
+   1082572800,
+   1
+  ],
+  [
+   97548,
+   1
+  ],
+  [
+   32220,
+   1
+  ],
+  [
+   3132096482,
+   1
+  ],
+  [
+   35964,
+   1
+  ],
+  [
+   1076838400,
+   1
+  ],
+  [
+   42284,
+   1
+  ],
+  [
+   3145728000,
+   1
+  ],
+  [
+   15316,
+   1
+  ]
+ ],
+ "containers": [
+  {
+   "file": "spiderman_anim.bdae",
+   "bytes": 13851808,
+   "declared_sections": 2183,
+   "table_entries": 4,
+   "section_kinds": {
+    "24": 1,
+    "9": 1,
+    "17532": 1,
+    "1": 1
+   },
+   "total_payload": 13851744,
+   "first_sections": [
+    {
+     "off": 64,
+     "end": 17528,
+     "size": 17464,
+     "flags": 0,
+     "first_u32": 24
+    },
+    {
+     "off": 17528,
+     "end": 49768,
+     "size": 32240,
+     "flags": 0,
+     "first_u32": 9
+    },
+    {
+     "off": 49768,
+     "end": 50056,
+     "size": 288,
+     "flags": 0,
+     "first_u32": 17532
+    },
+    {
+     "off": 50056,
+     "end": 13851808,
+     "size": 13801752,
+     "flags": 0,
+     "first_u32": 1
+    }
+   ]
+  },
+  {
+   "file": "cutscene_afterboss_rhino_001.bdae",
+   "bytes": 13106048,
+   "declared_sections": 4730,
+   "table_entries": 5,
+   "section_kinds": {
+    "24": 1,
+    "9": 1,
+    "37908": 1,
+    "1": 1,
+    "981467093": 1
+   },
+   "total_payload": 13105984,
+   "first_sections": [
+    {
+     "off": 64,
+     "end": 37904,
+     "size": 37840,
+     "flags": 0,
+     "first_u32": 24
+    },
+    {
+     "off": 37904,
+     "end": 106848,
+     "size": 68944,
+     "flags": 0,
+     "first_u32": 9
+    },
+    {
+     "off": 106848,
+     "end": 107136,
+     "size": 288,
+     "flags": 0,
+     "first_u32": 37908
+    },
+    {
+     "off": 107136,
+     "end": 1011760,
+     "size": 904624,
+     "flags": 0,
+     "first_u32": 1
+    },
+    {
+     "off": 1011760,
+     "end": 13106048,
+     "size": 12094288,
+     "flags": 0,
+     "first_u32": 981467093
+    }
+   ]
+  },
+  {
+   "file": "cutscene_beforeboss_hammerhead_kraven_001.bdae",
+   "bytes": 11653208,
+   "declared_sections": 3258,
+   "table_entries": 5,
+   "section_kinds": {
+    "24": 1,
+    "9": 1,
+    "26132": 1,
+    "1": 1,
+    "0": 1
+   },
+   "total_payload": 11653144,
+   "first_sections": [
+    {
+     "off": 64,
+     "end": 26128,
+     "size": 26064,
+     "flags": 0,
+     "first_u32": 24
+    },
+    {
+     "off": 26128,
+     "end": 77488,
+     "size": 51360,
+     "flags": 0,
+     "first_u32": 9
+    },
+    {
+     "off": 77488,
+     "end": 77776,
+     "size": 288,
+     "flags": 0,
+     "first_u32": 26132
+    },
+    {
+     "off": 77776,
+     "end": 703680,
+     "size": 625904,
+     "flags": 0,
+     "first_u32": 1
+    },
+    {
+     "off": 703680,
+     "end": 11653208,
+     "size": 10949528,
+     "flags": 0,
+     "first_u32": 0
+    }
+   ]
+  },
+  {
+   "file": "cutscene_meet_venom.bdae",
+   "bytes": 10572248,
+   "declared_sections": 10196,
+   "table_entries": 5,
+   "section_kinds": {
+    "24": 1,
+    "9": 1,
+    "81636": 1,
+    "1": 1,
+    "998244352": 1
+   },
+   "total_payload": 10572184,
+   "first_sections": [
+    {
+     "off": 64,
+     "end": 81632,
+     "size": 81568,
+     "flags": 0,
+     "first_u32": 24
+    },
+    {
+     "off": 81632,
+     "end": 256664,
+     "size": 175032,
+     "flags": 0,
+     "first_u32": 9
+    },
+    {
+     "off": 256664,
+     "end": 256952,
+     "size": 288,
+     "flags": 0,
+     "first_u32": 81636
+    },
+    {
+     "off": 256952,
+     "end": 1048680,
+     "size": 791728,
+     "flags": 0,
+     "first_u32": 1
+    },
+    {
+     "off": 1048680,
+     "end": 10572248,
+     "size": 9523568,
+     "flags": 0,
+     "first_u32": 998244352
+    }
+   ]
+  },
+  {
+   "file": "cutscene_afterboss_electro_001.bdae",
+   "bytes": 9584016,
+   "declared_sections": 3145,
+   "table_entries": 5,
+   "section_kinds": {
+    "24": 1,
+    "9": 1,
+    "25228": 1,
+    "1": 1,
+    "1082572800": 1
+   },
+   "total_payload": 9583952,
+   "first_sections": [
+    {
+     "off": 64,
+     "end": 25224,
+     "size": 25160,
+     "flags": 0,
+     "first_u32": 24
+    },
+    {
+     "off": 25224,
+     "end": 68848,
+     "size": 43624,
+     "flags": 0,
+     "first_u32": 9
+    },
+    {
+     "off": 68848,
+     "end": 69136,
+     "size": 288,
+     "flags": 0,
+     "first_u32": 25228
+    },
+    {
+     "off": 69136,
+     "end": 618800,
+     "size": 549664,
+     "flags": 0,
+     "first_u32": 1
+    },
+    {
+     "off": 618800,
+     "end": 9584016,
+     "size": 8965216,
+     "flags": 0,
+     "first_u32": 1082572800
+    }
+   ]
+  },
+  {
+   "file": "cutscene_mc_bind_giant01.bdae",
+   "bytes": 8728992,
+   "declared_sections": 12185,
+   "table_entries": 5,
+   "section_kinds": {
+    "24": 1,
+    "9": 1,
+    "97548": 1,
+    "1": 1,
+    "0": 1
+   },
+   "total_payload": 8728928,
+   "first_sections": [
+    {
+     "off": 64,
+     "end": 97544,
+     "size": 97480,
+     "flags": 0,
+     "first_u32": 24
+    },
+    {
+     "off": 97544,
+     "end": 284512,
+     "size": 186968,
+     "flags": 0,
+     "first_u32": 9
+    },
+    {
+     "off": 284512,
+     "end": 284800,
+     "size": 288,
+     "flags": 0,
+     "first_u32": 97548
+    },
+    {
+     "off": 284800,
+     "end": 1380000,
+     "size": 1095200,
+     "flags": 0,
+     "first_u32": 1
+    },
+    {
+     "off": 1380000,
+     "end": 8728992,
+     "size": 7348992,
+     "flags": 0,
+     "first_u32": 0
+    }
+   ]
+  },
+  {
+   "file": "cutscene_afterboss_hammerhead_kraven.bdae",
+   "bytes": 8631144,
+   "declared_sections": 4019,
+   "table_entries": 5,
+   "section_kinds": {
+    "24": 1,
+    "9": 1,
+    "32220": 1,
+    "1": 1,
+    "3132096482": 1
+   },
+   "total_payload": 8631080,
+   "first_sections": [
+    {
+     "off": 64,
+     "end": 32216,
+     "size": 32152,
+     "flags": 0,
+     "first_u32": 24
+    },
+    {
+     "off": 32216,
+     "end": 91472,
+     "size": 59256,
+     "flags": 0,
+     "first_u32": 9
+    },
+    {
+     "off": 91472,
+     "end": 91760,
+     "size": 288,
+     "flags": 0,
+     "first_u32": 32220
+    },
+    {
+     "off": 91760,
+     "end": 847000,
+     "size": 755240,
+     "flags": 0,
+     "first_u32": 1
+    },
+    {
+     "off": 847000,
+     "end": 8631144,
+     "size": 7784144,
+     "flags": 0,
+     "first_u32": 3132096482
+    }
+   ]
+  },
+  {
+   "file": "cutscene_middleboss_venom_01.bdae",
+   "bytes": 6633120,
+   "declared_sections": 4487,
+   "table_entries": 5,
+   "section_kinds": {
+    "24": 1,
+    "9": 1,
+    "35964": 1,
+    "1": 1,
+    "1076838400": 1
+   },
+   "total_payload": 6633056,
+   "first_sections": [
+    {
+     "off": 64,
+     "end": 35960,
+     "size": 35896,
+     "flags": 0,
+     "first_u32": 24
+    },
+    {
+     "off": 35960,
+     "end": 112400,
+     "size": 76440,
+     "flags": 0,
+     "first_u32": 9
+    },
+    {
+     "off": 112400,
+     "end": 112688,
+     "size": 288,
+     "flags": 0,
+     "first_u32": 35964
+    },
+    {
+     "off": 112688,
+     "end": 761992,
+     "size": 649304,
+     "flags": 0,
+     "first_u32": 1
+    },
+    {
+     "off": 761992,
+     "end": 6633120,
+     "size": 5871128,
+     "flags": 0,
+     "first_u32": 1076838400
+    }
+   ]
+  },
+  {
+   "file": "cutscene_beforeboss_venom_01.bdae",
+   "bytes": 6279272,
+   "declared_sections": 5277,
+   "table_entries": 5,
+   "section_kinds": {
+    "24": 1,
+    "9": 1,
+    "42284": 1,
+    "1": 1,
+    "3145728000": 1
+   },
+   "total_payload": 6279208,
+   "first_sections": [
+    {
+     "off": 64,
+     "end": 42280,
+     "size": 42216,
+     "flags": 0,
+     "first_u32": 24
+    },
+    {
+     "off": 42280,
+     "end": 119616,
+     "size": 77336,
+     "flags": 0,
+     "first_u32": 9
+    },
+    {
+     "off": 119616,
+     "end": 119904,
+     "size": 288,
+     "flags": 0,
+     "first_u32": 42284
+    },
+    {
+     "off": 119904,
+     "end": 1680232,
+     "size": 1560328,
+     "flags": 0,
+     "first_u32": 1
+    },
+    {
+     "off": 1680232,
+     "end": 6279272,
+     "size": 4599040,
+     "flags": 0,
+     "first_u32": 3145728000
+    }
+   ]
+  },
+  {
+   "file": "cutscene_afterboss_venom_01.bdae",
+   "bytes": 6159936,
+   "declared_sections": 1906,
+   "table_entries": 5,
+   "section_kinds": {
+    "24": 1,
+    "9": 1,
+    "15316": 1,
+    "1": 1,
+    "989855701": 1
+   },
+   "total_payload": 6159872,
+   "first_sections": [
+    {
+     "off": 64,
+     "end": 15312,
+     "size": 15248,
+     "flags": 0,
+     "first_u32": 24
+    },
+    {
+     "off": 15312,
+     "end": 47272,
+     "size": 31960,
+     "flags": 0,
+     "first_u32": 9
+    },
+    {
+     "off": 47272,
+     "end": 47560,
+     "size": 288,
+     "flags": 0,
+     "first_u32": 15316
+    },
+    {
+     "off": 47560,
+     "end": 489112,
+     "size": 441552,
+     "flags": 0,
+     "first_u32": 1
+    },
+    {
+     "off": 489112,
+     "end": 6159936,
+     "size": 5670824,
+     "flags": 0,
+     "first_u32": 989855701
+    }
+   ]
+  },
+  {
+   "file": "cutscene_middleboss_rhino_002.bdae",
+   "bytes": 6074400,
+   "declared_sections": 5558,
+   "table_entries": 5,
+   "section_kinds": {
+    "24": 1,
+    "9": 1,
+    "44532": 1,
+    "1": 1,
+    "981467093": 1
+   },
+   "total_payload": 6074336,
+   "first_sections": [
+    {
+     "off": 64,
+     "end": 44528,
+     "size": 44464,
+     "flags": 0,
+     "first_u32": 24
+    },
+    {
+     "off": 44528,
+     "end": 115208,
+     "size": 70680,
+     "flags": 0,
+     "first_u32": 9
+    },
+    {
+     "off": 115208,
+     "end": 115496,
+     "size": 288,
+     "flags": 0,
+     "first_u32": 44532
+    },
+    {
+     "off": 115496,
+     "end": 1505544,
+     "size": 1390048,
+     "flags": 0,
+     "first_u32": 1
+    },
+    {
+     "off": 1505544,
+     "end": 6074400,
+     "size": 4568856,
+     "flags": 0,
+     "first_u32": 981467093
+    }
+   ]
+  },
+  {
+   "file": "cutscene_beforeboss_rhino_001.bdae",
+   "bytes": 6021032,
+   "declared_sections": 2574,
+   "table_entries": 5,
+   "section_kinds": {
+    "24": 1,
+    "9": 1,
+    "20660": 1,
+    "1": 1,
+    "0": 1
+   },
+   "total_payload": 6020968,
+   "first_sections": [
+    {
+     "off": 64,
+     "end": 20656,
+     "size": 20592,
+     "flags": 0,
+     "first_u32": 24
+    },
+    {
+     "off": 20656,
+     "end": 60776,
+     "size": 40120,
+     "flags": 0,
+     "first_u32": 9
+    },
+    {
+     "off": 60776,
+     "end": 61064,
+     "size": 288,
+     "flags": 0,
+     "first_u32": 20660
+    },
+    {
+     "off": 61064,
+     "end": 774552,
+     "size": 713488,
+     "flags": 0,
+     "first_u32": 1
+    },
+    {
+     "off": 774552,
+     "end": 6021032,
+     "size": 5246480,
+     "flags": 0,
+     "first_u32": 0
+    }
+   ]
+  }
+ ]
+}
