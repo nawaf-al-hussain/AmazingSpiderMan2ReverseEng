@@ -791,10 +791,45 @@ function retargetClip(srcClip, srcInfo){
     while (cur && trest && trest.get(cur) && trest.get(cur).pn && g++ < 24){ cur = trest.get(cur).pn; d++; }
     return d; };
   qmaps.sort((a, b) => tDepth(a.tName) - tDepth(b.tName));
+  // SMU rigs: transfer each bone's rotation delta in WORLD axes (A·R⁻¹). The older
+  // chain math below carries it in bone-local axes (R⁻¹·A), which bends joints the
+  // wrong way wherever the two rigs orient their bone axes differently (SMU arms).
+  const smu = !!(srest && trest) && /^clown/i.test(roles.get('hips') || '');
+  const chainOf = (rest, nn) => { const c = []; let cur = nn;
+    while (cur && rest.get(cur) && !c.includes(cur) && c.length < 24){ c.push(cur); cur = rest.get(cur).pn; }
+    return c; };
+  const worldQ = (rest, nn, qOf, t) => { const c = chainOf(rest, nn), L = new THREE.Quaternion(), R = new THREE.Quaternion();
+    for (let i = c.length - 1; i >= 0; i--){ const ra = rest.get(c[i]), tr = qOf && qOf(c[i]);
+      R.multiply(ra.q); L.multiply(tr ? evalQ(tr, t) : ra.q); }
+    return rest.get(nn).wq.clone().multiply(R.invert()).multiply(L); };
+  const byRole = rest => { const m = new Map(); for (const k of rest.keys()){ const r = boneRole(k); if (r && !m.has(r)) m.set(r, k); } return m; };
+  const sRole = smu ? byRole(srest) : null, tRole = smu ? byRole(trest) : null;
+  // rest-pose alignment: swing the target limb onto the source limb's rest direction
+  const NEXT = {clav:'uparm', uparm:'forearm', forearm:'hand', thigh:'calf', calf:'foot'};
+  const align = role => {
+    if (!role) return new THREE.Quaternion();
+    let side = role[0], part = role.slice(2);
+    if (role.startsWith('f_')){ side = role[2]; part = 'forearm'; }
+    else if (part === 'hand' || part === 'ftwist') part = 'forearm';
+    else if (part === 'utwist') part = 'uparm';
+    const a = side + '_' + part, b = side + '_' + NEXT[part];
+    if (!NEXT[part] || ![a, b].every(r => sRole.has(r) && tRole.has(r))) return new THREE.Quaternion();
+    const dir = (rest, m) => rest.get(m.get(b)).wp.clone().sub(rest.get(m.get(a)).wp).normalize();
+    return new THREE.Quaternion().setFromUnitVectors(dir(trest, tRole), dir(srest, sRole));
+  };
   for (const qm of qmaps){
     const t2 = qm.tr.clone(); t2.name = qm.tName + '.quaternion';
     const off = restOffset(srcInfo, qm.nn, qm.tName);
-    if (off && trest && srest && qm.tr.ValueTypeName === 'quaternion'){
+    if (smu && srest.get(qm.nn) && trest.get(xNorm(qm.tName))){
+      const tn = xNorm(qm.tName), tra = trest.get(tn), C = align(boneRole(qm.tName));
+      const sInv = srest.get(qm.nn).wq.clone().invert(), v = t2.values;
+      for (let k = 0; k < t2.times.length; k++){
+        const t = t2.times[k];
+        const goal = worldQ(srest, qm.nn, n => qTracks.get(n), t).multiply(sInv).multiply(C).multiply(tra.wq);
+        const parent = trest.get(tra.pn) ? worldQ(trest, tra.pn, n => corrected.get(n), t) : tra.pq.clone();
+        parent.invert().multiply(goal).toArray(v, k * 4);
+      }
+    } else if (off && trest && srest && qm.tr.ValueTypeName === 'quaternion'){
       // exact transfer: L*(t) = Ed_parent(t)⁻¹ × off × D_parent(t) × L(t)
       // D  = source parent chain's world delta from rest at t
       // Ed = target parent chain's actual world delta from rest at t
