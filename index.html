@@ -1148,10 +1148,67 @@ window.__ext = {
         worst = Math.max(worst, THREE.MathUtils.radToDeg(td.angleTo(wd)));
       }
       out.errs[sn] = +worst.toFixed(2);
+      out.checked = (out.checked || 0) + 1;
     }
     out.ok = Object.values(out.errs).every(v => typeof v !== 'number' || v <= tol);
     return out;
   },
+  // role completeness for the loaded target: which canonical humanoid roles
+  // exist, which standard ones are missing, how many nodes the rig has
+  roleStats: () => {
+    if (!modelRoot) return {err: 'no model'};
+    const roles = roleIndex();
+    const need = ['hips','spine','spine1','chest','neck','head','l_clav','r_clav',
+      'l_uparm','r_uparm','l_forearm','r_forearm','l_hand','r_hand',
+      'l_thigh','r_thigh','l_calf','r_calf','l_foot','r_foot','l_toe','r_toe'];
+    let nodeCount = 0;
+    modelRoot.traverse(n => { if (n.name) nodeCount++; });
+    return {have: roles.size, missing: need.filter(r => !roles.has(r)), nodes: nodeCount};
+  },
+  // full-model census: iterate every dae (SMU) model, load it, measure load
+  // success, skeleton stats, role completeness and the retarget invariant.
+  // Resumable — progress is stored in localStorage after each model.
+  censusStart: () => {
+    const models = MAN.models.filter(m => m.dae);
+    const prior = JSON.parse(localStorage.getItem('census') || '[]');
+    const done = new Set(prior.map(r => r.name));
+    if (window.__censusRun) return 'already running; ' + prior.length + '/' + models.length + ' done';
+    window.__censusRun = true;
+    (async () => {
+      const out = prior.slice();
+      const store = () => localStorage.setItem('census', JSON.stringify(out));
+      for (const e of models){
+        if (done.has(e.name.slice(0, 32))) continue;
+        const rec = {name: e.name.slice(0, 32)};
+        try {
+          const el = [...document.querySelectorAll('.model')].find(m => m.dataset.name === e.name);
+          if (!el){ rec.err = 'not-in-sidebar'; out.push(rec); store(); continue; }
+          el.click();
+          let settled = false;
+          for (let i = 0; i < 60 && !settled; i++){
+            await new Promise(r => setTimeout(r, 1000));
+            settled = document.getElementById('overlay').style.display === 'none';
+          }
+          const tw = await window.__ext.twistWhere();
+          rec.bones = ((tw.skeletons || [])[0] || {}).bones || 0;
+          rec.twists = (((tw.skeletons || [])[0] || {}).twists || []).length;
+          const rs = await window.__ext.roleStats();
+          rec.roles = rs.have; rec.missing = rs.missing; rec.nodes = rs.nodes;
+          const cc = await window.__ext.chainCheck();
+          rec.pairs = cc.checked || 0; rec.ccOk = !!cc.ok;
+          rec.worst = cc.errs ? +Math.max(...Object.values(cc.errs).filter(v => typeof v === 'number'), 0).toFixed(2) : null;
+          rec.load = settled ? 'ok' : 'overlay-timeout';
+        } catch(ex){ rec.err = String(ex.message || ex).slice(0, 80); }
+        out.push(rec); store();
+        await new Promise(r => setTimeout(r, 400));
+      }
+      window.__censusDone = true; store();
+    })();
+    return 'census started: ' + models.length + ' dae models, ' + prior.length + ' already done';
+  },
+  censusRead: () => JSON.parse(localStorage.getItem('census') || '[]'),
+  censusState: () => ({run: !!window.__censusRun, done: !!window.__censusDone,
+    n: JSON.parse(localStorage.getItem('census') || '[]').length}),
   // dump normalized parent chains for both rigs (walk debugging)
   chains: () => {
     let s = (xState.srcEntry && xState.cache.get(xState.srcEntry.dir)) || null;
