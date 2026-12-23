@@ -808,9 +808,28 @@ function retargetClip(srcClip, srcInfo){
   const NEXT = {clav:'uparm', uparm:'forearm', forearm:'hand', thigh:'calf', calf:'foot'};
   const align = role => {
     if (!role) return new THREE.Quaternion();
+    // finger chains: per-segment rest-direction swing. SMU fingers rest curled/fanned
+    // differently from the biped source; the old palm-proxy swing left every finger
+    // 7-23deg off (measured over-curl ~+12-23deg on run). Align each segment onto the
+    // source's rest direction the same way the limbs do. Roles: base f_l{d}, mid
+    // f_l{d}1, tip f_l{d}2 (thumb = d0 family). Tip has no child joint -> rides mid's swing.
+    if (role.startsWith('f_')){
+      const side = role[2], dig = role.slice(3);
+      const fam = dig.length === 2 ? dig[0] : dig; // mid/tip 'xy' -> family x; base 'x' -> x
+      const B = 'f_' + side + fam, M = B + '1', X = B + '2';
+      if (!sRole.has(B) || !tRole.has(B) || !sRole.has(M) || !tRole.has(M))
+        return new THREE.Quaternion();
+      const seg = (rest, m, a, b) => rest.get(m.get(b)).wp.clone().sub(rest.get(m.get(a)).wp).normalize();
+      const haveTip = sRole.has(X) && tRole.has(X);
+      // this segment's rest direction: base -> (base,mid); mid/tip -> (mid,tip) when tips exist
+      const tDir = (role === B || !haveTip) ? seg.bind(null, trest, tRole, B, M)
+                                            : seg.bind(null, trest, tRole, M, X);
+      const sDir = (role === B || !haveTip) ? seg.bind(null, srest, sRole, B, M)
+                                            : seg.bind(null, srest, sRole, M, X);
+      return new THREE.Quaternion().setFromUnitVectors(tDir(), sDir());
+    }
     let side = role[0], part = role.slice(2);
-    if (role.startsWith('f_')){ side = role[2]; part = 'forearm'; }
-    else if (part === 'hand' || part === 'ftwist') part = 'forearm';
+    if (part === 'hand' || part === 'ftwist') part = 'forearm';
     else if (part === 'utwist') part = 'uparm';
     const a = side + '_' + part, b = side + '_' + NEXT[part];
     if (!NEXT[part] || ![a, b].every(r => sRole.has(r) && tRole.has(r))) return new THREE.Quaternion();
