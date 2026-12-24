@@ -26,18 +26,19 @@ Reverse engineering of **The Amazing Spider-Man 2** (Gameloft, 2014, Android) �
 ```
 ├── README.md
 ├── models_resource/            # 73 community model rips (OBJ/glTF/DAE + textures), see INDEX.md
-├── obb_main_extracted/         # full main OBB record extraction (4748 records: .and packages, .bdae, .bin, graphs)
-├── obb_patch_extracted/        # full patch OBB record extraction (2650 records)
+├── obb_main_extracted/         # full main OBB record extraction (4,751 records / 4,749 unique names: .and packages, .bdae, .bin, graphs)
+├── obb_patch_extracted/        # full patch OBB record extraction (2,652 records / 2,650 unique names; overlays 2,649 main names, RenderTarget_android.xml patch-only)
 ├── audio_soundpack_unpacked/   # unpacked audio.bin soundpack (5445 Musepack SV8 tracks + 57 VX containers)
 ├── decoded_logic/              # decoded game logic layer (2837 files: graphml/lvc/sub/bdae/bullet/mat/glsl)
 ├── analysis/                   # analysis reports, decoded_manifest.csv, format census, texture previews, BUNDLE_PROVENANCE.txt
 ├── audio_check/                # audio format verification samples
-├── docs/{APK_RECON, OBB_FORMAT, ASSETS, ANIMATIONS, GAMEPLAY_LOGIC, FILE_FORMATS, PORT_DATA, BROWSER_PORT, PORT_SUITE_ASSESSMENT}.md
+├── docs/{APK_RECON, OBB_FORMAT, ASSETS, ANIMATIONS, GAMEPLAY_LOGIC, FILE_FORMATS, PORT_DATA, BROWSER_PORT, PORT_SUITE_ASSESSMENT, RESOURCE_DEPENDENCY_AUDIT, COMPLETENESS_REVIEW_BRIEF, EXTERNAL_REVIEW_BRIEF, EXTERNAL_REVIEW_ASSESSMENT}.md
 ├── scripts/                     # full reproducible pipeline (Python)
 │   ├── unpack_obb.py            # verified OBB container unpacker
 │   ├── unpack_obb.bms           # community QuickBMS reference script
 │   ├── decode_asset.py          # payload transform solver (XOR/deflate)
 │   ├── extract_assets.py        # mass decode + merge (patch over main)
+│   ├── audit_resource_dependencies.py # resource inventory + tiered dependency audit (2026-12-24)
 │   ├── decode_textures.py       # legacy-PVR/ETC1 decode + verification (study)
 │   ├── build_texture_web_kit.py # bulk decode OBB records -> assets/web_textures (WebP)
 │   ├── make_texture_viewer.py   # static texture browser for the web kit
@@ -58,7 +59,7 @@ Reverse engineering of **The Amazing Spider-Man 2** (Gameloft, 2014, Android) �
 ├── web_audio_kit/               # (under assets/) audio catalog + OGG verify subset
 ├── code/
 │   ├── mono_dump/               # dex class descriptors, dynsyms, JNI symbols, behavior-string dumps, decode manifests, libtasm2.so
-│   └── ghidra_project/          # capstone native pass: 92 JNI bridges, swing-state xrefs, spot-check (regenerated 2026-12-22)
+│   └── ghidra_project/          # reproducible Ghidra 12.2 headless decompilation: 92 JNI bridges + 462 consumer functions (decompiled/), ghidra_repro.md
 ├── assets/
 │   ├── textures/verify_subset/  # 2 tiny decoded previews (format verification only)
 │   ├── web_textures/            # bulk-decoded game textures: 843 WebP + textures_index.json + browser
@@ -86,13 +87,15 @@ python3 scripts/asm2_portdata_distill.py      # port_data/*.json
 python3 scripts/capstone_disasm.py            # code/ghidra_project/ native pass
 python3 scripts/build_texture_web_kit.py      # assets/web_textures/ (843 WebP)
 python3 scripts/make_texture_viewer.py        # texture browser
+# 6) resource-dependency audit (2026-12-24):
+python3 scripts/audit_resource_dependencies.py  # port_data/resource_*.json + analysis/canonical_manifest.csv + obb_crc32_exceptions.csv
 ```
 
 ## Limitations
 
-- Ghidra headless unavailable → capstone native pass (92 JNI bridges + swing-state rodata xrefs, 2026-12-22) instead of full decompilation; swing-physics float constants remain `[I]` (state vocabulary is `[D-disasm]` — see docs/GAMEPLAY_LOGIC §6).
+- Native: Ghidra 12.2 headless **ran 2026-12-22** (2×593 s passes, reproducible — `code/ghidra_project/ghidra_repro.md`); committed decompilation corpus = 92 JNI bridges + 462 consumer functions. Engine-subsystem decompilation (streaming, graph interpreter, physics integration) remains open; swing-physics float constants remain `[I]` (state vocabulary is `[D-disasm]` — see docs/GAMEPLAY_LOGIC §6).
 - `.bdae` mesh/anim chunk schemas (container + shader chunks CLOSED), `.vxn` audio, `.nav` vertex schema = open items (docs/ASSETS.md §4, docs/FILE_FORMATS.md §4, port_data/bdae_schema.json); **bare-PVR decoding is CLOSED** (they are uncompressed RGBA8888 — the earlier "PVRTC-family" hypothesis was wrong; all 843 committed textures now decoded to `assets/web_textures/`).
-- OBB `crc32` slot encoding unresolved (not needed for extraction).
+- ~~OBB `crc32` slot encoding unresolved~~ **SOLVED 2026-12-24** — `crc32(member content) ^ 0x03454017`, 7,369/7,403 = 99.54%; 34 exceptions classified (docs/OBB_FORMAT.md §5/§5.1).
 - Original dlvr.sh APK source expired; `libtasm2.so` recovered from the APKPure base APK (versionName 1.2.7d / versionCode 12723 — same versionCode, byte-identical 20,241,296 B) and committed at `code/mono_dump/libtasm2.so` for reproducibility.
 
 ## Token/credential note

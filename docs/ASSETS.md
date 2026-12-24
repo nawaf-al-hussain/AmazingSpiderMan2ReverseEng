@@ -1,6 +1,6 @@
 # ASSETS — extraction census, verification, failures
 
-**Pipeline: `scripts/unpack_obb.py` (container) → `scripts/extract_assets.py` (payload decode, patch-over-main merge) → `scripts/decode_asset.py` (per-payload transform). Full manifests: `code/mono_dump/payload_decode_manifest.csv` + `payload_format_census.txt`. Extracted trees live in the sandbox (`work/asm2_main_out`, `work/asm2_patch_out`, `work/asm2_decoded`) — NOT committed to git (copyright; subset policy in README). Re-extraction commands at bottom.**
+**Pipeline: `scripts/unpack_obb.py` (container) → `scripts/extract_assets.py` (payload decode, patch-over-main merge) → `scripts/decode_asset.py` (per-payload transform). Full manifests: `code/mono_dump/payload_decode_manifest.csv` + `payload_format_census.txt`. The extracted trees ARE committed (restored 2026-12-21): `obb_main_extracted/`, `obb_patch_extracted/`, `decoded_logic/`, `audio_soundpack_unpacked/`. Re-extraction commands at bottom. Resource dependency closure: `docs/RESOURCE_DEPENDENCY_AUDIT.md` + `port_data/resource_dependency_audit.json`.**
 
 ## 1. Container census (verified)
 
@@ -29,7 +29,7 @@ Per-extension census after payload decode (top, main+patch merged):
 | `.json` | 24 | inflate/plain/xor | `GameOptions.json` (file_version 17) etc. |
 | `.ttf/.otf` | 16+3 | plain | fonts (`accid___.ttf`, `thaisanslite`, `Quark-Bold.otf`) |
 | `.lang` | 15 | inflate plain (100%) | localization dicts, 5,207 EN keys |
-| `.pak` | 14+7 | plain (0 bytes) | **stubs** — contents flattened into sibling records (docs/OBB_FORMAT.md §4) |
+| `.pak` | 14+7 | plain (0 bytes) | **0-byte stubs** — flattening hypothesis (members expanded into loose sibling records) is SUPPORTED for all 12 pak families by the dependency audit (`docs/RESOURCE_DEPENDENCY_AUDIT.md` §3); claimed original sizes in headers are repacker restamps (OBB_FORMAT §5.1) |
 | `.csv` | 10 | inflate^0xAB | boss/clashmob configs |
 | `.tga` | 6 | plain | uncompressed RGB TGA (LUTs) |
 | audio | `audio.bin` | plain ZIP | 5,516 members: 5,445 Musepack `.mpc`, 57 `.vxn`, 2 `.vxa`, 4 `.wav`, 1 `.fxb`/`.vxvs`/`.xml` |
@@ -63,8 +63,8 @@ Per-extension census after payload decode (top, main+patch merged):
 | Bare legacy-PVR `Iphone5_*` atlases (ptype `0x400000`, 1 B/px) | not decoded | PVRTC-family format; `texture2ddecoder` lacks PVRTC; iOS-side leftovers in the Android pack (the game loads the ETC1 `.and` ZIP atlases) |
 | `.bdae` inner section schema | header only (`BRES`, version, size, section count/offsets) | per-section chunk schemas undocumented; anim keyframe layout not reversed — clips were verified by name references instead |
 | `.vxn/.vxa/.fxb` Gameloft VX audio | not decoded | custom container; ffmpeg does not recognize; MPC covers 5,445 of 5,516 audio members |
-| OBB crc32 slot | unresolved | no plaintext/XOR correlation (docs/OBB_FORMAT.md §5) |
-| Ghidra decompilation | not run in sandbox | Ghidra unavailable; capstone spot-checks committed instead (`code/ghidra_project/`) |
+| OBB crc32 slot | **SOLVED 2026-12-24** | `crc32(member content) ^ 0x03454017` — 7,369/7,403 (99.54%); 34 exceptions classified (docs/OBB_FORMAT.md §5.1) |
+| Ghidra decompilation | **RAN 2026-12-22** (headless 12.2, 2×593 s, reproducible) | committed corpus: 92 JNI bridges + 462 consumer functions (`code/ghidra_project/decompiled/`); engine-subsystem decompilation (streaming, graph interpreter, physics) remains open |
 
 ## 5. Re-extraction
 
