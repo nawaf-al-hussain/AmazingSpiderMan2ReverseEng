@@ -1,0 +1,36 @@
+{
+ "file": "Enemy_Boss_Templet_AI_Control.graphml",
+ "header": [
+  3,
+  1,
+  0,
+  0
+ ],
+ "coverage_ok": true,
+ "nodes": [
+  {
+   "name": "AI_Switch",
+   "kind": "event",
+   "class_id": null,
+   "instance_id": null,
+   "pins": null,
+   "edge_to": null
+  },
+  {
+   "name": "EnemyBossChaseAI",
+   "kind": "event",
+   "class_id": null,
+   "instance_id": null,
+   "pins": null,
+   "edge_to": null
+  },
+  {
+   "name": "Running_Secondary_Automat",
+   "kind": "event",
+   "class_id": null,
+   "instance_id": null,
+   "pins": null,
+   "edge_to": null
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "file": "pedestrian_Enemy.graphml",
+ "header": [
+  1,
+  1,
+  0,
+  0
+ ],
+ "coverage_ok": true,
+ "nodes": [
+  {
+   "name": "fear",
+   "kind": "event",
+   "class_id": null,
+   "instance_id": null,
+   "pins": null,
+   "edge_to": null
+  },
+  {
+   "name": "escape_loop",
+   "kind": "root",
+   "class_id": null,
+   "instance_id": null,
+   "pins": [
+    662,
+    3212836864,
+    0,
+    0
+   ],
+   "edge_to": null
+  }
+ ]
+}

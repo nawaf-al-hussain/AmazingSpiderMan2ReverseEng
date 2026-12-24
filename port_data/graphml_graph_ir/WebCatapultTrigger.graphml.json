@@ -1,0 +1,157 @@
+{
+ "file": "WebCatapultTrigger.graphml",
+ "header": [
+  10,
+  1,
+  0,
+  0
+ ],
+ "coverage_ok": true,
+ "nodes": [
+  {
+   "name": "unnamed0",
+   "kind": "action",
+   "class_id": 118,
+   "instance_id": 1,
+   "pins": [
+    4294967295,
+    4294967295,
+    4294967295,
+    4294967295
+   ],
+   "edge_to": 1
+  },
+  {
+   "name": "unnamed6",
+   "kind": "event",
+   "class_id": null,
+   "instance_id": null,
+   "pins": null,
+   "edge_to": null
+  },
+  {
+   "name": "web catapult enable debug",
+   "kind": "event",
+   "class_id": null,
+   "instance_id": null,
+   "pins": null,
+   "edge_to": null
+  },
+  {
+   "name": "unnamed3",
+   "kind": "action",
+   "class_id": 15,
+   "instance_id": 3,
+   "pins": [
+    1,
+    4294967295,
+    4294967295,
+    600
+   ],
+   "edge_to": null
+  },
+  {
+   "name": "particles_yellow_02",
+   "kind": "event",
+   "class_id": null,
+   "instance_id": null,
+   "pins": null,
+   "edge_to": null
+  },
+  {
+   "name": "unnamed1",
+   "kind": "event",
+   "class_id": null,
+   "instance_id": null,
+   "pins": null,
+   "edge_to": null
+  },
+  {
+   "name": "unnamed7",
+   "kind": "action",
+   "class_id": 15,
+   "instance_id": 5,
+   "pins": [
+    4294967295,
+    14,
+    4294967295,
+    567
+   ],
+   "edge_to": 1
+  },
+  {
+   "name": "unnamed8",
+   "kind": "event",
+   "class_id": null,
+   "instance_id": null,
+   "pins": null,
+   "edge_to": null
+  },
+  {
+   "name": "particles_yellow_02",
+   "kind": "event",
+   "class_id": null,
+   "instance_id": null,
+   "pins": null,
+   "edge_to": null
+  },
+  {
+   "name": "WaitShowCondition",
+   "kind": "event",
+   "class_id": null,
+   "instance_id": null,
+   "pins": null,
+   "edge_to": null
+  },
+  {
+   "name": "unnamed5",
+   "kind": "event",
+   "class_id": null,
+   "instance_id": null,
+   "pins": null,
+   "edge_to": null
+  },
+  {
+   "name": "particles_yellow_02",
+   "kind": "event",
+   "class_id": null,
+   "instance_id": null,
+   "pins": null,
+   "edge_to": null
+  },
+  {
+   "name": "unnamed4",
+   "kind": "action",
+   "class_id": 15,
+   "instance_id": 9,
+   "pins": [
+    4294967295,
+    4294967295,
+    4294967295,
+    601
+   ],
+   "edge_to": null
+  },
+  {
+   "name": "particles_yellow_02",
+   "kind": "event",
+   "class_id": null,
+   "instance_id": null,
+   "pins": null,
+   "edge_to": null
+  },
+  {
+   "name": "unnamed2",
+   "kind": "action",
+   "class_id": 15,
+   "instance_id": 6,
+   "pins": [
+    4294967295,
+    14,
+    4294967295,
+    567
+   ],
+   "edge_to": null
+  }
+ ]
+}

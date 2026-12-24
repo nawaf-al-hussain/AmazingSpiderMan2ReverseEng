@@ -1,0 +1,1493 @@
+{
+ "file": "MainMission002.graphml",
+ "header": [
+  104,
+  1,
+  0,
+  0
+ ],
+ "coverage_ok": true,
+ "nodes": [
+  {
+   "name": "QuestBoby",
+   "kind": "event",
+   "class_id": null,
+   "instance_id": null,
+   "pins": null,
+   "edge_to": null
+  },
+  {
+   "name": "unnamed5",
+   "kind": "action",
+   "class_id": 15,
+   "instance_id": 2,
+   "pins": [
+    4294967295,
+    4294967295,
+    4294967295,
+    622
+   ],
+   "edge_to": null
+  },
+  {
+   "name": "MainMission002",
+   "kind": "event",
+   "class_id": null,
+   "instance_id": null,
+   "pins": null,
+   "edge_to": null
+  },
+  {
+   "name": "unnamed79",
+   "kind": "action",
+   "class_id": 15,
+   "instance_id": 3,
+   "pins": [
+    4294967295,
+    4294967295,
+    4294967295,
+    78
+   ],
+   "edge_to": null
+  },
+  {
+   "name": "outro",
+   "kind": "event",
+   "class_id": null,
+   "instance_id": null,
+   "pins": null,
+   "edge_to": null
+  },
+  {
+   "name": "unnamed70",
+   "kind": "action",
+   "class_id": 190,
+   "instance_id": 4,
+   "pins": [
+    4294967295,
+    4294967295,
+    4294967295,
+    241
+   ],
+   "edge_to": null
+  },
+  {
+   "name": "cutscene_electro_encounterXX03",
+   "kind": "event",
+   "class_id": null,
+   "instance_id": null,
+   "pins": null,
+   "edge_to": null
+  },
+  {
+   "name": "unnamed7",
+   "kind": "action",
+   "class_id": 15,
+   "instance_id": 5,
+   "pins": [
+    4294967295,
+    4294967295,
+    4294967295,
+    638
+   ],
+   "edge_to": null
+  },
+  {
+   "name": "MainMission002:MainMission002_FinishCutScene",
+   "kind": "event",
+   "class_id": null,
+   "instance_id": null,
+   "pins": null,
+   "edge_to": null
+  },
+  {
+   "name": "unnamed6",
+   "kind": "action",
+   "class_id": 15,
+   "instance_id": 6,
+   "pins": [
+    4294967295,
+    4294967295,
+    4294967295,
+    4294967295
+   ],
+   "edge_to": 1
+  },
+  {
+   "name": "unnamed27",
+   "kind": "action",
+   "class_id": 15,
+   "instance_id": 7,
+   "pins": [
+    1,
+    4294967295,
+    4294967295,
+    80
+   ],
+   "edge_to": 1
+  },
+  {
+   "name": "unnamed44",
+   "kind": "action",
+   "class_id": 15,
+   "instance_id": 8,
+   "pins": [
+    1,
+    4294967295,
+    4294967295,
+    528
+   ],
+   "edge_to": 1
+  },
+  {
+   "name": "unnamed78",
+   "kind": "action",
+   "class_id": 15,
+   "instance_id": 9,
+   "pins": [
+    1,
+    4294967295,
+    4294967295,
+    529
+   ],
+   "edge_to": 1
+  },
+  {
+   "name": "unnamed75",
+   "kind": "action",
+   "class_id": 15,
+   "instance_id": 10,
+   "pins": [
+    1,
+    4294967295,
+    4294967295,
+    41
+   ],
+   "edge_to": 1
+  },
+  {
+   "name": "unnamed77",
+   "kind": "action",
+   "class_id": 15,
+   "instance_id": 11,
+   "pins": [
+    1,
+    4294967295,
+    4294967295,
+    42
+   ],
+   "edge_to": 1
+  },
+  {
+   "name": "unnamed74",
+   "kind": "action",
+   "class_id": 15,
+   "instance_id": 12,
+   "pins": [
+    4294967295,
+    4294967295,
+    4294967295,
+    40
+   ],
+   "edge_to": 1
+  },
+  {
+   "name": "unnamed47",
+   "kind": "action",
+   "class_id": 15,
+   "instance_id": 13,
+   "pins": [
+    450700,
+    4294967295,
+    4294967295,
+    526
+   ],
+   "edge_to": null
+  },
+  {
+   "name": "Default",
+   "kind": "event",
+   "class_id": null,
+   "instance_id": null,
+   "pins": null,
+   "edge_to": null
+  },
+  {
+   "name": "unnamed48",
+   "kind": "action",
+   "class_id": 15,
+   "instance_id": 14,
+   "pins": [
+    4294967295,
+    4294967295,
+    4294967295,
+    526
+   ],
+   "edge_to": null
+  },
+  {
+   "name": "Default",
+   "kind": "event",
+   "class_id": null,
+   "instance_id": null,
+   "pins": null,
+   "edge_to": null
+  },
+  {
+   "name": "unnamed50",
+   "kind": "action",
+   "class_id": 15,
+   "instance_id": 15,
+   "pins": [
+    4294967295,
+    4294967295,
+    4294967295,
+    572
+   ],
+   "edge_to": 1
+  },
+  {
+   "name": "unnamed51",
+   "kind": "action",
+   "class_id": 15,
+   "instance_id": 16,
+   "pins": [
+    4294967295,
+    4294967295,
+    4294967295,
+    577
+   ],
+   "edge_to": 1
+  },
+  {
+   "name": "unnamed25",
+   "kind": "action",
+   "class_id": 15,
+   "instance_id": 17,
+   "pins": [
+    0,
+    4294967295,
+    4294967295,
+    371
+   ],
+   "edge_to": 1
+  },
+  {
+   "name": "End",
+   "kind": "action",
+   "class_id": 15,
+   "instance_id": 18,
+   "pins": [
+    4294967295,
+    4294967295,
+    4294967295,
+    4294967295
+   ],
+   "edge_to": 1
+  },
+  {
+   "name": "unnamed0",
+   "kind": "action",
+   "class_id": 15,
+   "instance_id": 19,
+   "pins": [
+    4294967295,
+    4294967295,
+    4294967295,
+    4294967295
+   ],
+   "edge_to": 1
+  },
+  {
+   "name": "unnamed1",
+   "kind": "root",
+   "class_id": null,
+   "instance_id": null,
+   "pins": [
+    4294967295,
+    4294967295,
+    4294967295,
+    9
+   ],
+   "edge_to": null
+  },
+  {
+   "name": "unnamed82",
+   "kind": "action",
+   "class_id": 15,
+   "instance_id": 21,
+   "pins": [
+    4294967295,
+    4294967295,
+    4294967295,
+    622
+   ],
+   "edge_to": null
+  },
+  {
+   "name": "MainMission002",
+   "kind": "event",
+   "class_id": null,
+   "instance_id": null,
+   "pins": null,
+   "edge_to": null
+  },
+  {
+   "name": "unnamed87",
+   "kind": "action",
+   "class_id": 15,
+   "instance_id": 22,
+   "pins": [
+    450700,
+    2,
+    1,
+    429
+   ],
+   "edge_to": 1
+  },
+  {
+   "name": "unnamed89",
+   "kind": "action",
+   "class_id": 15,
+   "instance_id": 23,
+   "pins": [
+    450700,
+    1,
+    4294967295,
+    150
+   ],
+   "edge_to": 1
+  },
+  {
+   "name": "unnamed83",
+   "kind": "event",
+   "class_id": null,
+   "instance_id": null,
+   "pins": null,
+   "edge_to": null
+  },
+  {
+   "name": "unnamed93",
+   "kind": "action",
+   "class_id": 15,
+   "instance_id": 25,
+   "pins": [
+    4294967295,
+    4294967295,
+    4294967295,
+    39
+   ],
+   "edge_to": null
+  },
+  {
+   "name": "1,17896",
+   "kind": "event",
+   "class_id": null,
+   "instance_id": null,
+   "pins": null,
+   "edge_to": null
+  },
+  {
+   "name": "unnamed92",
+   "kind": "action",
+   "class_id": 15,
+   "instance_id": 26,
+   "pins": [
+    2,
+    4294967295,
+    4294967295,
+    527
+   ],
+   "edge_to": 1
+  },
+  {
+   "name": "unnamed94",
+   "kind": "action",
+   "class_id": 15,
+   "instance_id": 27,
+   "pins": [
+    4294967295,
+    4294967295,
+    4294967295,
+    573
+   ],
+   "edge_to": 1
+  },
+  {
+   "name": "unnamed95",
+   "kind": "action",
+   "class_id": 15,
+   "instance_id": 0,
+   "pins": [
+    4294967295,
+    4294967295,
+    4294967295,
+    578
+   ],
+   "edge_to": 1
+  },
+  {
+   "name": "unnamed84",
+   "kind": "action",
+   "class_id": 15,
+   "instance_id": 29,
+   "pins": [
+    4294967295,
+    4294967295,
+    4294967295,
+    622
+   ],
+   "edge_to": null
+  },
+  {
+   "name": "MainMission002",
+   "kind": "event",
+   "class_id": null,
+   "instance_id": null,
+   "pins": null,
+   "edge_to": null
+  },
+  {
+   "name": "unnamed86",
+   "kind": "action",
+   "class_id": 15,
+   "instance_id": 30,
+   "pins": [
+    450700,
+    2,
+    1,
+    429
+   ],
+   "edge_to": 1
+  },
+  {
+   "name": "unnamed88",
+   "kind": "action",
+   "class_id": 15,
+   "instance_id": 31,
+   "pins": [
+    450700,
+    1,
+    4294967295,
+    150
+   ],
+   "edge_to": 1
+  },
+  {
+   "name": "unnamed85",
+   "kind": "event",
+   "class_id": null,
+   "instance_id": null,
+   "pins": null,
+   "edge_to": null
+  },
+  {
+   "name": "unnamed2",
+   "kind": "action",
+   "class_id": 15,
+   "instance_id": 33,
+   "pins": [
+    4294967295,
+    4294967295,
+    4294967295,
+    622
+   ],
+   "edge_to": null
+  },
+  {
+   "name": "MainMission002_Fight",
+   "kind": "event",
+   "class_id": null,
+   "instance_id": null,
+   "pins": null,
+   "edge_to": null
+  },
+  {
+   "name": "unnamed3",
+   "kind": "event",
+   "class_id": null,
+   "instance_id": null,
+   "pins": null,
+   "edge_to": null
+  },
+  {
+   "name": "unnamed72",
+   "kind": "action",
+   "class_id": 15,
+   "instance_id": 35,
+   "pins": [
+    4294967295,
+    4294967295,
+    4294967295,
+    78
+   ],
+   "edge_to": null
+  },
+  {
+   "name": "outro",
+   "kind": "event",
+   "class_id": null,
+   "instance_id": null,
+   "pins": null,
+   "edge_to": null
+  },
+  {
+   "name": "unnamed96",
+   "kind": "action",
+   "class_id": 15,
+   "instance_id": 36,
+   "pins": [
+    2,
+    4294967295,
+    4294967295,
+    527
+   ],
+   "edge_to": 1
+  },
+  {
+   "name": "unnamed97",
+   "kind": "action",
+   "class_id": 15,
+   "instance_id": 37,
+   "pins": [
+    4294967295,
+    4294967295,
+    4294967295,
+    573
+   ],
+   "edge_to": 1
+  },
+  {
+   "name": "unnamed98",
+   "kind": "action",
+   "class_id": 15,
+   "instance_id": 38,
+   "pins": [
+    4294967295,
+    4294967295,
+    4294967295,
+    578
+   ],
+   "edge_to": 1
+  },
+  {
+   "name": "unnamed68",
+   "kind": "action",
+   "class_id": 190,
+   "instance_id": 39,
+   "pins": [
+    4294967295,
+    4294967295,
+    4294967295,
+    241
+   ],
+   "edge_to": null
+  },
+  {
+   "name": "cutscene_electro_encounterXX02",
+   "kind": "event",
+   "class_id": null,
+   "instance_id": null,
+   "pins": null,
+   "edge_to": null
+  },
+  {
+   "name": "unnamed69",
+   "kind": "action",
+   "class_id": 15,
+   "instance_id": 40,
+   "pins": [
+    4294967295,
+    4294967295,
+    4294967295,
+    638
+   ],
+   "edge_to": null
+  },
+  {
+   "name": "MainMission002:MainMission002_CutScene",
+   "kind": "event",
+   "class_id": null,
+   "instance_id": null,
+   "pins": null,
+   "edge_to": null
+  },
+  {
+   "name": "unnamed81",
+   "kind": "action",
+   "class_id": 15,
+   "instance_id": 0,
+   "pins": [
+    4294967295,
+    4294967295,
+    4294967295,
+    4294967295
+   ],
+   "edge_to": 1
+  },
+  {
+   "name": "unnamed15",
+   "kind": "action",
+   "class_id": 15,
+   "instance_id": 42,
+   "pins": [
+    4294967295,
+    4294967295,
+    4294967295,
+    622
+   ],
+   "edge_to": null
+  },
+  {
+   "name": "MainMission002_Arrive",
+   "kind": "event",
+   "class_id": null,
+   "instance_id": null,
+   "pins": null,
+   "edge_to": null
+  },
+  {
+   "name": "unnamed91",
+   "kind": "action",
+   "class_id": 15,
+   "instance_id": 43,
+   "pins": [
+    4294967295,
+    4294967295,
+    4294967295,
+    598
+   ],
+   "edge_to": 1
+  },
+  {
+   "name": "unnamed19",
+   "kind": "action",
+   "class_id": 15,
+   "instance_id": 44,
+   "pins": [
+    450700,
+    1,
+    4294967295,
+    12
+   ],
+   "edge_to": 1
+  },
+  {
+   "name": "unnamed20",
+   "kind": "action",
+   "class_id": 15,
+   "instance_id": 45,
+   "pins": [
+    450701,
+    1,
+    4294967295,
+    150
+   ],
+   "edge_to": 1
+  },
+  {
+   "name": "unnamed21",
+   "kind": "action",
+   "class_id": 15,
+   "instance_id": 46,
+   "pins": [
+    450702,
+    1,
+    4294967295,
+    150
+   ],
+   "edge_to": 1
+  },
+  {
+   "name": "unnamed32",
+   "kind": "action",
+   "class_id": 15,
+   "instance_id": 47,
+   "pins": [
+    450705,
+    1,
+    4294967295,
+    150
+   ],
+   "edge_to": 1
+  },
+  {
+   "name": "unnamed33",
+   "kind": "action",
+   "class_id": 15,
+   "instance_id": 48,
+   "pins": [
+    450706,
+    1,
+    4294967295,
+    150
+   ],
+   "edge_to": 1
+  },
+  {
+   "name": "unnamed34",
+   "kind": "action",
+   "class_id": 15,
+   "instance_id": 49,
+   "pins": [
+    450707,
+    1,
+    4294967295,
+    150
+   ],
+   "edge_to": 1
+  },
+  {
+   "name": "unnamed35",
+   "kind": "action",
+   "class_id": 15,
+   "instance_id": 50,
+   "pins": [
+    450708,
+    1,
+    4294967295,
+    150
+   ],
+   "edge_to": 1
+  },
+  {
+   "name": "unnamed36",
+   "kind": "action",
+   "class_id": 15,
+   "instance_id": 51,
+   "pins": [
+    450709,
+    1,
+    4294967295,
+    150
+   ],
+   "edge_to": 1
+  },
+  {
+   "name": "unnamed37",
+   "kind": "action",
+   "class_id": 15,
+   "instance_id": 52,
+   "pins": [
+    450710,
+    1,
+    4294967295,
+    150
+   ],
+   "edge_to": 1
+  },
+  {
+   "name": "unnamed22",
+   "kind": "event",
+   "class_id": null,
+   "instance_id": null,
+   "pins": null,
+   "edge_to": null
+  },
+  {
+   "name": "unnamed80",
+   "kind": "action",
+   "class_id": 15,
+   "instance_id": 54,
+   "pins": [
+    1,
+    4294967295,
+    4294967295,
+    113
+   ],
+   "edge_to": 1
+  },
+  {
+   "name": "unnamed26",
+   "kind": "action",
+   "class_id": 15,
+   "instance_id": 55,
+   "pins": [
+    0,
+    4294967295,
+    4294967295,
+    80
+   ],
+   "edge_to": 1
+  },
+  {
+   "name": "unnamed17",
+   "kind": "event",
+   "class_id": null,
+   "instance_id": null,
+   "pins": null,
+   "edge_to": null
+  },
+  {
+   "name": "unnamed23",
+   "kind": "action",
+   "class_id": 15,
+   "instance_id": 57,
+   "pins": [
+    10000000,
+    1,
+    4294967295,
+    321
+   ],
+   "edge_to": null
+  },
+  {
+   "name": "idle_loop",
+   "kind": "event",
+   "class_id": null,
+   "instance_id": null,
+   "pins": null,
+   "edge_to": null
+  },
+  {
+   "name": "unnamed42",
+   "kind": "action",
+   "class_id": 15,
+   "instance_id": 58,
+   "pins": [
+    450700,
+    0,
+    4294967295,
+    150
+   ],
+   "edge_to": 1
+  },
+  {
+   "name": "unnamed41",
+   "kind": "action",
+   "class_id": 15,
+   "instance_id": 59,
+   "pins": [
+    2000,
+    4294967295,
+    4294967295,
+    242
+   ],
+   "edge_to": 1
+  },
+  {
+   "name": "unnamed53",
+   "kind": "action",
+   "class_id": 15,
+   "instance_id": 60,
+   "pins": [
+    450734,
+    1,
+    4294967295,
+    150
+   ],
+   "edge_to": 1
+  },
+  {
+   "name": "unnamed54",
+   "kind": "action",
+   "class_id": 15,
+   "instance_id": 61,
+   "pins": [
+    450735,
+    0,
+    4294967295,
+    259
+   ],
+   "edge_to": 1
+  },
+  {
+   "name": "unnamed55",
+   "kind": "action",
+   "class_id": 15,
+   "instance_id": 62,
+   "pins": [
+    450736,
+    0,
+    4294967295,
+    259
+   ],
+   "edge_to": 1
+  },
+  {
+   "name": "unnamed56",
+   "kind": "action",
+   "class_id": 15,
+   "instance_id": 63,
+   "pins": [
+    450737,
+    0,
+    4294967295,
+    259
+   ],
+   "edge_to": 1
+  },
+  {
+   "name": "unnamed57",
+   "kind": "action",
+   "class_id": 15,
+   "instance_id": 64,
+   "pins": [
+    450738,
+    0,
+    4294967295,
+    259
+   ],
+   "edge_to": 1
+  },
+  {
+   "name": "unnamed58",
+   "kind": "action",
+   "class_id": 15,
+   "instance_id": 65,
+   "pins": [
+    450739,
+    0,
+    4294967295,
+    259
+   ],
+   "edge_to": 1
+  },
+  {
+   "name": "unnamed59",
+   "kind": "action",
+   "class_id": 15,
+   "instance_id": 66,
+   "pins": [
+    450740,
+    0,
+    4294967295,
+    259
+   ],
+   "edge_to": 1
+  },
+  {
+   "name": "unnamed60",
+   "kind": "action",
+   "class_id": 15,
+   "instance_id": 67,
+   "pins": [
+    450741,
+    0,
+    4294967295,
+    259
+   ],
+   "edge_to": 1
+  },
+  {
+   "name": "unnamed61",
+   "kind": "action",
+   "class_id": 15,
+   "instance_id": 68,
+   "pins": [
+    450742,
+    0,
+    4294967295,
+    259
+   ],
+   "edge_to": 1
+  },
+  {
+   "name": "unnamed62",
+   "kind": "action",
+   "class_id": 15,
+   "instance_id": 69,
+   "pins": [
+    450745,
+    0,
+    4294967295,
+    259
+   ],
+   "edge_to": 1
+  },
+  {
+   "name": "unnamed63",
+   "kind": "action",
+   "class_id": 15,
+   "instance_id": 70,
+   "pins": [
+    450746,
+    0,
+    4294967295,
+    259
+   ],
+   "edge_to": 1
+  },
+  {
+   "name": "unnamed64",
+   "kind": "action",
+   "class_id": 15,
+   "instance_id": 71,
+   "pins": [
+    450747,
+    0,
+    4294967295,
+    259
+   ],
+   "edge_to": 1
+  },
+  {
+   "name": "unnamed65",
+   "kind": "action",
+   "class_id": 15,
+   "instance_id": 72,
+   "pins": [
+    450748,
+    0,
+    4294967295,
+    259
+   ],
+   "edge_to": 1
+  },
+  {
+   "name": "unnamed66",
+   "kind": "action",
+   "class_id": 15,
+   "instance_id": 73,
+   "pins": [
+    450749,
+    0,
+    4294967295,
+    259
+   ],
+   "edge_to": 1
+  },
+  {
+   "name": "unnamed67",
+   "kind": "action",
+   "class_id": 15,
+   "instance_id": 74,
+   "pins": [
+    450750,
+    0,
+    4294967295,
+    259
+   ],
+   "edge_to": 1
+  },
+  {
+   "name": "unnamed73",
+   "kind": "action",
+   "class_id": 15,
+   "instance_id": 75,
+   "pins": [
+    4294967295,
+    4294967295,
+    4294967295,
+    39
+   ],
+   "edge_to": null
+  },
+  {
+   "name": "1,17896",
+   "kind": "event",
+   "class_id": null,
+   "instance_id": null,
+   "pins": null,
+   "edge_to": null
+  },
+  {
+   "name": "unnamed43",
+   "kind": "action",
+   "class_id": 15,
+   "instance_id": 76,
+   "pins": [
+    2,
+    4294967295,
+    4294967295,
+    527
+   ],
+   "edge_to": 1
+  },
+  {
+   "name": "unnamed45",
+   "kind": "action",
+   "class_id": 15,
+   "instance_id": 77,
+   "pins": [
+    450700,
+    4294967295,
+    4294967295,
+    526
+   ],
+   "edge_to": null
+  },
+  {
+   "name": "FX0DisableTone",
+   "kind": "event",
+   "class_id": null,
+   "instance_id": null,
+   "pins": null,
+   "edge_to": null
+  },
+  {
+   "name": "unnamed46",
+   "kind": "action",
+   "class_id": 15,
+   "instance_id": 78,
+   "pins": [
+    4294967295,
+    4294967295,
+    4294967295,
+    526
+   ],
+   "edge_to": null
+  },
+  {
+   "name": "DefaultDisableTone",
+   "kind": "event",
+   "class_id": null,
+   "instance_id": null,
+   "pins": null,
+   "edge_to": null
+  },
+  {
+   "name": "unnamed18",
+   "kind": "action",
+   "class_id": 15,
+   "instance_id": 79,
+   "pins": [
+    4294967295,
+    4294967295,
+    4294967295,
+    573
+   ],
+   "edge_to": 1
+  },
+  {
+   "name": "unnamed49",
+   "kind": "action",
+   "class_id": 15,
+   "instance_id": 80,
+   "pins": [
+    4294967295,
+    4294967295,
+    4294967295,
+    578
+   ],
+   "edge_to": 1
+  },
+  {
+   "name": "wwwwwwwwwwwwww",
+   "kind": "event",
+   "class_id": null,
+   "instance_id": null,
+   "pins": null,
+   "edge_to": null
+  },
+  {
+   "name": "unnamed40",
+   "kind": "action",
+   "class_id": 15,
+   "instance_id": 82,
+   "pins": [
+    4294967295,
+    4294967295,
+    4294967295,
+    241
+   ],
+   "edge_to": null
+  },
+  {
+   "name": "cutscene_electro_encounterXX01",
+   "kind": "event",
+   "class_id": null,
+   "instance_id": null,
+   "pins": null,
+   "edge_to": null
+  },
+  {
+   "name": "unnamed16",
+   "kind": "action",
+   "class_id": 15,
+   "instance_id": 83,
+   "pins": [
+    10000000,
+    160040,
+    4294967295,
+    404
+   ],
+   "edge_to": 1
+  },
+  {
+   "name": "unnamed100",
+   "kind": "event",
+   "class_id": null,
+   "instance_id": null,
+   "pins": null,
+   "edge_to": null
+  },
+  {
+   "name": "unnamed38",
+   "kind": "action",
+   "class_id": 15,
+   "instance_id": 85,
+   "pins": [
+    4294967295,
+    4294967295,
+    4294967295,
+    530
+   ],
+   "edge_to": 1
+  },
+  {
+   "name": "unnamed99",
+   "kind": "action",
+   "class_id": 15,
+   "instance_id": 86,
+   "pins": [
+    0,
+    4294967295,
+    4294967295,
+    235
+   ],
+   "edge_to": 1
+  },
+  {
+   "name": "unnamed24",
+   "kind": "action",
+   "class_id": 15,
+   "instance_id": 87,
+   "pins": [
+    450700,
+    1,
+    4294967295,
+    150
+   ],
+   "edge_to": 1
+  },
+  {
+   "name": "unnamed101",
+   "kind": "event",
+   "class_id": null,
+   "instance_id": null,
+   "pins": null,
+   "edge_to": null
+  },
+  {
+   "name": "qqqqqqqqqqqqqqqqqqqq",
+   "kind": "action",
+   "class_id": 15,
+   "instance_id": 89,
+   "pins": [
+    4294967295,
+    4294967295,
+    4294967295,
+    4294967295
+   ],
+   "edge_to": 1
+  },
+  {
+   "name": "unnamed71",
+   "kind": "event",
+   "class_id": null,
+   "instance_id": null,
+   "pins": null,
+   "edge_to": null
+  },
+  {
+   "name": "m_electro",
+   "kind": "event",
+   "class_id": null,
+   "instance_id": null,
+   "pins": null,
+   "edge_to": null
+  },
+  {
+   "name": "unnamed4",
+   "kind": "action",
+   "class_id": 15,
+   "instance_id": 91,
+   "pins": [
+    4294967295,
+    4294967295,
+    4294967295,
+    622
+   ],
+   "edge_to": null
+  },
+  {
+   "name": "MainMission002_ActiveQuest",
+   "kind": "event",
+   "class_id": null,
+   "instance_id": null,
+   "pins": null,
+   "edge_to": null
+  },
+  {
+   "name": "unnamed90",
+   "kind": "action",
+   "class_id": 15,
+   "instance_id": 92,
+   "pins": [
+    4294967295,
+    4294967295,
+    4294967295,
+    527
+   ],
+   "edge_to": null
+  },
+  {
+   "name": "tone",
+   "kind": "event",
+   "class_id": null,
+   "instance_id": null,
+   "pins": null,
+   "edge_to": null
+  },
+  {
+   "name": "unnamed10",
+   "kind": "action",
+   "class_id": 15,
+   "instance_id": 93,
+   "pins": [
+    450700,
+    0,
+    4294967295,
+    150
+   ],
+   "edge_to": 1
+  },
+  {
+   "name": "unnamed11",
+   "kind": "action",
+   "class_id": 15,
+   "instance_id": 94,
+   "pins": [
+    450701,
+    0,
+    4294967295,
+    150
+   ],
+   "edge_to": 1
+  },
+  {
+   "name": "unnamed12",
+   "kind": "action",
+   "class_id": 15,
+   "instance_id": 95,
+   "pins": [
+    450702,
+    0,
+    4294967295,
+    150
+   ],
+   "edge_to": 1
+  },
+  {
+   "name": "unnamed13",
+   "kind": "action",
+   "class_id": 15,
+   "instance_id": 96,
+   "pins": [
+    450705,
+    0,
+    4294967295,
+    150
+   ],
+   "edge_to": 1
+  },
+  {
+   "name": "unnamed14",
+   "kind": "action",
+   "class_id": 15,
+   "instance_id": 97,
+   "pins": [
+    450706,
+    0,
+    4294967295,
+    150
+   ],
+   "edge_to": 1
+  },
+  {
+   "name": "unnamed28",
+   "kind": "action",
+   "class_id": 15,
+   "instance_id": 98,
+   "pins": [
+    450707,
+    0,
+    4294967295,
+    150
+   ],
+   "edge_to": 1
+  },
+  {
+   "name": "unnamed29",
+   "kind": "action",
+   "class_id": 15,
+   "instance_id": 99,
+   "pins": [
+    450708,
+    0,
+    4294967295,
+    150
+   ],
+   "edge_to": 1
+  },
+  {
+   "name": "unnamed30",
+   "kind": "action",
+   "class_id": 15,
+   "instance_id": 100,
+   "pins": [
+    450709,
+    0,
+    4294967295,
+    150
+   ],
+   "edge_to": 1
+  },
+  {
+   "name": "unnamed31",
+   "kind": "action",
+   "class_id": 15,
+   "instance_id": 101,
+   "pins": [
+    450710,
+    0,
+    4294967295,
+    150
+   ],
+   "edge_to": 1
+  },
+  {
+   "name": "unnamed52",
+   "kind": "action",
+   "class_id": 15,
+   "instance_id": 102,
+   "pins": [
+    450734,
+    0,
+    4294967295,
+    150
+   ],
+   "edge_to": 1
+  },
+  {
+   "name": "unnamed8",
+   "kind": "event",
+   "class_id": null,
+   "instance_id": null,
+   "pins": null,
+   "edge_to": null
+  },
+  {
+   "name": "MainMission002:MainMission002_ActiveQuest",
+   "kind": "event",
+   "class_id": null,
+   "instance_id": null,
+   "pins": null,
+   "edge_to": null
+  },
+  {
+   "name": "unnamed9",
+   "kind": "action",
+   "class_id": 15,
+   "instance_id": 0,
+   "pins": [
+    1,
+    4294967295,
+    4294967295,
+    371
+   ],
+   "edge_to": 7
+  }
+ ]
+}

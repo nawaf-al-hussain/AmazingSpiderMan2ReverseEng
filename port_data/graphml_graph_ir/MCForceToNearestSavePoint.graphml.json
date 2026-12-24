@@ -1,0 +1,122 @@
+{
+ "file": "MCForceToNearestSavePoint.graphml",
+ "header": [
+  9,
+  1,
+  0,
+  0
+ ],
+ "coverage_ok": true,
+ "nodes": [
+  {
+   "name": "start",
+   "kind": "action",
+   "class_id": 15,
+   "instance_id": 1,
+   "pins": [
+    4294967295,
+    4294967295,
+    4294967295,
+    4294967295
+   ],
+   "edge_to": 1
+  },
+  {
+   "name": "unnamed0",
+   "kind": "action",
+   "class_id": 15,
+   "instance_id": 2,
+   "pins": [
+    4294967295,
+    4294967295,
+    4294967295,
+    4294967295
+   ],
+   "edge_to": 1
+  },
+  {
+   "name": "unnamed3",
+   "kind": "action",
+   "class_id": 15,
+   "instance_id": 3,
+   "pins": [
+    0,
+    0,
+    4294967295,
+    160
+   ],
+   "edge_to": 1
+  },
+  {
+   "name": "unnamed5",
+   "kind": "event",
+   "class_id": null,
+   "instance_id": null,
+   "pins": null,
+   "edge_to": null
+  },
+  {
+   "name": "unnamed1",
+   "kind": "event",
+   "class_id": null,
+   "instance_id": null,
+   "pins": null,
+   "edge_to": null
+  },
+  {
+   "name": "idle",
+   "kind": "root",
+   "class_id": null,
+   "instance_id": null,
+   "pins": [
+    203,
+    3212836864,
+    0,
+    1
+   ],
+   "edge_to": null
+  },
+  {
+   "name": "unnamed4",
+   "kind": "event",
+   "class_id": null,
+   "instance_id": null,
+   "pins": null,
+   "edge_to": null
+  },
+  {
+   "name": "unnamed6",
+   "kind": "event",
+   "class_id": null,
+   "instance_id": null,
+   "pins": null,
+   "edge_to": null
+  },
+  {
+   "name": "unnamed2",
+   "kind": "action",
+   "class_id": 15,
+   "instance_id": 8,
+   "pins": [
+    4294967295,
+    4294967295,
+    4294967295,
+    4294967295
+   ],
+   "edge_to": 2
+  },
+  {
+   "name": "Exit",
+   "kind": "root",
+   "class_id": null,
+   "instance_id": null,
+   "pins": [
+    4294967295,
+    4294967295,
+    4294967295,
+    4294967295
+   ],
+   "edge_to": null
+  }
+ ]
+}

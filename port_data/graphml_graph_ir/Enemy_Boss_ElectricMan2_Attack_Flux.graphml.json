@@ -1,0 +1,119 @@
+{
+ "file": "Enemy_Boss_ElectricMan2_Attack_Flux.graphml",
+ "header": [
+  12,
+  1,
+  0,
+  0
+ ],
+ "coverage_ok": true,
+ "nodes": [
+  {
+   "name": "unnamed2",
+   "kind": "action",
+   "class_id": 15,
+   "instance_id": 1,
+   "pins": [
+    4294967295,
+    4294967295,
+    4294967295,
+    622
+   ],
+   "edge_to": null
+  },
+  {
+   "name": "Enemy Boss Venom Attack",
+   "kind": "event",
+   "class_id": null,
+   "instance_id": null,
+   "pins": null,
+   "edge_to": null
+  },
+  {
+   "name": "unnamed7",
+   "kind": "action",
+   "class_id": 15,
+   "instance_id": 2,
+   "pins": [
+    4294967295,
+    4294967295,
+    4294967295,
+    127
+   ],
+   "edge_to": 1
+  },
+  {
+   "name": "unnamed0",
+   "kind": "action",
+   "class_id": 318,
+   "instance_id": 3,
+   "pins": [
+    4294967295,
+    4294967295,
+    4294967295,
+    483
+   ],
+   "edge_to": 1
+  },
+  {
+   "name": "unnamed6",
+   "kind": "action",
+   "class_id": 15,
+   "instance_id": 4,
+   "pins": [
+    0,
+    1,
+    4294967295,
+    499
+   ],
+   "edge_to": 1
+  },
+  {
+   "name": "Idle_anim",
+   "kind": "event",
+   "class_id": null,
+   "instance_id": null,
+   "pins": null,
+   "edge_to": null
+  },
+  {
+   "name": "electro_phase2_combat_float_idle_loop",
+   "kind": "root",
+   "class_id": null,
+   "instance_id": null,
+   "pins": [
+    4294967295,
+    3212836864,
+    0,
+    1
+   ],
+   "edge_to": null
+  },
+  {
+   "name": "unnamed4",
+   "kind": "action",
+   "class_id": 15,
+   "instance_id": 10,
+   "pins": [
+    4294967295,
+    4294967295,
+    4294967295,
+    484
+   ],
+   "edge_to": 1
+  },
+  {
+   "name": "unnamed1",
+   "kind": "action",
+   "class_id": 15,
+   "instance_id": 11,
+   "pins": [
+    4294967295,
+    4294967295,
+    4294967295,
+    622
+   ],
+   "edge_to": null
+  }
+ ]
+}

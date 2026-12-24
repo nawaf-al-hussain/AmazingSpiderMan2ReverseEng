@@ -1,0 +1,220 @@
+{
+ "file": "Enemy_Boss_Goblin_Satellite.graphml",
+ "header": [
+  15,
+  1,
+  0,
+  0
+ ],
+ "coverage_ok": true,
+ "nodes": [
+  {
+   "name": "unnamed1",
+   "kind": "event",
+   "class_id": null,
+   "instance_id": null,
+   "pins": null,
+   "edge_to": null
+  },
+  {
+   "name": "fly01",
+   "kind": "root",
+   "class_id": null,
+   "instance_id": null,
+   "pins": [
+    7,
+    3212836864,
+    0,
+    1
+   ],
+   "edge_to": null
+  },
+  {
+   "name": "unnamed3",
+   "kind": "action",
+   "class_id": 15,
+   "instance_id": 2,
+   "pins": [
+    4294967295,
+    4294967295,
+    4294967295,
+    91
+   ],
+   "edge_to": 1
+  },
+  {
+   "name": "unnamed2",
+   "kind": "event",
+   "class_id": null,
+   "instance_id": null,
+   "pins": null,
+   "edge_to": null
+  },
+  {
+   "name": "unnamed0",
+   "kind": "event",
+   "class_id": null,
+   "instance_id": null,
+   "pins": null,
+   "edge_to": null
+  },
+  {
+   "name": "ActiveEnemy",
+   "kind": "event",
+   "class_id": null,
+   "instance_id": null,
+   "pins": null,
+   "edge_to": null
+  },
+  {
+   "name": "CrashAttack",
+   "kind": "action",
+   "class_id": 15,
+   "instance_id": 6,
+   "pins": [
+    4294967295,
+    4294967295,
+    4294967295,
+    4294967295
+   ],
+   "edge_to": 1
+  },
+  {
+   "name": "unnamed4",
+   "kind": "event",
+   "class_id": null,
+   "instance_id": null,
+   "pins": null,
+   "edge_to": null
+  },
+  {
+   "name": "fly01",
+   "kind": "root",
+   "class_id": null,
+   "instance_id": null,
+   "pins": [
+    4294967295,
+    3212836864,
+    0,
+    1
+   ],
+   "edge_to": null
+  },
+  {
+   "name": "unnamed8",
+   "kind": "event",
+   "class_id": null,
+   "instance_id": null,
+   "pins": null,
+   "edge_to": null
+  },
+  {
+   "name": "MoveToParent",
+   "kind": "event",
+   "class_id": null,
+   "instance_id": null,
+   "pins": null,
+   "edge_to": null
+  },
+  {
+   "name": "FollowParent",
+   "kind": "event",
+   "class_id": null,
+   "instance_id": null,
+   "pins": null,
+   "edge_to": null
+  },
+  {
+   "name": "unnamed6",
+   "kind": "event",
+   "class_id": null,
+   "instance_id": null,
+   "pins": null,
+   "edge_to": null
+  },
+  {
+   "name": "fly02",
+   "kind": "root",
+   "class_id": null,
+   "instance_id": null,
+   "pins": [
+    4294967295,
+    3212836864,
+    0,
+    1
+   ],
+   "edge_to": null
+  },
+  {
+   "name": "IsAnimEnd",
+   "kind": "event",
+   "class_id": null,
+   "instance_id": null,
+   "pins": null,
+   "edge_to": null
+  },
+  {
+   "name": "unnamed5",
+   "kind": "event",
+   "class_id": null,
+   "instance_id": null,
+   "pins": null,
+   "edge_to": null
+  },
+  {
+   "name": "fly01",
+   "kind": "root",
+   "class_id": null,
+   "instance_id": null,
+   "pins": [
+    4294967295,
+    3212836864,
+    0,
+    1
+   ],
+   "edge_to": null
+  },
+  {
+   "name": "unnamed10",
+   "kind": "action",
+   "class_id": 15,
+   "instance_id": 9,
+   "pins": [
+    4294967295,
+    4294967295,
+    4294967295,
+    65
+   ],
+   "edge_to": null
+  },
+  {
+   "name": "sfx_goblin_laser|outro",
+   "kind": "event",
+   "class_id": null,
+   "instance_id": null,
+   "pins": null,
+   "edge_to": null
+  },
+  {
+   "name": "unnamed7",
+   "kind": "event",
+   "class_id": null,
+   "instance_id": null,
+   "pins": null,
+   "edge_to": null
+  },
+  {
+   "name": "fly03",
+   "kind": "root",
+   "class_id": null,
+   "instance_id": null,
+   "pins": [
+    4294967295,
+    3212836864,
+    0,
+    0
+   ],
+   "edge_to": null
+  }
+ ]
+}

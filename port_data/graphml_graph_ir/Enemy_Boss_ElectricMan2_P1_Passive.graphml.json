@@ -1,0 +1,537 @@
+{
+ "file": "Enemy_Boss_ElectricMan2_P1_Passive.graphml",
+ "header": [
+  40,
+  1,
+  0,
+  0
+ ],
+ "coverage_ok": true,
+ "nodes": [
+  {
+   "name": "unnamed4",
+   "kind": "event",
+   "class_id": null,
+   "instance_id": null,
+   "pins": null,
+   "edge_to": null
+  },
+  {
+   "name": "electro_phase2_combat_float_idle_loop",
+   "kind": "root",
+   "class_id": null,
+   "instance_id": null,
+   "pins": [
+    4294967295,
+    3212836864,
+    0,
+    1
+   ],
+   "edge_to": null
+  },
+  {
+   "name": "ActiveEnemy",
+   "kind": "action",
+   "class_id": 15,
+   "instance_id": 2,
+   "pins": [
+    1,
+    4294967295,
+    4294967295,
+    557
+   ],
+   "edge_to": 1
+  },
+  {
+   "name": "MCforceCombat_start",
+   "kind": "action",
+   "class_id": 15,
+   "instance_id": 3,
+   "pins": [
+    1,
+    4294967295,
+    4294967295,
+    498
+   ],
+   "edge_to": 1
+  },
+  {
+   "name": "unnamed3",
+   "kind": "action",
+   "class_id": 15,
+   "instance_id": 4,
+   "pins": [
+    4294967295,
+    4294967295,
+    4294967295,
+    178
+   ],
+   "edge_to": 1
+  },
+  {
+   "name": "Running_Secondary_Automat",
+   "kind": "event",
+   "class_id": null,
+   "instance_id": null,
+   "pins": null,
+   "edge_to": null
+  },
+  {
+   "name": "RunAway",
+   "kind": "action",
+   "class_id": 15,
+   "instance_id": 6,
+   "pins": [
+    128,
+    0,
+    4294967295,
+    7
+   ],
+   "edge_to": 1
+  },
+  {
+   "name": "CheckSkill",
+   "kind": "action",
+   "class_id": 15,
+   "instance_id": 7,
+   "pins": [
+    4294967295,
+    4,
+    4294967295,
+    430
+   ],
+   "edge_to": 1
+  },
+  {
+   "name": "unnamed13",
+   "kind": "action",
+   "class_id": 15,
+   "instance_id": 8,
+   "pins": [
+    4294967295,
+    4294967295,
+    4294967295,
+    131
+   ],
+   "edge_to": 1
+  },
+  {
+   "name": "unnamed19",
+   "kind": "action",
+   "class_id": 15,
+   "instance_id": 9,
+   "pins": [
+    1,
+    4294967295,
+    4294967295,
+    73
+   ],
+   "edge_to": null
+  },
+  {
+   "name": "electro_idle_to_migration_current|Bip001",
+   "kind": "event",
+   "class_id": null,
+   "instance_id": null,
+   "pins": null,
+   "edge_to": null
+  },
+  {
+   "name": "unnamed17",
+   "kind": "event",
+   "class_id": null,
+   "instance_id": null,
+   "pins": null,
+   "edge_to": null
+  },
+  {
+   "name": "unnamed18",
+   "kind": "action",
+   "class_id": 15,
+   "instance_id": 11,
+   "pins": [
+    4294967295,
+    4294967295,
+    4294967295,
+    24
+   ],
+   "edge_to": 1
+  },
+  {
+   "name": "MoveEnd",
+   "kind": "action",
+   "class_id": 15,
+   "instance_id": 12,
+   "pins": [
+    4294967295,
+    4294967295,
+    4294967295,
+    101
+   ],
+   "edge_to": 1
+  },
+  {
+   "name": "unnamed14",
+   "kind": "action",
+   "class_id": 15,
+   "instance_id": 13,
+   "pins": [
+    4294967295,
+    4294967295,
+    4294967295,
+    225
+   ],
+   "edge_to": 1
+  },
+  {
+   "name": "unnamed15",
+   "kind": "action",
+   "class_id": 15,
+   "instance_id": 14,
+   "pins": [
+    128,
+    1,
+    4294967295,
+    7
+   ],
+   "edge_to": 1
+  },
+  {
+   "name": "InterruptSkill",
+   "kind": "event",
+   "class_id": null,
+   "instance_id": null,
+   "pins": null,
+   "edge_to": null
+  },
+  {
+   "name": "electro_phase2_combat_float_idle_loop",
+   "kind": "root",
+   "class_id": null,
+   "instance_id": null,
+   "pins": [
+    126,
+    3212836864,
+    0,
+    1
+   ],
+   "edge_to": null
+  },
+  {
+   "name": "HurtState",
+   "kind": "action",
+   "class_id": 15,
+   "instance_id": 16,
+   "pins": [
+    4294967295,
+    4294967295,
+    4294967295,
+    4294967295
+   ],
+   "edge_to": 1
+  },
+  {
+   "name": "unnamed0",
+   "kind": "action",
+   "class_id": 15,
+   "instance_id": 17,
+   "pins": [
+    4294967295,
+    4294967295,
+    4294967295,
+    211
+   ],
+   "edge_to": 1
+  },
+  {
+   "name": "unnamed11",
+   "kind": "action",
+   "class_id": 15,
+   "instance_id": 18,
+   "pins": [
+    128,
+    1,
+    4294967295,
+    7
+   ],
+   "edge_to": 1
+  },
+  {
+   "name": "unnamed20",
+   "kind": "action",
+   "class_id": 15,
+   "instance_id": 21,
+   "pins": [
+    92,
+    100,
+    4294967295,
+    124
+   ],
+   "edge_to": 1
+  },
+  {
+   "name": "unnamed21",
+   "kind": "action",
+   "class_id": 15,
+   "instance_id": 22,
+   "pins": [
+    0,
+    4294967295,
+    4294967295,
+    158
+   ],
+   "edge_to": 1
+  },
+  {
+   "name": "unnamed22",
+   "kind": "action",
+   "class_id": 15,
+   "instance_id": 14,
+   "pins": [
+    4294967295,
+    4294967295,
+    4294967295,
+    127
+   ],
+   "edge_to": 1
+  },
+  {
+   "name": "HurtEnd",
+   "kind": "event",
+   "class_id": null,
+   "instance_id": null,
+   "pins": null,
+   "edge_to": null
+  },
+  {
+   "name": "SwitchToAttack",
+   "kind": "event",
+   "class_id": null,
+   "instance_id": null,
+   "pins": null,
+   "edge_to": null
+  },
+  {
+   "name": "PlaySFX",
+   "kind": "action",
+   "class_id": 15,
+   "instance_id": 26,
+   "pins": [
+    0,
+    4294967295,
+    4294967295,
+    158
+   ],
+   "edge_to": 1
+  },
+  {
+   "name": "unnamed2",
+   "kind": "action",
+   "class_id": 15,
+   "instance_id": 27,
+   "pins": [
+    4294967295,
+    4,
+    4294967295,
+    430
+   ],
+   "edge_to": 1
+  },
+  {
+   "name": "unnamed1",
+   "kind": "event",
+   "class_id": null,
+   "instance_id": null,
+   "pins": null,
+   "edge_to": null
+  },
+  {
+   "name": "electro_phase2_leave",
+   "kind": "root",
+   "class_id": null,
+   "instance_id": null,
+   "pins": [
+    223,
+    3212836864,
+    0,
+    1
+   ],
+   "edge_to": null
+  },
+  {
+   "name": "unnamed16",
+   "kind": "action",
+   "class_id": 15,
+   "instance_id": 29,
+   "pins": [
+    1,
+    4294967295,
+    4294967295,
+    73
+   ],
+   "edge_to": null
+  },
+  {
+   "name": "electro_phase2_electric_ground_crash_leave|bottom",
+   "kind": "event",
+   "class_id": null,
+   "instance_id": null,
+   "pins": null,
+   "edge_to": null
+  },
+  {
+   "name": "SetVisible_False",
+   "kind": "action",
+   "class_id": 15,
+   "instance_id": 30,
+   "pins": [
+    4294967295,
+    0,
+    4294967295,
+    12
+   ],
+   "edge_to": 1
+  },
+  {
+   "name": "EnemyDie",
+   "kind": "action",
+   "class_id": 15,
+   "instance_id": 31,
+   "pins": [
+    4294967295,
+    4294967295,
+    4294967295,
+    4294967295
+   ],
+   "edge_to": 1
+  },
+  {
+   "name": "MCforceCombat",
+   "kind": "action",
+   "class_id": 15,
+   "instance_id": 32,
+   "pins": [
+    0,
+    4294967295,
+    4294967295,
+    498
+   ],
+   "edge_to": 1
+  },
+  {
+   "name": "unnamed5",
+   "kind": "action",
+   "class_id": 15,
+   "instance_id": 33,
+   "pins": [
+    32,
+    1,
+    4294967295,
+    7
+   ],
+   "edge_to": 1
+  },
+  {
+   "name": "unnamed6",
+   "kind": "action",
+   "class_id": 15,
+   "instance_id": 34,
+   "pins": [
+    4294967295,
+    4294967295,
+    4294967295,
+    211
+   ],
+   "edge_to": 1
+  },
+  {
+   "name": "unnamed7",
+   "kind": "action",
+   "class_id": 15,
+   "instance_id": 35,
+   "pins": [
+    1000,
+    4294967295,
+    4294967295,
+    9
+   ],
+   "edge_to": 1
+  },
+  {
+   "name": "unnamed10",
+   "kind": "action",
+   "class_id": 15,
+   "instance_id": 36,
+   "pins": [
+    4294967295,
+    0,
+    800,
+    588
+   ],
+   "edge_to": 1
+  },
+  {
+   "name": "unnamed8",
+   "kind": "event",
+   "class_id": null,
+   "instance_id": null,
+   "pins": null,
+   "edge_to": null
+  },
+  {
+   "name": "unnamed9",
+   "kind": "action",
+   "class_id": 15,
+   "instance_id": 38,
+   "pins": [
+    4294967295,
+    4294967295,
+    4294967295,
+    639
+   ],
+   "edge_to": 1
+  },
+  {
+   "name": "unnamed12",
+   "kind": "root",
+   "class_id": null,
+   "instance_id": null,
+   "pins": [
+    4294967295,
+    4294967295,
+    4294967295,
+    122
+   ],
+   "edge_to": null
+  },
+  {
+   "name": "WaitMCRevive",
+   "kind": "event",
+   "class_id": null,
+   "instance_id": null,
+   "pins": null,
+   "edge_to": null
+  },
+  {
+   "name": "electro_phase2_combat_float_idle_loop",
+   "kind": "root",
+   "class_id": null,
+   "instance_id": null,
+   "pins": [
+    109,
+    3212836864,
+    0,
+    1
+   ],
+   "edge_to": null
+  },
+  {
+   "name": "electro_phase2_hurt_knee_down",
+   "kind": "event",
+   "class_id": null,
+   "instance_id": null,
+   "pins": null,
+   "edge_to": null
+  }
+ ]
+}

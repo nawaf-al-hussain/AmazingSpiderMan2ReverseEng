@@ -42,7 +42,7 @@ Header (verified byte-level): `BRES` | u16 `0xFFFE` | u16 0 | u32 `0x40` | u32 f
 - Corpus classification (`scripts/bdae_census.py` → `port_data/bdae_resource_inventory.json`, per-file): **74 mesh-bank, 44 anim-bank, 875 placement/instance-bank, 102 other-blob, 175 transform-encoded** (95 with decoded twins in `decoded_logic/`), out of 1,270 raw occurrences (1,163 main + 107 patch).
 - Buildings (`building_*.bdae`) are **placement banks**: node/instance records with material-name strings (`…material__116`) + world positions — no vertex grids; their geometry lives elsewhere (open item).
 
-## 5. Behavior graphs: `.graphml` (compiled automat) — partially mapped
+## 5. Behavior graphs: `.graphml` (compiled automat) — semantic format decoded (P1-2, see docs/GRAPHML.md)
 
 XOR-0xAB + raw deflate → binary: `(u32 len, name)` records (`unnamed0…`, `Exit`, state names), typed payloads (u32/i32/floats), cross-references to other `.graphml` and clip names. Not XML despite the extension. Vocabulary dump: `code/mono_dump/graphml_behavior_strings.txt`.
 

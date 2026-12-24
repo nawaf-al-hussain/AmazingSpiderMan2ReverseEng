@@ -1,0 +1,127 @@
+{
+ "file": "ConditionPoint.graphml",
+ "header": [
+  9,
+  1,
+  0,
+  0
+ ],
+ "coverage_ok": true,
+ "nodes": [
+  {
+   "name": "Begin",
+   "kind": "action",
+   "class_id": 15,
+   "instance_id": 1,
+   "pins": [
+    4294967295,
+    4294967295,
+    4294967295,
+    4294967295
+   ],
+   "edge_to": 1
+  },
+  {
+   "name": "unnamed4",
+   "kind": "action",
+   "class_id": 15,
+   "instance_id": 2,
+   "pins": [
+    4294967295,
+    4294967295,
+    4294967295,
+    643
+   ],
+   "edge_to": 1
+  },
+  {
+   "name": "unnamed7",
+   "kind": "action",
+   "class_id": 15,
+   "instance_id": 3,
+   "pins": [
+    4294967295,
+    4294967295,
+    4294967295,
+    259
+   ],
+   "edge_to": 1
+  },
+  {
+   "name": "unnamed3",
+   "kind": "event",
+   "class_id": null,
+   "instance_id": null,
+   "pins": null,
+   "edge_to": null
+  },
+  {
+   "name": "unnamed0",
+   "kind": "action",
+   "class_id": 15,
+   "instance_id": 5,
+   "pins": [
+    4294967295,
+    4294967295,
+    4294967295,
+    622
+   ],
+   "edge_to": null
+  },
+  {
+   "name": "ConditionPoint",
+   "kind": "event",
+   "class_id": null,
+   "instance_id": null,
+   "pins": null,
+   "edge_to": null
+  },
+  {
+   "name": "unnamed2",
+   "kind": "action",
+   "class_id": 15,
+   "instance_id": 6,
+   "pins": [
+    4294967295,
+    4294967295,
+    4294967295,
+    641
+   ],
+   "edge_to": 1
+  },
+  {
+   "name": "unnamed5",
+   "kind": "action",
+   "class_id": 15,
+   "instance_id": 7,
+   "pins": [
+    4294967295,
+    4294967295,
+    4294967295,
+    645
+   ],
+   "edge_to": 1
+  },
+  {
+   "name": "unnamed6",
+   "kind": "event",
+   "class_id": null,
+   "instance_id": null,
+   "pins": null,
+   "edge_to": null
+  },
+  {
+   "name": "unnamed1",
+   "kind": "root",
+   "class_id": null,
+   "instance_id": null,
+   "pins": [
+    4294967295,
+    4294967295,
+    4294967295,
+    9
+   ],
+   "edge_to": null
+  }
+ ]
+}

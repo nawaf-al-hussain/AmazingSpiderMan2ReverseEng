@@ -1,0 +1,83 @@
+{
+ "file": "Enemy_Boss_Rhino_Missile.graphml",
+ "header": [
+  4,
+  1,
+  0,
+  0
+ ],
+ "coverage_ok": true,
+ "nodes": [
+  {
+   "name": "unnamed0",
+   "kind": "event",
+   "class_id": null,
+   "instance_id": null,
+   "pins": null,
+   "edge_to": null
+  },
+  {
+   "name": "rhino_missile_smoke|spark_rocket_smoke_tail",
+   "kind": "event",
+   "class_id": null,
+   "instance_id": null,
+   "pins": null,
+   "edge_to": null
+  },
+  {
+   "name": "unnamed1",
+   "kind": "action",
+   "class_id": 15,
+   "instance_id": 2,
+   "pins": [
+    1,
+    4294967295,
+    4294967295,
+    73
+   ],
+   "edge_to": null
+  },
+  {
+   "name": "car_explosive",
+   "kind": "event",
+   "class_id": null,
+   "instance_id": null,
+   "pins": null,
+   "edge_to": null
+  },
+  {
+   "name": "unnamed3",
+   "kind": "action",
+   "class_id": 15,
+   "instance_id": 3,
+   "pins": [
+    4294967295,
+    4294967295,
+    4294967295,
+    58
+   ],
+   "edge_to": null
+  },
+  {
+   "name": "C_shake-400-3000-60",
+   "kind": "event",
+   "class_id": null,
+   "instance_id": null,
+   "pins": null,
+   "edge_to": null
+  },
+  {
+   "name": "unnamed2",
+   "kind": "root",
+   "class_id": null,
+   "instance_id": null,
+   "pins": [
+    0,
+    4294967295,
+    4294967295,
+    9
+   ],
+   "edge_to": null
+  }
+ ]
+}

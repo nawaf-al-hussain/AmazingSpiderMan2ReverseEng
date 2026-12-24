@@ -1,0 +1,64 @@
+{
+ "file": "TestFollowMove.graphml",
+ "header": [
+  4,
+  7,
+  0,
+  0
+ ],
+ "coverage_ok": true,
+ "nodes": [
+  {
+   "name": "point1",
+   "kind": "action",
+   "class_id": 37,
+   "instance_id": 1,
+   "pins": [
+    4294967295,
+    4294967295,
+    4294967295,
+    4294967295
+   ],
+   "edge_to": 400
+  },
+  {
+   "name": "point2",
+   "kind": "action",
+   "class_id": 37,
+   "instance_id": 2,
+   "pins": [
+    4294967295,
+    4294967295,
+    4294967295,
+    4294967295
+   ],
+   "edge_to": 400
+  },
+  {
+   "name": "point3",
+   "kind": "action",
+   "class_id": 37,
+   "instance_id": 3,
+   "pins": [
+    4294967295,
+    4294967295,
+    4294967295,
+    4294967295
+   ],
+   "edge_to": 400
+  },
+  {
+   "name": "point4",
+   "kind": "action",
+   "class_id": 37,
+   "instance_id": 0,
+   "pins": [
+    4294967295,
+    4294967295,
+    4294967295,
+    4294967295
+   ],
+   "edge_to": 400
+  }
+ ]
+}

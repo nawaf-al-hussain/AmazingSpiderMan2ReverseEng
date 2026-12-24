@@ -1,0 +1,41 @@
+{
+ "file": "Fly_enemy_1st_appear_400128.graphml",
+ "header": [
+  4,
+  1,
+  0,
+  0
+ ],
+ "coverage_ok": true,
+ "nodes": [
+  {
+   "name": "unnamed0",
+   "kind": "event",
+   "class_id": null,
+   "instance_id": null,
+   "pins": null,
+   "edge_to": null
+  },
+  {
+   "name": "idle_loop",
+   "kind": "root",
+   "class_id": null,
+   "instance_id": null,
+   "pins": [
+    4294967295,
+    3212836864,
+    0,
+    3
+   ],
+   "edge_to": null
+  },
+  {
+   "name": "MoveToTargetPos",
+   "kind": "event",
+   "class_id": null,
+   "instance_id": null,
+   "pins": null,
+   "edge_to": null
+  }
+ ]
+}

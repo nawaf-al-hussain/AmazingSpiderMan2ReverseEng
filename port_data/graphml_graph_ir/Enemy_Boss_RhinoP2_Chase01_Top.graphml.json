@@ -1,0 +1,25 @@
+{
+ "file": "Enemy_Boss_RhinoP2_Chase01_Top.graphml",
+ "header": [
+  1,
+  1,
+  1,
+  0
+ ],
+ "coverage_ok": true,
+ "nodes": [
+  {
+   "name": "Running_Secondary_Automat",
+   "kind": "root",
+   "class_id": null,
+   "instance_id": null,
+   "pins": [
+    4294967295,
+    4294967295,
+    4294967295,
+    4294967295
+   ],
+   "edge_to": null
+  }
+ ]
+}

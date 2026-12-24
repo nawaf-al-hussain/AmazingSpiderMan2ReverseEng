@@ -1,0 +1,25 @@
+{
+ "file": "Enemy_Boss_Templet_Active_SubAS.graphml",
+ "header": [
+  2,
+  1,
+  0,
+  0
+ ],
+ "coverage_ok": true,
+ "nodes": [
+  {
+   "name": "unnamed0",
+   "kind": "action",
+   "class_id": 15,
+   "instance_id": 1,
+   "pins": [
+    4294967295,
+    4294967295,
+    4294967295,
+    622
+   ],
+   "edge_to": null
+  }
+ ]
+}

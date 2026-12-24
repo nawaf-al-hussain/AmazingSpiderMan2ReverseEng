@@ -1,0 +1,49 @@
+{
+ "file": "BossElectricMan_RunAway.graphml",
+ "header": [
+  3,
+  1,
+  1,
+  0
+ ],
+ "coverage_ok": true,
+ "nodes": [
+  {
+   "name": "Running_Secondary_Automat",
+   "kind": "event",
+   "class_id": null,
+   "instance_id": null,
+   "pins": null,
+   "edge_to": null
+  },
+  {
+   "name": "unnamed0",
+   "kind": "event",
+   "class_id": null,
+   "instance_id": null,
+   "pins": null,
+   "edge_to": null
+  },
+  {
+   "name": "MAIN_QUEST|target_lost_tip",
+   "kind": "event",
+   "class_id": null,
+   "instance_id": null,
+   "pins": null,
+   "edge_to": null
+  },
+  {
+   "name": "unnamed1",
+   "kind": "root",
+   "class_id": null,
+   "instance_id": null,
+   "pins": [
+    4294967295,
+    4294967295,
+    4294967295,
+    374
+   ],
+   "edge_to": null
+  }
+ ]
+}

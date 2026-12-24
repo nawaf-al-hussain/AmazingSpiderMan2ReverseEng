@@ -1,0 +1,104 @@
+{
+ "file": "RandomQuest_DefeatCampEnemy.graphml",
+ "header": [
+  13,
+  1,
+  0,
+  0
+ ],
+ "coverage_ok": true,
+ "nodes": [
+  {
+   "name": "unnamed6",
+   "kind": "action",
+   "class_id": 15,
+   "instance_id": 1,
+   "pins": [
+    4294967295,
+    4294967295,
+    4294967295,
+    543
+   ],
+   "edge_to": null
+  },
+  {
+   "name": "1|2|3|4|5",
+   "kind": "event",
+   "class_id": null,
+   "instance_id": null,
+   "pins": null,
+   "edge_to": null
+  },
+  {
+   "name": "Random_DefeatCampEnemy_battle_002_1_russian",
+   "kind": "event",
+   "class_id": null,
+   "instance_id": null,
+   "pins": null,
+   "edge_to": null
+  },
+  {
+   "name": "unnamed9",
+   "kind": "action",
+   "class_id": 15,
+   "instance_id": 5,
+   "pins": [
+    2000,
+    1000,
+    4294967295,
+    254
+   ],
+   "edge_to": null
+  },
+  {
+   "name": "Random_DefeatCampEnemy_battle_003_1_maggia",
+   "kind": "event",
+   "class_id": null,
+   "instance_id": null,
+   "pins": null,
+   "edge_to": null
+  },
+  {
+   "name": "unnamed8",
+   "kind": "action",
+   "class_id": 15,
+   "instance_id": 5,
+   "pins": [
+    2000,
+    1000,
+    4294967295,
+    254
+   ],
+   "edge_to": null
+  },
+  {
+   "name": "Random_DefeatCampEnemy_battle_004_1_american",
+   "kind": "event",
+   "class_id": null,
+   "instance_id": null,
+   "pins": null,
+   "edge_to": null
+  },
+  {
+   "name": "unnamed7",
+   "kind": "action",
+   "class_id": 15,
+   "instance_id": 5,
+   "pins": [
+    2000,
+    1000,
+    4294967295,
+    254
+   ],
+   "edge_to": null
+  },
+  {
+   "name": "Random_DefeatCampEnemy_battle_005_1_russian",
+   "kind": "event",
+   "class_id": null,
+   "instance_id": null,
+   "pins": null,
+   "edge_to": null
+  }
+ ]
+}

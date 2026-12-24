@@ -1,0 +1,2494 @@
+{
+ "file": "BossElectricMan_Passive.graphml",
+ "header": [
+  190,
+  1,
+  0,
+  0
+ ],
+ "coverage_ok": true,
+ "nodes": [
+  {
+   "name": "unnamed0",
+   "kind": "event",
+   "class_id": null,
+   "instance_id": null,
+   "pins": null,
+   "edge_to": null
+  },
+  {
+   "name": "combat_float_idle_loop",
+   "kind": "root",
+   "class_id": null,
+   "instance_id": null,
+   "pins": [
+    4294967295,
+    3212836864,
+    0,
+    1
+   ],
+   "edge_to": null
+  },
+  {
+   "name": "RunBegin",
+   "kind": "action",
+   "class_id": 15,
+   "instance_id": 2,
+   "pins": [
+    4294967295,
+    8192,
+    4294967295,
+    431
+   ],
+   "edge_to": 1
+  },
+  {
+   "name": "unnamed178",
+   "kind": "action",
+   "class_id": 15,
+   "instance_id": 3,
+   "pins": [
+    4294967295,
+    4294967295,
+    4294967295,
+    16
+   ],
+   "edge_to": 1
+  },
+  {
+   "name": "unnamed175",
+   "kind": "action",
+   "class_id": 15,
+   "instance_id": 4,
+   "pins": [
+    4294967295,
+    4294967295,
+    4294967295,
+    39
+   ],
+   "edge_to": null
+  },
+  {
+   "name": "1,17896",
+   "kind": "event",
+   "class_id": null,
+   "instance_id": null,
+   "pins": null,
+   "edge_to": null
+  },
+  {
+   "name": "unnamed174",
+   "kind": "action",
+   "class_id": 15,
+   "instance_id": 5,
+   "pins": [
+    2,
+    4294967295,
+    4294967295,
+    527
+   ],
+   "edge_to": 1
+  },
+  {
+   "name": "unnamed173",
+   "kind": "action",
+   "class_id": 15,
+   "instance_id": 6,
+   "pins": [
+    450700,
+    4294967295,
+    4294967295,
+    526
+   ],
+   "edge_to": null
+  },
+  {
+   "name": "FX0DisableTone",
+   "kind": "event",
+   "class_id": null,
+   "instance_id": null,
+   "pins": null,
+   "edge_to": null
+  },
+  {
+   "name": "unnamed176",
+   "kind": "action",
+   "class_id": 15,
+   "instance_id": 7,
+   "pins": [
+    4294967295,
+    4294967295,
+    4294967295,
+    573
+   ],
+   "edge_to": 1
+  },
+  {
+   "name": "unnamed177",
+   "kind": "action",
+   "class_id": 15,
+   "instance_id": 8,
+   "pins": [
+    4294967295,
+    4294967295,
+    4294967295,
+    578
+   ],
+   "edge_to": 1
+  },
+  {
+   "name": "unnamed168",
+   "kind": "action",
+   "class_id": 15,
+   "instance_id": 9,
+   "pins": [
+    0,
+    4294967295,
+    4294967295,
+    495
+   ],
+   "edge_to": 1
+  },
+  {
+   "name": "unnamed172",
+   "kind": "action",
+   "class_id": 15,
+   "instance_id": 10,
+   "pins": [
+    450700,
+    29,
+    4294967295,
+    567
+   ],
+   "edge_to": 1
+  },
+  {
+   "name": "unnamed161",
+   "kind": "action",
+   "class_id": 15,
+   "instance_id": 11,
+   "pins": [
+    0,
+    0,
+    4294967295,
+    180
+   ],
+   "edge_to": 1
+  },
+  {
+   "name": "unnamed142",
+   "kind": "action",
+   "class_id": 15,
+   "instance_id": 12,
+   "pins": [
+    0,
+    4294967295,
+    4294967295,
+    248
+   ],
+   "edge_to": 1
+  },
+  {
+   "name": "unnamed145",
+   "kind": "action",
+   "class_id": 15,
+   "instance_id": 13,
+   "pins": [
+    4294967295,
+    4294967295,
+    4294967295,
+    71
+   ],
+   "edge_to": 1
+  },
+  {
+   "name": "unnamed153",
+   "kind": "action",
+   "class_id": 15,
+   "instance_id": 14,
+   "pins": [
+    4294967295,
+    4294967295,
+    4294967295,
+    104
+   ],
+   "edge_to": 1
+  },
+  {
+   "name": "unnamed134",
+   "kind": "action",
+   "class_id": 15,
+   "instance_id": 15,
+   "pins": [
+    4294967295,
+    50000,
+    4294967295,
+    404
+   ],
+   "edge_to": 1
+  },
+  {
+   "name": "unnamed135",
+   "kind": "action",
+   "class_id": 15,
+   "instance_id": 16,
+   "pins": [
+    1,
+    550010,
+    4294967295,
+    404
+   ],
+   "edge_to": 1
+  },
+  {
+   "name": "unnamed132",
+   "kind": "action",
+   "class_id": 15,
+   "instance_id": 17,
+   "pins": [
+    0,
+    4294967295,
+    4294967295,
+    248
+   ],
+   "edge_to": 1
+  },
+  {
+   "name": "unnamed139",
+   "kind": "action",
+   "class_id": 15,
+   "instance_id": 18,
+   "pins": [
+    0,
+    29,
+    0,
+    269
+   ],
+   "edge_to": 1
+  },
+  {
+   "name": "unnamed133",
+   "kind": "action",
+   "class_id": 15,
+   "instance_id": 19,
+   "pins": [
+    32,
+    0,
+    0,
+    72
+   ],
+   "edge_to": 1
+  },
+  {
+   "name": "unnamed125",
+   "kind": "action",
+   "class_id": 190,
+   "instance_id": 20,
+   "pins": [
+    4294967295,
+    4294967295,
+    4294967295,
+    241
+   ],
+   "edge_to": null
+  },
+  {
+   "name": "cutscene_electro_encounterXX02",
+   "kind": "event",
+   "class_id": null,
+   "instance_id": null,
+   "pins": null,
+   "edge_to": null
+  },
+  {
+   "name": "RunAwayBegin",
+   "kind": "action",
+   "class_id": 15,
+   "instance_id": 21,
+   "pins": [
+    4294967295,
+    50000,
+    4294967295,
+    404
+   ],
+   "edge_to": 1
+  },
+  {
+   "name": "unnamed37",
+   "kind": "action",
+   "class_id": 15,
+   "instance_id": 22,
+   "pins": [
+    1,
+    550010,
+    4294967295,
+    404
+   ],
+   "edge_to": 1
+  },
+  {
+   "name": "unnamed126",
+   "kind": "action",
+   "class_id": 15,
+   "instance_id": 23,
+   "pins": [
+    4294967295,
+    2500,
+    3,
+    375
+   ],
+   "edge_to": null
+  },
+  {
+   "name": "MAIN_QUEST|Electro_01",
+   "kind": "event",
+   "class_id": null,
+   "instance_id": null,
+   "pins": null,
+   "edge_to": null
+  },
+  {
+   "name": "unnamed110",
+   "kind": "action",
+   "class_id": 15,
+   "instance_id": 24,
+   "pins": [
+    1,
+    0,
+    4294967295,
+    312
+   ],
+   "edge_to": 1
+  },
+  {
+   "name": "unnamed141",
+   "kind": "action",
+   "class_id": 15,
+   "instance_id": 25,
+   "pins": [
+    4294967295,
+    1,
+    4294967295,
+    328
+   ],
+   "edge_to": null
+  },
+  {
+   "name": "1|0",
+   "kind": "event",
+   "class_id": null,
+   "instance_id": null,
+   "pins": null,
+   "edge_to": null
+  },
+  {
+   "name": "unnamed36",
+   "kind": "action",
+   "class_id": 15,
+   "instance_id": 26,
+   "pins": [
+    4294967295,
+    64,
+    0,
+    429
+   ],
+   "edge_to": 1
+  },
+  {
+   "name": "unnamed35",
+   "kind": "action",
+   "class_id": 15,
+   "instance_id": 27,
+   "pins": [
+    32,
+    1,
+    0,
+    72
+   ],
+   "edge_to": 1
+  },
+  {
+   "name": "unnamed147",
+   "kind": "action",
+   "class_id": 15,
+   "instance_id": 28,
+   "pins": [
+    450700,
+    1,
+    4294967295,
+    655
+   ],
+   "edge_to": 1
+  },
+  {
+   "name": "unnamed138",
+   "kind": "action",
+   "class_id": 15,
+   "instance_id": 29,
+   "pins": [
+    0,
+    29,
+    1,
+    269
+   ],
+   "edge_to": 1
+  },
+  {
+   "name": "unnamed39",
+   "kind": "action",
+   "class_id": 15,
+   "instance_id": 30,
+   "pins": [
+    1,
+    4294967295,
+    4294967295,
+    248
+   ],
+   "edge_to": 1
+  },
+  {
+   "name": "unnamed136",
+   "kind": "event",
+   "class_id": null,
+   "instance_id": null,
+   "pins": null,
+   "edge_to": null
+  },
+  {
+   "name": "unnamed143",
+   "kind": "action",
+   "class_id": 15,
+   "instance_id": 32,
+   "pins": [
+    4294967295,
+    4294967295,
+    4294967295,
+    62
+   ],
+   "edge_to": null
+  },
+  {
+   "name": "m_c1_phone_chase",
+   "kind": "event",
+   "class_id": null,
+   "instance_id": null,
+   "pins": null,
+   "edge_to": null
+  },
+  {
+   "name": "unnamed31",
+   "kind": "action",
+   "class_id": 15,
+   "instance_id": 33,
+   "pins": [
+    4294967295,
+    50000,
+    4294967295,
+    606
+   ],
+   "edge_to": 55
+  },
+  {
+   "name": "EBOSSIdle",
+   "kind": "event",
+   "class_id": null,
+   "instance_id": null,
+   "pins": null,
+   "edge_to": null
+  },
+  {
+   "name": "fly",
+   "kind": "root",
+   "class_id": null,
+   "instance_id": null,
+   "pins": [
+    4294967295,
+    0,
+    0,
+    1
+   ],
+   "edge_to": null
+  },
+  {
+   "name": "unnamed32",
+   "kind": "event",
+   "class_id": null,
+   "instance_id": null,
+   "pins": null,
+   "edge_to": null
+  },
+  {
+   "name": "unnamed33",
+   "kind": "event",
+   "class_id": null,
+   "instance_id": null,
+   "pins": null,
+   "edge_to": null
+  },
+  {
+   "name": "unnamed127",
+   "kind": "action",
+   "class_id": 15,
+   "instance_id": 37,
+   "pins": [
+    4294967295,
+    8192,
+    4294967295,
+    431
+   ],
+   "edge_to": 1
+  },
+  {
+   "name": "unnamed144",
+   "kind": "action",
+   "class_id": 15,
+   "instance_id": 38,
+   "pins": [
+    4294967295,
+    4294967295,
+    4294967295,
+    71
+   ],
+   "edge_to": 1
+  },
+  {
+   "name": "unnamed131",
+   "kind": "action",
+   "class_id": 15,
+   "instance_id": 39,
+   "pins": [
+    0,
+    4294967295,
+    4294967295,
+    248
+   ],
+   "edge_to": 1
+  },
+  {
+   "name": "unnamed140",
+   "kind": "action",
+   "class_id": 15,
+   "instance_id": 40,
+   "pins": [
+    0,
+    39,
+    0,
+    269
+   ],
+   "edge_to": 1
+  },
+  {
+   "name": "unnamed148",
+   "kind": "action",
+   "class_id": 15,
+   "instance_id": 41,
+   "pins": [
+    4294967295,
+    4294967295,
+    4294967295,
+    656
+   ],
+   "edge_to": 1
+  },
+  {
+   "name": "unnamed40",
+   "kind": "action",
+   "class_id": 15,
+   "instance_id": 42,
+   "pins": [
+    32,
+    0,
+    4294967295,
+    72
+   ],
+   "edge_to": 1
+  },
+  {
+   "name": "unnamed99",
+   "kind": "action",
+   "class_id": 15,
+   "instance_id": 43,
+   "pins": [
+    4294967295,
+    0,
+    4294967295,
+    88
+   ],
+   "edge_to": 1
+  },
+  {
+   "name": "unnamed150",
+   "kind": "action",
+   "class_id": 15,
+   "instance_id": 44,
+   "pins": [
+    4294967295,
+    4294967295,
+    4294967295,
+    638
+   ],
+   "edge_to": null
+  },
+  {
+   "name": "MainMission002:MainMission002_Chase",
+   "kind": "event",
+   "class_id": null,
+   "instance_id": null,
+   "pins": null,
+   "edge_to": null
+  },
+  {
+   "name": "MCRelated",
+   "kind": "action",
+   "class_id": 15,
+   "instance_id": 45,
+   "pins": [
+    0,
+    0,
+    4294967295,
+    180
+   ],
+   "edge_to": 1
+  },
+  {
+   "name": "unnamed179",
+   "kind": "action",
+   "class_id": 15,
+   "instance_id": 46,
+   "pins": [
+    4294967295,
+    4294967295,
+    4294967295,
+    16
+   ],
+   "edge_to": 1
+  },
+  {
+   "name": "unnamed165",
+   "kind": "action",
+   "class_id": 15,
+   "instance_id": 47,
+   "pins": [
+    4294967295,
+    4294967295,
+    4294967295,
+    39
+   ],
+   "edge_to": null
+  },
+  {
+   "name": "1,17896",
+   "kind": "event",
+   "class_id": null,
+   "instance_id": null,
+   "pins": null,
+   "edge_to": null
+  },
+  {
+   "name": "unnamed164",
+   "kind": "action",
+   "class_id": 15,
+   "instance_id": 48,
+   "pins": [
+    2,
+    4294967295,
+    4294967295,
+    527
+   ],
+   "edge_to": 1
+  },
+  {
+   "name": "unnamed163",
+   "kind": "action",
+   "class_id": 15,
+   "instance_id": 49,
+   "pins": [
+    450700,
+    4294967295,
+    4294967295,
+    526
+   ],
+   "edge_to": null
+  },
+  {
+   "name": "FX0DisableTone",
+   "kind": "event",
+   "class_id": null,
+   "instance_id": null,
+   "pins": null,
+   "edge_to": null
+  },
+  {
+   "name": "unnamed154",
+   "kind": "action",
+   "class_id": 15,
+   "instance_id": 50,
+   "pins": [
+    4294967295,
+    4294967295,
+    4294967295,
+    104
+   ],
+   "edge_to": 1
+  },
+  {
+   "name": "unnamed152",
+   "kind": "action",
+   "class_id": 15,
+   "instance_id": 51,
+   "pins": [
+    0,
+    50012,
+    4294967295,
+    441
+   ],
+   "edge_to": 1
+  },
+  {
+   "name": "unnamed42",
+   "kind": "action",
+   "class_id": 15,
+   "instance_id": 52,
+   "pins": [
+    1,
+    5,
+    1577,
+    441
+   ],
+   "edge_to": 1
+  },
+  {
+   "name": "unnamed149",
+   "kind": "action",
+   "class_id": 15,
+   "instance_id": 53,
+   "pins": [
+    4294967295,
+    4294967295,
+    4294967295,
+    62
+   ],
+   "edge_to": null
+  },
+  {
+   "name": "m_electro",
+   "kind": "event",
+   "class_id": null,
+   "instance_id": null,
+   "pins": null,
+   "edge_to": null
+  },
+  {
+   "name": "unnamed156",
+   "kind": "action",
+   "class_id": 15,
+   "instance_id": 54,
+   "pins": [
+    1,
+    3,
+    4294967295,
+    312
+   ],
+   "edge_to": 1
+  },
+  {
+   "name": "unnamed155",
+   "kind": "event",
+   "class_id": null,
+   "instance_id": null,
+   "pins": null,
+   "edge_to": null
+  },
+  {
+   "name": "unnamed60",
+   "kind": "action",
+   "class_id": 15,
+   "instance_id": 56,
+   "pins": [
+    4294967295,
+    4294967295,
+    4294967295,
+    96
+   ],
+   "edge_to": 1
+  },
+  {
+   "name": "unnamed169",
+   "kind": "action",
+   "class_id": 15,
+   "instance_id": 57,
+   "pins": [
+    0,
+    4294967295,
+    4294967295,
+    495
+   ],
+   "edge_to": 1
+  },
+  {
+   "name": "unnamed170",
+   "kind": "action",
+   "class_id": 15,
+   "instance_id": 58,
+   "pins": [
+    2,
+    4294967295,
+    4294967295,
+    237
+   ],
+   "edge_to": 1
+  },
+  {
+   "name": "unnamed44",
+   "kind": "action",
+   "class_id": 15,
+   "instance_id": 59,
+   "pins": [
+    8,
+    4294967295,
+    4294967295,
+    237
+   ],
+   "edge_to": 1
+  },
+  {
+   "name": "unnamed61",
+   "kind": "action",
+   "class_id": 15,
+   "instance_id": 60,
+   "pins": [
+    20,
+    4294967295,
+    4294967295,
+    235
+   ],
+   "edge_to": 1
+  },
+  {
+   "name": "unnamed167",
+   "kind": "action",
+   "class_id": 15,
+   "instance_id": 61,
+   "pins": [
+    450700,
+    4294967295,
+    4294967295,
+    328
+   ],
+   "edge_to": null
+  },
+  {
+   "name": "3000",
+   "kind": "event",
+   "class_id": null,
+   "instance_id": null,
+   "pins": null,
+   "edge_to": null
+  },
+  {
+   "name": "unnamed41",
+   "kind": "action",
+   "class_id": 15,
+   "instance_id": 62,
+   "pins": [
+    4294967295,
+    4294967295,
+    4294967295,
+    137
+   ],
+   "edge_to": 1
+  },
+  {
+   "name": "Debug",
+   "kind": "event",
+   "class_id": null,
+   "instance_id": null,
+   "pins": null,
+   "edge_to": null
+  },
+  {
+   "name": "combat_infirmity",
+   "kind": "root",
+   "class_id": null,
+   "instance_id": null,
+   "pins": [
+    4294967295,
+    3212836864,
+    0,
+    1
+   ],
+   "edge_to": null
+  },
+  {
+   "name": "unnamed106",
+   "kind": "action",
+   "class_id": 15,
+   "instance_id": 64,
+   "pins": [
+    3,
+    1,
+    4294967295,
+    442
+   ],
+   "edge_to": 1
+  },
+  {
+   "name": "unnamed101",
+   "kind": "action",
+   "class_id": 15,
+   "instance_id": 65,
+   "pins": [
+    1,
+    5,
+    1577,
+    441
+   ],
+   "edge_to": 1
+  },
+  {
+   "name": "unnamed100",
+   "kind": "action",
+   "class_id": 15,
+   "instance_id": 66,
+   "pins": [
+    1,
+    4294967295,
+    4294967295,
+    527
+   ],
+   "edge_to": 1
+  },
+  {
+   "name": "unnamed128",
+   "kind": "action",
+   "class_id": 15,
+   "instance_id": 67,
+   "pins": [
+    1,
+    3,
+    4294967295,
+    312
+   ],
+   "edge_to": 1
+  },
+  {
+   "name": "unnamed105",
+   "kind": "action",
+   "class_id": 15,
+   "instance_id": 68,
+   "pins": [
+    3,
+    1,
+    4294967295,
+    312
+   ],
+   "edge_to": 1
+  },
+  {
+   "name": "unnamed46",
+   "kind": "action",
+   "class_id": 15,
+   "instance_id": 69,
+   "pins": [
+    2,
+    1,
+    4294967295,
+    61
+   ],
+   "edge_to": 1
+  },
+  {
+   "name": "unnamed102",
+   "kind": "action",
+   "class_id": 15,
+   "instance_id": 70,
+   "pins": [
+    1,
+    4294967295,
+    4294967295,
+    87
+   ],
+   "edge_to": 1
+  },
+  {
+   "name": "unnamed47",
+   "kind": "action",
+   "class_id": 15,
+   "instance_id": 71,
+   "pins": [
+    4294967295,
+    4294967295,
+    4294967295,
+    451
+   ],
+   "edge_to": null
+  },
+  {
+   "name": "camera_fa_ELCTRO_p2_1_Camera001",
+   "kind": "event",
+   "class_id": null,
+   "instance_id": null,
+   "pins": null,
+   "edge_to": null
+  },
+  {
+   "name": "unnamed45",
+   "kind": "event",
+   "class_id": null,
+   "instance_id": null,
+   "pins": null,
+   "edge_to": null
+  },
+  {
+   "name": "combat_p2_hurt_start",
+   "kind": "root",
+   "class_id": null,
+   "instance_id": null,
+   "pins": [
+    4294967295,
+    3212836864,
+    0,
+    1
+   ],
+   "edge_to": null
+  },
+  {
+   "name": "unnamed43",
+   "kind": "action",
+   "class_id": 15,
+   "instance_id": 73,
+   "pins": [
+    4294967295,
+    4294967295,
+    4294967295,
+    451
+   ],
+   "edge_to": null
+  },
+  {
+   "name": "camera_fa_ELCTRO_p2_2_Camera001",
+   "kind": "event",
+   "class_id": null,
+   "instance_id": null,
+   "pins": null,
+   "edge_to": null
+  },
+  {
+   "name": "unnamed48",
+   "kind": "event",
+   "class_id": null,
+   "instance_id": null,
+   "pins": null,
+   "edge_to": null
+  },
+  {
+   "name": "combat_p2_hurt_idle",
+   "kind": "root",
+   "class_id": null,
+   "instance_id": null,
+   "pins": [
+    4294967295,
+    3212836864,
+    0,
+    1
+   ],
+   "edge_to": null
+  },
+  {
+   "name": "unnamed49",
+   "kind": "event",
+   "class_id": null,
+   "instance_id": null,
+   "pins": null,
+   "edge_to": null
+  },
+  {
+   "name": "unnamed50",
+   "kind": "action",
+   "class_id": 15,
+   "instance_id": 76,
+   "pins": [
+    10,
+    1,
+    4294967295,
+    61
+   ],
+   "edge_to": 1
+  },
+  {
+   "name": "unnamed86",
+   "kind": "action",
+   "class_id": 15,
+   "instance_id": 77,
+   "pins": [
+    4294967295,
+    4294967295,
+    4294967295,
+    451
+   ],
+   "edge_to": null
+  },
+  {
+   "name": "camera_fa_ELCTRO_p2_3_lefthand_Camera001",
+   "kind": "event",
+   "class_id": null,
+   "instance_id": null,
+   "pins": null,
+   "edge_to": null
+  },
+  {
+   "name": "unnamed85",
+   "kind": "event",
+   "class_id": null,
+   "instance_id": null,
+   "pins": null,
+   "edge_to": null
+  },
+  {
+   "name": "combat_p2_hurt_lefthand",
+   "kind": "root",
+   "class_id": null,
+   "instance_id": null,
+   "pins": [
+    4294967295,
+    3212836864,
+    0,
+    1
+   ],
+   "edge_to": null
+  },
+  {
+   "name": "unnamed87",
+   "kind": "action",
+   "class_id": 15,
+   "instance_id": 79,
+   "pins": [
+    11,
+    1,
+    4294967295,
+    61
+   ],
+   "edge_to": 1
+  },
+  {
+   "name": "unnamed83",
+   "kind": "action",
+   "class_id": 15,
+   "instance_id": 80,
+   "pins": [
+    4294967295,
+    4294967295,
+    4294967295,
+    451
+   ],
+   "edge_to": null
+  },
+  {
+   "name": "camera_fa_ELCTRO_p2_3_righthand_Camera001",
+   "kind": "event",
+   "class_id": null,
+   "instance_id": null,
+   "pins": null,
+   "edge_to": null
+  },
+  {
+   "name": "unnamed82",
+   "kind": "event",
+   "class_id": null,
+   "instance_id": null,
+   "pins": null,
+   "edge_to": null
+  },
+  {
+   "name": "combat_p2_hurt_righthand",
+   "kind": "root",
+   "class_id": null,
+   "instance_id": null,
+   "pins": [
+    4294967295,
+    3212836864,
+    0,
+    1
+   ],
+   "edge_to": null
+  },
+  {
+   "name": "unnamed84",
+   "kind": "action",
+   "class_id": 15,
+   "instance_id": 82,
+   "pins": [
+    12,
+    1,
+    4294967295,
+    61
+   ],
+   "edge_to": 1
+  },
+  {
+   "name": "unnamed91",
+   "kind": "action",
+   "class_id": 15,
+   "instance_id": 83,
+   "pins": [
+    4294967295,
+    4294967295,
+    4294967295,
+    451
+   ],
+   "edge_to": null
+  },
+  {
+   "name": "camera_fa_ELCTRO_p2_3_lefthand_Camera001",
+   "kind": "event",
+   "class_id": null,
+   "instance_id": null,
+   "pins": null,
+   "edge_to": null
+  },
+  {
+   "name": "unnamed90",
+   "kind": "event",
+   "class_id": null,
+   "instance_id": null,
+   "pins": null,
+   "edge_to": null
+  },
+  {
+   "name": "combat_p2_hurt_lefthand",
+   "kind": "root",
+   "class_id": null,
+   "instance_id": null,
+   "pins": [
+    4294967295,
+    3212836864,
+    0,
+    1
+   ],
+   "edge_to": null
+  },
+  {
+   "name": "unnamed92",
+   "kind": "action",
+   "class_id": 15,
+   "instance_id": 85,
+   "pins": [
+    13,
+    1,
+    4294967295,
+    61
+   ],
+   "edge_to": 1
+  },
+  {
+   "name": "unnamed89",
+   "kind": "action",
+   "class_id": 15,
+   "instance_id": 86,
+   "pins": [
+    4294967295,
+    4294967295,
+    4294967295,
+    451
+   ],
+   "edge_to": null
+  },
+  {
+   "name": "camera_fa_ELCTRO_p2_3_righthand_Camera001",
+   "kind": "event",
+   "class_id": null,
+   "instance_id": null,
+   "pins": null,
+   "edge_to": null
+  },
+  {
+   "name": "unnamed88",
+   "kind": "event",
+   "class_id": null,
+   "instance_id": null,
+   "pins": null,
+   "edge_to": null
+  },
+  {
+   "name": "combat_p2_hurt_righthand",
+   "kind": "root",
+   "class_id": null,
+   "instance_id": null,
+   "pins": [
+    4294967295,
+    3212836864,
+    0,
+    1
+   ],
+   "edge_to": null
+  },
+  {
+   "name": "unnamed93",
+   "kind": "action",
+   "class_id": 15,
+   "instance_id": 88,
+   "pins": [
+    14,
+    1,
+    4294967295,
+    61
+   ],
+   "edge_to": 1
+  },
+  {
+   "name": "unnamed97",
+   "kind": "action",
+   "class_id": 15,
+   "instance_id": 89,
+   "pins": [
+    4294967295,
+    4294967295,
+    4294967295,
+    451
+   ],
+   "edge_to": null
+  },
+  {
+   "name": "camera_fa_ELCTRO_p2_3_lefthand_Camera001",
+   "kind": "event",
+   "class_id": null,
+   "instance_id": null,
+   "pins": null,
+   "edge_to": null
+  },
+  {
+   "name": "unnamed96",
+   "kind": "event",
+   "class_id": null,
+   "instance_id": null,
+   "pins": null,
+   "edge_to": null
+  },
+  {
+   "name": "combat_p2_hurt_lefthand",
+   "kind": "root",
+   "class_id": null,
+   "instance_id": null,
+   "pins": [
+    4294967295,
+    3212836864,
+    0,
+    1
+   ],
+   "edge_to": null
+  },
+  {
+   "name": "unnamed98",
+   "kind": "action",
+   "class_id": 15,
+   "instance_id": 91,
+   "pins": [
+    15,
+    1,
+    4294967295,
+    61
+   ],
+   "edge_to": 1
+  },
+  {
+   "name": "unnamed95",
+   "kind": "action",
+   "class_id": 15,
+   "instance_id": 92,
+   "pins": [
+    4294967295,
+    4294967295,
+    4294967295,
+    451
+   ],
+   "edge_to": null
+  },
+  {
+   "name": "camera_fa_ELCTRO_p2_3_righthand_Camera001",
+   "kind": "event",
+   "class_id": null,
+   "instance_id": null,
+   "pins": null,
+   "edge_to": null
+  },
+  {
+   "name": "unnamed94",
+   "kind": "event",
+   "class_id": null,
+   "instance_id": null,
+   "pins": null,
+   "edge_to": null
+  },
+  {
+   "name": "combat_p2_hurt_righthand",
+   "kind": "root",
+   "class_id": null,
+   "instance_id": null,
+   "pins": [
+    4294967295,
+    3212836864,
+    0,
+    1
+   ],
+   "edge_to": null
+  },
+  {
+   "name": "unnamed51",
+   "kind": "action",
+   "class_id": 15,
+   "instance_id": 94,
+   "pins": [
+    4294967295,
+    4294967295,
+    4294967295,
+    451
+   ],
+   "edge_to": null
+  },
+  {
+   "name": "camera_fa_ELCTRO_p2_4_Camera001",
+   "kind": "event",
+   "class_id": null,
+   "instance_id": null,
+   "pins": null,
+   "edge_to": null
+  },
+  {
+   "name": "unnamed52",
+   "kind": "event",
+   "class_id": null,
+   "instance_id": null,
+   "pins": null,
+   "edge_to": null
+  },
+  {
+   "name": "combat_p2_hurt_defense",
+   "kind": "root",
+   "class_id": null,
+   "instance_id": null,
+   "pins": [
+    4294967295,
+    3212836864,
+    0,
+    1
+   ],
+   "edge_to": null
+  },
+  {
+   "name": "unnamed55",
+   "kind": "event",
+   "class_id": null,
+   "instance_id": null,
+   "pins": null,
+   "edge_to": null
+  },
+  {
+   "name": "unnamed56",
+   "kind": "action",
+   "class_id": 15,
+   "instance_id": 97,
+   "pins": [
+    27,
+    0,
+    4294967295,
+    624
+   ],
+   "edge_to": 1
+  },
+  {
+   "name": "unnamed130",
+   "kind": "action",
+   "class_id": 38,
+   "instance_id": 98,
+   "pins": [
+    4294967295,
+    4294967295,
+    4294967295,
+    559
+   ],
+   "edge_to": 1
+  },
+  {
+   "name": "unnamed81",
+   "kind": "action",
+   "class_id": 15,
+   "instance_id": 99,
+   "pins": [
+    16,
+    1,
+    4294967295,
+    61
+   ],
+   "edge_to": 1
+  },
+  {
+   "name": "unnamed53",
+   "kind": "action",
+   "class_id": 15,
+   "instance_id": 100,
+   "pins": [
+    4294967295,
+    4294967295,
+    4294967295,
+    451
+   ],
+   "edge_to": null
+  },
+  {
+   "name": "camera_fa_ELCTRO_p2_5_Camera001",
+   "kind": "event",
+   "class_id": null,
+   "instance_id": null,
+   "pins": null,
+   "edge_to": null
+  },
+  {
+   "name": "unnamed54",
+   "kind": "event",
+   "class_id": null,
+   "instance_id": null,
+   "pins": null,
+   "edge_to": null
+  },
+  {
+   "name": "combat_p2_hurt_defense_to_idle_a1",
+   "kind": "root",
+   "class_id": null,
+   "instance_id": null,
+   "pins": [
+    4294967295,
+    3212836864,
+    0,
+    1
+   ],
+   "edge_to": null
+  },
+  {
+   "name": "unnamed57",
+   "kind": "action",
+   "class_id": 15,
+   "instance_id": 102,
+   "pins": [
+    17,
+    1,
+    4294967295,
+    61
+   ],
+   "edge_to": 1
+  },
+  {
+   "name": "unnamed58",
+   "kind": "action",
+   "class_id": 15,
+   "instance_id": 103,
+   "pins": [
+    4294967295,
+    4294967295,
+    4294967295,
+    451
+   ],
+   "edge_to": null
+  },
+  {
+   "name": "camera_fa_ELCTRO_p2_5_success_Camera001",
+   "kind": "event",
+   "class_id": null,
+   "instance_id": null,
+   "pins": null,
+   "edge_to": null
+  },
+  {
+   "name": "unnamed59",
+   "kind": "event",
+   "class_id": null,
+   "instance_id": null,
+   "pins": null,
+   "edge_to": null
+  },
+  {
+   "name": "combat_p2_hurt_bind_start",
+   "kind": "root",
+   "class_id": null,
+   "instance_id": null,
+   "pins": [
+    4294967295,
+    3212836864,
+    0,
+    1
+   ],
+   "edge_to": null
+  },
+  {
+   "name": "unnamed62",
+   "kind": "action",
+   "class_id": 15,
+   "instance_id": 105,
+   "pins": [
+    4294967295,
+    4294967295,
+    4294967295,
+    451
+   ],
+   "edge_to": null
+  },
+  {
+   "name": "camera_fa_ELCTRO_p2_7_Camera001",
+   "kind": "event",
+   "class_id": null,
+   "instance_id": null,
+   "pins": null,
+   "edge_to": null
+  },
+  {
+   "name": "unnamed63",
+   "kind": "event",
+   "class_id": null,
+   "instance_id": null,
+   "pins": null,
+   "edge_to": null
+  },
+  {
+   "name": "combat_p2_hurt_bind_loop",
+   "kind": "root",
+   "class_id": null,
+   "instance_id": null,
+   "pins": [
+    4294967295,
+    3212836864,
+    0,
+    1
+   ],
+   "edge_to": null
+  },
+  {
+   "name": "unnamed64",
+   "kind": "event",
+   "class_id": null,
+   "instance_id": null,
+   "pins": null,
+   "edge_to": null
+  },
+  {
+   "name": "unnamed79",
+   "kind": "action",
+   "class_id": 15,
+   "instance_id": 108,
+   "pins": [
+    31,
+    0,
+    4294967295,
+    624
+   ],
+   "edge_to": 1
+  },
+  {
+   "name": "unnamed159",
+   "kind": "action",
+   "class_id": 15,
+   "instance_id": 109,
+   "pins": [
+    0,
+    4294967295,
+    4294967295,
+    378
+   ],
+   "edge_to": null
+  },
+  {
+   "name": "unnamed123",
+   "kind": "action",
+   "class_id": 15,
+   "instance_id": 115,
+   "pins": [
+    1,
+    0,
+    4294967295,
+    229
+   ],
+   "edge_to": null
+  },
+  {
+   "name": "ELCTRO_p2:center",
+   "kind": "event",
+   "class_id": null,
+   "instance_id": null,
+   "pins": null,
+   "edge_to": null
+  },
+  {
+   "name": "unnamed104",
+   "kind": "action",
+   "class_id": 15,
+   "instance_id": 116,
+   "pins": [
+    0,
+    4294967295,
+    4294967295,
+    87
+   ],
+   "edge_to": 1
+  },
+  {
+   "name": "unnamed157",
+   "kind": "action",
+   "class_id": 15,
+   "instance_id": 117,
+   "pins": [
+    4096,
+    1,
+    4294967295,
+    444
+   ],
+   "edge_to": 1
+  },
+  {
+   "name": "unnamed151",
+   "kind": "root",
+   "class_id": null,
+   "instance_id": null,
+   "pins": [
+    4294967295,
+    4294967295,
+    4294967295,
+    374
+   ],
+   "edge_to": null
+  },
+  {
+   "name": "unnamed111",
+   "kind": "action",
+   "class_id": 15,
+   "instance_id": 119,
+   "pins": [
+    1,
+    4294967295,
+    4294967295,
+    378
+   ],
+   "edge_to": null
+  },
+  {
+   "name": "unnamed114",
+   "kind": "action",
+   "class_id": 15,
+   "instance_id": 125,
+   "pins": [
+    1,
+    4294967295,
+    4294967295,
+    378
+   ],
+   "edge_to": null
+  },
+  {
+   "name": "unnamed116",
+   "kind": "action",
+   "class_id": 15,
+   "instance_id": 129,
+   "pins": [
+    1,
+    4294967295,
+    4294967295,
+    378
+   ],
+   "edge_to": null
+  },
+  {
+   "name": "unnamed118",
+   "kind": "action",
+   "class_id": 15,
+   "instance_id": 133,
+   "pins": [
+    1,
+    4294967295,
+    4294967295,
+    378
+   ],
+   "edge_to": null
+  },
+  {
+   "name": "unnamed120",
+   "kind": "action",
+   "class_id": 15,
+   "instance_id": 137,
+   "pins": [
+    1,
+    4294967295,
+    4294967295,
+    378
+   ],
+   "edge_to": null
+  },
+  {
+   "name": "unnamed121",
+   "kind": "action",
+   "class_id": 15,
+   "instance_id": 140,
+   "pins": [
+    0,
+    4294967295,
+    4294967295,
+    378
+   ],
+   "edge_to": null
+  },
+  {
+   "name": "unnamed80",
+   "kind": "action",
+   "class_id": 15,
+   "instance_id": 109,
+   "pins": [
+    27,
+    0,
+    4294967295,
+    624
+   ],
+   "edge_to": 1
+  },
+  {
+   "name": "HideQte16",
+   "kind": "action",
+   "class_id": 15,
+   "instance_id": 109,
+   "pins": [
+    30,
+    0,
+    4294967295,
+    624
+   ],
+   "edge_to": 1
+  },
+  {
+   "name": "unnamed34",
+   "kind": "event",
+   "class_id": null,
+   "instance_id": null,
+   "pins": null,
+   "edge_to": null
+  },
+  {
+   "name": "unnamed1",
+   "kind": "event",
+   "class_id": null,
+   "instance_id": null,
+   "pins": null,
+   "edge_to": null
+  },
+  {
+   "name": "unnamed6",
+   "kind": "action",
+   "class_id": 15,
+   "instance_id": 149,
+   "pins": [
+    4294967295,
+    4294967295,
+    4294967295,
+    96
+   ],
+   "edge_to": 1
+  },
+  {
+   "name": "Running_Secondary_Automat",
+   "kind": "event",
+   "class_id": null,
+   "instance_id": null,
+   "pins": null,
+   "edge_to": null
+  },
+  {
+   "name": "unnamed8",
+   "kind": "event",
+   "class_id": null,
+   "instance_id": null,
+   "pins": null,
+   "edge_to": null
+  },
+  {
+   "name": "combat_float_idle_loop",
+   "kind": "root",
+   "class_id": null,
+   "instance_id": null,
+   "pins": [
+    135,
+    3212836864,
+    0,
+    1
+   ],
+   "edge_to": null
+  },
+  {
+   "name": "unnamed7",
+   "kind": "action",
+   "class_id": 15,
+   "instance_id": 152,
+   "pins": [
+    4294967295,
+    4294967295,
+    4294967295,
+    639
+   ],
+   "edge_to": 1
+  },
+  {
+   "name": "DefeatFinish",
+   "kind": "action",
+   "class_id": 15,
+   "instance_id": 153,
+   "pins": [
+    0,
+    4294967295,
+    4294967295,
+    172
+   ],
+   "edge_to": null
+  },
+  {
+   "name": "302901,302902,302904,303147",
+   "kind": "event",
+   "class_id": null,
+   "instance_id": null,
+   "pins": null,
+   "edge_to": null
+  },
+  {
+   "name": "unnamed38",
+   "kind": "action",
+   "class_id": 15,
+   "instance_id": 154,
+   "pins": [
+    4294967295,
+    4294967295,
+    4294967295,
+    638
+   ],
+   "edge_to": null
+  },
+  {
+   "name": "MainMission002:MainMission002_Fight",
+   "kind": "event",
+   "class_id": null,
+   "instance_id": null,
+   "pins": null,
+   "edge_to": null
+  },
+  {
+   "name": "unnamed137",
+   "kind": "action",
+   "class_id": 15,
+   "instance_id": 155,
+   "pins": [
+    8,
+    0,
+    4294967295,
+    624
+   ],
+   "edge_to": 1
+  },
+  {
+   "name": "unnamed124",
+   "kind": "action",
+   "class_id": 15,
+   "instance_id": 156,
+   "pins": [
+    4294967295,
+    4294967295,
+    4294967295,
+    104
+   ],
+   "edge_to": 1
+  },
+  {
+   "name": "unnamed109",
+   "kind": "action",
+   "class_id": 15,
+   "instance_id": 157,
+   "pins": [
+    0,
+    0,
+    4294967295,
+    180
+   ],
+   "edge_to": 1
+  },
+  {
+   "name": "unnamed107",
+   "kind": "action",
+   "class_id": 15,
+   "instance_id": 158,
+   "pins": [
+    4294967295,
+    50000,
+    4294967295,
+    404
+   ],
+   "edge_to": 1
+  },
+  {
+   "name": "unnamed108",
+   "kind": "event",
+   "class_id": null,
+   "instance_id": null,
+   "pins": null,
+   "edge_to": null
+  },
+  {
+   "name": "P3_CutScene",
+   "kind": "action",
+   "class_id": 15,
+   "instance_id": 160,
+   "pins": [
+    4294967295,
+    4294967295,
+    4294967295,
+    4294967295
+   ],
+   "edge_to": 1
+  },
+  {
+   "name": "unnamed15",
+   "kind": "action",
+   "class_id": 15,
+   "instance_id": 161,
+   "pins": [
+    4294967295,
+    4294967295,
+    4294967295,
+    91
+   ],
+   "edge_to": 1
+  },
+  {
+   "name": "unnamed9",
+   "kind": "event",
+   "class_id": null,
+   "instance_id": null,
+   "pins": null,
+   "edge_to": null
+  },
+  {
+   "name": "combat_float_idle_loop",
+   "kind": "root",
+   "class_id": null,
+   "instance_id": null,
+   "pins": [
+    223,
+    3212836864,
+    0,
+    1
+   ],
+   "edge_to": null
+  },
+  {
+   "name": "unnamed16",
+   "kind": "action",
+   "class_id": 15,
+   "instance_id": 163,
+   "pins": [
+    4294967295,
+    4294967295,
+    4294967295,
+    148
+   ],
+   "edge_to": 1
+  },
+  {
+   "name": "unnamed10",
+   "kind": "event",
+   "class_id": null,
+   "instance_id": null,
+   "pins": null,
+   "edge_to": null
+  },
+  {
+   "name": "combat_float_rage_cutscene",
+   "kind": "root",
+   "class_id": null,
+   "instance_id": null,
+   "pins": [],
+   "edge_to": null
+  },
+  {
+   "name": "electro_concentrated|dummy_cast_lefthand|dummy_cast_righthand",
+   "kind": "event",
+   "class_id": null,
+   "instance_id": null,
+   "pins": null,
+   "edge_to": null
+  },
+  {
+   "name": "unnamed19",
+   "kind": "event",
+   "class_id": null,
+   "instance_id": null,
+   "pins": null,
+   "edge_to": null
+  },
+  {
+   "name": "unnamed20",
+   "kind": "action",
+   "class_id": 15,
+   "instance_id": 166,
+   "pins": [
+    0,
+    4294967295,
+    4294967295,
+    136
+   ],
+   "edge_to": 1
+  },
+  {
+   "name": "unnamed21",
+   "kind": "action",
+   "class_id": 15,
+   "instance_id": 167,
+   "pins": [
+    1,
+    4294967295,
+    4294967295,
+    135
+   ],
+   "edge_to": 1
+  },
+  {
+   "name": "unnamed23",
+   "kind": "action",
+   "class_id": 15,
+   "instance_id": 168,
+   "pins": [
+    450751,
+    1,
+    4294967295,
+    259
+   ],
+   "edge_to": 1
+  },
+  {
+   "name": "unnamed24",
+   "kind": "action",
+   "class_id": 15,
+   "instance_id": 169,
+   "pins": [
+    450753,
+    1,
+    4294967295,
+    259
+   ],
+   "edge_to": 1
+  },
+  {
+   "name": "unnamed25",
+   "kind": "action",
+   "class_id": 15,
+   "instance_id": 170,
+   "pins": [
+    450756,
+    1,
+    4294967295,
+    259
+   ],
+   "edge_to": 1
+  },
+  {
+   "name": "unnamed26",
+   "kind": "event",
+   "class_id": null,
+   "instance_id": null,
+   "pins": null,
+   "edge_to": null
+  },
+  {
+   "name": "unnamed27",
+   "kind": "action",
+   "class_id": 15,
+   "instance_id": 172,
+   "pins": [
+    450752,
+    1,
+    4294967295,
+    259
+   ],
+   "edge_to": 1
+  },
+  {
+   "name": "unnamed28",
+   "kind": "action",
+   "class_id": 15,
+   "instance_id": 173,
+   "pins": [
+    450754,
+    1,
+    4294967295,
+    259
+   ],
+   "edge_to": 1
+  },
+  {
+   "name": "unnamed29",
+   "kind": "action",
+   "class_id": 15,
+   "instance_id": 174,
+   "pins": [
+    450757,
+    1,
+    4294967295,
+    259
+   ],
+   "edge_to": 1
+  },
+  {
+   "name": "unnamed30",
+   "kind": "event",
+   "class_id": null,
+   "instance_id": null,
+   "pins": null,
+   "edge_to": null
+  },
+  {
+   "name": "unnamed13",
+   "kind": "action",
+   "class_id": 38,
+   "instance_id": 176,
+   "pins": [
+    4294967295,
+    4294967295,
+    4294967295,
+    97
+   ],
+   "edge_to": 1
+  },
+  {
+   "name": "unnamed22",
+   "kind": "action",
+   "class_id": 15,
+   "instance_id": 177,
+   "pins": [
+    0,
+    4294967295,
+    4294967295,
+    135
+   ],
+   "edge_to": 1
+  },
+  {
+   "name": "unnamed12",
+   "kind": "action",
+   "class_id": 15,
+   "instance_id": 178,
+   "pins": [
+    1,
+    4294967295,
+    4294967295,
+    74
+   ],
+   "edge_to": null
+  },
+  {
+   "name": "electro_concentrated",
+   "kind": "event",
+   "class_id": null,
+   "instance_id": null,
+   "pins": null,
+   "edge_to": null
+  },
+  {
+   "name": "unnamed11",
+   "kind": "event",
+   "class_id": null,
+   "instance_id": null,
+   "pins": null,
+   "edge_to": null
+  },
+  {
+   "name": "combat_float_idle_loop",
+   "kind": "root",
+   "class_id": null,
+   "instance_id": null,
+   "pins": [
+    223,
+    3212836864,
+    0,
+    1
+   ],
+   "edge_to": null
+  },
+  {
+   "name": "WaitMCRevive",
+   "kind": "event",
+   "class_id": null,
+   "instance_id": null,
+   "pins": null,
+   "edge_to": null
+  },
+  {
+   "name": "combat_float_idle_loop",
+   "kind": "root",
+   "class_id": null,
+   "instance_id": null,
+   "pins": [
+    109,
+    3212836864,
+    0,
+    1
+   ],
+   "edge_to": null
+  },
+  {
+   "name": "unnamed146",
+   "kind": "action",
+   "class_id": 15,
+   "instance_id": 181,
+   "pins": [
+    4294967295,
+    4294967295,
+    4294967295,
+    65
+   ],
+   "edge_to": null
+  },
+  {
+   "name": "ev_sfx_electro_strafe|outro",
+   "kind": "event",
+   "class_id": null,
+   "instance_id": null,
+   "pins": null,
+   "edge_to": null
+  },
+  {
+   "name": "unnamed17",
+   "kind": "event",
+   "class_id": null,
+   "instance_id": null,
+   "pins": null,
+   "edge_to": null
+  },
+  {
+   "name": "combat_float_hurt_01",
+   "kind": "root",
+   "class_id": null,
+   "instance_id": null,
+   "pins": [
+    4294967295,
+    3212836864,
+    0,
+    1
+   ],
+   "edge_to": null
+  },
+  {
+   "name": "unnamed18",
+   "kind": "action",
+   "class_id": 15,
+   "instance_id": 183,
+   "pins": [
+    4294967295,
+    4294967295,
+    4294967295,
+    137
+   ],
+   "edge_to": 1
+  },
+  {
+   "name": "unnamed2",
+   "kind": "event",
+   "class_id": null,
+   "instance_id": null,
+   "pins": null,
+   "edge_to": null
+  },
+  {
+   "name": "combat_float_hurt_bind_loop",
+   "kind": "root",
+   "class_id": null,
+   "instance_id": null,
+   "pins": [
+    95,
+    3212836864,
+    0,
+    1
+   ],
+   "edge_to": null
+  },
+  {
+   "name": "unnamed3",
+   "kind": "event",
+   "class_id": null,
+   "instance_id": null,
+   "pins": null,
+   "edge_to": null
+  },
+  {
+   "name": "combat_float_hurt_bind_off",
+   "kind": "root",
+   "class_id": null,
+   "instance_id": null,
+   "pins": [],
+   "edge_to": null
+  },
+  {
+   "name": "electro_hurt_bind_off_current|dummy_electric_body",
+   "kind": "event",
+   "class_id": null,
+   "instance_id": null,
+   "pins": null,
+   "edge_to": null
+  },
+  {
+   "name": "unnamed4",
+   "kind": "event",
+   "class_id": null,
+   "instance_id": null,
+   "pins": null,
+   "edge_to": null
+  },
+  {
+   "name": "combat_float_rage_miss",
+   "kind": "root",
+   "class_id": null,
+   "instance_id": null,
+   "pins": [],
+   "edge_to": null
+  },
+  {
+   "name": "electro_hurt_bind_off_current",
+   "kind": "event",
+   "class_id": null,
+   "instance_id": null,
+   "pins": null,
+   "edge_to": null
+  },
+  {
+   "name": "unnamed14",
+   "kind": "event",
+   "class_id": null,
+   "instance_id": null,
+   "pins": null,
+   "edge_to": null
+  },
+  {
+   "name": "combat_float_idle_loop",
+   "kind": "root",
+   "class_id": null,
+   "instance_id": null,
+   "pins": [
+    4294967295,
+    3212836864,
+    0,
+    1
+   ],
+   "edge_to": null
+  },
+  {
+   "name": "unnamed5",
+   "kind": "action",
+   "class_id": 15,
+   "instance_id": 149,
+   "pins": [
+    1,
+    4294967295,
+    4294967295,
+    95
+   ],
+   "edge_to": 1
+  }
+ ]
+}

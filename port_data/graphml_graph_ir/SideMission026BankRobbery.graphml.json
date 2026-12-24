@@ -1,0 +1,955 @@
+{
+ "file": "SideMission026BankRobbery.graphml",
+ "header": [
+  62,
+  1,
+  0,
+  0
+ ],
+ "coverage_ok": true,
+ "nodes": [
+  {
+   "name": "QuestBody",
+   "kind": "event",
+   "class_id": null,
+   "instance_id": null,
+   "pins": null,
+   "edge_to": null
+  },
+  {
+   "name": "unnamed1",
+   "kind": "event",
+   "class_id": null,
+   "instance_id": null,
+   "pins": null,
+   "edge_to": null
+  },
+  {
+   "name": "SideMission026GangFight_ActiveQuest",
+   "kind": "event",
+   "class_id": null,
+   "instance_id": null,
+   "pins": null,
+   "edge_to": null
+  },
+  {
+   "name": "unnamed49",
+   "kind": "action",
+   "class_id": 15,
+   "instance_id": 3,
+   "pins": [
+    4294967295,
+    4294967295,
+    4294967295,
+    573
+   ],
+   "edge_to": 1
+  },
+  {
+   "name": "unnamed48",
+   "kind": "action",
+   "class_id": 15,
+   "instance_id": 4,
+   "pins": [
+    4294967295,
+    4294967295,
+    4294967295,
+    578
+   ],
+   "edge_to": 1
+  },
+  {
+   "name": "unnamed38",
+   "kind": "action",
+   "class_id": 15,
+   "instance_id": 5,
+   "pins": [
+    1,
+    4294967295,
+    4294967295,
+    151
+   ],
+   "edge_to": null
+  },
+  {
+   "name": "702813",
+   "kind": "event",
+   "class_id": null,
+   "instance_id": null,
+   "pins": null,
+   "edge_to": null
+  },
+  {
+   "name": "FocusEnemyTalk",
+   "kind": "action",
+   "class_id": 15,
+   "instance_id": 6,
+   "pins": [
+    4294967295,
+    4294967295,
+    4294967295,
+    4294967295
+   ],
+   "edge_to": 1
+  },
+  {
+   "name": "screem_black",
+   "kind": "action",
+   "class_id": 193,
+   "instance_id": 7,
+   "pins": [
+    2000,
+    4294967295,
+    4294967295,
+    243
+   ],
+   "edge_to": 1
+  },
+  {
+   "name": "unnamed37",
+   "kind": "action",
+   "class_id": 15,
+   "instance_id": 8,
+   "pins": [
+    1,
+    4294967295,
+    4294967295,
+    371
+   ],
+   "edge_to": 1
+  },
+  {
+   "name": "unnamed32",
+   "kind": "event",
+   "class_id": null,
+   "instance_id": null,
+   "pins": null,
+   "edge_to": null
+  },
+  {
+   "name": "unnamed58",
+   "kind": "action",
+   "class_id": 15,
+   "instance_id": 10,
+   "pins": [
+    4294967295,
+    4294967295,
+    4294967295,
+    27
+   ],
+   "edge_to": 1
+  },
+  {
+   "name": "unnamed36",
+   "kind": "action",
+   "class_id": 15,
+   "instance_id": 11,
+   "pins": [
+    10000000,
+    401125,
+    4294967295,
+    404
+   ],
+   "edge_to": 1
+  },
+  {
+   "name": "unnamed33",
+   "kind": "action",
+   "class_id": 15,
+   "instance_id": 12,
+   "pins": [
+    401126,
+    4294967295,
+    4294967295,
+    316
+   ],
+   "edge_to": 1
+  },
+  {
+   "name": "unnamed34",
+   "kind": "event",
+   "class_id": null,
+   "instance_id": null,
+   "pins": null,
+   "edge_to": null
+  },
+  {
+   "name": "1000|0",
+   "kind": "event",
+   "class_id": null,
+   "instance_id": null,
+   "pins": null,
+   "edge_to": null
+  },
+  {
+   "name": "unnamed57",
+   "kind": "action",
+   "class_id": 15,
+   "instance_id": 14,
+   "pins": [
+    4294967295,
+    1,
+    4294967295,
+    355
+   ],
+   "edge_to": null
+  },
+  {
+   "name": "idle",
+   "kind": "event",
+   "class_id": null,
+   "instance_id": null,
+   "pins": null,
+   "edge_to": null
+  },
+  {
+   "name": "screem_white",
+   "kind": "action",
+   "class_id": 193,
+   "instance_id": 15,
+   "pins": [
+    2000,
+    4294967295,
+    4294967295,
+    242
+   ],
+   "edge_to": 1
+  },
+  {
+   "name": "unnamed31",
+   "kind": "event",
+   "class_id": null,
+   "instance_id": null,
+   "pins": null,
+   "edge_to": null
+  },
+  {
+   "name": "1000",
+   "kind": "event",
+   "class_id": null,
+   "instance_id": null,
+   "pins": null,
+   "edge_to": null
+  },
+  {
+   "name": "unnamed47",
+   "kind": "action",
+   "class_id": 15,
+   "instance_id": 17,
+   "pins": [
+    401290,
+    4294967295,
+    4294967295,
+    266
+   ],
+   "edge_to": null
+  },
+  {
+   "name": "Sub_Quest_026_Meet",
+   "kind": "event",
+   "class_id": null,
+   "instance_id": null,
+   "pins": null,
+   "edge_to": null
+  },
+  {
+   "name": "unnamed41",
+   "kind": "action",
+   "class_id": 15,
+   "instance_id": 18,
+   "pins": [
+    4006,
+    4294967295,
+    4294967295,
+    244
+   ],
+   "edge_to": null
+  },
+  {
+   "name": "Sub_Quest_026_001",
+   "kind": "event",
+   "class_id": null,
+   "instance_id": null,
+   "pins": null,
+   "edge_to": null
+  },
+  {
+   "name": "unnamed42",
+   "kind": "action",
+   "class_id": 15,
+   "instance_id": 19,
+   "pins": [
+    4003,
+    4294967295,
+    4294967295,
+    244
+   ],
+   "edge_to": null
+  },
+  {
+   "name": "Sub_Quest_026_002",
+   "kind": "event",
+   "class_id": null,
+   "instance_id": null,
+   "pins": null,
+   "edge_to": null
+  },
+  {
+   "name": "unnamed43",
+   "kind": "action",
+   "class_id": 15,
+   "instance_id": 20,
+   "pins": [
+    4006,
+    4294967295,
+    4294967295,
+    244
+   ],
+   "edge_to": null
+  },
+  {
+   "name": "Sub_Quest_026_003",
+   "kind": "event",
+   "class_id": null,
+   "instance_id": null,
+   "pins": null,
+   "edge_to": null
+  },
+  {
+   "name": "unnamed45",
+   "kind": "action",
+   "class_id": 15,
+   "instance_id": 21,
+   "pins": [
+    4003,
+    4294967295,
+    4294967295,
+    244
+   ],
+   "edge_to": null
+  },
+  {
+   "name": "Sub_Quest_026_004",
+   "kind": "event",
+   "class_id": null,
+   "instance_id": null,
+   "pins": null,
+   "edge_to": null
+  },
+  {
+   "name": "unnamed46",
+   "kind": "action",
+   "class_id": 15,
+   "instance_id": 22,
+   "pins": [
+    4006,
+    4294967295,
+    4294967295,
+    244
+   ],
+   "edge_to": null
+  },
+  {
+   "name": "Sub_Quest_026_005",
+   "kind": "event",
+   "class_id": null,
+   "instance_id": null,
+   "pins": null,
+   "edge_to": null
+  },
+  {
+   "name": "unnamed44",
+   "kind": "action",
+   "class_id": 370,
+   "instance_id": 23,
+   "pins": [
+    4294967295,
+    4294967295,
+    4294967295,
+    247
+   ],
+   "edge_to": 1
+  },
+  {
+   "name": "unnamed56",
+   "kind": "action",
+   "class_id": 15,
+   "instance_id": 24,
+   "pins": [
+    4294967295,
+    4294967295,
+    4294967295,
+    250
+   ],
+   "edge_to": 1
+  },
+  {
+   "name": "unnamed35",
+   "kind": "action",
+   "class_id": 15,
+   "instance_id": 25,
+   "pins": [
+    1500,
+    0,
+    4294967295,
+    339
+   ],
+   "edge_to": 1
+  },
+  {
+   "name": "unnamed30",
+   "kind": "event",
+   "class_id": null,
+   "instance_id": null,
+   "pins": null,
+   "edge_to": null
+  },
+  {
+   "name": "unnamed25",
+   "kind": "action",
+   "class_id": 15,
+   "instance_id": 27,
+   "pins": [
+    2500,
+    4294967295,
+    4294967295,
+    381
+   ],
+   "edge_to": null
+  },
+  {
+   "name": "Sub_Quest_026_Hint_001",
+   "kind": "event",
+   "class_id": null,
+   "instance_id": null,
+   "pins": null,
+   "edge_to": null
+  },
+  {
+   "name": "EndFocusEnemyTalk",
+   "kind": "action",
+   "class_id": 15,
+   "instance_id": 28,
+   "pins": [
+    4294967295,
+    4294967295,
+    4294967295,
+    4294967295
+   ],
+   "edge_to": 1
+  },
+  {
+   "name": "unnamed52",
+   "kind": "action",
+   "class_id": 15,
+   "instance_id": 29,
+   "pins": [
+    401126,
+    39,
+    4294967295,
+    566
+   ],
+   "edge_to": 1
+  },
+  {
+   "name": "unnamed53",
+   "kind": "action",
+   "class_id": 15,
+   "instance_id": 30,
+   "pins": [
+    401126,
+    4294967295,
+    4294967295,
+    554
+   ],
+   "edge_to": 1
+  },
+  {
+   "name": "unnamed22",
+   "kind": "event",
+   "class_id": null,
+   "instance_id": null,
+   "pins": null,
+   "edge_to": null
+  },
+  {
+   "name": "SideMission026GangFight:SideMission026GangFight_Active",
+   "kind": "event",
+   "class_id": null,
+   "instance_id": null,
+   "pins": null,
+   "edge_to": null
+  },
+  {
+   "name": "unnamed0",
+   "kind": "action",
+   "class_id": 15,
+   "instance_id": 0,
+   "pins": [
+    4294967295,
+    4294967295,
+    4294967295,
+    622
+   ],
+   "edge_to": null
+  },
+  {
+   "name": "SideMission026GangFight_Active condition completed!!!",
+   "kind": "event",
+   "class_id": null,
+   "instance_id": null,
+   "pins": null,
+   "edge_to": null
+  },
+  {
+   "name": "unnamed15",
+   "kind": "event",
+   "class_id": null,
+   "instance_id": null,
+   "pins": null,
+   "edge_to": null
+  },
+  {
+   "name": "SideMission026GangFight_Fight active",
+   "kind": "event",
+   "class_id": null,
+   "instance_id": null,
+   "pins": null,
+   "edge_to": null
+  },
+  {
+   "name": "unnamed54",
+   "kind": "action",
+   "class_id": 15,
+   "instance_id": 34,
+   "pins": [
+    401126,
+    39,
+    4294967295,
+    567
+   ],
+   "edge_to": 1
+  },
+  {
+   "name": "unnamed55",
+   "kind": "event",
+   "class_id": null,
+   "instance_id": null,
+   "pins": null,
+   "edge_to": null
+  },
+  {
+   "name": "unnamed3",
+   "kind": "action",
+   "class_id": 15,
+   "instance_id": 36,
+   "pins": [
+    4294967295,
+    4294967295,
+    4294967295,
+    622
+   ],
+   "edge_to": null
+  },
+  {
+   "name": "SideMission026GangFight_Finish",
+   "kind": "event",
+   "class_id": null,
+   "instance_id": null,
+   "pins": null,
+   "edge_to": null
+  },
+  {
+   "name": "unnamed24",
+   "kind": "event",
+   "class_id": null,
+   "instance_id": null,
+   "pins": null,
+   "edge_to": null
+  },
+  {
+   "name": "Sub_Quest_026_Hint_002",
+   "kind": "event",
+   "class_id": null,
+   "instance_id": null,
+   "pins": null,
+   "edge_to": null
+  },
+  {
+   "name": "unnamed26",
+   "kind": "action",
+   "class_id": 15,
+   "instance_id": 38,
+   "pins": [
+    1,
+    4294967295,
+    702813,
+    600
+   ],
+   "edge_to": null
+  },
+  {
+   "name": "mission_waypoint_blue",
+   "kind": "event",
+   "class_id": null,
+   "instance_id": null,
+   "pins": null,
+   "edge_to": null
+  },
+  {
+   "name": "unnamed28",
+   "kind": "action",
+   "class_id": 15,
+   "instance_id": 39,
+   "pins": [
+    702813,
+    39,
+    4294967295,
+    566
+   ],
+   "edge_to": 1
+  },
+  {
+   "name": "unnamed39",
+   "kind": "action",
+   "class_id": 15,
+   "instance_id": 40,
+   "pins": [
+    702813,
+    4294967295,
+    4294967295,
+    554
+   ],
+   "edge_to": 1
+  },
+  {
+   "name": "unnamed20",
+   "kind": "action",
+   "class_id": 15,
+   "instance_id": 41,
+   "pins": [
+    702813,
+    4294967295,
+    4294967295,
+    266
+   ],
+   "edge_to": 1
+  },
+  {
+   "name": "unnamed21",
+   "kind": "action",
+   "class_id": 15,
+   "instance_id": 42,
+   "pins": [
+    300,
+    4294967295,
+    4294967295,
+    589
+   ],
+   "edge_to": 1
+  },
+  {
+   "name": "unnamed19",
+   "kind": "action",
+   "class_id": 15,
+   "instance_id": 43,
+   "pins": [
+    0,
+    4294967295,
+    4294967295,
+    560
+   ],
+   "edge_to": 1
+  },
+  {
+   "name": "unnamed17",
+   "kind": "action",
+   "class_id": 15,
+   "instance_id": 44,
+   "pins": [
+    702813,
+    4294967295,
+    4294967295,
+    316
+   ],
+   "edge_to": 1
+  },
+  {
+   "name": "unnamed16",
+   "kind": "action",
+   "class_id": 15,
+   "instance_id": 45,
+   "pins": [
+    702813,
+    4000,
+    4294967284,
+    329
+   ],
+   "edge_to": null
+  },
+  {
+   "name": "1500|1",
+   "kind": "event",
+   "class_id": null,
+   "instance_id": null,
+   "pins": null,
+   "edge_to": null
+  },
+  {
+   "name": "unnamed27",
+   "kind": "action",
+   "class_id": 15,
+   "instance_id": 47,
+   "pins": [
+    4294967295,
+    4294967295,
+    702813,
+    601
+   ],
+   "edge_to": null
+  },
+  {
+   "name": "mission_waypoint_blue",
+   "kind": "event",
+   "class_id": null,
+   "instance_id": null,
+   "pins": null,
+   "edge_to": null
+  },
+  {
+   "name": "unnamed29",
+   "kind": "action",
+   "class_id": 15,
+   "instance_id": 48,
+   "pins": [
+    702813,
+    39,
+    4294967295,
+    567
+   ],
+   "edge_to": 1
+  },
+  {
+   "name": "unnamed40",
+   "kind": "action",
+   "class_id": 15,
+   "instance_id": 49,
+   "pins": [
+    4294967295,
+    4294967295,
+    4294967295,
+    555
+   ],
+   "edge_to": 1
+  },
+  {
+   "name": "unnamed6",
+   "kind": "action",
+   "class_id": 15,
+   "instance_id": 50,
+   "pins": [
+    10000000,
+    702813,
+    4294967295,
+    311
+   ],
+   "edge_to": 1
+  },
+  {
+   "name": "unnamed5",
+   "kind": "action",
+   "class_id": 15,
+   "instance_id": 51,
+   "pins": [
+    3951,
+    4294967295,
+    4294967295,
+    244
+   ],
+   "edge_to": null
+  },
+  {
+   "name": "Sub_Quest_026_006_Spiderman",
+   "kind": "event",
+   "class_id": null,
+   "instance_id": null,
+   "pins": null,
+   "edge_to": null
+  },
+  {
+   "name": "unnamed4",
+   "kind": "action",
+   "class_id": 15,
+   "instance_id": 52,
+   "pins": [
+    4003,
+    4294967295,
+    4294967295,
+    244
+   ],
+   "edge_to": null
+  },
+  {
+   "name": "Sub_Quest_026_007_Gangster",
+   "kind": "event",
+   "class_id": null,
+   "instance_id": null,
+   "pins": null,
+   "edge_to": null
+  },
+  {
+   "name": "unnamed12",
+   "kind": "action",
+   "class_id": 15,
+   "instance_id": 53,
+   "pins": [
+    3951,
+    4294967295,
+    4294967295,
+    244
+   ],
+   "edge_to": null
+  },
+  {
+   "name": "Sub_Quest_026_008_Spiderman",
+   "kind": "event",
+   "class_id": null,
+   "instance_id": null,
+   "pins": null,
+   "edge_to": null
+  },
+  {
+   "name": "unnamed13",
+   "kind": "action",
+   "class_id": 15,
+   "instance_id": 54,
+   "pins": [
+    4003,
+    4294967295,
+    4294967295,
+    244
+   ],
+   "edge_to": null
+  },
+  {
+   "name": "Sub_Quest_026_009_Gangster",
+   "kind": "event",
+   "class_id": null,
+   "instance_id": null,
+   "pins": null,
+   "edge_to": null
+  },
+  {
+   "name": "unnamed14",
+   "kind": "action",
+   "class_id": 15,
+   "instance_id": 55,
+   "pins": [
+    3951,
+    4294967295,
+    4294967295,
+    244
+   ],
+   "edge_to": null
+  },
+  {
+   "name": "Sub_Quest_026_010_Spiderman",
+   "kind": "event",
+   "class_id": null,
+   "instance_id": null,
+   "pins": null,
+   "edge_to": null
+  },
+  {
+   "name": "unnamed10",
+   "kind": "action",
+   "class_id": 15,
+   "instance_id": 56,
+   "pins": [
+    4294967295,
+    4294967295,
+    4294967295,
+    246
+   ],
+   "edge_to": 1
+  },
+  {
+   "name": "unnamed9",
+   "kind": "action",
+   "class_id": 370,
+   "instance_id": 57,
+   "pins": [
+    4294967295,
+    4294967295,
+    4294967295,
+    4294967295
+   ],
+   "edge_to": 1
+  },
+  {
+   "name": "unnamed11",
+   "kind": "action",
+   "class_id": 15,
+   "instance_id": 58,
+   "pins": [
+    4294967295,
+    4294967295,
+    4294967295,
+    249
+   ],
+   "edge_to": 1
+  },
+  {
+   "name": "unnamed23",
+   "kind": "action",
+   "class_id": 15,
+   "instance_id": 59,
+   "pins": [
+    4294967295,
+    0,
+    4294967295,
+    363
+   ],
+   "edge_to": 1
+  },
+  {
+   "name": "unnamed51",
+   "kind": "action",
+   "class_id": 15,
+   "instance_id": 60,
+   "pins": [
+    4294967295,
+    4294967295,
+    4294967295,
+    572
+   ],
+   "edge_to": 1
+  },
+  {
+   "name": "unnamed50",
+   "kind": "action",
+   "class_id": 15,
+   "instance_id": 61,
+   "pins": [
+    4294967295,
+    4294967295,
+    4294967295,
+    577
+   ],
+   "edge_to": 1
+  },
+  {
+   "name": "unnamed2",
+   "kind": "root",
+   "class_id": null,
+   "instance_id": null,
+   "pins": [
+    4294967295,
+    4294967295,
+    4294967295,
+    638
+   ],
+   "edge_to": null
+  }
+ ]
+}

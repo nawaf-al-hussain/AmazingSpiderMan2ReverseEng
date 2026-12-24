@@ -1,0 +1,138 @@
+{
+ "file": "BossElectro_CarFly.graphml",
+ "header": [
+  7,
+  1,
+  0,
+  0
+ ],
+ "coverage_ok": true,
+ "nodes": [
+  {
+   "name": "unnamed0",
+   "kind": "event",
+   "class_id": null,
+   "instance_id": null,
+   "pins": null,
+   "edge_to": null
+  },
+  {
+   "name": "wheel_stop",
+   "kind": "root",
+   "class_id": null,
+   "instance_id": null,
+   "pins": [
+    4294967295,
+    3212836864,
+    0,
+    1
+   ],
+   "edge_to": null
+  },
+  {
+   "name": "unnamed5",
+   "kind": "action",
+   "class_id": 15,
+   "instance_id": 2,
+   "pins": [
+    4294967295,
+    4294967295,
+    4294967295,
+    147
+   ],
+   "edge_to": null
+  },
+  {
+   "name": "vehicle_policecar_breakage.bdae",
+   "kind": "event",
+   "class_id": null,
+   "instance_id": null,
+   "pins": null,
+   "edge_to": null
+  },
+  {
+   "name": "unnamed1",
+   "kind": "action",
+   "class_id": 15,
+   "instance_id": 3,
+   "pins": [
+    1,
+    4294967295,
+    4294967295,
+    73
+   ],
+   "edge_to": null
+  },
+  {
+   "name": "car_explosive",
+   "kind": "event",
+   "class_id": null,
+   "instance_id": null,
+   "pins": null,
+   "edge_to": null
+  },
+  {
+   "name": "unnamed2",
+   "kind": "action",
+   "class_id": 15,
+   "instance_id": 4,
+   "pins": [
+    1,
+    1,
+    1,
+    73
+   ],
+   "edge_to": null
+  },
+  {
+   "name": "block_fire|honda",
+   "kind": "event",
+   "class_id": null,
+   "instance_id": null,
+   "pins": null,
+   "edge_to": null
+  },
+  {
+   "name": "Burning",
+   "kind": "event",
+   "class_id": null,
+   "instance_id": null,
+   "pins": null,
+   "edge_to": null
+  },
+  {
+   "name": "unnamed3",
+   "kind": "action",
+   "class_id": 15,
+   "instance_id": 6,
+   "pins": [
+    1,
+    4294967295,
+    4294967295,
+    74
+   ],
+   "edge_to": null
+  },
+  {
+   "name": "block_firee",
+   "kind": "event",
+   "class_id": null,
+   "instance_id": null,
+   "pins": null,
+   "edge_to": null
+  },
+  {
+   "name": "unnamed4",
+   "kind": "root",
+   "class_id": null,
+   "instance_id": null,
+   "pins": [
+    100,
+    4294967295,
+    4294967295,
+    9
+   ],
+   "edge_to": null
+  }
+ ]
+}

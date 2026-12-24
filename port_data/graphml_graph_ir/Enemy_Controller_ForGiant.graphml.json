@@ -1,0 +1,127 @@
+{
+ "file": "Enemy_Controller_ForGiant.graphml",
+ "header": [
+  8,
+  1,
+  1,
+  0
+ ],
+ "coverage_ok": true,
+ "nodes": [
+  {
+   "name": "Running_Secondary_Automat_",
+   "kind": "action",
+   "class_id": 157,
+   "instance_id": 1,
+   "pins": [
+    4294967295,
+    4294967295,
+    4294967295,
+    4294967295
+   ],
+   "edge_to": 1
+  },
+  {
+   "name": "unnamed1",
+   "kind": "action",
+   "class_id": 15,
+   "instance_id": 2,
+   "pins": [
+    4294967295,
+    4294967295,
+    4294967295,
+    211
+   ],
+   "edge_to": 1
+  },
+  {
+   "name": "StopAttack",
+   "kind": "action",
+   "class_id": 15,
+   "instance_id": 3,
+   "pins": [
+    4294967295,
+    4294967295,
+    4294967295,
+    173
+   ],
+   "edge_to": 1
+  },
+  {
+   "name": "lockdir",
+   "kind": "action",
+   "class_id": 15,
+   "instance_id": 4,
+   "pins": [
+    4294967295,
+    4,
+    4294967295,
+    430
+   ],
+   "edge_to": 1
+  },
+  {
+   "name": "FlyAnim",
+   "kind": "event",
+   "class_id": null,
+   "instance_id": null,
+   "pins": null,
+   "edge_to": null
+  },
+  {
+   "name": "combat_hurt_liedown",
+   "kind": "root",
+   "class_id": null,
+   "instance_id": null,
+   "pins": [
+    4294967295,
+    3212836864,
+    0,
+    1
+   ],
+   "edge_to": null
+  },
+  {
+   "name": "wait",
+   "kind": "event",
+   "class_id": null,
+   "instance_id": null,
+   "pins": null,
+   "edge_to": null
+  },
+  {
+   "name": "crawl_up",
+   "kind": "event",
+   "class_id": null,
+   "instance_id": null,
+   "pins": null,
+   "edge_to": null
+  },
+  {
+   "name": "combat_hurt_crawldown_up",
+   "kind": "root",
+   "class_id": null,
+   "instance_id": null,
+   "pins": [
+    4294967295,
+    3212836864,
+    0,
+    1
+   ],
+   "edge_to": null
+  },
+  {
+   "name": "unnamed0",
+   "kind": "action",
+   "class_id": 15,
+   "instance_id": 0,
+   "pins": [
+    4294967295,
+    4294967295,
+    4294967295,
+    225
+   ],
+   "edge_to": null
+  }
+ ]
+}

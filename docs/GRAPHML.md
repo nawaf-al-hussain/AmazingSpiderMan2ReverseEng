@@ -1,0 +1,76 @@
+# Compiled `.graphml` behavior graphs — semantic format (P1-2)
+
+**Status: format decoded (2026-12-24).** Strict grammar proven byte-exact on
+400/427 graphs; the remaining 27 use a second header variant (documented below).
+Evidence: `scripts/graphml_semantics.py` → `port_data/graphml_semantic_inventory.json`,
+per-graph node IR in `port_data/graphml_graph_ir/<graph>.json`,
+`analysis/graphml_class_census.csv`, `analysis/graphml_event_census.csv`.
+
+## 1. Container
+
+- 16-byte header: `[u32 graph_type][1][0][0]`. Observed graph_type values
+  include 9 (standard behavior graphs) and 78 (variant layout, 27 graphs).
+- Then a strictly alternating stream of **name records** and **node blocks**,
+  ending exactly at EOF.
+
+## 2. Name record
+
+`(u32 len, ascii bytes)` — node/state/entity name (3–96 chars). Names may be
+placeholder (`unnamed0…28` — engine default slots), semantic labels
+(`aleksei plan move`, `MoveToTargetPos_`, `Idle_to_disarm`), **animation-clip
+references** (`attack_box`, `hurt`, `extra_web_pull` — 25/403 Spider-Man clip
+names appear verbatim as graph events), **audio events**
+(`ev_sfx_chopper_loop||1|-1` — `||param1|param2` suffix convention, 51+ `ev_*`
+events), or **cross-graph includes** (`<name>.graphml` — the include tree,
+26 roots in `port_data/graphml_frames.json`).
+
+## 3. Node blocks (strict grammar, validated)
+
+| kind | words | meaning |
+| --- | --- | --- |
+| event/state | `[1, 0, 0]` | named state/event node (kind 1) |
+| event/state | `[3, 0, 0]` | named state/event node (kind 3) |
+| event/state | `[0]` | anonymous event node |
+| root | `[0, 0, 0, 0, 0, 0, pins…]` | graph root/entry (unnamed0-style, 11 words) |
+| action | `[0, 1, 2, class_id, instance_id, r0..r3, pin0..pin3, f32]` | behavior node (14 words) |
+| action+edge | … `+ (0, target_instance_id, 0, 0)` | with outgoing edge (18 words) |
+
+Semantics established:
+
+- `class_id` = native behavior-class registry id. Empirically named classes:
+  15 = condition/state marker (`Begin`/`End`/`Active_Condition_Point_*`),
+  412/413 = `MoveToTargetPos*` (AI movement), 16 = attack/automat
+  (`FakeAttack`, `Running_Secondary_Automat`), 247 = weapon state transitions
+  (`Idle_to_disarm`, `Disarm_to_idle`), 117 = wall movement
+  (`OnWallChangeSide`, `WallRunToRoof`, `RunOutOfWall`), 193 = scream fx,
+  485 = `ChangeSkinColor`. Full candidates: `analysis/graphml_class_census.csv`.
+- `instance_id` = sequential per-graph node index (1..N) — edge targets
+  reference it.
+- `pin0..pin3`: `0xFFFFFFFF` = unconnected input; concrete values = constants
+  or references (e.g. 622/643/2700 = engine ids/tunables; semantics per class
+  open).
+- float word = `0xC0000000`-family defaults (`-2.0f`/`-0.0f`).
+
+## 4. Variant graphs (27 files)
+
+Header `[78, 1, 0, 0]`-family (BossElectricMan_Fight, Chase_*,
+ClashmobRadar…): bitpacked first block (`65536/131072/983040` = `1<<16`,
+`3<<16`, `6<<16` — packed index|flag pairs), then name records and nodes with
+word0 = 1. Same overall name/node alternation; full grammar = open item
+(next test: align bitpacked block against the standard 14-word node map).
+
+## 5. Corpus stats
+
+- 427 graphs, 318 byte-exact to EOF under the strict grammar (400/427 parsed
+  with all nodes recovered; 27 variant).
+- 8,103 action nodes; 2,884 unique event names; class histogram led by
+  class 15 (7,608 — unnamed sensor/condition slots).
+- Include tree: 26 roots (e.g. `EffectCollect.graphml` → 7 children).
+
+## 6. Open items
+
+1. Per-class pin semantics (which pin = target, condition param, probability).
+2. Native class-registry name table (current naming is co-occurrence-based).
+3. Variant-grammar (header 78) full decode.
+4. Edge multiplicity: only the 4-word tail edge is decoded; fan-out edges
+   (nodes with multiple outgoing links) likely use repeated tails — verify.

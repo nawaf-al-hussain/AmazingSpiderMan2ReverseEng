@@ -1,0 +1,83 @@
+{
+ "file": "pedestrian_walk_cop.graphml",
+ "header": [
+  7,
+  1,
+  0,
+  0
+ ],
+ "coverage_ok": true,
+ "nodes": [
+  {
+   "name": "Walk",
+   "kind": "event",
+   "class_id": null,
+   "instance_id": null,
+   "pins": null,
+   "edge_to": null
+  },
+  {
+   "name": "walk",
+   "kind": "root",
+   "class_id": null,
+   "instance_id": null,
+   "pins": [
+    662,
+    3212836864,
+    0,
+    1
+   ],
+   "edge_to": null
+  },
+  {
+   "name": "find_position",
+   "kind": "event",
+   "class_id": null,
+   "instance_id": null,
+   "pins": null,
+   "edge_to": null
+  },
+  {
+   "name": "patrol",
+   "kind": "root",
+   "class_id": null,
+   "instance_id": null,
+   "pins": [
+    662,
+    3212836864,
+    0,
+    1
+   ],
+   "edge_to": null
+  },
+  {
+   "name": "Interact_with_Enemy",
+   "kind": "event",
+   "class_id": null,
+   "instance_id": null,
+   "pins": null,
+   "edge_to": null
+  },
+  {
+   "name": "ChooseDestination2",
+   "kind": "event",
+   "class_id": null,
+   "instance_id": null,
+   "pins": null,
+   "edge_to": null
+  },
+  {
+   "name": "idle",
+   "kind": "root",
+   "class_id": null,
+   "instance_id": null,
+   "pins": [
+    661,
+    3212836864,
+    0,
+    1
+   ],
+   "edge_to": null
+  }
+ ]
+}

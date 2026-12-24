@@ -1,0 +1,240 @@
+{
+ "file": "MC_BossFight_Electri.graphml",
+ "header": [
+  15,
+  41,
+  0,
+  0
+ ],
+ "coverage_ok": true,
+ "nodes": [
+  {
+   "name": "MCWindCombatIdle",
+   "kind": "event",
+   "class_id": null,
+   "instance_id": null,
+   "pins": null,
+   "edge_to": null
+  },
+  {
+   "name": "bosselectro_idle",
+   "kind": "root",
+   "class_id": null,
+   "instance_id": null,
+   "pins": [
+    4294967295,
+    0,
+    0,
+    4294967295
+   ],
+   "edge_to": null
+  },
+  {
+   "name": "MCBeginShootToBOSS",
+   "kind": "event",
+   "class_id": null,
+   "instance_id": null,
+   "pins": null,
+   "edge_to": null
+  },
+  {
+   "name": "ground_idle_to_grapple_launch_right",
+   "kind": "root",
+   "class_id": null,
+   "instance_id": null,
+   "pins": [
+    4294967295,
+    0,
+    0,
+    51
+   ],
+   "edge_to": null
+  },
+  {
+   "name": "MCShootToBOSS",
+   "kind": "event",
+   "class_id": null,
+   "instance_id": null,
+   "pins": null,
+   "edge_to": null
+  },
+  {
+   "name": "grapple_rotate_left",
+   "kind": "root",
+   "class_id": null,
+   "instance_id": null,
+   "pins": [
+    4294967295,
+    1169915904,
+    0,
+    23
+   ],
+   "edge_to": null
+  },
+  {
+   "name": "PreAttack",
+   "kind": "event",
+   "class_id": null,
+   "instance_id": null,
+   "pins": null,
+   "edge_to": null
+  },
+  {
+   "name": "bosselectro_dash_to_attack_ba1",
+   "kind": "root",
+   "class_id": null,
+   "instance_id": null,
+   "pins": [
+    4294967295,
+    0,
+    0,
+    20
+   ],
+   "edge_to": null
+  },
+  {
+   "name": "BossAttackA1",
+   "kind": "event",
+   "class_id": null,
+   "instance_id": null,
+   "pins": null,
+   "edge_to": null
+  },
+  {
+   "name": "bosselectro_attack_ba1",
+   "kind": "root",
+   "class_id": null,
+   "instance_id": null,
+   "pins": [
+    4294967295,
+    1157234688,
+    0,
+    17
+   ],
+   "edge_to": null
+  },
+  {
+   "name": "BossAttackA2",
+   "kind": "event",
+   "class_id": null,
+   "instance_id": null,
+   "pins": null,
+   "edge_to": null
+  },
+  {
+   "name": "bosselectro_attack_ba2",
+   "kind": "root",
+   "class_id": null,
+   "instance_id": null,
+   "pins": [
+    4294967295,
+    1157234688,
+    0,
+    18
+   ],
+   "edge_to": null
+  },
+  {
+   "name": "BossAttackA3",
+   "kind": "event",
+   "class_id": null,
+   "instance_id": null,
+   "pins": null,
+   "edge_to": null
+  },
+  {
+   "name": "bosselectro_attack_ba3",
+   "kind": "root",
+   "class_id": null,
+   "instance_id": null,
+   "pins": [
+    4294967295,
+    1157234688,
+    0,
+    19
+   ],
+   "edge_to": null
+  },
+  {
+   "name": "unnamed0",
+   "kind": "action",
+   "class_id": 38,
+   "instance_id": 8,
+   "pins": [
+    4294967295,
+    4294967295,
+    4294967295,
+    64
+   ],
+   "edge_to": null
+  },
+  {
+   "name": "bosselectro_attack_ba3_to_idle",
+   "kind": "root",
+   "class_id": null,
+   "instance_id": null,
+   "pins": [
+    4294967295,
+    1169915904,
+    0,
+    24
+   ],
+   "edge_to": null
+  },
+  {
+   "name": "unnamed1",
+   "kind": "action",
+   "class_id": 15,
+   "instance_id": 8,
+   "pins": [
+    4294967295,
+    4294967295,
+    4294967295,
+    64
+   ],
+   "edge_to": null
+  },
+  {
+   "name": "bosselectro_run_shoot_right_loop",
+   "kind": "root",
+   "class_id": null,
+   "instance_id": null,
+   "pins": [
+    4294967295,
+    1169915904,
+    0,
+    36
+   ],
+   "edge_to": null
+  },
+  {
+   "name": "MCWindRunShootToIdle",
+   "kind": "event",
+   "class_id": null,
+   "instance_id": null,
+   "pins": null,
+   "edge_to": null
+  },
+  {
+   "name": "MCShoot",
+   "kind": "event",
+   "class_id": null,
+   "instance_id": null,
+   "pins": null,
+   "edge_to": null
+  },
+  {
+   "name": "bosselectro_shoot_ball_loop",
+   "kind": "root",
+   "class_id": null,
+   "instance_id": null,
+   "pins": [
+    4294967295,
+    0,
+    0,
+    21
+   ],
+   "edge_to": null
+  }
+ ]
+}

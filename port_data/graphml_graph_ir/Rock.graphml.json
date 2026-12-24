@@ -1,0 +1,54 @@
+{
+ "file": "Rock.graphml",
+ "header": [
+  4,
+  1,
+  0,
+  0
+ ],
+ "coverage_ok": true,
+ "nodes": [
+  {
+   "name": "unnamed0",
+   "kind": "event",
+   "class_id": null,
+   "instance_id": null,
+   "pins": null,
+   "edge_to": null
+  },
+  {
+   "name": "unnamed1",
+   "kind": "event",
+   "class_id": null,
+   "instance_id": null,
+   "pins": null,
+   "edge_to": null
+  },
+  {
+   "name": "unnamed3",
+   "kind": "root",
+   "class_id": null,
+   "instance_id": null,
+   "pins": [
+    21,
+    4294967295,
+    4294967295,
+    235
+   ],
+   "edge_to": null
+  },
+  {
+   "name": "unnamed2",
+   "kind": "action",
+   "class_id": 15,
+   "instance_id": 0,
+   "pins": [
+    0,
+    4294967295,
+    4294967295,
+    77
+   ],
+   "edge_to": null
+  }
+ ]
+}

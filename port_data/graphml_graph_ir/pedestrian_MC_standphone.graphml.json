@@ -1,0 +1,33 @@
+{
+ "file": "pedestrian_MC_standphone.graphml",
+ "header": [
+  3,
+  1,
+  0,
+  0
+ ],
+ "coverage_ok": true,
+ "nodes": [
+  {
+   "name": "PlaySfx",
+   "kind": "action",
+   "class_id": 15,
+   "instance_id": 1,
+   "pins": [
+    4294967295,
+    4294967295,
+    4294967295,
+    666
+   ],
+   "edge_to": null
+  },
+  {
+   "name": "EV_VO_[SEX]CIVILIAN_01_POSITIVE",
+   "kind": "event",
+   "class_id": null,
+   "instance_id": null,
+   "pins": null,
+   "edge_to": null
+  }
+ ]
+}

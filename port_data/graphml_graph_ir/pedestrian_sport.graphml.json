@@ -1,0 +1,41 @@
+{
+ "file": "pedestrian_sport.graphml",
+ "header": [
+  5,
+  1,
+  0,
+  0
+ ],
+ "coverage_ok": true,
+ "nodes": [
+  {
+   "name": "random",
+   "kind": "event",
+   "class_id": null,
+   "instance_id": null,
+   "pins": null,
+   "edge_to": null
+  },
+  {
+   "name": "leasure",
+   "kind": "event",
+   "class_id": null,
+   "instance_id": null,
+   "pins": null,
+   "edge_to": null
+  },
+  {
+   "name": "exercise01_loop",
+   "kind": "root",
+   "class_id": null,
+   "instance_id": null,
+   "pins": [
+    663,
+    3212836864,
+    0,
+    1
+   ],
+   "edge_to": null
+  }
+ ]
+}

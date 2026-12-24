@@ -1,0 +1,33 @@
+{
+ "file": "Enemy_Boss_Rhino_BigStone_ThrowOut.graphml",
+ "header": [
+  1,
+  1,
+  0,
+  0
+ ],
+ "coverage_ok": true,
+ "nodes": [
+  {
+   "name": "unnamed0",
+   "kind": "root",
+   "class_id": null,
+   "instance_id": null,
+   "pins": [
+    0,
+    1,
+    1,
+    73
+   ],
+   "edge_to": null
+  },
+  {
+   "name": "vfx_rock_idle.bdae|Bone001",
+   "kind": "event",
+   "class_id": null,
+   "instance_id": null,
+   "pins": null,
+   "edge_to": null
+  }
+ ]
+}

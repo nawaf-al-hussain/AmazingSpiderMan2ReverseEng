@@ -1,0 +1,54 @@
+{
+ "file": "pedestrian_enemy_cop.graphml",
+ "header": [
+  2,
+  1,
+  0,
+  0
+ ],
+ "coverage_ok": true,
+ "nodes": [
+  {
+   "name": "unnamed1",
+   "kind": "event",
+   "class_id": null,
+   "instance_id": null,
+   "pins": null,
+   "edge_to": null
+  },
+  {
+   "name": "idle_to_speaker",
+   "kind": "root",
+   "class_id": null,
+   "instance_id": null,
+   "pins": [
+    664,
+    3212836864,
+    0,
+    1
+   ],
+   "edge_to": null
+  },
+  {
+   "name": "unnamed0",
+   "kind": "event",
+   "class_id": null,
+   "instance_id": null,
+   "pins": null,
+   "edge_to": null
+  },
+  {
+   "name": "speaker",
+   "kind": "root",
+   "class_id": null,
+   "instance_id": null,
+   "pins": [
+    664,
+    3212836864,
+    0,
+    0
+   ],
+   "edge_to": null
+  }
+ ]
+}
