@@ -102,7 +102,8 @@
   "missing_texture_analysis": {
    "unique_stems": 25,
    "in_any_package_member_or_xml": false,
-   "note": "falsification test 2026-12-24: none of the referenced texture stems appear in any committed .and member name or inner atlas XML; family variants exist for boss_rhino (d/n) \u2014 exact variants depend on the unparsed BDAE->atlas binding.",
+   "stems_in_package_member_or_xml": [],
+   "note": "COMPUTED scan (2026-12-24, Phase E): each stem checked against every committed .and member name and inner XML/TXT; see port_data/bdae_texture_bindings.json for per-stem verdicts. 23/25 stems absent from ALL committed sources; 2 stems (boss_rhino_fx/_detail) have family variants (boss_rhino_d/n.and) but no exact bytes.",
    "per_stem": {
     "666": {
      "family_records": [],

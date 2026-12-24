@@ -33,6 +33,15 @@ Header (verified byte-level): `BRES` | u16 `0xFFFE` | u16 0 | u32 `0x40` | u32 f
 
 **Container reverse (2026-12-22, `scripts/bdae_schema.py` → `port_data/bdae_schema.json`):** the section table at +0x14 holds `(u32 flags, u32 offset)` 8-byte entries with monotonically increasing offsets (first section at 0x40 = right after header+table). The 95 shader-technique `.bdae` of decoded_logic (AlphaTest, DirectIndirectCombine, GIAlphaAsset…) share a uniform 4-chunk layout: `u32 24` (register/const table) → `u32 9` (param block) → `u32 N` (CSV text vectors, e.g. `"0,0,0,911"` — shader constants) → `u32 1` (single-entry tail). The mesh/anim payload chunks of the big game `.bdae` (`spiderman_anim.bdae`, world assets) use the same container but their chunk schemas remain **[I]** open items.
 
+**INNER FORMAT DECODED (2026-12-24, P1-1 — `scripts/bdae_parse.py`, `bdae_export_glb.py`, `port_data/bdae_inner_schema.json`):** cross-validated against the community "Rhino iOS BDAE exporter" rips (validation only; every exported byte sourced from the BDAE):
+
+- Outer chunks (all families): kind `24` = record pointer table (`declared_count` × (u32 value, u32 0), values blob-relative + some absolute); kind `9` = string/param table `(u32 len, ascii, NUL)` carrying **texture names + sanitized twins (`spiderman_d.tga` / `spiderman_d_tga`)** and CSV vectors; small config chunk (288 B); kind `1` = payload blob `[u32 1][u64 slot array][data region]`.
+- **Mesh vertex record: 56 B = f32[14]** — pos3 (file units = centimetres) + normal3 + uv2 + tangent3 + bitangent3; axes (x, −z, y) of the glTF Y-up metres frame ×100. `spiderman_mesh.bdae`: one grid of exactly 2,370 records; exported GLB = **2370/2370 vertices, 2370/2370 normals, index buffers byte-identical** to the community export (both primitives: 756 + 10,428 u16 indices; submesh-local indices, vertex base = Σ(max_local+1)).
+- **Bone bind-pose records: 24 B = pos3 f32 (local, cm) + quat4 f32** (+ scale records); values match community GLTF node transforms (e.g. finger bones p=(3.104, 0, 0), q=(0,0,0.124,0.992)).
+- **Skin:** deduplicated f32 weight tuples (16 B, 4 weights) referenced by per-vertex u16 ids — 80/80 tuple matches vs community.
+- Corpus classification (`scripts/bdae_census.py` → `port_data/bdae_resource_inventory.json`, per-file): **74 mesh-bank, 44 anim-bank, 875 placement/instance-bank, 102 other-blob, 175 transform-encoded** (95 with decoded twins in `decoded_logic/`), out of 1,270 raw occurrences (1,163 main + 107 patch).
+- Buildings (`building_*.bdae`) are **placement banks**: node/instance records with material-name strings (`…material__116`) + world positions — no vertex grids; their geometry lives elsewhere (open item).
+
 ## 5. Behavior graphs: `.graphml` (compiled automat) — partially mapped
 
 XOR-0xAB + raw deflate → binary: `(u32 len, name)` records (`unnamed0…`, `Exit`, state names), typed payloads (u32/i32/floats), cross-references to other `.graphml` and clip names. Not XML despite the extension. Vocabulary dump: `code/mono_dump/graphml_behavior_strings.txt`.

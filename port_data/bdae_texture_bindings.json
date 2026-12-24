@@ -1,0 +1,763 @@
+{
+ "_provenance": "scripts/bdae_texture_bindings.py 2026-12-24 \u2014 computed .and member index + inner-XML scan; per-stem verdicts; no name-based assumptions.",
+ "texture_kind9_strings": {
+  "Boss_Electro_n.tga": [
+   "boss_electro_mesh.bdae"
+  ],
+  "Map__1__enemy_all_01_d_tga_": [
+   "enemy_american_fist_alternate_01_mesh.bdae",
+   "enemy_american_fist_alternate_02_mesh.bdae"
+  ],
+  "Map__4__enemy_all_01_d_tga_": [
+   "enemy_american_fist_mesh.bdae"
+  ],
+  "a0001_testmodel_cm.tga": [
+   "park_highline.bdae"
+  ],
+  "a1036_object_gps.tga": [
+   "fashion_fm_white_thin_01_mesh.bdae",
+   "fashion_fm_white_thin_02_mesh.bdae",
+   "fashion_fm_white_thin_03_mesh.bdae",
+   "fashion_fm_white_thin_04_mesh.bdae",
+   "fashion_m_white_thin_02_mesh.bdae",
+   "fashion_m_white_thin_03_mesh.bdae"
+  ],
+  "a1211_prop_tennis_court_alpha_01.tga": [
+   "prop_tennis_court_01.bdae"
+  ],
+  "a6102.tga": [
+   "vfx_haloring.bdae"
+  ],
+  "a6103.tga": [
+   "venom_air_boom_break_mesh.bdae"
+  ],
+  "a6130.tga": [
+   "boss_karaven_mesh.bdae",
+   "boss_venom_mesh.bdae",
+   "enemy_russians_giant_mesh.bdae"
+  ],
+  "a6212.tga": [
+   "venom_ground_spikes_mesh.bdae",
+   "venom_transfer_spike_mesh.bdae"
+  ],
+  "a6494.tga": [
+   "vfx_electro_p2_8.bdae"
+  ],
+  "a6907.tga": [
+   "vfx_ground_fight_hold_web_weball.bdae"
+  ],
+  "boss_goblin_d.tga": [
+   "boss_goblin_mesh.bdae"
+  ],
+  "boss_hammerhead_d.tga": [
+   "boss_hammerhead_mesh.bdae",
+   "boss_hammerhead_onhelicopter_mesh.bdae"
+  ],
+  "boss_rhino_d.tga": [
+   "boss_rhino_01.bdae",
+   "boss_rhino_02.bdae",
+   "boss_rhino_03.bdae",
+   "boss_rhino_04.bdae",
+   "boss_rhino_05.bdae",
+   "boss_rhino_06.bdae"
+  ],
+  "brigde_01_lod02.tga": [
+   "brigde_01.bdae"
+  ],
+  "brigde_01_lod02_tga": [
+   "brigde_01.bdae"
+  ],
+  "brigde_02_lod02.tga": [
+   "brigde_02.bdae"
+  ],
+  "brigde_02_lod02_tga": [
+   "brigde_02.bdae"
+  ],
+  "brigde_03_lod02.tga": [
+   "brigde_03.bdae"
+  ],
+  "brigde_03_lod02_tga": [
+   "brigde_03.bdae"
+  ],
+  "building_4k_lod02.tga": [
+   "park_highline01.bdae",
+   "park_highline03.bdae",
+   "park_highline04.bdae",
+   "park_highline05.bdae",
+   "road_01.bdae",
+   "road_02.bdae"
+  ],
+  "c010_props_roof_001.tga": [
+   "prop_helico_padnew_01.bdae",
+   "prop_ts_tower.bdae"
+  ],
+  "c010_props_roof_001_tga": [
+   "prop_helico_padnew_01.bdae",
+   "prop_ts_tower.bdae"
+  ],
+  "c015_centralpark_benchstreetlamp.tga": [
+   "centralpark_bench.bdae",
+   "centralpark_streetlamp.bdae",
+   "handrail_01.bdae",
+   "handrail_02.bdae",
+   "handrail_03.bdae",
+   "handrail_04.bdae"
+  ],
+  "c0196_ramp.tga": [
+   "enemy_oscorp_flyingmachine_01_mesh.bdae",
+   "object_mainline_ui.bdae",
+   "object_oscorp.bdae",
+   "prop_boat.bdae",
+   "vehicle_ambulance.bdae",
+   "vehicle_car.bdae"
+  ],
+  "enemy_all_01_d.tga": [
+   "aleksei_mesh.bdae",
+   "eddiebrock_mesh.bdae",
+   "enemy_american_baseball_bat_01_alternate_01_mesh.bdae",
+   "enemy_american_baseball_bat_01_mesh.bdae",
+   "enemy_american_electric_baton_alternate_01_mesh.bdae",
+   "enemy_american_electric_baton_mesh.bdae"
+  ],
+  "enemy_all_02_d.tga": [
+   "aleksei_with_bag_mesh.bdae",
+   "enemy_american_baseball_ball_bat_02_alternate_01_mesh.bdae",
+   "enemy_american_baseball_ball_bat_02_alternate_02_mesh.bdae",
+   "enemy_american_baseball_ball_bat_02_mesh.bdae",
+   "enemy_maggia_baseball_bat_mesh.bdae",
+   "enemy_maggia_fist_mesh.bdae"
+  ],
+  "enemy_all_03_d.tga": [
+   "enemy_american_electric_baton_alternate_02_mesh.bdae",
+   "enemy_russians_fist_02_alternate_01_mesh.bdae",
+   "enemy_russians_fist_02_alternate_02_mesh.bdae",
+   "enemy_russians_fist_02_alternate_03_mesh.bdae",
+   "enemy_russians_knife_alternate_01_mesh.bdae",
+   "enemy_russians_knife_alternate_02_mesh.bdae"
+  ],
+  "enemy_oscorp_flyingmachine_01_tu.tga": [
+   "object_boomerang_mesh.bdae",
+   "object_jammer.bdae",
+   "object_jammer_goblin_mesh.bdae",
+   "object_jammer_oscorp.bdae"
+  ],
+  "g001_prop_upstairs_001.tga": [
+   "prop_bounce.bdae",
+   "prop_fence_01.bdae",
+   "props_roof_03.bdae"
+  ],
+  "g001_prop_upstairs_002.tga": [
+   "prop_helico_padnew_01.bdae"
+  ],
+  "k010_building_bridge_001.tga": [
+   "brigde_01.bdae",
+   "brigde_02.bdae",
+   "brigde_03.bdae"
+  ],
+  "k020_building_bridge_001.tga": [
+   "prop_park_tree_03.bdae"
+  ],
+  "k021_building_bridge_001.tga": [
+   "prop_park_tree_01.bdae"
+  ],
+  "k035_prop_advertising_001.tga": [
+   "prop_billboard_01.bdae",
+   "prop_billboard_01_02.bdae",
+   "prop_billboard_01_03.bdae",
+   "prop_billboard_01_04.bdae",
+   "prop_billboard_01_05.bdae",
+   "prop_billboard_01_06.bdae"
+  ],
+  "k037_prop_merger_001.tga": [
+   "object_pumpkin_bomb.bdae",
+   "prop_stocking_cart_02.bdae"
+  ],
+  "k050_building_wall_001.tga": [
+   "rail_house_01.bdae",
+   "rail_house_02.bdae"
+  ],
+  "k053_dailybugle.tga": [
+   "prop_hospitallogo.bdae"
+  ],
+  "k053_dailybugle_tga": [
+   "prop_hospitallogo.bdae"
+  ],
+  "k055_tree_tree_001.tga": [
+   "greenbelt_bush_long.bdae",
+   "greenbelt_bush_medium.bdae",
+   "greenbelt_bush_short.bdae"
+  ],
+  "landscapes.tga": [
+   "landscape_far_02.bdae"
+  ],
+  "mc_special_suit_1_d.tga": [
+   "mc_special_suit_symbiote_mesh.bdae"
+  ],
+  "mc_special_suit_1_d_tga": [
+   "mc_special_suit_symbiote_mesh.bdae"
+  ],
+  "mc_special_suit_1_n.tga": [
+   "mc_special_suit_symbiote_mesh.bdae"
+  ],
+  "mc_special_suit_1_n_tga": [
+   "mc_special_suit_symbiote_mesh.bdae"
+  ],
+  "mc_special_suit_1_s.tga": [
+   "mc_special_suit_symbiote_mesh.bdae"
+  ],
+  "mc_special_suit_1_s_tga": [
+   "mc_special_suit_symbiote_mesh.bdae"
+  ],
+  "mc_special_suit_2_d.tga": [
+   "mc_special_suit_iron_mesh.bdae"
+  ],
+  "mc_special_suit_2_d_tga": [
+   "mc_special_suit_iron_mesh.bdae"
+  ],
+  "mc_special_suit_3_d.tga": [
+   "mc_special_suit_superior_mesh.bdae"
+  ],
+  "mc_special_suit_3_d_tga": [
+   "mc_special_suit_superior_mesh.bdae"
+  ],
+  "mc_special_suit_3_n.tga": [
+   "mc_special_suit_superior_mesh.bdae"
+  ],
+  "mc_special_suit_3_n_tga": [
+   "mc_special_suit_superior_mesh.bdae"
+  ],
+  "mc_special_suit_3_s.tga": [
+   "mc_special_suit_superior_mesh.bdae"
+  ],
+  "mc_special_suit_3_s_tga": [
+   "mc_special_suit_superior_mesh.bdae"
+  ],
+  "mc_special_suit_4_d.tga": [
+   "mc_special_suit_scarlet_mesh.bdae"
+  ],
+  "mc_special_suit_4_d_tga": [
+   "mc_special_suit_scarlet_mesh.bdae"
+  ],
+  "mc_special_suit_4_n.tga": [
+   "mc_special_suit_scarlet_mesh.bdae"
+  ],
+  "mc_special_suit_4_n_tga": [
+   "mc_special_suit_scarlet_mesh.bdae"
+  ],
+  "mc_special_suit_4_s.tga": [
+   "mc_special_suit_scarlet_mesh.bdae"
+  ],
+  "mc_special_suit_4_s_tga": [
+   "mc_special_suit_scarlet_mesh.bdae"
+  ],
+  "mc_special_suit_5_d.tga": [
+   "mc_special_suit_ultimate_mesh.bdae"
+  ],
+  "mc_special_suit_5_d_tga": [
+   "mc_special_suit_ultimate_mesh.bdae"
+  ],
+  "mc_special_suit_5_n.tga": [
+   "mc_special_suit_ultimate_mesh.bdae"
+  ],
+  "mc_special_suit_5_n_tga": [
+   "mc_special_suit_ultimate_mesh.bdae"
+  ],
+  "mc_special_suit_5_s.tga": [
+   "mc_special_suit_ultimate_mesh.bdae"
+  ],
+  "mc_special_suit_5_s_tga": [
+   "mc_special_suit_ultimate_mesh.bdae"
+  ],
+  "mc_special_suit_6_d.tga": [
+   "mc_special_suit_future_mesh.bdae"
+  ],
+  "mc_special_suit_6_d_tga": [
+   "mc_special_suit_future_mesh.bdae"
+  ],
+  "mc_special_suit_6_n.tga": [
+   "mc_special_suit_future_mesh.bdae"
+  ],
+  "mc_special_suit_6_n_tga": [
+   "mc_special_suit_future_mesh.bdae"
+  ],
+  "mc_special_suit_6_s.tga": [
+   "mc_special_suit_future_mesh.bdae"
+  ],
+  "mc_special_suit_6_s_tga": [
+   "mc_special_suit_future_mesh.bdae"
+  ],
+  "mc_special_suit_7_d.tga": [
+   "mc_special_suit_bagman_mesh.bdae",
+   "mc_special_suit_endofearth_mesh.bdae"
+  ],
+  "mc_special_suit_7_d_tga": [
+   "mc_special_suit_bagman_mesh.bdae",
+   "mc_special_suit_endofearth_mesh.bdae"
+  ],
+  "mc_special_suit_7_n.tga": [
+   "mc_special_suit_bagman_mesh.bdae",
+   "mc_special_suit_endofearth_mesh.bdae"
+  ],
+  "mc_special_suit_7_n_tga": [
+   "mc_special_suit_bagman_mesh.bdae",
+   "mc_special_suit_endofearth_mesh.bdae"
+  ],
+  "mc_special_suit_7_s.tga": [
+   "mc_special_suit_bagman_mesh.bdae",
+   "mc_special_suit_endofearth_mesh.bdae"
+  ],
+  "mc_special_suit_7_s_tga": [
+   "mc_special_suit_bagman_mesh.bdae",
+   "mc_special_suit_endofearth_mesh.bdae"
+  ],
+  "mc_special_suit_8_d.tga": [
+   "mc_special_suit_bigtime_mesh.bdae"
+  ],
+  "mc_special_suit_8_d_tga": [
+   "mc_special_suit_bigtime_mesh.bdae"
+  ],
+  "mc_special_suit_8_n.tga": [
+   "mc_special_suit_bigtime_mesh.bdae"
+  ],
+  "mc_special_suit_8_n_tga": [
+   "mc_special_suit_bigtime_mesh.bdae"
+  ],
+  "mc_special_suit_8_s.tga": [
+   "mc_special_suit_bigtime_mesh.bdae"
+  ],
+  "mc_special_suit_8_s_tga": [
+   "mc_special_suit_bigtime_mesh.bdae"
+  ],
+  "npc_all1_d.tga": [
+   "npc_donald_menken_mesh.bdae",
+   "npc_fm_scientists_black.bdae",
+   "npc_fm_scientists_black_mesh.bdae",
+   "npc_fm_scientists_mesh.bdae",
+   "npc_m_scientists_mesh.bdae",
+   "runner_fm_white_thin_02_mesh.bdae"
+  ],
+  "npc_all_d.tga": [
+   "animal_pigeon_mesh.bdae",
+   "cop_fm_white_thin_mesh.bdae",
+   "cop_m_black_fat_mesh.bdae",
+   "cop_m_black_thin_mesh.bdae",
+   "cop_m_white_thin_mesh.bdae",
+   "fireman_m_white_thin_02_mesh.bdae"
+  ],
+  "npc_black_cat_d.tga": [
+   "npc_black_cat_mesh.bdae"
+  ],
+  "npc_black_cat_d_tga": [
+   "npc_black_cat_mesh.bdae"
+  ],
+  "npc_black_cat_n.tga": [
+   "npc_black_cat_mesh.bdae"
+  ],
+  "npc_black_cat_n_tga": [
+   "npc_black_cat_mesh.bdae"
+  ],
+  "npc_black_cat_s.tga": [
+   "npc_black_cat_mesh.bdae"
+  ],
+  "npc_black_cat_s_tga": [
+   "npc_black_cat_mesh.bdae"
+  ],
+  "prop_moneybag.tga": [
+   "prop_moneybag.bdae",
+   "prop_moneybag_mesh.bdae"
+  ],
+  "prop_rocket_idle_d.tga": [
+   "emey_rocket_idle.bdae",
+   "object_rocket.bdae"
+  ],
+  "q014_building_rail.tga": [
+   "rail.bdae"
+  ],
+  "q016_rop_train.tga": [
+   "train.bdae",
+   "vehicle_train.bdae"
+  ],
+  "q017_tree001.tga": [
+   "centralpark_tree_01.bdae",
+   "centralpark_tree_02.bdae",
+   "centralpark_tree_04.bdae"
+  ],
+  "q018_tree_lod02.tga": [
+   "centralpark_tree_03.bdae",
+   "prop_avenue_tree.bdae"
+  ],
+  "q018_tree_lod02_tga": [
+   "centralpark_tree_03.bdae",
+   "prop_avenue_tree.bdae"
+  ],
+  "q019_tree003.tga": [
+   "centralpark_tree_03.bdae",
+   "prop_avenue_tree.bdae"
+  ],
+  "r020_road_fastlane_001.tga": [
+   "road_33.bdae"
+  ],
+  "r090_prop_001.tga": [
+   "building_parking_house.bdae",
+   "object_box.bdae",
+   "object_box_idle.bdae",
+   "object_bullet.bdae",
+   "object_console.bdae",
+   "object_container_01.bdae"
+  ],
+  "spiderman_d.tga": [
+   "spiderman_mesh.bdae"
+  ],
+  "spiderman_d_tga": [
+   "spiderman_mesh.bdae"
+  ],
+  "spiderman_falloff.tga": [
+   "mc_special_suit_bigtime_mesh.bdae",
+   "mc_special_suit_endofearth_mesh.bdae",
+   "mc_special_suit_future_mesh.bdae",
+   "mc_special_suit_scarlet_mesh.bdae",
+   "mc_special_suit_superior_mesh.bdae",
+   "mc_special_suit_symbiote_mesh.bdae"
+  ],
+  "t007_prop_shoproof.tga": [
+   "prop_canopy01_01.bdae",
+   "prop_canopy01_02.bdae",
+   "prop_canopy02_01.bdae",
+   "prop_canopy02_02.bdae",
+   "prop_canopy03_01.bdae",
+   "prop_canopy03_02.bdae"
+  ],
+  "t008_zeppelin_airship.tga": [
+   "prop_zeppelin_airship.bdae"
+  ],
+  "x0001_skybox_cm.tga": [
+   "skybox.bdae"
+  ],
+  "x0001_skybox_cm_tga": [
+   "skybox.bdae"
+  ],
+  "z038_prop_roof_trees.tga": [
+   "prop_parterre_bowl_b.bdae",
+   "prop_parterre_box.bdae",
+   "prop_parterre_square_s.bdae",
+   "prop_tr_tube_01.bdae",
+   "prop_tr_tube_02.bdae",
+   "prop_tr_tube_03.bdae"
+  ]
+ },
+ "missing_stem_resolutions": [
+  {
+   "stem": "666",
+   "record": null,
+   "member": false,
+   "in_package_xml": false,
+   "family_records": [],
+   "sanitized_twin": false,
+   "verdict": "unresolved(no record/member/xml match)",
+   "xml_hit_packages": [],
+   "referenced_by_bdae": []
+  },
+  {
+   "stem": "_66",
+   "record": null,
+   "member": false,
+   "in_package_xml": false,
+   "family_records": [],
+   "sanitized_twin": false,
+   "verdict": "unresolved(no record/member/xml match)",
+   "xml_hit_packages": [],
+   "referenced_by_bdae": []
+  },
+  {
+   "stem": "_775",
+   "record": null,
+   "member": false,
+   "in_package_xml": false,
+   "family_records": [],
+   "sanitized_twin": false,
+   "verdict": "unresolved(no record/member/xml match)",
+   "xml_hit_packages": [],
+   "referenced_by_bdae": []
+  },
+  {
+   "stem": "a0001_testmodel_cm",
+   "record": null,
+   "member": false,
+   "in_package_xml": false,
+   "family_records": [],
+   "sanitized_twin": false,
+   "verdict": "unresolved(no record/member/xml match)",
+   "xml_hit_packages": [],
+   "referenced_by_bdae": [
+    "park_highline.bdae"
+   ]
+  },
+  {
+   "stem": "a1014_prop_cm",
+   "record": null,
+   "member": false,
+   "in_package_xml": false,
+   "family_records": [],
+   "sanitized_twin": false,
+   "verdict": "unresolved(no record/member/xml match)",
+   "xml_hit_packages": [],
+   "referenced_by_bdae": []
+  },
+  {
+   "stem": "a6010",
+   "record": null,
+   "member": false,
+   "in_package_xml": false,
+   "family_records": [],
+   "sanitized_twin": false,
+   "verdict": "unresolved(no record/member/xml match)",
+   "xml_hit_packages": [],
+   "referenced_by_bdae": []
+  },
+  {
+   "stem": "a6061",
+   "record": null,
+   "member": false,
+   "in_package_xml": false,
+   "family_records": [],
+   "sanitized_twin": false,
+   "verdict": "unresolved(no record/member/xml match)",
+   "xml_hit_packages": [],
+   "referenced_by_bdae": []
+  },
+  {
+   "stem": "a6104",
+   "record": null,
+   "member": false,
+   "in_package_xml": false,
+   "family_records": [],
+   "sanitized_twin": false,
+   "verdict": "unresolved(no record/member/xml match)",
+   "xml_hit_packages": [],
+   "referenced_by_bdae": []
+  },
+  {
+   "stem": "a6124",
+   "record": null,
+   "member": false,
+   "in_package_xml": false,
+   "family_records": [],
+   "sanitized_twin": false,
+   "verdict": "unresolved(no record/member/xml match)",
+   "xml_hit_packages": [],
+   "referenced_by_bdae": []
+  },
+  {
+   "stem": "a6175",
+   "record": null,
+   "member": false,
+   "in_package_xml": false,
+   "family_records": [],
+   "sanitized_twin": false,
+   "verdict": "unresolved(no record/member/xml match)",
+   "xml_hit_packages": [],
+   "referenced_by_bdae": []
+  },
+  {
+   "stem": "a6208",
+   "record": null,
+   "member": false,
+   "in_package_xml": false,
+   "family_records": [],
+   "sanitized_twin": false,
+   "verdict": "unresolved(no record/member/xml match)",
+   "xml_hit_packages": [],
+   "referenced_by_bdae": []
+  },
+  {
+   "stem": "a6412",
+   "record": null,
+   "member": false,
+   "in_package_xml": false,
+   "family_records": [],
+   "sanitized_twin": false,
+   "verdict": "unresolved(no record/member/xml match)",
+   "xml_hit_packages": [],
+   "referenced_by_bdae": []
+  },
+  {
+   "stem": "a6420",
+   "record": null,
+   "member": false,
+   "in_package_xml": false,
+   "family_records": [],
+   "sanitized_twin": false,
+   "verdict": "unresolved(no record/member/xml match)",
+   "xml_hit_packages": [],
+   "referenced_by_bdae": []
+  },
+  {
+   "stem": "a6422",
+   "record": null,
+   "member": false,
+   "in_package_xml": false,
+   "family_records": [],
+   "sanitized_twin": false,
+   "verdict": "unresolved(no record/member/xml match)",
+   "xml_hit_packages": [],
+   "referenced_by_bdae": []
+  },
+  {
+   "stem": "a6511",
+   "record": null,
+   "member": false,
+   "in_package_xml": false,
+   "family_records": [],
+   "sanitized_twin": false,
+   "verdict": "unresolved(no record/member/xml match)",
+   "xml_hit_packages": [],
+   "referenced_by_bdae": []
+  },
+  {
+   "stem": "a6553",
+   "record": null,
+   "member": false,
+   "in_package_xml": false,
+   "family_records": [],
+   "sanitized_twin": false,
+   "verdict": "unresolved(no record/member/xml match)",
+   "xml_hit_packages": [],
+   "referenced_by_bdae": []
+  },
+  {
+   "stem": "a6554",
+   "record": null,
+   "member": false,
+   "in_package_xml": false,
+   "family_records": [],
+   "sanitized_twin": false,
+   "verdict": "unresolved(no record/member/xml match)",
+   "xml_hit_packages": [],
+   "referenced_by_bdae": []
+  },
+  {
+   "stem": "boss_rhino_fx",
+   "record": null,
+   "member": false,
+   "in_package_xml": false,
+   "family_records": [
+    "boss_rhino_d.and",
+    "boss_rhino_n.and",
+    "boss_rhino_s.and"
+   ],
+   "sanitized_twin": false,
+   "verdict": "family-variant-present(exact-bytes-unproven)",
+   "xml_hit_packages": [],
+   "referenced_by_bdae": []
+  },
+  {
+   "stem": "boss_rhino_fx_detail",
+   "record": null,
+   "member": false,
+   "in_package_xml": false,
+   "family_records": [
+    "boss_rhino_d.and",
+    "boss_rhino_n.and",
+    "boss_rhino_s.and"
+   ],
+   "sanitized_twin": false,
+   "verdict": "family-variant-present(exact-bytes-unproven)",
+   "xml_hit_packages": [],
+   "referenced_by_bdae": []
+  },
+  {
+   "stem": "c0003_honda_dm",
+   "record": null,
+   "member": false,
+   "in_package_xml": false,
+   "family_records": [],
+   "sanitized_twin": false,
+   "verdict": "unresolved(no record/member/xml match)",
+   "xml_hit_packages": [],
+   "referenced_by_bdae": []
+  },
+  {
+   "stem": "c0004_honda_mm",
+   "record": null,
+   "member": false,
+   "in_package_xml": false,
+   "family_records": [],
+   "sanitized_twin": false,
+   "verdict": "unresolved(no record/member/xml match)",
+   "xml_hit_packages": [],
+   "referenced_by_bdae": []
+  },
+  {
+   "stem": "k020_building_bridge_001",
+   "record": null,
+   "member": false,
+   "in_package_xml": false,
+   "family_records": [],
+   "sanitized_twin": false,
+   "verdict": "unresolved(no record/member/xml match)",
+   "xml_hit_packages": [],
+   "referenced_by_bdae": [
+    "prop_park_tree_03.bdae"
+   ]
+  },
+  {
+   "stem": "k021_building_bridge_001",
+   "record": null,
+   "member": false,
+   "in_package_xml": false,
+   "family_records": [],
+   "sanitized_twin": false,
+   "verdict": "unresolved(no record/member/xml match)",
+   "xml_hit_packages": [],
+   "referenced_by_bdae": [
+    "prop_park_tree_01.bdae"
+   ]
+  },
+  {
+   "stem": "k034_prop_advertising_001",
+   "record": null,
+   "member": false,
+   "in_package_xml": false,
+   "family_records": [],
+   "sanitized_twin": false,
+   "verdict": "unresolved(no record/member/xml match)",
+   "xml_hit_packages": [],
+   "referenced_by_bdae": []
+  },
+  {
+   "stem": "x0001_skybox_cm",
+   "record": null,
+   "member": false,
+   "in_package_xml": false,
+   "family_records": [],
+   "sanitized_twin": true,
+   "verdict": "unresolved(no record/member/xml match)",
+   "xml_hit_packages": [],
+   "referenced_by_bdae": [
+    "skybox.bdae"
+   ]
+  }
+ ],
+ "glsl_resolutions": [
+  {
+   "name": "UnlitTextureAddDepth_FP.glsl",
+   "decoded_logic": false,
+   "verdict": "engine-builtin-or-variant-name(unresolved)"
+  },
+  {
+   "name": "UnlitTextureAddDepth_VP.glsl",
+   "decoded_logic": false,
+   "verdict": "engine-builtin-or-variant-name(unresolved)"
+  },
+  {
+   "name": "ShaderGenTeDcT050RGB16003010A10022212T150RGB10200010A10022212T2XT3X-fs.glsl",
+   "decoded_logic": false,
+   "verdict": "engine-generated-shader-instance"
+  },
+  {
+   "name": "ShaderGenTeDcT050RGB16003010A10022212T2XT3X-vs.glsl",
+   "decoded_logic": false,
+   "verdict": "engine-generated-shader-instance"
+  }
+ ]
+}

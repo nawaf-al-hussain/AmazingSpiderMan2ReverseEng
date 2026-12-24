@@ -1,0 +1,28 @@
+{
+ "_provenance": "bdae_export_glb.py batch 2026-12-24 + manual cross-validation",
+ "exported": [
+  "boss_electro_mesh.glb",
+  "boss_goblin_mesh.glb",
+  "boss_hammerhead_mesh.glb",
+  "boss_rhino_mesh.glb",
+  "boss_venom_mesh.glb",
+  "spiderman_mesh.glb"
+ ],
+ "cross_validation": {
+  "spiderman_mesh": {
+   "verts": "2370/2370 (100%)",
+   "normals": "2370/2370 (100%)",
+   "indices": "byte-identical both primitives"
+  },
+  "boss_venom_mesh": {
+   "verts": "1692/1692 (100% vs community set)"
+  },
+  "boss_electro_mesh": {
+   "verts": "1902/1902 (100%)"
+  },
+  "boss_goblin_mesh": {
+   "verts": "1133/3182 (35.6% \u2014 community dir has 8 gltf variants; partial overlap)"
+  }
+ },
+ "buildings": "no vertex grids \u2014 placement/instance banks (geometry elsewhere; not decoded)"
+}

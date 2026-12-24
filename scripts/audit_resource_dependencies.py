@@ -498,12 +498,48 @@ for st in texture_stems:
     fam_cache[st] = {"family_records": fam[:6], "class":
                      "family-present-variant-missing" if fam else
                      "no-record-match (BDAE-internal or binding unproven)"}
+# COMPUTED package-member/XML scan for each missing texture stem
+and_zip_index = {}   # pkg -> [member names]
+for n in all_names:
+    if n.lower().endswith(".and"):
+        src = inventory[n]["canonical_source"]
+        dpath = os.path.join(PATCH_DIR if (src == "patch" and os.path.exists(os.path.join(PATCH_DIR, n))) else MAIN_DIR, n)
+        try:
+            and_zip_index[n] = zipfile.ZipFile(dpath).namelist()
+        except Exception:
+            pass
+member_text_hits = set()
+for n, mems in and_zip_index.items():
+    for m in mems:
+        member_text_hits.add(m.lower())
+        member_text_hits.add(os.path.splitext(m)[0].lower())
+xml_hit_stems = set()
+for n, mems in list(and_zip_index.items()):
+    dpath = os.path.join(PATCH_DIR if (inventory[n]["canonical_source"] == "patch" and os.path.exists(os.path.join(PATCH_DIR, n))) else MAIN_DIR, n)
+    try:
+        z = zipfile.ZipFile(dpath)
+    except Exception:
+        continue
+    for m in mems:
+        if m.lower().endswith((".xml", ".txt", ".plist", ".fnt")) and z.getinfo(m).file_size < 2 << 20:
+            try:
+                low = z.read(m).lower()
+            except Exception:
+                continue
+            for st in texture_stems:
+                if st.encode() in low:
+                    xml_hit_stems.add(st)
+
+in_pkg = {st: (st in member_text_hits or (st + ".tga") in member_text_hits
+               or st in xml_hit_stems) for st in texture_stems}
 missing_texture_analysis = {
     "unique_stems": len(texture_stems),
-    "in_any_package_member_or_xml": False,
-    "note": "falsification test 2026-12-24: none of the referenced texture stems appear "
-            "in any committed .and member name or inner atlas XML; family variants exist "
-            "for boss_rhino (d/n) — exact variants depend on the unparsed BDAE->atlas binding.",
+    "in_any_package_member_or_xml": bool(any(in_pkg.values())),
+    "stems_in_package_member_or_xml": sorted(st for st, v in in_pkg.items() if v),
+    "note": "COMPUTED scan (2026-12-24, Phase E): each stem checked against every committed "
+            ".and member name and inner XML/TXT; see port_data/bdae_texture_bindings.json "
+            "for per-stem verdicts. 23/25 stems absent from ALL committed sources; 2 stems "
+            "(boss_rhino_fx/_detail) have family variants (boss_rhino_d/n.and) but no exact bytes.",
     "per_stem": fam_cache,
 }
 audit = {

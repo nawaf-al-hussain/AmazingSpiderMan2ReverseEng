@@ -1,0 +1,320 @@
+{
+ "_provenance": "from scripts/bdae_census.py classification + probe sessions",
+ "anim_bank_files": 44,
+ "files": [
+  {
+   "file": "aleksei_anim.bdae",
+   "obb": "main",
+   "bytes": 2121816,
+   "declared": 550,
+   "quat_coverage": 0.6632837544248796
+  },
+  {
+   "file": "animal_pigeon_idle_scatter_loop.bdae",
+   "obb": "main",
+   "bytes": 429760,
+   "declared": 1724,
+   "quat_coverage": 0.42193708609271524
+  },
+  {
+   "file": "block.bdae",
+   "obb": "main",
+   "bytes": 10136,
+   "declared": 114,
+   "quat_coverage": 0.41295546558704455
+  },
+  {
+   "file": "boss_electro_anim.bdae",
+   "obb": "main",
+   "bytes": 2699736,
+   "declared": 625,
+   "quat_coverage": 0.7290113026396708
+  },
+  {
+   "file": "boss_goblin_anim.bdae",
+   "obb": "main",
+   "bytes": 2257528,
+   "declared": 580,
+   "quat_coverage": 0.7408566427321116
+  },
+  {
+   "file": "boss_hammerhead_anim.bdae",
+   "obb": "main",
+   "bytes": 362544,
+   "declared": 375,
+   "quat_coverage": 0.687599762849455
+  },
+  {
+   "file": "boss_hammerhead_onhelicopter_anim.bdae",
+   "obb": "main",
+   "bytes": 211600,
+   "declared": 455,
+   "quat_coverage": 0.5674343434343434
+  },
+  {
+   "file": "boss_karaven_anim.bdae",
+   "obb": "main",
+   "bytes": 990200,
+   "declared": 657,
+   "quat_coverage": 0.6771130417580243
+  },
+  {
+   "file": "boss_rhino_anim.bdae",
+   "obb": "main",
+   "bytes": 1248200,
+   "declared": 537,
+   "quat_coverage": 0.6755398579423719
+  },
+  {
+   "file": "boss_venom_anim.bdae",
+   "obb": "main",
+   "bytes": 1553248,
+   "declared": 547,
+   "quat_coverage": 0.6605157986761584
+  },
+  {
+   "file": "camera_ground_fight_finishmove01_a1.bdae",
+   "obb": "main",
+   "bytes": 166008,
+   "declared": 1160,
+   "quat_coverage": 0.4111281025761675
+  },
+  {
+   "file": "camera_ground_fight_finishmove01_a1toa2.bdae",
+   "obb": "main",
+   "bytes": 360336,
+   "declared": 1160,
+   "quat_coverage": 0.5900615101467526
+  },
+  {
+   "file": "camera_ground_fight_finishmove01_a3.bdae",
+   "obb": "main",
+   "bytes": 185704,
+   "declared": 1160,
+   "quat_coverage": 0.44543773119605423
+  },
+  {
+   "file": "cop_fm_white_thin_anim.bdae",
+   "obb": "main",
+   "bytes": 810984,
+   "declared": 240,
+   "quat_coverage": 0.6188116841770137
+  },
+  {
+   "file": "cop_m_black_fat_anim.bdae",
+   "obb": "main",
+   "bytes": 745528,
+   "declared": 223,
+   "quat_coverage": 0.637806013117167
+  },
+  {
+   "file": "cop_m_black_thin_anim.bdae",
+   "obb": "main",
+   "bytes": 723992,
+   "declared": 222,
+   "quat_coverage": 0.6339435018171278
+  },
+  {
+   "file": "cop_m_white_thin_anim.bdae",
+   "obb": "main",
+   "bytes": 587944,
+   "declared": 220,
+   "quat_coverage": 0.6270939348095173
+  },
+  {
+   "file": "eddiebrock_anim.bdae",
+   "obb": "main",
+   "bytes": 448808,
+   "declared": 312,
+   "quat_coverage": 0.6598899697599009
+  },
+  {
+   "file": "enemy_american_electric_baton_anim.bdae",
+   "obb": "main",
+   "bytes": 2206544,
+   "declared": 419,
+   "quat_coverage": 0.6798690933475222
+  },
+  {
+   "file": "enemy_maggia_handgun_anim.bdae",
+   "obb": "main",
+   "bytes": 2426984,
+   "declared": 643,
+   "quat_coverage": 0.6762893307301006
+  },
+  {
+   "file": "enemy_maggia_shotgun_anim.bdae",
+   "obb": "main",
+   "bytes": 2284616,
+   "declared": 629,
+   "quat_coverage": 0.6682145049857802
+  },
+  {
+   "file": "enemy_maggia_sniper_front_anim.bdae",
+   "obb": "main",
+   "bytes": 2322624,
+   "declared": 634,
+   "quat_coverage": 0.6845550465083993
+  },
+  {
+   "file": "enemy_oscorp_flyingmachine_01_anim.bdae",
+   "obb": "main",
+   "bytes": 185008,
+   "declared": 246,
+   "quat_coverage": 0.4129844259326331
+  },
+  {
+   "file": "enemy_oscorp_shield_anim.bdae",
+   "obb": "main",
+   "bytes": 2270664,
+   "declared": 602,
+   "quat_coverage": 0.6517079610217248
+  },
+  {
+   "file": "enemy_oscorp_tasergun_anim.bdae",
+   "obb": "main",
+   "bytes": 2175656,
+   "declared": 620,
+   "quat_coverage": 0.6817952746568642
+  },
+  {
+   "file": "enemy_russians_bat_01_anim.bdae",
+   "obb": "main",
+   "bytes": 2372408,
+   "declared": 554,
+   "quat_coverage": 0.6749177045508535
+  },
+  {
+   "file": "enemy_russians_batonlyblock_anim.bdae",
+   "obb": "main",
+   "bytes": 2386136,
+   "declared": 566,
+   "quat_coverage": 0.6915486683854596
+  },
+  {
+   "file": "enemy_russians_fist_01_anim.bdae",
+   "obb": "main",
+   "bytes": 3177792,
+   "declared": 628,
+   "quat_coverage": 0.6943598255219666
+  },
+  {
+   "file": "enemy_russians_giant_anim.bdae",
+   "obb": "main",
+   "bytes": 1208560,
+   "declared": 391,
+   "quat_coverage": 0.6661678646821474
+  },
+  {
+   "file": "enemy_russians_knife_anim.bdae",
+   "obb": "main",
+   "bytes": 2448152,
+   "declared": 654,
+   "quat_coverage": 0.6814905033082064
+  },
+  {
+   "file": "enemy_russians_rocketlauncher_01_anim.bdae",
+   "obb": "main",
+   "bytes": 1088200,
+   "declared": 397,
+   "quat_coverage": 0.6770545400505276
+  },
+  {
+   "file": "fashion_fm_white_thin_01_anim.bdae",
+   "obb": "main",
+   "bytes": 1730128,
+   "declared": 261,
+   "quat_coverage": 0.6565406018041118
+  },
+  {
+   "file": "fashion_m_white_thin_camera_01_anim.bdae",
+   "obb": "main",
+   "bytes": 1833992,
+   "declared": 267,
+   "quat_coverage": 0.673273746933053
+  },
+  {
+   "file": "npc_black_cat_anim.bdae",
+   "obb": "main",
+   "bytes": 745616,
+   "declared": 345,
+   "quat_coverage": 0.6877720703465088
+  },
+  {
+   "file": "npc_fm_scientists_anim.bdae",
+   "obb": "main",
+   "bytes": 792216,
+   "declared": 214,
+   "quat_coverage": 0.6639714867617108
+  },
+  {
+   "file": "object_boomerang_anim.bdae",
+   "obb": "main",
+   "bytes": 7192,
+   "declared": 24,
+   "quat_coverage": 0.4948717948717949
+  },
+  {
+   "file": "object_pumpkin_bomb_anim.bdae",
+   "obb": "main",
+   "bytes": 4152,
+   "declared": 25,
+   "quat_coverage": 0.5497382198952879
+  },
+  {
+   "file": "occluder.bdae",
+   "obb": "main",
+   "bytes": 10328,
+   "declared": 117,
+   "quat_coverage": 0.408
+  },
+  {
+   "file": "runner_fm_anim.bdae",
+   "obb": "main",
+   "bytes": 1242552,
+   "declared": 225,
+   "quat_coverage": 0.6842541400696593
+  },
+  {
+   "file": "spiderman_anim.bdae",
+   "obb": "main",
+   "bytes": 13851808,
+   "declared": 2183,
+   "quat_coverage": 0.70210953050571
+  },
+  {
+   "file": "startpoint.bdae",
+   "obb": "main",
+   "bytes": 10144,
+   "declared": 114,
+   "quat_coverage": 0.41295546558704455
+  },
+  {
+   "file": "suit_m_white_thin_anim.bdae",
+   "obb": "main",
+   "bytes": 1180912,
+   "declared": 242,
+   "quat_coverage": 0.6757368378002563
+  },
+  {
+   "file": "vehicle_honda_01_anim.bdae",
+   "obb": "main",
+   "bytes": 63248,
+   "declared": 200,
+   "quat_coverage": 0.5656934306569343
+  },
+  {
+   "file": "vfx_collect_blackcat.bdae",
+   "obb": "main",
+   "bytes": 23696,
+   "declared": 186,
+   "quat_coverage": 0.4155737704918033
+  }
+ ],
+ "key_findings": {
+  "times": "u16 frames @30fps (validated at 0x16b78 in spiderman_anim.bdae)",
+  "translation_keys": "f32 VEC3 exact vs community (27/27 on attack_box ch0)",
+  "rotation_keys": "f32 VEC4 quats (sign-invariant match)",
+  "clip_table": "OPEN \u2014 403 clips x 183 channels in community export; BDAE track headers partially mapped"
+ }
+}

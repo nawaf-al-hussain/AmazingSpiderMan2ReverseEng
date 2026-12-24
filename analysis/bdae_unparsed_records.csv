@@ -1,0 +1,1153 @@
+file,family,bytes,declared,reason
+AlphaTest.bdae,other-header,2624,2880154504,size field mismatch — transform-encoded raw record (95 decoded twins in decoded_logic)
+CascadedShadow.bdae,placement-bank,4824,157,node/instance bank; binary tables (TCID-style) unparsed
+DefaultEffects.bdae,placement-bank,45176,865,node/instance bank; binary tables (TCID-style) unparsed
+DirectIndirectCombine.bdae,other-header,1376,2880154555,size field mismatch — transform-encoded raw record (95 decoded twins in decoded_logic)
+GIAlphaAsset.bdae,other-header,1448,2880154554,size field mismatch — transform-encoded raw record (95 decoded twins in decoded_logic)
+GIAlphaRenderer.bdae,placement-bank,36928,1747,node/instance bank; binary tables (TCID-style) unparsed
+GIAsset.bdae,other-header,1296,2880154533,size field mismatch — transform-encoded raw record (95 decoded twins in decoded_logic)
+GIBaker.bdae,other-header,1960,2880154551,size field mismatch — transform-encoded raw record (95 decoded twins in decoded_logic)
+GIObjectAsset.bdae,other-header,1304,2880154533,size field mismatch — transform-encoded raw record (95 decoded twins in decoded_logic)
+GIObjectRenderer.bdae,placement-bank,34848,1619,node/instance bank; binary tables (TCID-style) unparsed
+GIStaticAsset.bdae,other-header,1304,2880154533,size field mismatch — transform-encoded raw record (95 decoded twins in decoded_logic)
+GIStaticRenderer.bdae,placement-bank,44288,2195,node/instance bank; binary tables (TCID-style) unparsed
+GL_GenericLighting.bdae,other-header,2048,2880154505,size field mismatch — transform-encoded raw record (95 decoded twins in decoded_logic)
+LiSPShadow.bdae,other-header,3888,2880154586,size field mismatch — transform-encoded raw record (95 decoded twins in decoded_logic)
+LiSPShadow_debug.bdae,other-header,3920,2880154586,size field mismatch — transform-encoded raw record (95 decoded twins in decoded_logic)
+LightMapCubeMapShadow.bdae,other-header,1728,2880154556,size field mismatch — transform-encoded raw record (95 decoded twins in decoded_logic)
+LightMapDirectionalShadow.bdae,other-header,1752,2880154557,size field mismatch — transform-encoded raw record (95 decoded twins in decoded_logic)
+MultiPassDeferredShading.bdae,placement-bank,6872,208,node/instance bank; binary tables (TCID-style) unparsed
+PVSTest.bdae,other-header,1368,2880154554,size field mismatch — transform-encoded raw record (95 decoded twins in decoded_logic)
+QueryPassThrough.bdae,other-header,2232,2880154507,size field mismatch — transform-encoded raw record (95 decoded twins in decoded_logic)
+RadialBlur.bdae,other-header,1624,2880154557,size field mismatch — transform-encoded raw record (95 decoded twins in decoded_logic)
+SSAODeferred.bdae,other-header,3408,2880154620,size field mismatch — transform-encoded raw record (95 decoded twins in decoded_logic)
+SSDeferredShading.bdae,placement-bank,5560,146,node/instance bank; binary tables (TCID-style) unparsed
+SetAlpha.bdae,other-header,1120,2880154535,size field mismatch — transform-encoded raw record (95 decoded twins in decoded_logic)
+ShadowMapDepth.bdae,other-header,1624,2880154557,size field mismatch — transform-encoded raw record (95 decoded twins in decoded_logic)
+ShadowMapNoDepth.bdae,other-header,2248,2880154548,size field mismatch — transform-encoded raw record (95 decoded twins in decoded_logic)
+ShadowProjection.bdae,placement-bank,5360,89,node/instance bank; binary tables (TCID-style) unparsed
+ShadowVolume.bdae,placement-bank,7480,119,node/instance bank; binary tables (TCID-style) unparsed
+StreamDebug.bdae,other-header,2552,2880154527,size field mismatch — transform-encoded raw record (95 decoded twins in decoded_logic)
+TextureCombine.bdae,other-header,2144,2880154551,size field mismatch — transform-encoded raw record (95 decoded twins in decoded_logic)
+UnlitCubeMapReflection.bdae,other-header,2304,2880154505,size field mismatch — transform-encoded raw record (95 decoded twins in decoded_logic)
+UnlitCubeMapShadow.bdae,placement-bank,4568,115,node/instance bank; binary tables (TCID-style) unparsed
+UnlitTextureAddDepth.bdae,other-header,1544,2880154554,size field mismatch — transform-encoded raw record (95 decoded twins in decoded_logic)
+UnlitTextured3D.bdae,other-header,3432,2880154512,size field mismatch — transform-encoded raw record (95 decoded twins in decoded_logic)
+aleksei_mesh.bdae,placement-bank,100576,384,node/instance bank; binary tables (TCID-style) unparsed
+aleksei_with_bag_mesh.bdae,placement-bank,79528,324,node/instance bank; binary tables (TCID-style) unparsed
+animal_pigeon_fly_line.bdae,other-blob,340976,1868,valid BRES + blob; no vertex grids; content not yet identified
+animal_pigeon_fly_loop.bdae,placement-bank,185440,1277,node/instance bank; binary tables (TCID-style) unparsed
+animal_pigeon_idle_line_loop.bdae,other-blob,219544,1449,valid BRES + blob; no vertex grids; content not yet identified
+animal_pigeon_mesh.bdae,placement-bank,32056,201,node/instance bank; binary tables (TCID-style) unparsed
+beast_classic.bdae,placement-bank,16968,602,node/instance bank; binary tables (TCID-style) unparsed
+black_slime_window.bdae,placement-bank,11024,102,node/instance bank; binary tables (TCID-style) unparsed
+boss_kraven_arrow_anim.bdae,other-header,1904,2880154556,size field mismatch — transform-encoded raw record (95 decoded twins in decoded_logic)
+boss_kraven_arrow_mesh.bdae,placement-bank,13896,177,node/instance bank; binary tables (TCID-style) unparsed
+boss_rhino_02.bdae,placement-bank,10088,83,node/instance bank; binary tables (TCID-style) unparsed
+boss_rhino_04.bdae,placement-bank,33840,83,node/instance bank; binary tables (TCID-style) unparsed
+boss_rhino_05.bdae,placement-bank,8040,83,node/instance bank; binary tables (TCID-style) unparsed
+boss_rhino_10.bdae,placement-bank,11584,83,node/instance bank; binary tables (TCID-style) unparsed
+box.bdae,other-blob,11104,155,valid BRES + blob; no vertex grids; content not yet identified
+boxfilter.bdae,other-header,3160,2880154516,size field mismatch — transform-encoded raw record (95 decoded twins in decoded_logic)
+brigde_01.bdae,placement-bank,2212096,3164,node/instance bank; binary tables (TCID-style) unparsed
+brigde_02.bdae,placement-bank,1766304,3627,node/instance bank; binary tables (TCID-style) unparsed
+brigde_03.bdae,placement-bank,2650112,3182,node/instance bank; binary tables (TCID-style) unparsed
+building_armedforces.bdae,other-blob,59304,472,valid BRES + blob; no vertex grids; content not yet identified
+building_chelsea_market_passage.bdae,placement-bank,1144144,2312,node/instance bank; binary tables (TCID-style) unparsed
+building_empire.bdae,placement-bank,1122072,1758,node/instance bank; binary tables (TCID-style) unparsed
+building_flatiron.bdae,placement-bank,478656,1486,node/instance bank; binary tables (TCID-style) unparsed
+building_insurance_tower.bdae,placement-bank,3438952,2867,node/instance bank; binary tables (TCID-style) unparsed
+building_low_a1.bdae,placement-bank,207680,1511,node/instance bank; binary tables (TCID-style) unparsed
+building_low_a2.bdae,placement-bank,147624,1008,node/instance bank; binary tables (TCID-style) unparsed
+building_low_a3.bdae,placement-bank,155648,1255,node/instance bank; binary tables (TCID-style) unparsed
+building_low_b1.bdae,placement-bank,1159928,2451,node/instance bank; binary tables (TCID-style) unparsed
+building_low_b2.bdae,placement-bank,129976,1101,node/instance bank; binary tables (TCID-style) unparsed
+building_low_d.bdae,placement-bank,301480,1326,node/instance bank; binary tables (TCID-style) unparsed
+building_low_e.bdae,placement-bank,182880,958,node/instance bank; binary tables (TCID-style) unparsed
+building_low_g1.bdae,other-blob,219400,1102,valid BRES + blob; no vertex grids; content not yet identified
+building_low_g2.bdae,other-blob,125456,983,valid BRES + blob; no vertex grids; content not yet identified
+building_low_h.bdae,placement-bank,210264,1266,node/instance bank; binary tables (TCID-style) unparsed
+building_manhattanbridge.bdae,other-blob,101568,620,valid BRES + blob; no vertex grids; content not yet identified
+building_medium_a.bdae,placement-bank,470272,2435,node/instance bank; binary tables (TCID-style) unparsed
+building_medium_b.bdae,placement-bank,180032,1365,node/instance bank; binary tables (TCID-style) unparsed
+building_medium_d.bdae,placement-bank,492488,1576,node/instance bank; binary tables (TCID-style) unparsed
+building_medium_e.bdae,placement-bank,478256,1506,node/instance bank; binary tables (TCID-style) unparsed
+building_medium_f.bdae,placement-bank,194312,1457,node/instance bank; binary tables (TCID-style) unparsed
+building_medium_g.bdae,placement-bank,435496,1345,node/instance bank; binary tables (TCID-style) unparsed
+building_medium_h.bdae,placement-bank,779440,2011,node/instance bank; binary tables (TCID-style) unparsed
+building_medium_k.bdae,other-blob,315488,1857,valid BRES + blob; no vertex grids; content not yet identified
+building_modern_high_a1.bdae,placement-bank,287440,1499,node/instance bank; binary tables (TCID-style) unparsed
+building_modern_high_a2.bdae,other-blob,467272,1506,valid BRES + blob; no vertex grids; content not yet identified
+building_modern_high_a3.bdae,placement-bank,353424,1828,node/instance bank; binary tables (TCID-style) unparsed
+building_modern_high_b1.bdae,placement-bank,835088,2361,node/instance bank; binary tables (TCID-style) unparsed
+building_modern_high_b2.bdae,placement-bank,498944,1980,node/instance bank; binary tables (TCID-style) unparsed
+building_modern_high_d1.bdae,placement-bank,794912,2113,node/instance bank; binary tables (TCID-style) unparsed
+building_modern_high_e1.bdae,placement-bank,444504,1781,node/instance bank; binary tables (TCID-style) unparsed
+building_modern_high_e2.bdae,other-blob,488592,1651,valid BRES + blob; no vertex grids; content not yet identified
+building_modern_high_e3.bdae,other-blob,477128,1675,valid BRES + blob; no vertex grids; content not yet identified
+building_modern_high_f1.bdae,placement-bank,433608,2103,node/instance bank; binary tables (TCID-style) unparsed
+building_modern_high_f2.bdae,placement-bank,423008,1843,node/instance bank; binary tables (TCID-style) unparsed
+building_modern_high_f3.bdae,placement-bank,303096,1459,node/instance bank; binary tables (TCID-style) unparsed
+building_modern_high_g1.bdae,placement-bank,496720,1509,node/instance bank; binary tables (TCID-style) unparsed
+building_modern_high_g2.bdae,placement-bank,699496,1757,node/instance bank; binary tables (TCID-style) unparsed
+building_modern_high_g3.bdae,placement-bank,415992,1565,node/instance bank; binary tables (TCID-style) unparsed
+building_modern_high_g4.bdae,other-blob,556608,1597,valid BRES + blob; no vertex grids; content not yet identified
+building_modern_high_g5.bdae,placement-bank,462712,1737,node/instance bank; binary tables (TCID-style) unparsed
+building_modern_high_g6.bdae,placement-bank,715120,1841,node/instance bank; binary tables (TCID-style) unparsed
+building_modern_low_a1.bdae,placement-bank,433848,1703,node/instance bank; binary tables (TCID-style) unparsed
+building_modern_low_a2.bdae,placement-bank,346848,1556,node/instance bank; binary tables (TCID-style) unparsed
+building_modern_low_b1.bdae,placement-bank,1136152,2322,node/instance bank; binary tables (TCID-style) unparsed
+building_modern_low_b2.bdae,placement-bank,287200,1659,node/instance bank; binary tables (TCID-style) unparsed
+building_modern_low_b3.bdae,placement-bank,221576,1357,node/instance bank; binary tables (TCID-style) unparsed
+building_modern_medium_a1.bdae,placement-bank,1296328,2696,node/instance bank; binary tables (TCID-style) unparsed
+building_modern_medium_a2.bdae,placement-bank,752584,1687,node/instance bank; binary tables (TCID-style) unparsed
+building_modern_medium_a3.bdae,placement-bank,603248,1593,node/instance bank; binary tables (TCID-style) unparsed
+building_modern_medium_a4.bdae,placement-bank,626576,1750,node/instance bank; binary tables (TCID-style) unparsed
+building_modern_medium_b1.bdae,placement-bank,491408,1755,node/instance bank; binary tables (TCID-style) unparsed
+building_modern_medium_b2.bdae,placement-bank,580896,1761,node/instance bank; binary tables (TCID-style) unparsed
+building_modern_medium_b3.bdae,placement-bank,949032,1898,node/instance bank; binary tables (TCID-style) unparsed
+building_modern_medium_b4.bdae,placement-bank,513784,1744,node/instance bank; binary tables (TCID-style) unparsed
+building_modern_medium_c1.bdae,other-blob,410888,1435,valid BRES + blob; no vertex grids; content not yet identified
+building_modern_medium_c2.bdae,placement-bank,215840,1101,node/instance bank; binary tables (TCID-style) unparsed
+building_modern_medium_c3.bdae,placement-bank,756992,1524,node/instance bank; binary tables (TCID-style) unparsed
+building_modern_medium_c4.bdae,placement-bank,441840,1520,node/instance bank; binary tables (TCID-style) unparsed
+building_modern_medium_d1.bdae,placement-bank,257296,1218,node/instance bank; binary tables (TCID-style) unparsed
+building_modern_medium_d2.bdae,placement-bank,1159624,2385,node/instance bank; binary tables (TCID-style) unparsed
+building_modern_medium_d3.bdae,placement-bank,591648,1787,node/instance bank; binary tables (TCID-style) unparsed
+building_modern_medium_d4.bdae,placement-bank,436112,1504,node/instance bank; binary tables (TCID-style) unparsed
+building_modern_medium_e2.bdae,placement-bank,685248,1921,node/instance bank; binary tables (TCID-style) unparsed
+building_modern_medium_e3.bdae,placement-bank,587712,1872,node/instance bank; binary tables (TCID-style) unparsed
+building_modern_medium_e4.bdae,placement-bank,555952,1844,node/instance bank; binary tables (TCID-style) unparsed
+building_modern_medium_f1.bdae,placement-bank,668992,1712,node/instance bank; binary tables (TCID-style) unparsed
+building_modern_medium_f2.bdae,placement-bank,1129928,2710,node/instance bank; binary tables (TCID-style) unparsed
+building_modern_medium_f3.bdae,placement-bank,419712,1692,node/instance bank; binary tables (TCID-style) unparsed
+building_modern_medium_f4.bdae,placement-bank,934736,2471,node/instance bank; binary tables (TCID-style) unparsed
+building_northsquare_tower_01.bdae,placement-bank,910248,2382,node/instance bank; binary tables (TCID-style) unparsed
+building_northsquare_tower_02.bdae,placement-bank,727368,2081,node/instance bank; binary tables (TCID-style) unparsed
+building_northsquare_tower_03.bdae,placement-bank,974024,2357,node/instance bank; binary tables (TCID-style) unparsed
+building_northsquare_tower_05.bdae,placement-bank,898856,2430,node/instance bank; binary tables (TCID-style) unparsed
+building_northsquare_tower_06.bdae,placement-bank,445152,1722,node/instance bank; binary tables (TCID-style) unparsed
+building_northsquare_tower_07.bdae,placement-bank,570296,1764,node/instance bank; binary tables (TCID-style) unparsed
+building_northsquare_tower_08.bdae,placement-bank,1080704,2700,node/instance bank; binary tables (TCID-style) unparsed
+building_nypd.bdae,placement-bank,269168,1614,node/instance bank; binary tables (TCID-style) unparsed
+building_oscorp.bdae,placement-bank,1132216,2554,node/instance bank; binary tables (TCID-style) unparsed
+building_overpassbuilding.bdae,placement-bank,559200,1730,node/instance bank; binary tables (TCID-style) unparsed
+building_parking_house.bdae,other-blob,52312,361,valid BRES + blob; no vertex grids; content not yet identified
+building_retro_high_a.bdae,placement-bank,511896,1868,node/instance bank; binary tables (TCID-style) unparsed
+building_retro_high_b.bdae,placement-bank,320992,1506,node/instance bank; binary tables (TCID-style) unparsed
+building_retro_high_b1.bdae,placement-bank,503152,1766,node/instance bank; binary tables (TCID-style) unparsed
+building_retro_high_b2.bdae,placement-bank,622208,1921,node/instance bank; binary tables (TCID-style) unparsed
+building_retro_high_b3.bdae,placement-bank,534136,1502,node/instance bank; binary tables (TCID-style) unparsed
+building_retro_high_d.bdae,placement-bank,592408,1863,node/instance bank; binary tables (TCID-style) unparsed
+building_retro_low_a1.bdae,placement-bank,1275256,2263,node/instance bank; binary tables (TCID-style) unparsed
+building_retro_low_a2.bdae,placement-bank,497864,1584,node/instance bank; binary tables (TCID-style) unparsed
+building_retro_low_a3.bdae,placement-bank,461248,1843,node/instance bank; binary tables (TCID-style) unparsed
+building_retro_low_b1.bdae,placement-bank,147872,1332,node/instance bank; binary tables (TCID-style) unparsed
+building_retro_low_b2.bdae,placement-bank,219032,1230,node/instance bank; binary tables (TCID-style) unparsed
+building_retro_low_b3.bdae,other-blob,327040,1325,valid BRES + blob; no vertex grids; content not yet identified
+building_retro_low_b4.bdae,placement-bank,174944,1321,node/instance bank; binary tables (TCID-style) unparsed
+building_retro_low_b5.bdae,placement-bank,237328,1315,node/instance bank; binary tables (TCID-style) unparsed
+building_retro_low_b6.bdae,placement-bank,334216,1386,node/instance bank; binary tables (TCID-style) unparsed
+building_retro_low_b7.bdae,placement-bank,186664,1358,node/instance bank; binary tables (TCID-style) unparsed
+building_retro_low_c1.bdae,placement-bank,370328,1473,node/instance bank; binary tables (TCID-style) unparsed
+building_retro_low_c2.bdae,placement-bank,141744,1350,node/instance bank; binary tables (TCID-style) unparsed
+building_retro_low_c3.bdae,placement-bank,227240,1322,node/instance bank; binary tables (TCID-style) unparsed
+building_retro_low_c4.bdae,placement-bank,380960,1456,node/instance bank; binary tables (TCID-style) unparsed
+building_retro_medium_a1.bdae,placement-bank,422456,1569,node/instance bank; binary tables (TCID-style) unparsed
+building_retro_medium_a2.bdae,placement-bank,663736,2171,node/instance bank; binary tables (TCID-style) unparsed
+building_retro_medium_b1.bdae,placement-bank,384696,1856,node/instance bank; binary tables (TCID-style) unparsed
+building_retro_medium_c2.bdae,placement-bank,450416,1584,node/instance bank; binary tables (TCID-style) unparsed
+building_southsquare_tower_01.bdae,placement-bank,711912,2688,node/instance bank; binary tables (TCID-style) unparsed
+building_southsquare_tower_03.bdae,placement-bank,1322784,2597,node/instance bank; binary tables (TCID-style) unparsed
+building_southsquare_tower_04.bdae,placement-bank,689128,2208,node/instance bank; binary tables (TCID-style) unparsed
+building_southsquare_tower_05.bdae,placement-bank,898016,2477,node/instance bank; binary tables (TCID-style) unparsed
+building_southsquare_tower_06.bdae,placement-bank,584984,1837,node/instance bank; binary tables (TCID-style) unparsed
+building_the_standard_hotel.bdae,placement-bank,399024,1432,node/instance bank; binary tables (TCID-style) unparsed
+building_theater.bdae,placement-bank,428696,1637,node/instance bank; binary tables (TCID-style) unparsed
+building_tickets.bdae,placement-bank,183760,1031,node/instance bank; binary tables (TCID-style) unparsed
+building_westyard_distribution_center.bdae,placement-bank,908800,2014,node/instance bank; binary tables (TCID-style) unparsed
+camera_boss_hammerhead_onhelicopter.bdae,other-blob,12640,79,valid BRES + blob; no vertex grids; content not yet identified
+camera_elctro_combat_float_rage_cutscene.bdae,placement-bank,16288,131,node/instance bank; binary tables (TCID-style) unparsed
+camera_fa_dash_to_elctro_01.bdae,placement-bank,73416,783,node/instance bank; binary tables (TCID-style) unparsed
+camera_fa_elctro_01.bdae,placement-bank,6200,32,node/instance bank; binary tables (TCID-style) unparsed
+camera_fa_elctro_02.bdae,placement-bank,9144,32,node/instance bank; binary tables (TCID-style) unparsed
+camera_fa_elctro_03.bdae,other-blob,10456,32,valid BRES + blob; no vertex grids; content not yet identified
+camera_fa_elctro_p2_1.bdae,placement-bank,9592,79,node/instance bank; binary tables (TCID-style) unparsed
+camera_fa_elctro_p2_2.bdae,placement-bank,5656,79,node/instance bank; binary tables (TCID-style) unparsed
+camera_fa_elctro_p2_3_lefthand.bdae,placement-bank,150848,1564,node/instance bank; binary tables (TCID-style) unparsed
+camera_fa_elctro_p2_3_righthand.bdae,placement-bank,6648,79,node/instance bank; binary tables (TCID-style) unparsed
+camera_fa_elctro_p2_4.bdae,other-blob,223832,1584,valid BRES + blob; no vertex grids; content not yet identified
+camera_fa_elctro_p2_5.bdae,placement-bank,7528,79,node/instance bank; binary tables (TCID-style) unparsed
+camera_fa_elctro_p2_5_fail.bdae,placement-bank,7352,79,node/instance bank; binary tables (TCID-style) unparsed
+camera_fa_elctro_p2_5_success.bdae,placement-bank,8528,79,node/instance bank; binary tables (TCID-style) unparsed
+camera_fa_elctro_p2_7.bdae,other-blob,292008,1584,valid BRES + blob; no vertex grids; content not yet identified
+camera_fa_elctro_p2_8.bdae,other-blob,232592,1487,valid BRES + blob; no vertex grids; content not yet identified
+camera_fa_elctro_p2_8_b.bdae,other-blob,364240,1487,valid BRES + blob; no vertex grids; content not yet identified
+camera_ground_fight_counter_back.bdae,other-blob,6184,30,valid BRES + blob; no vertex grids; content not yet identified
+camera_ground_fight_d7.bdae,other-blob,184128,1442,valid BRES + blob; no vertex grids; content not yet identified
+camera_ground_fight_f7.bdae,other-blob,177144,1454,valid BRES + blob; no vertex grids; content not yet identified
+camera_ground_fight_finishmove01_a2.bdae,other-blob,146392,1160,valid BRES + blob; no vertex grids; content not yet identified
+camera_swinging_basic.bdae,placement-bank,5312,49,node/instance bank; binary tables (TCID-style) unparsed
+centralpark_bench.bdae,placement-bank,30344,270,node/instance bank; binary tables (TCID-style) unparsed
+centralpark_fountain.bdae,placement-bank,1868032,841,node/instance bank; binary tables (TCID-style) unparsed
+centralpark_part_a.bdae,placement-bank,908792,2168,node/instance bank; binary tables (TCID-style) unparsed
+centralpark_part_b.bdae,placement-bank,587824,1428,node/instance bank; binary tables (TCID-style) unparsed
+centralpark_part_c.bdae,placement-bank,1324680,1887,node/instance bank; binary tables (TCID-style) unparsed
+centralpark_streetlamp.bdae,placement-bank,40256,254,node/instance bank; binary tables (TCID-style) unparsed
+centralpark_tree_01.bdae,placement-bank,203216,494,node/instance bank; binary tables (TCID-style) unparsed
+centralpark_tree_02.bdae,placement-bank,186800,494,node/instance bank; binary tables (TCID-style) unparsed
+centralpark_tree_03.bdae,placement-bank,171808,498,node/instance bank; binary tables (TCID-style) unparsed
+centralpark_tree_04.bdae,placement-bank,132232,497,node/instance bank; binary tables (TCID-style) unparsed
+character.bdae,other-header,2600,2880154496,size field mismatch — transform-encoded raw record (95 decoded twins in decoded_logic)
+character_lit.bdae,placement-bank,5448,133,node/instance bank; binary tables (TCID-style) unparsed
+character_lit_cel.bdae,placement-bank,5112,125,node/instance bank; binary tables (TCID-style) unparsed
+character_lit_cel_rim.bdae,placement-bank,5392,133,node/instance bank; binary tables (TCID-style) unparsed
+character_lit_cel_spec.bdae,placement-bank,5368,132,node/instance bank; binary tables (TCID-style) unparsed
+character_lit_nm.bdae,placement-bank,9552,299,node/instance bank; binary tables (TCID-style) unparsed
+character_lit_nm_cel.bdae,placement-bank,7952,244,node/instance bank; binary tables (TCID-style) unparsed
+character_lit_nm_cel_rim.bdae,placement-bank,8248,253,node/instance bank; binary tables (TCID-style) unparsed
+character_lit_nm_fx.bdae,placement-bank,11416,369,node/instance bank; binary tables (TCID-style) unparsed
+character_lit_spec.bdae,other-header,3352,2880154602,size field mismatch — transform-encoded raw record (95 decoded twins in decoded_logic)
+chd_blit.bdae,other-header,1576,2880154557,size field mismatch — transform-encoded raw record (95 decoded twins in decoded_logic)
+chd_colored.bdae,other-header,1112,2880154535,size field mismatch — transform-encoded raw record (95 decoded twins in decoded_logic)
+chd_radialblur.bdae,other-header,1824,2880154551,size field mismatch — transform-encoded raw record (95 decoded twins in decoded_logic)
+chd_skybox.bdae,other-header,2560,2880154607,size field mismatch — transform-encoded raw record (95 decoded twins in decoded_logic)
+col_001.bdae,placement-bank,528040,232,node/instance bank; binary tables (TCID-style) unparsed
+collide_invisible_box.bdae,other-blob,11832,122,valid BRES + blob; no vertex grids; content not yet identified
+collide_invisible_wall.bdae,other-blob,18264,222,valid BRES + blob; no vertex grids; content not yet identified
+columbus_circle_01.bdae,placement-bank,1979944,1503,node/instance bank; binary tables (TCID-style) unparsed
+columbus_circle_02.bdae,placement-bank,1937176,1392,node/instance bank; binary tables (TCID-style) unparsed
+combat_machine_explosive_b.bdae,placement-bank,41848,390,node/instance bank; binary tables (TCID-style) unparsed
+compose.bdae,other-header,2456,2880154497,size field mismatch — transform-encoded raw record (95 decoded twins in decoded_logic)
+cop_fm_white_thin_mesh.bdae,placement-bank,59560,280,node/instance bank; binary tables (TCID-style) unparsed
+cop_m_black_fat_mesh.bdae,placement-bank,55392,283,node/instance bank; binary tables (TCID-style) unparsed
+cop_m_black_thin_mesh.bdae,placement-bank,55232,280,node/instance bank; binary tables (TCID-style) unparsed
+cop_m_white_thin_mesh.bdae,placement-bank,54704,283,node/instance bank; binary tables (TCID-style) unparsed
+cutscene_plunder_oscorp.bdae,placement-bank,2069016,7293,node/instance bank; binary tables (TCID-style) unparsed
+cutscene_quest_jammer.bdae,placement-bank,4054632,8812,node/instance bank; binary tables (TCID-style) unparsed
+cutscene_story_01_mission_01_to_02.bdae,other-blob,1579968,2409,valid BRES + blob; no vertex grids; content not yet identified
+dialogue_icon.bdae,other-blob,12784,44,valid BRES + blob; no vertex grids; content not yet identified
+dof.bdae,other-header,2368,2880154509,size field mismatch — transform-encoded raw record (95 decoded twins in decoded_logic)
+dot3.bdae,placement-bank,6736,98,node/instance bank; binary tables (TCID-style) unparsed
+eddiebrock_mesh.bdae,placement-bank,88008,229,node/instance bank; binary tables (TCID-style) unparsed
+electro_phase2_electric_wave.bdae,placement-bank,24288,127,node/instance bank; binary tables (TCID-style) unparsed
+emey_rocket_idle.bdae,placement-bank,9728,39,node/instance bank; binary tables (TCID-style) unparsed
+enemy_alert_icon.bdae,other-blob,7872,44,valid BRES + blob; no vertex grids; content not yet identified
+enemy_american_baseball_ball_bat_02_alternate_01_mesh.bdae,placement-bank,114872,372,node/instance bank; binary tables (TCID-style) unparsed
+enemy_american_baseball_ball_bat_02_alternate_02_mesh.bdae,placement-bank,108624,378,node/instance bank; binary tables (TCID-style) unparsed
+enemy_american_baseball_ball_bat_02_mesh.bdae,placement-bank,136464,343,node/instance bank; binary tables (TCID-style) unparsed
+enemy_american_baseball_bat_01_alternate_01_mesh.bdae,placement-bank,111608,379,node/instance bank; binary tables (TCID-style) unparsed
+enemy_american_baseball_bat_01_mesh.bdae,placement-bank,120720,359,node/instance bank; binary tables (TCID-style) unparsed
+enemy_american_electric_baton_alternate_01_mesh.bdae,placement-bank,115096,383,node/instance bank; binary tables (TCID-style) unparsed
+enemy_american_electric_baton_alternate_02_mesh.bdae,placement-bank,201832,421,node/instance bank; binary tables (TCID-style) unparsed
+enemy_american_electric_baton_mesh.bdae,placement-bank,119032,375,node/instance bank; binary tables (TCID-style) unparsed
+enemy_american_fist_alternate_01_mesh.bdae,placement-bank,200608,531,node/instance bank; binary tables (TCID-style) unparsed
+enemy_american_fist_alternate_02_mesh.bdae,placement-bank,198384,531,node/instance bank; binary tables (TCID-style) unparsed
+enemy_american_fist_mesh.bdae,placement-bank,201416,536,node/instance bank; binary tables (TCID-style) unparsed
+enemy_maggia_baseball_bat_mesh.bdae,placement-bank,93832,341,node/instance bank; binary tables (TCID-style) unparsed
+enemy_maggia_fist_mesh.bdae,placement-bank,111016,325,node/instance bank; binary tables (TCID-style) unparsed
+enemy_maggia_handgun_mesh.bdae,placement-bank,178256,397,node/instance bank; binary tables (TCID-style) unparsed
+enemy_maggia_shotgun_mesh.bdae,placement-bank,103608,330,node/instance bank; binary tables (TCID-style) unparsed
+enemy_maggia_sniper_front_mesh.bdae,placement-bank,186712,387,node/instance bank; binary tables (TCID-style) unparsed
+enemy_oscorp_flyingmachine_01_baoza.bdae,placement-bank,422992,394,node/instance bank; binary tables (TCID-style) unparsed
+enemy_oscorp_flyingmachine_01_mesh.bdae,placement-bank,316296,361,node/instance bank; binary tables (TCID-style) unparsed
+enemy_oscorp_flyingmachine_02_anim.bdae,placement-bank,499856,594,node/instance bank; binary tables (TCID-style) unparsed
+enemy_oscorp_riot_baton_mesh.bdae,placement-bank,126080,359,node/instance bank; binary tables (TCID-style) unparsed
+enemy_oscorp_shield_mesh.bdae,placement-bank,125648,382,node/instance bank; binary tables (TCID-style) unparsed
+enemy_oscorp_tasergun_mesh.bdae,placement-bank,205880,458,node/instance bank; binary tables (TCID-style) unparsed
+enemy_russians_bat_01_mesh.bdae,placement-bank,97008,343,node/instance bank; binary tables (TCID-style) unparsed
+enemy_russians_batonlyblock_mesh.bdae,placement-bank,98088,375,node/instance bank; binary tables (TCID-style) unparsed
+enemy_russians_fist_01_alternate_01_mesh.bdae,placement-bank,92048,310,node/instance bank; binary tables (TCID-style) unparsed
+enemy_russians_fist_01_alternate_02_mesh.bdae,placement-bank,92048,310,node/instance bank; binary tables (TCID-style) unparsed
+enemy_russians_fist_01_alternate_03_mesh.bdae,placement-bank,86856,310,node/instance bank; binary tables (TCID-style) unparsed
+enemy_russians_fist_01_alternate_04_mesh.bdae,placement-bank,93528,310,node/instance bank; binary tables (TCID-style) unparsed
+enemy_russians_fist_01_mesh.bdae,placement-bank,93416,322,node/instance bank; binary tables (TCID-style) unparsed
+enemy_russians_fist_02_alternate_01_mesh.bdae,placement-bank,201120,370,node/instance bank; binary tables (TCID-style) unparsed
+enemy_russians_fist_02_alternate_02_mesh.bdae,placement-bank,203752,364,node/instance bank; binary tables (TCID-style) unparsed
+enemy_russians_fist_02_alternate_03_mesh.bdae,placement-bank,200816,364,node/instance bank; binary tables (TCID-style) unparsed
+enemy_russians_giant_mesh.bdae,placement-bank,76928,302,node/instance bank; binary tables (TCID-style) unparsed
+enemy_russians_knife_alternate_01_mesh.bdae,placement-bank,165776,390,node/instance bank; binary tables (TCID-style) unparsed
+enemy_russians_knife_alternate_02_mesh.bdae,placement-bank,171472,383,node/instance bank; binary tables (TCID-style) unparsed
+enemy_russians_knife_alternate_03_mesh.bdae,placement-bank,165456,383,node/instance bank; binary tables (TCID-style) unparsed
+enemy_russians_knife_mesh.bdae,placement-bank,96672,345,node/instance bank; binary tables (TCID-style) unparsed
+enemy_russians_rocketlauncher_01_mesh.bdae,placement-bank,111560,285,node/instance bank; binary tables (TCID-style) unparsed
+fashion_fm_white_thin_01_mesh.bdae,placement-bank,56328,222,node/instance bank; binary tables (TCID-style) unparsed
+fashion_fm_white_thin_02_mesh.bdae,placement-bank,57176,206,node/instance bank; binary tables (TCID-style) unparsed
+fashion_fm_white_thin_03_mesh.bdae,placement-bank,58464,206,node/instance bank; binary tables (TCID-style) unparsed
+fashion_fm_white_thin_04_mesh.bdae,placement-bank,89928,202,node/instance bank; binary tables (TCID-style) unparsed
+fashion_m_white_thin_02_mesh.bdae,placement-bank,73120,306,node/instance bank; binary tables (TCID-style) unparsed
+fashion_m_white_thin_03_mesh.bdae,placement-bank,63904,247,node/instance bank; binary tables (TCID-style) unparsed
+fashion_m_white_thin_camera_01_mesh.bdae,placement-bank,62856,335,node/instance bank; binary tables (TCID-style) unparsed
+filter.bdae,other-header,2592,2880154526,size field mismatch — transform-encoded raw record (95 decoded twins in decoded_logic)
+fireman_m_white_thin_02_mesh.bdae,placement-bank,56616,157,node/instance bank; binary tables (TCID-style) unparsed
+fx_sihouette_transparent.bdae,other-header,2240,2880154509,size field mismatch — transform-encoded raw record (95 decoded twins in decoded_logic)
+gameswf_effects.bdae,placement-bank,26952,579,node/instance bank; binary tables (TCID-style) unparsed
+gauss_5x5_faked.bdae,other-header,1744,2880154546,size field mismatch — transform-encoded raw record (95 decoded twins in decoded_logic)
+greenbelt_bush_long.bdae,placement-bank,49776,297,node/instance bank; binary tables (TCID-style) unparsed
+greenbelt_bush_medium.bdae,placement-bank,50312,297,node/instance bank; binary tables (TCID-style) unparsed
+greenbelt_bush_short.bdae,placement-bank,49096,297,node/instance bank; binary tables (TCID-style) unparsed
+greenbelt_long_01.bdae,placement-bank,50024,616,node/instance bank; binary tables (TCID-style) unparsed
+greenbelt_short_01.bdae,placement-bank,42192,603,node/instance bank; binary tables (TCID-style) unparsed
+greenbelt_short_02.bdae,placement-bank,44808,602,node/instance bank; binary tables (TCID-style) unparsed
+ground_fight_enemy_sealed.bdae,placement-bank,54128,349,node/instance bank; binary tables (TCID-style) unparsed
+ground_fight_skill_attact_range2_e5_iron.bdae,placement-bank,82056,865,node/instance bank; binary tables (TCID-style) unparsed
+ground_fight_skill_attact_range2_e5_milesmorales.bdae,placement-bank,78704,811,node/instance bank; binary tables (TCID-style) unparsed
+ground_fight_skill_attact_range2_e5_modenscarlet.bdae,placement-bank,82184,868,node/instance bank; binary tables (TCID-style) unparsed
+ground_fight_skill_attact_range2_e5_symbiote.bdae,placement-bank,82072,865,node/instance bank; binary tables (TCID-style) unparsed
+ground_fight_skill_attact_range2_e7.bdae,placement-bank,74920,478,node/instance bank; binary tables (TCID-style) unparsed
+handrail_01.bdae,placement-bank,672184,501,node/instance bank; binary tables (TCID-style) unparsed
+handrail_02.bdae,placement-bank,736272,501,node/instance bank; binary tables (TCID-style) unparsed
+handrail_03.bdae,placement-bank,888808,501,node/instance bank; binary tables (TCID-style) unparsed
+handrail_04.bdae,placement-bank,789672,501,node/instance bank; binary tables (TCID-style) unparsed
+handrail_05.bdae,placement-bank,505944,501,node/instance bank; binary tables (TCID-style) unparsed
+handrail_06.bdae,placement-bank,989296,501,node/instance bank; binary tables (TCID-style) unparsed
+handrail_07.bdae,placement-bank,742568,501,node/instance bank; binary tables (TCID-style) unparsed
+handrail_08.bdae,placement-bank,788032,501,node/instance bank; binary tables (TCID-style) unparsed
+handrail_09.bdae,placement-bank,584040,501,node/instance bank; binary tables (TCID-style) unparsed
+invisualwall_halfball.bdae,placement-bank,19768,176,node/instance bank; binary tables (TCID-style) unparsed
+invisualwall_octagon.bdae,placement-bank,21488,253,node/instance bank; binary tables (TCID-style) unparsed
+invisualwall_square.bdae,placement-bank,19368,256,node/instance bank; binary tables (TCID-style) unparsed
+irradiance.bdae,other-header,1856,2880154556,size field mismatch — transform-encoded raw record (95 decoded twins in decoded_logic)
+jie_dian.bdae,other-blob,11400,123,valid BRES + blob; no vertex grids; content not yet identified
+jie_dian_anim.bdae,other-header,1048,2880154535,size field mismatch — transform-encoded raw record (95 decoded twins in decoded_logic)
+kraven_chase_lockon.bdae,placement-bank,17232,175,node/instance bank; binary tables (TCID-style) unparsed
+landscape_far_01.bdae,placement-bank,27152,161,node/instance bank; binary tables (TCID-style) unparsed
+landscape_far_02.bdae,placement-bank,14344,114,node/instance bank; binary tables (TCID-style) unparsed
+level_01_materials.bdae,other-header,2998747,459974484,size field mismatch — transform-encoded raw record (95 decoded twins in decoded_logic)
+lightmap.bdae,other-header,1344,2880154555,size field mismatch — transform-encoded raw record (95 decoded twins in decoded_logic)
+lightmap_2-sided.bdae,other-header,1344,2880154555,size field mismatch — transform-encoded raw record (95 decoded twins in decoded_logic)
+lightmap_alphatest.bdae,other-header,1424,2880154553,size field mismatch — transform-encoded raw record (95 decoded twins in decoded_logic)
+lightmap_alphatest_no_shadowmap.bdae,other-header,1480,2880154559,size field mismatch — transform-encoded raw record (95 decoded twins in decoded_logic)
+lightmap_alphatest_vertexanim.bdae,other-header,1496,2880154559,size field mismatch — transform-encoded raw record (95 decoded twins in decoded_logic)
+lightmap_env.bdae,other-header,1560,2880154557,size field mismatch — transform-encoded raw record (95 decoded twins in decoded_logic)
+lightmap_env_alphamap.bdae,other-header,1744,2880154545,size field mismatch — transform-encoded raw record (95 decoded twins in decoded_logic)
+lightmap_env_alphamap_no_shadowmap.bdae,other-header,1832,2880154549,size field mismatch — transform-encoded raw record (95 decoded twins in decoded_logic)
+lightmap_env_no_shadowmap.bdae,other-header,1648,2880154545,size field mismatch — transform-encoded raw record (95 decoded twins in decoded_logic)
+lightmap_env_spec.bdae,other-header,1648,2880154545,size field mismatch — transform-encoded raw record (95 decoded twins in decoded_logic)
+lightmap_env_spec_alphamap.bdae,other-header,1840,2880154549,size field mismatch — transform-encoded raw record (95 decoded twins in decoded_logic)
+lightmap_env_spec_alphamap_no_shadowmap.bdae,other-header,1920,2880154505,size field mismatch — transform-encoded raw record (95 decoded twins in decoded_logic)
+lightmap_env_spec_no_shadowmap.bdae,other-header,1736,2880154549,size field mismatch — transform-encoded raw record (95 decoded twins in decoded_logic)
+lightmap_env_transparent.bdae,other-header,1632,2880154547,size field mismatch — transform-encoded raw record (95 decoded twins in decoded_logic)
+lightmap_env_transparent_alphamap.bdae,other-header,1816,2880154551,size field mismatch — transform-encoded raw record (95 decoded twins in decoded_logic)
+lightmap_layered.bdae,other-header,1696,2880154547,size field mismatch — transform-encoded raw record (95 decoded twins in decoded_logic)
+lightmap_layered_bright.bdae,other-header,2352,2880154498,size field mismatch — transform-encoded raw record (95 decoded twins in decoded_logic)
+lightmap_layered_no_shadowmap.bdae,other-header,1752,2880154545,size field mismatch — transform-encoded raw record (95 decoded twins in decoded_logic)
+lightmap_layered_spec.bdae,other-header,1784,2880154551,size field mismatch — transform-encoded raw record (95 decoded twins in decoded_logic)
+lightmap_layered_spec_no_shadowmap.bdae,other-header,1840,2880154549,size field mismatch — transform-encoded raw record (95 decoded twins in decoded_logic)
+lightmap_no_shadowmap.bdae,other-header,1408,2880154553,size field mismatch — transform-encoded raw record (95 decoded twins in decoded_logic)
+lightmap_spec.bdae,other-header,1448,2880154559,size field mismatch — transform-encoded raw record (95 decoded twins in decoded_logic)
+lightmap_spec_no_shadowmap.bdae,other-header,1528,2880154547,size field mismatch — transform-encoded raw record (95 decoded twins in decoded_logic)
+lightmap_transparent.bdae,other-header,1424,2880154553,size field mismatch — transform-encoded raw record (95 decoded twins in decoded_logic)
+lightmap_transparent_no_shadowmap.bdae,other-header,1480,2880154559,size field mismatch — transform-encoded raw record (95 decoded twins in decoded_logic)
+lightmap_transparent_singlesided.bdae,other-header,1448,2880154553,size field mismatch — transform-encoded raw record (95 decoded twins in decoded_logic)
+lightmap_transparent_vertexanim.bdae,other-header,1456,2880154553,size field mismatch — transform-encoded raw record (95 decoded twins in decoded_logic)
+lightmap_waterfx.bdae,other-header,2016,2880154506,size field mismatch — transform-encoded raw record (95 decoded twins in decoded_logic)
+limitzone_eletric.bdae,placement-bank,30328,347,node/instance bank; binary tables (TCID-style) unparsed
+limitzone_eletric_02.bdae,placement-bank,19568,232,node/instance bank; binary tables (TCID-style) unparsed
+lod_00_prop_avenue_tree.bdae,placement-bank,31848,398,node/instance bank; binary tables (TCID-style) unparsed
+mask_velmap.bdae,other-header,1344,2880154555,size field mismatch — transform-encoded raw record (95 decoded twins in decoded_logic)
+mc.bdae,placement-bank,107208,186,node/instance bank; binary tables (TCID-style) unparsed
+nano_structure.bdae,placement-bank,34176,435,node/instance bank; binary tables (TCID-style) unparsed
+npc_donald_menken_mesh.bdae,placement-bank,56208,162,node/instance bank; binary tables (TCID-style) unparsed
+npc_fm_scientists_black.bdae,placement-bank,114128,194,node/instance bank; binary tables (TCID-style) unparsed
+npc_fm_scientists_black_mesh.bdae,placement-bank,61368,163,node/instance bank; binary tables (TCID-style) unparsed
+npc_fm_scientists_mesh.bdae,placement-bank,61280,163,node/instance bank; binary tables (TCID-style) unparsed
+npc_m_scientists_mesh.bdae,placement-bank,90648,224,node/instance bank; binary tables (TCID-style) unparsed
+npc_oscorp_shield_mesh.bdae,placement-bank,80776,313,node/instance bank; binary tables (TCID-style) unparsed
+object_block_01.bdae,placement-bank,145984,581,node/instance bank; binary tables (TCID-style) unparsed
+object_boomerang_mesh.bdae,placement-bank,27680,224,node/instance bank; binary tables (TCID-style) unparsed
+object_box.bdae,placement-bank,55464,232,node/instance bank; binary tables (TCID-style) unparsed
+object_box_anim.bdae,placement-bank,24720,93,node/instance bank; binary tables (TCID-style) unparsed
+object_box_idle.bdae,placement-bank,4952,59,node/instance bank; binary tables (TCID-style) unparsed
+object_box_mesh.bdae,placement-bank,81936,382,node/instance bank; binary tables (TCID-style) unparsed
+object_building_northsquare_tower_01_01.bdae,placement-bank,10952,156,node/instance bank; binary tables (TCID-style) unparsed
+object_building_northsquare_tower_02_01.bdae,placement-bank,21280,267,node/instance bank; binary tables (TCID-style) unparsed
+object_building_northsquare_tower_03_01.bdae,placement-bank,9088,120,node/instance bank; binary tables (TCID-style) unparsed
+object_building_northsquare_tower_03_02.bdae,placement-bank,19160,258,node/instance bank; binary tables (TCID-style) unparsed
+object_building_northsquare_tower_05_01.bdae,placement-bank,15416,161,node/instance bank; binary tables (TCID-style) unparsed
+object_building_northsquare_tower_05_02.bdae,placement-bank,11984,167,node/instance bank; binary tables (TCID-style) unparsed
+object_building_northsquare_tower_07_02.bdae,placement-bank,12288,187,node/instance bank; binary tables (TCID-style) unparsed
+object_building_northsquare_tower_07_03.bdae,placement-bank,15504,233,node/instance bank; binary tables (TCID-style) unparsed
+object_building_northsquare_tower_07_04.bdae,placement-bank,17776,241,node/instance bank; binary tables (TCID-style) unparsed
+object_building_northsquare_tower_08_01.bdae,placement-bank,14776,175,node/instance bank; binary tables (TCID-style) unparsed
+object_building_retro_high_d_02.bdae,placement-bank,21112,281,node/instance bank; binary tables (TCID-style) unparsed
+object_building_retro_high_d_03.bdae,placement-bank,10672,169,node/instance bank; binary tables (TCID-style) unparsed
+object_building_southsquare_tower_01_01.bdae,placement-bank,21032,266,node/instance bank; binary tables (TCID-style) unparsed
+object_building_southsquare_tower_03_02.bdae,placement-bank,9136,150,node/instance bank; binary tables (TCID-style) unparsed
+object_building_southsquare_tower_03_03.bdae,placement-bank,14000,209,node/instance bank; binary tables (TCID-style) unparsed
+object_building_southsquare_tower_04_01.bdae,placement-bank,30328,187,node/instance bank; binary tables (TCID-style) unparsed
+object_building_southsquare_tower_06_01.bdae,placement-bank,11592,175,node/instance bank; binary tables (TCID-style) unparsed
+object_bullet.bdae,placement-bank,15400,159,node/instance bank; binary tables (TCID-style) unparsed
+object_console.bdae,placement-bank,54184,157,node/instance bank; binary tables (TCID-style) unparsed
+object_container_01.bdae,placement-bank,19112,167,node/instance bank; binary tables (TCID-style) unparsed
+object_cranes.bdae,placement-bank,129720,410,node/instance bank; binary tables (TCID-style) unparsed
+object_dailybugle_01.bdae,other-header,3920,2880154516,size field mismatch — transform-encoded raw record (95 decoded twins in decoded_logic)
+object_greengoblin_halo.bdae,placement-bank,106824,469,node/instance bank; binary tables (TCID-style) unparsed
+object_greengoblin_halo_goal.bdae,placement-bank,189784,735,node/instance bank; binary tables (TCID-style) unparsed
+object_haloring.bdae,placement-bank,10992,140,node/instance bank; binary tables (TCID-style) unparsed
+object_harddisk.bdae,placement-bank,13256,158,node/instance bank; binary tables (TCID-style) unparsed
+object_helicopter_aleksei_anim.bdae,placement-bank,781480,458,node/instance bank; binary tables (TCID-style) unparsed
+object_helicopter_aleksei_mesh.bdae,placement-bank,149440,490,node/instance bank; binary tables (TCID-style) unparsed
+object_helicopter_anim.bdae,other-blob,462136,93,valid BRES + blob; no vertex grids; content not yet identified
+object_helicopter_mesh.bdae,placement-bank,112904,350,node/instance bank; binary tables (TCID-style) unparsed
+object_helicopter_stop.bdae,placement-bank,135144,291,node/instance bank; binary tables (TCID-style) unparsed
+object_jammer.bdae,placement-bank,92120,194,node/instance bank; binary tables (TCID-style) unparsed
+object_jammer_anim.bdae,other-header,2568,2880154549,size field mismatch — transform-encoded raw record (95 decoded twins in decoded_logic)
+object_jammer_goblin_anim.bdae,placement-bank,5592,33,node/instance bank; binary tables (TCID-style) unparsed
+object_jammer_goblin_mesh.bdae,placement-bank,114144,97,node/instance bank; binary tables (TCID-style) unparsed
+object_jammer_oscorp.bdae,placement-bank,41352,195,node/instance bank; binary tables (TCID-style) unparsed
+object_mainline_ui.bdae,placement-bank,11560,155,node/instance bank; binary tables (TCID-style) unparsed
+object_modern_high_b1_01.bdae,placement-bank,28056,322,node/instance bank; binary tables (TCID-style) unparsed
+object_northsquare_tower_01.bdae,placement-bank,6168,51,node/instance bank; binary tables (TCID-style) unparsed
+object_oscorp.bdae,placement-bank,122584,233,node/instance bank; binary tables (TCID-style) unparsed
+object_paper.bdae,placement-bank,9192,60,node/instance bank; binary tables (TCID-style) unparsed
+object_prop_roadblock_01.bdae,placement-bank,24176,161,node/instance bank; binary tables (TCID-style) unparsed
+object_prop_timeboom.bdae,placement-bank,54056,232,node/instance bank; binary tables (TCID-style) unparsed
+object_pumpkin_bomb.bdae,placement-bank,23168,159,node/instance bank; binary tables (TCID-style) unparsed
+object_rocket.bdae,placement-bank,10104,45,node/instance bank; binary tables (TCID-style) unparsed
+object_southsquare_tower_03.bdae,placement-bank,12064,126,node/instance bank; binary tables (TCID-style) unparsed
+object_southsquare_tower_05.bdae,placement-bank,28832,348,node/instance bank; binary tables (TCID-style) unparsed
+object_southsquare_tower_06.bdae,placement-bank,24712,175,node/instance bank; binary tables (TCID-style) unparsed
+object_targetminor0.bdae,other-header,3896,2880154500,size field mismatch — transform-encoded raw record (95 decoded twins in decoded_logic)
+object_targetminor1.bdae,other-header,3896,2880154500,size field mismatch — transform-encoded raw record (95 decoded twins in decoded_logic)
+object_targetminor11.bdae,other-header,3904,2880154500,size field mismatch — transform-encoded raw record (95 decoded twins in decoded_logic)
+object_targetminor13.bdae,other-header,3904,2880154500,size field mismatch — transform-encoded raw record (95 decoded twins in decoded_logic)
+object_targetminor3.bdae,other-header,3896,2880154500,size field mismatch — transform-encoded raw record (95 decoded twins in decoded_logic)
+object_targetminor31.bdae,other-header,3904,2880154500,size field mismatch — transform-encoded raw record (95 decoded twins in decoded_logic)
+object_targetminor4.bdae,other-header,3896,2880154500,size field mismatch — transform-encoded raw record (95 decoded twins in decoded_logic)
+object_transformer_mission.bdae,placement-bank,94536,359,node/instance bank; binary tables (TCID-style) unparsed
+object_trilight_parallel.bdae,placement-bank,16920,246,node/instance bank; binary tables (TCID-style) unparsed
+object_trilight_single.bdae,placement-bank,10680,174,node/instance bank; binary tables (TCID-style) unparsed
+park_highline.bdae,placement-bank,310424,185,node/instance bank; binary tables (TCID-style) unparsed
+park_highline00.bdae,placement-bank,612024,1805,node/instance bank; binary tables (TCID-style) unparsed
+park_highline01.bdae,placement-bank,302352,1386,node/instance bank; binary tables (TCID-style) unparsed
+park_highline02.bdae,placement-bank,306160,1608,node/instance bank; binary tables (TCID-style) unparsed
+park_highline03.bdae,placement-bank,962864,1593,node/instance bank; binary tables (TCID-style) unparsed
+park_highline04.bdae,placement-bank,366408,1592,node/instance bank; binary tables (TCID-style) unparsed
+park_highline05.bdae,placement-bank,243616,1386,node/instance bank; binary tables (TCID-style) unparsed
+park_highline06.bdae,placement-bank,409720,1518,node/instance bank; binary tables (TCID-style) unparsed
+particle.bdae,other-header,3208,2880154599,size field mismatch — transform-encoded raw record (95 decoded twins in decoded_logic)
+pfx_motionblur.bdae,other-header,1568,2880154557,size field mismatch — transform-encoded raw record (95 decoded twins in decoded_logic)
+pfx_twisted.bdae,placement-bank,4408,91,node/instance bank; binary tables (TCID-style) unparsed
+pigeon_02_anim.bdae,other-blob,341304,1364,valid BRES + blob; no vertex grids; content not yet identified
+pigeon_02_mesh.bdae,placement-bank,92008,575,node/instance bank; binary tables (TCID-style) unparsed
+prop_avenue_tree.bdae,placement-bank,109816,500,node/instance bank; binary tables (TCID-style) unparsed
+prop_banner_daily.bdae,placement-bank,21728,264,node/instance bank; binary tables (TCID-style) unparsed
+prop_banner_fisk.bdae,placement-bank,12416,158,node/instance bank; binary tables (TCID-style) unparsed
+prop_banner_oscorp.bdae,placement-bank,21736,264,node/instance bank; binary tables (TCID-style) unparsed
+prop_banner_usa.bdae,placement-bank,21152,264,node/instance bank; binary tables (TCID-style) unparsed
+prop_barriers.bdae,placement-bank,34344,262,node/instance bank; binary tables (TCID-style) unparsed
+prop_bench_01.bdae,other-blob,37096,266,valid BRES + blob; no vertex grids; content not yet identified
+prop_billboard_01.bdae,placement-bank,45480,486,node/instance bank; binary tables (TCID-style) unparsed
+prop_billboard_01_02.bdae,placement-bank,45560,486,node/instance bank; binary tables (TCID-style) unparsed
+prop_billboard_01_03.bdae,placement-bank,45560,486,node/instance bank; binary tables (TCID-style) unparsed
+prop_billboard_01_04.bdae,placement-bank,45560,486,node/instance bank; binary tables (TCID-style) unparsed
+prop_billboard_01_05.bdae,placement-bank,45560,486,node/instance bank; binary tables (TCID-style) unparsed
+prop_billboard_01_06.bdae,placement-bank,45568,486,node/instance bank; binary tables (TCID-style) unparsed
+prop_billboard_01_07.bdae,placement-bank,45560,486,node/instance bank; binary tables (TCID-style) unparsed
+prop_billboard_01_08.bdae,placement-bank,45560,486,node/instance bank; binary tables (TCID-style) unparsed
+prop_billboard_02.bdae,placement-bank,45656,486,node/instance bank; binary tables (TCID-style) unparsed
+prop_billboard_02_02.bdae,placement-bank,45736,486,node/instance bank; binary tables (TCID-style) unparsed
+prop_billboard_02_03.bdae,placement-bank,45736,486,node/instance bank; binary tables (TCID-style) unparsed
+prop_billboard_02_04.bdae,placement-bank,45736,486,node/instance bank; binary tables (TCID-style) unparsed
+prop_billboard_02_05.bdae,placement-bank,45736,486,node/instance bank; binary tables (TCID-style) unparsed
+prop_billboard_02_06.bdae,placement-bank,45736,486,node/instance bank; binary tables (TCID-style) unparsed
+prop_billboard_02_07.bdae,placement-bank,45736,486,node/instance bank; binary tables (TCID-style) unparsed
+prop_billboard_02_08.bdae,placement-bank,45736,486,node/instance bank; binary tables (TCID-style) unparsed
+prop_billboard_02_09.bdae,placement-bank,45736,486,node/instance bank; binary tables (TCID-style) unparsed
+prop_billboard_03.bdae,other-blob,37296,486,valid BRES + blob; no vertex grids; content not yet identified
+prop_billboard_03_01.bdae,other-blob,37376,486,valid BRES + blob; no vertex grids; content not yet identified
+prop_billboard_03_02.bdae,other-blob,37376,486,valid BRES + blob; no vertex grids; content not yet identified
+prop_billboard_03_03.bdae,other-blob,37376,486,valid BRES + blob; no vertex grids; content not yet identified
+prop_billboard_03_04.bdae,other-blob,37376,486,valid BRES + blob; no vertex grids; content not yet identified
+prop_billboard_04_01.bdae,other-blob,37384,486,valid BRES + blob; no vertex grids; content not yet identified
+prop_billboard_04_02.bdae,placement-bank,37384,486,node/instance bank; binary tables (TCID-style) unparsed
+prop_billboard_04_03.bdae,placement-bank,40744,486,node/instance bank; binary tables (TCID-style) unparsed
+prop_billboard_04_04.bdae,placement-bank,37384,486,node/instance bank; binary tables (TCID-style) unparsed
+prop_billboard_07.bdae,placement-bank,49360,489,node/instance bank; binary tables (TCID-style) unparsed
+prop_board_01.bdae,placement-bank,28104,260,node/instance bank; binary tables (TCID-style) unparsed
+prop_boat.bdae,placement-bank,120496,316,node/instance bank; binary tables (TCID-style) unparsed
+prop_bounce.bdae,placement-bank,31248,383,node/instance bank; binary tables (TCID-style) unparsed
+prop_boxes.bdae,placement-bank,38656,266,node/instance bank; binary tables (TCID-style) unparsed
+prop_busstop_01.bdae,other-blob,76560,378,valid BRES + blob; no vertex grids; content not yet identified
+prop_canopy01_01.bdae,placement-bank,21840,262,node/instance bank; binary tables (TCID-style) unparsed
+prop_canopy01_02.bdae,placement-bank,21840,262,node/instance bank; binary tables (TCID-style) unparsed
+prop_canopy02_01.bdae,placement-bank,25208,262,node/instance bank; binary tables (TCID-style) unparsed
+prop_canopy02_02.bdae,placement-bank,22904,262,node/instance bank; binary tables (TCID-style) unparsed
+prop_canopy03_01.bdae,placement-bank,56488,262,node/instance bank; binary tables (TCID-style) unparsed
+prop_canopy03_02.bdae,placement-bank,56488,262,node/instance bank; binary tables (TCID-style) unparsed
+prop_container_01.bdae,placement-bank,22952,196,node/instance bank; binary tables (TCID-style) unparsed
+prop_container_02.bdae,placement-bank,30208,270,node/instance bank; binary tables (TCID-style) unparsed
+prop_container_03.bdae,placement-bank,30232,270,node/instance bank; binary tables (TCID-style) unparsed
+prop_container_04.bdae,placement-bank,30232,270,node/instance bank; binary tables (TCID-style) unparsed
+prop_container_boss.bdae,placement-bank,122920,370,node/instance bank; binary tables (TCID-style) unparsed
+prop_dailybugle_01.bdae,placement-bank,361792,617,node/instance bank; binary tables (TCID-style) unparsed
+prop_decorate_frame.bdae,other-blob,50072,370,valid BRES + blob; no vertex grids; content not yet identified
+prop_dining_car_01.bdae,other-blob,64824,368,valid BRES + blob; no vertex grids; content not yet identified
+prop_dining_car_03.bdae,placement-bank,89144,280,node/instance bank; binary tables (TCID-style) unparsed
+prop_fence_01.bdae,other-blob,35608,466,valid BRES + blob; no vertex grids; content not yet identified
+prop_fence_02.bdae,placement-bank,43512,265,node/instance bank; binary tables (TCID-style) unparsed
+prop_fireplug.bdae,placement-bank,44384,261,node/instance bank; binary tables (TCID-style) unparsed
+prop_freebox_blue.bdae,placement-bank,43816,264,node/instance bank; binary tables (TCID-style) unparsed
+prop_freebox_green.bdae,placement-bank,26296,265,node/instance bank; binary tables (TCID-style) unparsed
+prop_freebox_red.bdae,other-blob,25272,265,valid BRES + blob; no vertex grids; content not yet identified
+prop_freebox_yellow.bdae,placement-bank,26224,265,node/instance bank; binary tables (TCID-style) unparsed
+prop_garbage_bag.bdae,placement-bank,158448,267,node/instance bank; binary tables (TCID-style) unparsed
+prop_garbage_box.bdae,placement-bank,179192,262,node/instance bank; binary tables (TCID-style) unparsed
+prop_helico_padnew_01.bdae,placement-bank,70376,386,node/instance bank; binary tables (TCID-style) unparsed
+prop_hospitallogo.bdae,placement-bank,34480,262,node/instance bank; binary tables (TCID-style) unparsed
+prop_mailbox_01.bdae,placement-bank,38144,267,node/instance bank; binary tables (TCID-style) unparsed
+prop_manhole_cover_01.bdae,placement-bank,30136,263,node/instance bank; binary tables (TCID-style) unparsed
+prop_minitrashcan_empty.bdae,placement-bank,38160,271,node/instance bank; binary tables (TCID-style) unparsed
+prop_minitrashcan_wood.bdae,placement-bank,65120,272,node/instance bank; binary tables (TCID-style) unparsed
+prop_moneybag.bdae,placement-bank,22152,159,node/instance bank; binary tables (TCID-style) unparsed
+prop_moneybag_anim.bdae,other-header,1584,2880154553,size field mismatch — transform-encoded raw record (95 decoded twins in decoded_logic)
+prop_moneybag_mesh.bdae,placement-bank,11480,52,node/instance bank; binary tables (TCID-style) unparsed
+prop_newsstand_01.bdae,other-blob,142576,476,valid BRES + blob; no vertex grids; content not yet identified
+prop_outside_table.bdae,placement-bank,258448,270,node/instance bank; binary tables (TCID-style) unparsed
+prop_park_tree_01.bdae,placement-bank,52328,347,node/instance bank; binary tables (TCID-style) unparsed
+prop_park_tree_03.bdae,placement-bank,47768,347,node/instance bank; binary tables (TCID-style) unparsed
+prop_parkingtimer.bdae,placement-bank,20080,261,node/instance bank; binary tables (TCID-style) unparsed
+prop_parterre_bowl_b.bdae,placement-bank,47440,383,node/instance bank; binary tables (TCID-style) unparsed
+prop_parterre_box.bdae,placement-bank,37000,383,node/instance bank; binary tables (TCID-style) unparsed
+prop_parterre_square_s.bdae,placement-bank,44032,386,node/instance bank; binary tables (TCID-style) unparsed
+prop_roadblock_01.bdae,other-blob,47152,261,valid BRES + blob; no vertex grids; content not yet identified
+prop_scaffold_blue.bdae,placement-bank,99856,260,node/instance bank; binary tables (TCID-style) unparsed
+prop_scaffold_green.bdae,placement-bank,99816,260,node/instance bank; binary tables (TCID-style) unparsed
+prop_shoplogo_01.bdae,other-blob,30056,362,valid BRES + blob; no vertex grids; content not yet identified
+prop_shoplogo_02.bdae,other-blob,30056,362,valid BRES + blob; no vertex grids; content not yet identified
+prop_shoplogo_03.bdae,other-blob,30056,362,valid BRES + blob; no vertex grids; content not yet identified
+prop_shoplogo_04.bdae,other-blob,30056,362,valid BRES + blob; no vertex grids; content not yet identified
+prop_shoplogo_05.bdae,other-blob,30056,362,valid BRES + blob; no vertex grids; content not yet identified
+prop_shoplogo_06.bdae,other-blob,30056,362,valid BRES + blob; no vertex grids; content not yet identified
+prop_shoplogo_07.bdae,other-blob,30056,362,valid BRES + blob; no vertex grids; content not yet identified
+prop_shoplogo_08.bdae,other-blob,30056,362,valid BRES + blob; no vertex grids; content not yet identified
+prop_shoplogo_09.bdae,other-blob,30056,362,valid BRES + blob; no vertex grids; content not yet identified
+prop_shoplogo_10.bdae,other-blob,30056,362,valid BRES + blob; no vertex grids; content not yet identified
+prop_shoplogo_11.bdae,other-blob,30056,362,valid BRES + blob; no vertex grids; content not yet identified
+prop_shoplogo_12.bdae,other-blob,30056,362,valid BRES + blob; no vertex grids; content not yet identified
+prop_shoplogo_13.bdae,other-blob,30056,362,valid BRES + blob; no vertex grids; content not yet identified
+prop_shoplogo_14.bdae,other-blob,30056,362,valid BRES + blob; no vertex grids; content not yet identified
+prop_shoplogo_15.bdae,other-blob,30056,362,valid BRES + blob; no vertex grids; content not yet identified
+prop_shoplogo_16.bdae,other-blob,30056,362,valid BRES + blob; no vertex grids; content not yet identified
+prop_signpost_l.bdae,placement-bank,33000,266,node/instance bank; binary tables (TCID-style) unparsed
+prop_stocking_cart_01.bdae,placement-bank,69040,267,node/instance bank; binary tables (TCID-style) unparsed
+prop_stocking_cart_02.bdae,placement-bank,75304,267,node/instance bank; binary tables (TCID-style) unparsed
+prop_streetlight.bdae,placement-bank,41456,266,node/instance bank; binary tables (TCID-style) unparsed
+prop_tennis_court_01.bdae,placement-bank,131152,858,node/instance bank; binary tables (TCID-style) unparsed
+prop_titian_01.bdae,placement-bank,38472,265,node/instance bank; binary tables (TCID-style) unparsed
+prop_titian_03.bdae,placement-bank,66272,266,node/instance bank; binary tables (TCID-style) unparsed
+prop_tr_tube_01.bdae,placement-bank,24816,265,node/instance bank; binary tables (TCID-style) unparsed
+prop_tr_tube_02.bdae,placement-bank,24832,266,node/instance bank; binary tables (TCID-style) unparsed
+prop_tr_tube_03.bdae,placement-bank,26096,265,node/instance bank; binary tables (TCID-style) unparsed
+prop_tr_tube_04.bdae,placement-bank,26096,265,node/instance bank; binary tables (TCID-style) unparsed
+prop_tr_tube_05.bdae,placement-bank,24816,265,node/instance bank; binary tables (TCID-style) unparsed
+prop_tr_tube_06.bdae,placement-bank,24816,265,node/instance bank; binary tables (TCID-style) unparsed
+prop_tr_tube_08.bdae,placement-bank,26096,265,node/instance bank; binary tables (TCID-style) unparsed
+prop_traffic_post_01.bdae,placement-bank,25544,261,node/instance bank; binary tables (TCID-style) unparsed
+prop_traffic_post_02.bdae,placement-bank,27384,261,node/instance bank; binary tables (TCID-style) unparsed
+prop_trash_street_empty.bdae,placement-bank,44328,266,node/instance bank; binary tables (TCID-style) unparsed
+prop_trash_street_full.bdae,placement-bank,43320,266,node/instance bank; binary tables (TCID-style) unparsed
+prop_trash_timesqure.bdae,placement-bank,33152,266,node/instance bank; binary tables (TCID-style) unparsed
+prop_trashcan_01.bdae,placement-bank,47184,263,node/instance bank; binary tables (TCID-style) unparsed
+prop_trashcan_02.bdae,placement-bank,35848,263,node/instance bank; binary tables (TCID-style) unparsed
+prop_trilight_parallel.bdae,placement-bank,47080,266,node/instance bank; binary tables (TCID-style) unparsed
+prop_trilight_single.bdae,placement-bank,35336,266,node/instance bank; binary tables (TCID-style) unparsed
+prop_ts_tower.bdae,placement-bank,179704,485,node/instance bank; binary tables (TCID-style) unparsed
+prop_umbrellas_wh.bdae,placement-bank,26376,262,node/instance bank; binary tables (TCID-style) unparsed
+prop_vents_01.bdae,other-blob,28968,261,valid BRES + blob; no vertex grids; content not yet identified
+prop_warnpost_01.bdae,placement-bank,23528,260,node/instance bank; binary tables (TCID-style) unparsed
+prop_woodbox_01.bdae,placement-bank,20904,265,node/instance bank; binary tables (TCID-style) unparsed
+prop_zeppelin_airship.bdae,placement-bank,259152,385,node/instance bank; binary tables (TCID-style) unparsed
+props_roof_03.bdae,other-blob,42792,374,valid BRES + blob; no vertex grids; content not yet identified
+rail.bdae,placement-bank,297808,541,node/instance bank; binary tables (TCID-style) unparsed
+rail_house_01.bdae,placement-bank,246296,808,node/instance bank; binary tables (TCID-style) unparsed
+rail_house_02.bdae,placement-bank,201224,808,node/instance bank; binary tables (TCID-style) unparsed
+refl_env.bdae,other-header,1536,2880154557,size field mismatch — transform-encoded raw record (95 decoded twins in decoded_logic)
+refl_fake_ssr.bdae,other-header,2136,2880154498,size field mismatch — transform-encoded raw record (95 decoded twins in decoded_logic)
+refl_fake_ssr_falloff.bdae,other-header,3520,2880154617,size field mismatch — transform-encoded raw record (95 decoded twins in decoded_logic)
+refl_fake_ssr_falloff_lit.bdae,placement-bank,4208,106,node/instance bank; binary tables (TCID-style) unparsed
+refl_fake_ssr_falloff_lit_mm.bdae,placement-bank,5032,129,node/instance bank; binary tables (TCID-style) unparsed
+refl_fake_ssr_falloff_lit_spec.bdae,placement-bank,9840,330,node/instance bank; binary tables (TCID-style) unparsed
+refl_fake_ssr_falloff_lit_spec_mm.bdae,placement-bank,9960,334,node/instance bank; binary tables (TCID-style) unparsed
+refl_fake_ssr_falloff_mm.bdae,placement-bank,4272,104,node/instance bank; binary tables (TCID-style) unparsed
+road_01.bdae,placement-bank,709864,868,node/instance bank; binary tables (TCID-style) unparsed
+road_02.bdae,placement-bank,945160,993,node/instance bank; binary tables (TCID-style) unparsed
+road_03.bdae,placement-bank,944832,1241,node/instance bank; binary tables (TCID-style) unparsed
+road_04.bdae,placement-bank,567888,993,node/instance bank; binary tables (TCID-style) unparsed
+road_05.bdae,placement-bank,532216,869,node/instance bank; binary tables (TCID-style) unparsed
+road_06.bdae,placement-bank,587120,745,node/instance bank; binary tables (TCID-style) unparsed
+road_07.bdae,placement-bank,635032,869,node/instance bank; binary tables (TCID-style) unparsed
+road_08.bdae,placement-bank,446280,993,node/instance bank; binary tables (TCID-style) unparsed
+road_09.bdae,placement-bank,718872,1117,node/instance bank; binary tables (TCID-style) unparsed
+road_10.bdae,placement-bank,544192,1117,node/instance bank; binary tables (TCID-style) unparsed
+road_11.bdae,placement-bank,577904,993,node/instance bank; binary tables (TCID-style) unparsed
+road_12.bdae,placement-bank,831360,869,node/instance bank; binary tables (TCID-style) unparsed
+road_13.bdae,placement-bank,551192,869,node/instance bank; binary tables (TCID-style) unparsed
+road_14.bdae,placement-bank,668424,869,node/instance bank; binary tables (TCID-style) unparsed
+road_15.bdae,placement-bank,566328,745,node/instance bank; binary tables (TCID-style) unparsed
+road_16.bdae,placement-bank,427632,869,node/instance bank; binary tables (TCID-style) unparsed
+road_17.bdae,placement-bank,640696,993,node/instance bank; binary tables (TCID-style) unparsed
+road_18.bdae,placement-bank,566608,869,node/instance bank; binary tables (TCID-style) unparsed
+road_19.bdae,placement-bank,430240,993,node/instance bank; binary tables (TCID-style) unparsed
+road_20.bdae,placement-bank,458656,993,node/instance bank; binary tables (TCID-style) unparsed
+road_21.bdae,placement-bank,505896,993,node/instance bank; binary tables (TCID-style) unparsed
+road_22.bdae,placement-bank,603160,869,node/instance bank; binary tables (TCID-style) unparsed
+road_23.bdae,placement-bank,495712,869,node/instance bank; binary tables (TCID-style) unparsed
+road_24.bdae,placement-bank,615536,1117,node/instance bank; binary tables (TCID-style) unparsed
+road_25.bdae,placement-bank,688776,1117,node/instance bank; binary tables (TCID-style) unparsed
+road_26.bdae,placement-bank,763192,993,node/instance bank; binary tables (TCID-style) unparsed
+road_27.bdae,placement-bank,540088,745,node/instance bank; binary tables (TCID-style) unparsed
+road_28.bdae,placement-bank,628896,993,node/instance bank; binary tables (TCID-style) unparsed
+road_29.bdae,placement-bank,659576,993,node/instance bank; binary tables (TCID-style) unparsed
+road_30.bdae,placement-bank,836376,1117,node/instance bank; binary tables (TCID-style) unparsed
+road_31.bdae,placement-bank,702368,1241,node/instance bank; binary tables (TCID-style) unparsed
+road_32.bdae,placement-bank,853640,869,node/instance bank; binary tables (TCID-style) unparsed
+road_33.bdae,placement-bank,883048,859,node/instance bank; binary tables (TCID-style) unparsed
+road_34.bdae,placement-bank,787040,869,node/instance bank; binary tables (TCID-style) unparsed
+road_35.bdae,placement-bank,1001792,993,node/instance bank; binary tables (TCID-style) unparsed
+road_36.bdae,placement-bank,612216,869,node/instance bank; binary tables (TCID-style) unparsed
+road_37.bdae,placement-bank,553768,869,node/instance bank; binary tables (TCID-style) unparsed
+road_38.bdae,placement-bank,704872,869,node/instance bank; binary tables (TCID-style) unparsed
+road_39.bdae,placement-bank,607472,881,node/instance bank; binary tables (TCID-style) unparsed
+road_40.bdae,placement-bank,673256,881,node/instance bank; binary tables (TCID-style) unparsed
+road_41.bdae,placement-bank,824160,881,node/instance bank; binary tables (TCID-style) unparsed
+road_42.bdae,placement-bank,624424,757,node/instance bank; binary tables (TCID-style) unparsed
+road_43.bdae,placement-bank,671096,757,node/instance bank; binary tables (TCID-style) unparsed
+road_44.bdae,placement-bank,1086648,881,node/instance bank; binary tables (TCID-style) unparsed
+road_45.bdae,placement-bank,822752,881,node/instance bank; binary tables (TCID-style) unparsed
+runner_fm_black_thin_mesh.bdae,placement-bank,46624,208,node/instance bank; binary tables (TCID-style) unparsed
+runner_fm_white_thin_02_mesh.bdae,placement-bank,50192,220,node/instance bank; binary tables (TCID-style) unparsed
+runner_fm_white_thin_mesh.bdae,placement-bank,50568,223,node/instance bank; binary tables (TCID-style) unparsed
+runner_fm_yellow_thin_mesh.bdae,placement-bank,60016,223,node/instance bank; binary tables (TCID-style) unparsed
+shadow_cake.bdae,other-header,2896,2880154511,size field mismatch — transform-encoded raw record (95 decoded twins in decoded_logic)
+shore_crane.bdae,placement-bank,2149528,2672,node/instance bank; binary tables (TCID-style) unparsed
+shore_deck.bdae,placement-bank,2463144,1098,node/instance bank; binary tables (TCID-style) unparsed
+shore_deck_02.bdae,placement-bank,1041656,1098,node/instance bank; binary tables (TCID-style) unparsed
+shore_pier_large.bdae,placement-bank,1529744,2744,node/instance bank; binary tables (TCID-style) unparsed
+shore_pier_short.bdae,placement-bank,965048,2277,node/instance bank; binary tables (TCID-style) unparsed
+silk.bdae,placement-bank,49416,107,node/instance bank; binary tables (TCID-style) unparsed
+silk_bagman.bdae,placement-bank,49352,106,node/instance bank; binary tables (TCID-style) unparsed
+silk_bigtime.bdae,placement-bank,49360,106,node/instance bank; binary tables (TCID-style) unparsed
+silk_endofearth.bdae,placement-bank,49360,106,node/instance bank; binary tables (TCID-style) unparsed
+silk_future.bdae,placement-bank,49352,106,node/instance bank; binary tables (TCID-style) unparsed
+silk_iron.bdae,placement-bank,49344,106,node/instance bank; binary tables (TCID-style) unparsed
+silk_milesmorales.bdae,placement-bank,49368,106,node/instance bank; binary tables (TCID-style) unparsed
+silk_modenscarlet.bdae,placement-bank,49368,106,node/instance bank; binary tables (TCID-style) unparsed
+silk_symbiote.bdae,placement-bank,49360,106,node/instance bank; binary tables (TCID-style) unparsed
+skybox.bdae,placement-bank,14816,37,node/instance bank; binary tables (TCID-style) unparsed
+suit_m_black_thin_mesh.bdae,placement-bank,57296,302,node/instance bank; binary tables (TCID-style) unparsed
+suit_m_white_thin_mesh.bdae,placement-bank,55200,288,node/instance bank; binary tables (TCID-style) unparsed
+suit_m_yellow_thin_mesh.bdae,placement-bank,60536,296,node/instance bank; binary tables (TCID-style) unparsed
+textured.bdae,other-header,3584,2880154618,size field mismatch — transform-encoded raw record (95 decoded twins in decoded_logic)
+textured_alphatest.bdae,other-header,2960,2880154601,size field mismatch — transform-encoded raw record (95 decoded twins in decoded_logic)
+textured_alphatest_vc.bdae,other-header,2832,2880154519,size field mismatch — transform-encoded raw record (95 decoded twins in decoded_logic)
+textured_blend.bdae,other-header,2384,2880154508,size field mismatch — transform-encoded raw record (95 decoded twins in decoded_logic)
+textured_blend_pc.bdae,other-header,2728,2880154513,size field mismatch — transform-encoded raw record (95 decoded twins in decoded_logic)
+textured_blend_pc_uv.bdae,placement-bank,4360,114,node/instance bank; binary tables (TCID-style) unparsed
+textured_blend_vc.bdae,other-header,2664,2880154514,size field mismatch — transform-encoded raw record (95 decoded twins in decoded_logic)
+textured_pc_uv.bdae,other-header,2448,2880154520,size field mismatch — transform-encoded raw record (95 decoded twins in decoded_logic)
+textured_vc_vanim.bdae,other-header,2008,2880154498,size field mismatch — transform-encoded raw record (95 decoded twins in decoded_logic)
+train.bdae,placement-bank,143408,320,node/instance bank; binary tables (TCID-style) unparsed
+treelawn_01.bdae,placement-bank,340888,729,node/instance bank; binary tables (TCID-style) unparsed
+treelawn_010.bdae,placement-bank,78592,770,node/instance bank; binary tables (TCID-style) unparsed
+treelawn_011.bdae,placement-bank,103368,740,node/instance bank; binary tables (TCID-style) unparsed
+treelawn_012.bdae,placement-bank,58504,770,node/instance bank; binary tables (TCID-style) unparsed
+treelawn_013.bdae,placement-bank,56336,770,node/instance bank; binary tables (TCID-style) unparsed
+treelawn_014.bdae,placement-bank,56920,770,node/instance bank; binary tables (TCID-style) unparsed
+treelawn_015.bdae,placement-bank,107840,770,node/instance bank; binary tables (TCID-style) unparsed
+treelawn_016.bdae,placement-bank,57552,770,node/instance bank; binary tables (TCID-style) unparsed
+treelawn_017.bdae,placement-bank,54416,770,node/instance bank; binary tables (TCID-style) unparsed
+treelawn_018.bdae,placement-bank,153240,770,node/instance bank; binary tables (TCID-style) unparsed
+treelawn_019.bdae,placement-bank,134464,604,node/instance bank; binary tables (TCID-style) unparsed
+treelawn_02.bdae,placement-bank,404328,976,node/instance bank; binary tables (TCID-style) unparsed
+treelawn_020.bdae,placement-bank,103552,770,node/instance bank; binary tables (TCID-style) unparsed
+treelawn_021.bdae,placement-bank,56360,770,node/instance bank; binary tables (TCID-style) unparsed
+treelawn_03.bdae,placement-bank,269432,1391,node/instance bank; binary tables (TCID-style) unparsed
+treelawn_04.bdae,placement-bank,322960,976,node/instance bank; binary tables (TCID-style) unparsed
+treelawn_05.bdae,placement-bank,51552,770,node/instance bank; binary tables (TCID-style) unparsed
+treelawn_06.bdae,placement-bank,49784,770,node/instance bank; binary tables (TCID-style) unparsed
+treelawn_07.bdae,placement-bank,108376,604,node/instance bank; binary tables (TCID-style) unparsed
+treelawn_08.bdae,placement-bank,80728,770,node/instance bank; binary tables (TCID-style) unparsed
+treelawn_09.bdae,placement-bank,50600,774,node/instance bank; binary tables (TCID-style) unparsed
+triggerred.bdae,other-header,2944,2880154505,size field mismatch — transform-encoded raw record (95 decoded twins in decoded_logic)
+vehicle_ambulance.bdae,placement-bank,89384,432,node/instance bank; binary tables (TCID-style) unparsed
+vehicle_ambulance_anim.bdae,placement-bank,10552,126,node/instance bank; binary tables (TCID-style) unparsed
+vehicle_car.bdae,placement-bank,117976,459,node/instance bank; binary tables (TCID-style) unparsed
+vehicle_car_anim.bdae,placement-bank,9936,120,node/instance bank; binary tables (TCID-style) unparsed
+vehicle_honda_01.bdae,placement-bank,137416,560,node/instance bank; binary tables (TCID-style) unparsed
+vehicle_honda_01_explode.bdae,placement-bank,98944,436,node/instance bank; binary tables (TCID-style) unparsed
+vehicle_honda_01_explode_anim.bdae,other-blob,23440,115,valid BRES + blob; no vertex grids; content not yet identified
+vehicle_landrover.bdae,placement-bank,91200,462,node/instance bank; binary tables (TCID-style) unparsed
+vehicle_landrover_anim.bdae,placement-bank,19816,121,node/instance bank; binary tables (TCID-style) unparsed
+vehicle_policecar_01.bdae,placement-bank,130488,484,node/instance bank; binary tables (TCID-style) unparsed
+vehicle_policecar_01_anim.bdae,placement-bank,21392,133,node/instance bank; binary tables (TCID-style) unparsed
+vehicle_policecar_breakage.bdae,placement-bank,216776,352,node/instance bank; binary tables (TCID-style) unparsed
+vehicle_policecar_noshadow.bdae,placement-bank,128544,449,node/instance bank; binary tables (TCID-style) unparsed
+vehicle_sportscar.bdae,placement-bank,122048,446,node/instance bank; binary tables (TCID-style) unparsed
+vehicle_sportscar_anim.bdae,placement-bank,10096,120,node/instance bank; binary tables (TCID-style) unparsed
+vehicle_suv.bdae,placement-bank,108360,450,node/instance bank; binary tables (TCID-style) unparsed
+vehicle_suv_anim.bdae,placement-bank,9936,120,node/instance bank; binary tables (TCID-style) unparsed
+vehicle_taxi_01.bdae,placement-bank,115816,457,node/instance bank; binary tables (TCID-style) unparsed
+vehicle_taxi_01_anim.bdae,placement-bank,21304,133,node/instance bank; binary tables (TCID-style) unparsed
+vehicle_taxi_02.bdae,placement-bank,120952,457,node/instance bank; binary tables (TCID-style) unparsed
+vehicle_taxi_02_anim.bdae,placement-bank,20944,133,node/instance bank; binary tables (TCID-style) unparsed
+vehicle_train.bdae,placement-bank,204824,317,node/instance bank; binary tables (TCID-style) unparsed
+vehicle_truck_oscorp.bdae,placement-bank,163760,501,node/instance bank; binary tables (TCID-style) unparsed
+vehicle_truck_oscorp_anim.bdae,other-blob,66896,143,valid BRES + blob; no vertex grids; content not yet identified
+vehicle_wagon.bdae,placement-bank,84440,461,node/instance bank; binary tables (TCID-style) unparsed
+vehicle_wagon_anim.bdae,placement-bank,9984,120,node/instance bank; binary tables (TCID-style) unparsed
+venom_air_boom_break_anim.bdae,placement-bank,24472,186,node/instance bank; binary tables (TCID-style) unparsed
+venom_air_boom_break_mesh.bdae,placement-bank,42152,417,node/instance bank; binary tables (TCID-style) unparsed
+venom_ground_spikes_anim.bdae,placement-bank,19672,161,node/instance bank; binary tables (TCID-style) unparsed
+venom_ground_spikes_mesh.bdae,placement-bank,268384,482,node/instance bank; binary tables (TCID-style) unparsed
+venom_transfer_spike_anim.bdae,placement-bank,13864,104,node/instance bank; binary tables (TCID-style) unparsed
+venom_transfer_spike_mesh.bdae,placement-bank,269336,241,node/instance bank; binary tables (TCID-style) unparsed
+vfx_braking_track_l.bdae,placement-bank,10760,168,node/instance bank; binary tables (TCID-style) unparsed
+vfx_braking_track_r.bdae,placement-bank,8976,142,node/instance bank; binary tables (TCID-style) unparsed
+vfx_bullets_trailing.bdae,placement-bank,4264,67,node/instance bank; binary tables (TCID-style) unparsed
+vfx_cage_trap_idle_loop.bdae,other-blob,15792,130,valid BRES + blob; no vertex grids; content not yet identified
+vfx_cage_trap_relief.bdae,other-blob,15912,130,valid BRES + blob; no vertex grids; content not yet identified
+vfx_car_hurt_bind.bdae,placement-bank,20136,131,node/instance bank; binary tables (TCID-style) unparsed
+vfx_clashmob_enter.bdae,placement-bank,74528,584,node/instance bank; binary tables (TCID-style) unparsed
+vfx_cobweb_connections01.bdae,placement-bank,5024,47,node/instance bank; binary tables (TCID-style) unparsed
+vfx_cobweb_connections02.bdae,placement-bank,5024,47,node/instance bank; binary tables (TCID-style) unparsed
+vfx_collect_coin.bdae,placement-bank,57160,463,node/instance bank; binary tables (TCID-style) unparsed
+vfx_collect_pu.bdae,other-blob,24448,212,valid BRES + blob; no vertex grids; content not yet identified
+vfx_collect_treasurbox.bdae,placement-bank,21248,114,node/instance bank; binary tables (TCID-style) unparsed
+vfx_collect_venom.bdae,other-blob,27936,212,valid BRES + blob; no vertex grids; content not yet identified
+vfx_combat_enemy_attack_prompt.bdae,placement-bank,4280,66,node/instance bank; binary tables (TCID-style) unparsed
+vfx_combat_enemy_attack_prompt_fail.bdae,placement-bank,4264,64,node/instance bank; binary tables (TCID-style) unparsed
+vfx_combat_enemy_attack_prompt_success.bdae,placement-bank,5144,69,node/instance bank; binary tables (TCID-style) unparsed
+vfx_combat_ground_fight_normalattack02_b3tob4.bdae,placement-bank,112344,847,node/instance bank; binary tables (TCID-style) unparsed
+vfx_combat_ground_fight_normalattack02_b4tob5.bdae,placement-bank,48880,106,node/instance bank; binary tables (TCID-style) unparsed
+vfx_combat_ta_prompt_first.bdae,placement-bank,7120,115,node/instance bank; binary tables (TCID-style) unparsed
+vfx_combat_ta_prompt_full.bdae,placement-bank,7120,115,node/instance bank; binary tables (TCID-style) unparsed
+vfx_dark_silk_hurt_bind.bdae,other-blob,110752,772,valid BRES + blob; no vertex grids; content not yet identified
+vfx_dark_silk_hurt_bind_off.bdae,placement-bank,58688,512,node/instance bank; binary tables (TCID-style) unparsed
+vfx_electric_baton_strong.bdae,placement-bank,34288,290,node/instance bank; binary tables (TCID-style) unparsed
+vfx_electric_baton_weak.bdae,placement-bank,13656,87,node/instance bank; binary tables (TCID-style) unparsed
+vfx_electro_absorb_current.bdae,placement-bank,44888,446,node/instance bank; binary tables (TCID-style) unparsed
+vfx_electro_absorb_current02.bdae,placement-bank,48712,507,node/instance bank; binary tables (TCID-style) unparsed
+vfx_electro_absorb_current03.bdae,placement-bank,40272,472,node/instance bank; binary tables (TCID-style) unparsed
+vfx_electro_appear.bdae,placement-bank,54600,933,node/instance bank; binary tables (TCID-style) unparsed
+vfx_electro_current.bdae,placement-bank,7112,109,node/instance bank; binary tables (TCID-style) unparsed
+vfx_electro_current_ground.bdae,placement-bank,23288,61,node/instance bank; binary tables (TCID-style) unparsed
+vfx_electro_current_leg.bdae,placement-bank,11184,183,node/instance bank; binary tables (TCID-style) unparsed
+vfx_electro_current_leg_01.bdae,placement-bank,5864,86,node/instance bank; binary tables (TCID-style) unparsed
+vfx_electro_current_leg_02.bdae,placement-bank,5840,86,node/instance bank; binary tables (TCID-style) unparsed
+vfx_electro_current_pretty.bdae,placement-bank,12656,191,node/instance bank; binary tables (TCID-style) unparsed
+vfx_electro_electric_shock01.bdae,placement-bank,10056,135,node/instance bank; binary tables (TCID-style) unparsed
+vfx_electro_electric_shock02.bdae,placement-bank,9296,100,node/instance bank; binary tables (TCID-style) unparsed
+vfx_electro_electric_shock03.bdae,placement-bank,7616,79,node/instance bank; binary tables (TCID-style) unparsed
+vfx_electro_migration_current.bdae,placement-bank,11400,215,node/instance bank; binary tables (TCID-style) unparsed
+vfx_electro_p2_7.bdae,other-blob,469416,3161,valid BRES + blob; no vertex grids; content not yet identified
+vfx_electro_p2_8.bdae,placement-bank,48152,134,node/instance bank; binary tables (TCID-style) unparsed
+vfx_electro_p2_8_mc.bdae,placement-bank,60536,420,node/instance bank; binary tables (TCID-style) unparsed
+vfx_electro_phase2_electric_ground_crah_leave.bdae,placement-bank,4712,70,node/instance bank; binary tables (TCID-style) unparsed
+vfx_electro_phase2_electric_ground_crah_pre.bdae,placement-bank,4760,70,node/instance bank; binary tables (TCID-style) unparsed
+vfx_electro_phase2_electric_ground_crash_white_area.bdae,placement-bank,6440,66,node/instance bank; binary tables (TCID-style) unparsed
+vfx_electro_phase2_electric_ground_crash_white_area_loop.bdae,placement-bank,6360,66,node/instance bank; binary tables (TCID-style) unparsed
+vfx_electro_phase2_electric_wave.bdae,placement-bank,24288,127,node/instance bank; binary tables (TCID-style) unparsed
+vfx_electro_phase2_hunt_counter.bdae,placement-bank,37312,479,node/instance bank; binary tables (TCID-style) unparsed
+vfx_electro_phase2_shoot_bolt.bdae,placement-bank,24096,353,node/instance bank; binary tables (TCID-style) unparsed
+vfx_electro_shield.bdae,placement-bank,13192,122,node/instance bank; binary tables (TCID-style) unparsed
+vfx_electro_shield_broken.bdae,placement-bank,13536,64,node/instance bank; binary tables (TCID-style) unparsed
+vfx_electro_shield_hurt.bdae,placement-bank,154512,846,node/instance bank; binary tables (TCID-style) unparsed
+vfx_electro_strafing_rilgun.bdae,placement-bank,14096,207,node/instance bank; binary tables (TCID-style) unparsed
+vfx_electro_thunderbolt01.bdae,placement-bank,11088,192,node/instance bank; binary tables (TCID-style) unparsed
+vfx_electro_thunderbolt02.bdae,placement-bank,9832,179,node/instance bank; binary tables (TCID-style) unparsed
+vfx_electro_wall.bdae,placement-bank,6000,53,node/instance bank; binary tables (TCID-style) unparsed
+vfx_enemy_knife_light.bdae,placement-bank,12336,125,node/instance bank; binary tables (TCID-style) unparsed
+vfx_enemy_knife_light01.bdae,placement-bank,6208,72,node/instance bank; binary tables (TCID-style) unparsed
+vfx_enemy_knife_light02.bdae,placement-bank,6344,69,node/instance bank; binary tables (TCID-style) unparsed
+vfx_enemy_tasergun_shoot.bdae,placement-bank,9904,166,node/instance bank; binary tables (TCID-style) unparsed
+vfx_float_fight_twistattack_fa1tofa2.bdae,placement-bank,29600,540,node/instance bank; binary tables (TCID-style) unparsed
+vfx_float_fight_twistattack_fa2tofa3.bdae,placement-bank,31360,541,node/instance bank; binary tables (TCID-style) unparsed
+vfx_float_fight_twistattack_fa3tofa4.bdae,placement-bank,28440,538,node/instance bank; binary tables (TCID-style) unparsed
+vfx_float_fight_twistattack_fb2tofb3.bdae,placement-bank,10928,99,node/instance bank; binary tables (TCID-style) unparsed
+vfx_float_fight_twistattack_fb3tofb4.bdae,placement-bank,12928,100,node/instance bank; binary tables (TCID-style) unparsed
+vfx_float_fight_twistattack_fb4tofb5.bdae,placement-bank,24312,418,node/instance bank; binary tables (TCID-style) unparsed
+vfx_float_fight_twistattack_fb5tofb6_a.bdae,placement-bank,9976,97,node/instance bank; binary tables (TCID-style) unparsed
+vfx_float_fight_twistattack_fb5tofb6_b.bdae,placement-bank,9952,97,node/instance bank; binary tables (TCID-style) unparsed
+vfx_generator_lightning.bdae,placement-bank,15760,252,node/instance bank; binary tables (TCID-style) unparsed
+vfx_giant_hurt_bind02.bdae,placement-bank,11944,200,node/instance bank; binary tables (TCID-style) unparsed
+vfx_giant_hurt_bind03.bdae,placement-bank,12456,81,node/instance bank; binary tables (TCID-style) unparsed
+vfx_goblin_appear.bdae,placement-bank,101776,471,node/instance bank; binary tables (TCID-style) unparsed
+vfx_goblin_bomb_halo.bdae,placement-bank,52864,534,node/instance bank; binary tables (TCID-style) unparsed
+vfx_goblin_plane_laser.bdae,placement-bank,20808,327,node/instance bank; binary tables (TCID-style) unparsed
+vfx_greengoblin_device_green.bdae,placement-bank,13128,167,node/instance bank; binary tables (TCID-style) unparsed
+vfx_greengoblin_device_red.bdae,placement-bank,13296,170,node/instance bank; binary tables (TCID-style) unparsed
+vfx_greengoblin_device_yellow.bdae,placement-bank,13304,170,node/instance bank; binary tables (TCID-style) unparsed
+vfx_ground_fight_basic_attack_c1.bdae,placement-bank,10504,123,node/instance bank; binary tables (TCID-style) unparsed
+vfx_ground_fight_basic_attack_c1_bagman.bdae,placement-bank,10488,123,node/instance bank; binary tables (TCID-style) unparsed
+vfx_ground_fight_basic_attack_c1_bigtime.bdae,placement-bank,10496,123,node/instance bank; binary tables (TCID-style) unparsed
+vfx_ground_fight_basic_attack_c1_endofearth.bdae,placement-bank,10504,123,node/instance bank; binary tables (TCID-style) unparsed
+vfx_ground_fight_basic_attack_c1_future.bdae,placement-bank,10488,123,node/instance bank; binary tables (TCID-style) unparsed
+vfx_ground_fight_basic_attack_c1_iron.bdae,placement-bank,10664,126,node/instance bank; binary tables (TCID-style) unparsed
+vfx_ground_fight_basic_attack_c1_milesmorales.bdae,placement-bank,10696,126,node/instance bank; binary tables (TCID-style) unparsed
+vfx_ground_fight_basic_attack_c1_modenscarlet.bdae,placement-bank,10528,123,node/instance bank; binary tables (TCID-style) unparsed
+vfx_ground_fight_basic_attack_c1_symbiote.bdae,placement-bank,10512,123,node/instance bank; binary tables (TCID-style) unparsed
+vfx_ground_fight_basic_attack_c2.bdae,placement-bank,11424,117,node/instance bank; binary tables (TCID-style) unparsed
+vfx_ground_fight_basic_attack_c2_bagman.bdae,placement-bank,11640,120,node/instance bank; binary tables (TCID-style) unparsed
+vfx_ground_fight_basic_attack_c2_bigtime.bdae,placement-bank,11648,120,node/instance bank; binary tables (TCID-style) unparsed
+vfx_ground_fight_basic_attack_c2_endofearth.bdae,placement-bank,11648,120,node/instance bank; binary tables (TCID-style) unparsed
+vfx_ground_fight_basic_attack_c2_future.bdae,placement-bank,11640,120,node/instance bank; binary tables (TCID-style) unparsed
+vfx_ground_fight_basic_attack_c2_iron.bdae,placement-bank,11440,117,node/instance bank; binary tables (TCID-style) unparsed
+vfx_ground_fight_basic_attack_c2_milesmorales.bdae,placement-bank,16800,175,node/instance bank; binary tables (TCID-style) unparsed
+vfx_ground_fight_basic_attack_c2_modenscarlet.bdae,placement-bank,11464,117,node/instance bank; binary tables (TCID-style) unparsed
+vfx_ground_fight_basic_attack_c2_symbiote.bdae,placement-bank,11448,117,node/instance bank; binary tables (TCID-style) unparsed
+vfx_ground_fight_basic_attack_c3.bdae,placement-bank,10256,126,node/instance bank; binary tables (TCID-style) unparsed
+vfx_ground_fight_basic_attack_c3_bagman.bdae,placement-bank,10272,126,node/instance bank; binary tables (TCID-style) unparsed
+vfx_ground_fight_basic_attack_c3_bigtime.bdae,placement-bank,10280,126,node/instance bank; binary tables (TCID-style) unparsed
+vfx_ground_fight_basic_attack_c3_endofearth.bdae,placement-bank,10432,126,node/instance bank; binary tables (TCID-style) unparsed
+vfx_ground_fight_basic_attack_c3_future.bdae,placement-bank,10272,126,node/instance bank; binary tables (TCID-style) unparsed
+vfx_ground_fight_basic_attack_c3_iron.bdae,placement-bank,10192,129,node/instance bank; binary tables (TCID-style) unparsed
+vfx_ground_fight_basic_attack_c3_milesmorales.bdae,placement-bank,10144,129,node/instance bank; binary tables (TCID-style) unparsed
+vfx_ground_fight_basic_attack_c3_modenscarlet.bdae,placement-bank,10216,129,node/instance bank; binary tables (TCID-style) unparsed
+vfx_ground_fight_basic_attack_c3_symbiote.bdae,placement-bank,10208,129,node/instance bank; binary tables (TCID-style) unparsed
+vfx_ground_fight_basic_attack_c4.bdae,placement-bank,10856,123,node/instance bank; binary tables (TCID-style) unparsed
+vfx_ground_fight_basic_attack_c4_bagman.bdae,placement-bank,10656,123,node/instance bank; binary tables (TCID-style) unparsed
+vfx_ground_fight_basic_attack_c4_bigtime.bdae,placement-bank,10664,123,node/instance bank; binary tables (TCID-style) unparsed
+vfx_ground_fight_basic_attack_c4_endofearth.bdae,placement-bank,10672,123,node/instance bank; binary tables (TCID-style) unparsed
+vfx_ground_fight_basic_attack_c4_future.bdae,placement-bank,10872,123,node/instance bank; binary tables (TCID-style) unparsed
+vfx_ground_fight_basic_attack_c4_iron.bdae,placement-bank,10792,129,node/instance bank; binary tables (TCID-style) unparsed
+vfx_ground_fight_basic_attack_c4_milesmorales.bdae,placement-bank,10792,126,node/instance bank; binary tables (TCID-style) unparsed
+vfx_ground_fight_basic_attack_c4_modenscarlet.bdae,placement-bank,10800,126,node/instance bank; binary tables (TCID-style) unparsed
+vfx_ground_fight_basic_attack_c4_symbiote.bdae,placement-bank,10792,126,node/instance bank; binary tables (TCID-style) unparsed
+vfx_ground_fight_basic_attack_c5.bdae,placement-bank,11464,117,node/instance bank; binary tables (TCID-style) unparsed
+vfx_ground_fight_basic_attack_c5_bagman.bdae,placement-bank,11400,114,node/instance bank; binary tables (TCID-style) unparsed
+vfx_ground_fight_basic_attack_c5_bigtime.bdae,placement-bank,11408,114,node/instance bank; binary tables (TCID-style) unparsed
+vfx_ground_fight_basic_attack_c5_endofearth.bdae,placement-bank,11408,114,node/instance bank; binary tables (TCID-style) unparsed
+vfx_ground_fight_basic_attack_c5_future.bdae,placement-bank,11480,117,node/instance bank; binary tables (TCID-style) unparsed
+vfx_ground_fight_basic_attack_c5_iron.bdae,placement-bank,11472,117,node/instance bank; binary tables (TCID-style) unparsed
+vfx_ground_fight_basic_attack_c5_milesmorales.bdae,placement-bank,16904,175,node/instance bank; binary tables (TCID-style) unparsed
+vfx_ground_fight_basic_attack_c5_modenscarlet.bdae,placement-bank,11496,117,node/instance bank; binary tables (TCID-style) unparsed
+vfx_ground_fight_basic_attack_c5_symbiote.bdae,placement-bank,11488,117,node/instance bank; binary tables (TCID-style) unparsed
+vfx_ground_fight_basic_attack_c6.bdae,placement-bank,23384,237,node/instance bank; binary tables (TCID-style) unparsed
+vfx_ground_fight_basic_attack_c6_bagman.bdae,placement-bank,22968,234,node/instance bank; binary tables (TCID-style) unparsed
+vfx_ground_fight_basic_attack_c6_bigtime.bdae,placement-bank,22976,234,node/instance bank; binary tables (TCID-style) unparsed
+vfx_ground_fight_basic_attack_c6_endofearth.bdae,placement-bank,22976,234,node/instance bank; binary tables (TCID-style) unparsed
+vfx_ground_fight_basic_attack_c6_future.bdae,placement-bank,23400,237,node/instance bank; binary tables (TCID-style) unparsed
+vfx_ground_fight_basic_attack_c6_iron.bdae,placement-bank,27600,267,node/instance bank; binary tables (TCID-style) unparsed
+vfx_ground_fight_basic_attack_c6_milesmorales.bdae,placement-bank,34872,356,node/instance bank; binary tables (TCID-style) unparsed
+vfx_ground_fight_basic_attack_c6_modenscarlet.bdae,placement-bank,23496,240,node/instance bank; binary tables (TCID-style) unparsed
+vfx_ground_fight_basic_attack_c6_symbiote.bdae,placement-bank,23488,240,node/instance bank; binary tables (TCID-style) unparsed
+vfx_ground_fight_basic_attack_c7.bdae,placement-bank,16432,166,node/instance bank; binary tables (TCID-style) unparsed
+vfx_ground_fight_basic_attack_c7_bagman.bdae,placement-bank,11408,115,node/instance bank; binary tables (TCID-style) unparsed
+vfx_ground_fight_basic_attack_c7_bigtime.bdae,placement-bank,11416,115,node/instance bank; binary tables (TCID-style) unparsed
+vfx_ground_fight_basic_attack_c7_endofearth.bdae,placement-bank,11424,115,node/instance bank; binary tables (TCID-style) unparsed
+vfx_ground_fight_basic_attack_c7_future.bdae,placement-bank,11488,118,node/instance bank; binary tables (TCID-style) unparsed
+vfx_ground_fight_basic_attack_c7_iron.bdae,placement-bank,16432,166,node/instance bank; binary tables (TCID-style) unparsed
+vfx_ground_fight_basic_attack_c7_milesmorales.bdae,placement-bank,16904,175,node/instance bank; binary tables (TCID-style) unparsed
+vfx_ground_fight_basic_attack_c7_modenscarlet.bdae,placement-bank,21576,221,node/instance bank; binary tables (TCID-style) unparsed
+vfx_ground_fight_basic_attack_c7_symbiote.bdae,placement-bank,21576,221,node/instance bank; binary tables (TCID-style) unparsed
+vfx_ground_fight_basic_attack_heavy1_d6_symbiote.bdae,placement-bank,11208,135,node/instance bank; binary tables (TCID-style) unparsed
+vfx_ground_fight_basic_attack_range1_e5_symbiote.bdae,placement-bank,78688,811,node/instance bank; binary tables (TCID-style) unparsed
+vfx_ground_fight_basic_attack_speed1_d4_symbiote.bdae,placement-bank,19168,212,node/instance bank; binary tables (TCID-style) unparsed
+vfx_ground_fight_basic_attack_speed1_d5_symbiote.bdae,placement-bank,90744,991,node/instance bank; binary tables (TCID-style) unparsed
+vfx_ground_fight_enemy_sealed.bdae,placement-bank,57528,367,node/instance bank; binary tables (TCID-style) unparsed
+vfx_ground_fight_enemy_sealed_bagman.bdae,placement-bank,57552,367,node/instance bank; binary tables (TCID-style) unparsed
+vfx_ground_fight_enemy_sealed_bigtime.bdae,placement-bank,57552,367,node/instance bank; binary tables (TCID-style) unparsed
+vfx_ground_fight_enemy_sealed_endofearth.bdae,placement-bank,57560,367,node/instance bank; binary tables (TCID-style) unparsed
+vfx_ground_fight_enemy_sealed_future.bdae,placement-bank,57472,364,node/instance bank; binary tables (TCID-style) unparsed
+vfx_ground_fight_enemy_sealed_iron.bdae,placement-bank,29360,247,node/instance bank; binary tables (TCID-style) unparsed
+vfx_ground_fight_enemy_sealed_milesmorales.bdae,placement-bank,57560,367,node/instance bank; binary tables (TCID-style) unparsed
+vfx_ground_fight_enemy_sealed_modenscarlet.bdae,placement-bank,47736,309,node/instance bank; binary tables (TCID-style) unparsed
+vfx_ground_fight_enemy_sealed_symbiote.bdae,placement-bank,47696,309,node/instance bank; binary tables (TCID-style) unparsed
+vfx_ground_fight_finishmove01_a1toa2.bdae,placement-bank,42592,440,node/instance bank; binary tables (TCID-style) unparsed
+vfx_ground_fight_finishmove01_a1toa2_bagman.bdae,placement-bank,49088,514,node/instance bank; binary tables (TCID-style) unparsed
+vfx_ground_fight_finishmove01_a1toa2_bigtime.bdae,placement-bank,49096,514,node/instance bank; binary tables (TCID-style) unparsed
+vfx_ground_fight_finishmove01_a1toa2_endofearth.bdae,placement-bank,49104,514,node/instance bank; binary tables (TCID-style) unparsed
+vfx_ground_fight_finishmove01_a1toa2_future.bdae,placement-bank,53816,576,node/instance bank; binary tables (TCID-style) unparsed
+vfx_ground_fight_finishmove01_a1toa2_iron.bdae,placement-bank,33856,366,node/instance bank; binary tables (TCID-style) unparsed
+vfx_ground_fight_finishmove01_a1toa2_milesmorales.bdae,placement-bank,42640,464,node/instance bank; binary tables (TCID-style) unparsed
+vfx_ground_fight_finishmove01_a1toa2_modenscarlet.bdae,placement-bank,32520,361,node/instance bank; binary tables (TCID-style) unparsed
+vfx_ground_fight_finishmove01_a1toa2_symbiote.bdae,placement-bank,36288,413,node/instance bank; binary tables (TCID-style) unparsed
+vfx_ground_fight_ha01_shield_enemy_hit.bdae,placement-bank,18880,328,node/instance bank; binary tables (TCID-style) unparsed
+vfx_ground_fight_ha01_shield_enemy_speed_line.bdae,placement-bank,4336,65,node/instance bank; binary tables (TCID-style) unparsed
+vfx_ground_fight_hold_web_weball.bdae,placement-bank,50792,160,node/instance bank; binary tables (TCID-style) unparsed
+vfx_ground_fight_hold_web_weball_bagman.bdae,placement-bank,41288,133,node/instance bank; binary tables (TCID-style) unparsed
+vfx_ground_fight_hold_web_weball_bigtime.bdae,placement-bank,41296,133,node/instance bank; binary tables (TCID-style) unparsed
+vfx_ground_fight_hold_web_weball_endofearth.bdae,placement-bank,41304,133,node/instance bank; binary tables (TCID-style) unparsed
+vfx_ground_fight_hold_web_weball_future.bdae,placement-bank,52528,182,node/instance bank; binary tables (TCID-style) unparsed
+vfx_ground_fight_hold_web_weball_hand.bdae,placement-bank,90048,544,node/instance bank; binary tables (TCID-style) unparsed
+vfx_ground_fight_hold_web_weball_hand_03.bdae,placement-bank,90048,544,node/instance bank; binary tables (TCID-style) unparsed
+vfx_ground_fight_hold_web_weball_hand_future.bdae,placement-bank,90048,544,node/instance bank; binary tables (TCID-style) unparsed
+vfx_ground_fight_hold_web_weball_iron.bdae,placement-bank,53264,191,node/instance bank; binary tables (TCID-style) unparsed
+vfx_ground_fight_hold_web_weball_milesmorales.bdae,placement-bank,53288,191,node/instance bank; binary tables (TCID-style) unparsed
+vfx_ground_fight_hold_web_weball_modenscarlet.bdae,placement-bank,52768,182,node/instance bank; binary tables (TCID-style) unparsed
+vfx_ground_fight_hold_web_weball_symbiote.bdae,placement-bank,52664,182,node/instance bank; binary tables (TCID-style) unparsed
+vfx_ground_fight_seal_onground01_03.bdae,other-blob,134888,792,valid BRES + blob; no vertex grids; content not yet identified
+vfx_ground_fight_seal_onground01_03_bagman.bdae,other-blob,134888,792,valid BRES + blob; no vertex grids; content not yet identified
+vfx_ground_fight_seal_onground01_03_bigtime.bdae,other-blob,134896,792,valid BRES + blob; no vertex grids; content not yet identified
+vfx_ground_fight_seal_onground01_03_endofearth.bdae,other-blob,134904,792,valid BRES + blob; no vertex grids; content not yet identified
+vfx_ground_fight_seal_onground01_03_future.bdae,other-blob,134888,792,valid BRES + blob; no vertex grids; content not yet identified
+vfx_ground_fight_seal_onground01_03_iron.bdae,other-blob,134888,792,valid BRES + blob; no vertex grids; content not yet identified
+vfx_ground_fight_seal_onground01_03_milesmorales.bdae,other-blob,134888,792,valid BRES + blob; no vertex grids; content not yet identified
+vfx_ground_fight_seal_onground01_03_modenscarlet.bdae,other-blob,134936,792,valid BRES + blob; no vertex grids; content not yet identified
+vfx_ground_fight_seal_onground01_03_symbiote.bdae,other-blob,134904,792,valid BRES + blob; no vertex grids; content not yet identified
+vfx_ground_fight_seal_shoot.bdae,placement-bank,45120,140,node/instance bank; binary tables (TCID-style) unparsed
+vfx_ground_fight_seal_shoot_bagman.bdae,placement-bank,45136,140,node/instance bank; binary tables (TCID-style) unparsed
+vfx_ground_fight_seal_shoot_bigtime.bdae,placement-bank,45144,140,node/instance bank; binary tables (TCID-style) unparsed
+vfx_ground_fight_seal_shoot_endofearth.bdae,placement-bank,45152,140,node/instance bank; binary tables (TCID-style) unparsed
+vfx_ground_fight_seal_shoot_future.bdae,placement-bank,45136,140,node/instance bank; binary tables (TCID-style) unparsed
+vfx_ground_fight_seal_shoot_iron.bdae,placement-bank,44064,112,node/instance bank; binary tables (TCID-style) unparsed
+vfx_ground_fight_seal_shoot_milesmorales.bdae,placement-bank,45160,140,node/instance bank; binary tables (TCID-style) unparsed
+vfx_ground_fight_seal_shoot_modenscarlet.bdae,placement-bank,45232,143,node/instance bank; binary tables (TCID-style) unparsed
+vfx_ground_fight_seal_shoot_symbiote.bdae,placement-bank,44040,112,node/instance bank; binary tables (TCID-style) unparsed
+vfx_ground_fight_seal_web_twist.bdae,placement-bank,24792,358,node/instance bank; binary tables (TCID-style) unparsed
+vfx_ground_fight_seal_web_twist_bagman.bdae,placement-bank,24240,356,node/instance bank; binary tables (TCID-style) unparsed
+vfx_ground_fight_seal_web_twist_bigtime.bdae,placement-bank,24240,356,node/instance bank; binary tables (TCID-style) unparsed
+vfx_ground_fight_seal_web_twist_endofearth.bdae,placement-bank,24248,356,node/instance bank; binary tables (TCID-style) unparsed
+vfx_ground_fight_seal_web_twist_future.bdae,placement-bank,24816,358,node/instance bank; binary tables (TCID-style) unparsed
+vfx_ground_fight_seal_web_twist_iron.bdae,placement-bank,23624,358,node/instance bank; binary tables (TCID-style) unparsed
+vfx_ground_fight_seal_web_twist_milesmorales.bdae,placement-bank,23632,358,node/instance bank; binary tables (TCID-style) unparsed
+vfx_ground_fight_seal_web_twist_modenscarlet.bdae,placement-bank,24840,358,node/instance bank; binary tables (TCID-style) unparsed
+vfx_ground_fight_seal_web_twist_symbiote.bdae,placement-bank,24824,358,node/instance bank; binary tables (TCID-style) unparsed
+vfx_ground_fight_skill_attack_float1_f6.bdae,other-blob,11712,174,valid BRES + blob; no vertex grids; content not yet identified
+vfx_ground_fight_skill_attack_float1_f6_bagman.bdae,other-blob,11728,174,valid BRES + blob; no vertex grids; content not yet identified
+vfx_ground_fight_skill_attack_float1_f6_bigtime.bdae,other-blob,11736,174,valid BRES + blob; no vertex grids; content not yet identified
+vfx_ground_fight_skill_attack_float1_f6_endofearth.bdae,other-blob,11744,174,valid BRES + blob; no vertex grids; content not yet identified
+vfx_ground_fight_skill_attack_float1_f6_future.bdae,other-blob,11728,174,valid BRES + blob; no vertex grids; content not yet identified
+vfx_ground_fight_skill_attack_float1_f6_iron.bdae,other-blob,11728,174,valid BRES + blob; no vertex grids; content not yet identified
+vfx_ground_fight_skill_attack_float1_f6_milesmorales.bdae,other-blob,11728,174,valid BRES + blob; no vertex grids; content not yet identified
+vfx_ground_fight_skill_attack_float1_f6_modenscarlet.bdae,other-blob,11672,171,valid BRES + blob; no vertex grids; content not yet identified
+vfx_ground_fight_skill_attack_float1_f6_symbiote.bdae,other-blob,11664,171,valid BRES + blob; no vertex grids; content not yet identified
+vfx_ground_fight_skill_attack_heavy1_d6.bdae,placement-bank,11008,132,node/instance bank; binary tables (TCID-style) unparsed
+vfx_ground_fight_skill_attack_heavy1_d6_bagman.bdae,placement-bank,16328,196,node/instance bank; binary tables (TCID-style) unparsed
+vfx_ground_fight_skill_attack_heavy1_d6_bigtime.bdae,placement-bank,16336,196,node/instance bank; binary tables (TCID-style) unparsed
+vfx_ground_fight_skill_attack_heavy1_d6_endofearth.bdae,placement-bank,16344,196,node/instance bank; binary tables (TCID-style) unparsed
+vfx_ground_fight_skill_attack_heavy1_d6_future.bdae,placement-bank,16328,196,node/instance bank; binary tables (TCID-style) unparsed
+vfx_ground_fight_skill_attack_heavy1_d6_iron.bdae,placement-bank,11696,138,node/instance bank; binary tables (TCID-style) unparsed
+vfx_ground_fight_skill_attack_heavy1_d6_milesmorales.bdae,placement-bank,11408,135,node/instance bank; binary tables (TCID-style) unparsed
+vfx_ground_fight_skill_attack_heavy1_d6_modenscarlet.bdae,placement-bank,11392,135,node/instance bank; binary tables (TCID-style) unparsed
+vfx_ground_fight_skill_attack_heavy1_d6_symbiote.bdae,placement-bank,11392,135,node/instance bank; binary tables (TCID-style) unparsed
+vfx_ground_fight_skill_attack_range1_e5.bdae,placement-bank,78664,811,node/instance bank; binary tables (TCID-style) unparsed
+vfx_ground_fight_skill_attack_range2_e5.bdae,placement-bank,83912,811,node/instance bank; binary tables (TCID-style) unparsed
+vfx_ground_fight_skill_attack_range2_e5_bagman.bdae,placement-bank,83928,811,node/instance bank; binary tables (TCID-style) unparsed
+vfx_ground_fight_skill_attack_range2_e5_bigtime.bdae,placement-bank,83936,811,node/instance bank; binary tables (TCID-style) unparsed
+vfx_ground_fight_skill_attack_range2_e5_endofearth.bdae,placement-bank,83944,811,node/instance bank; binary tables (TCID-style) unparsed
+vfx_ground_fight_skill_attack_range2_e5_future.bdae,placement-bank,83928,811,node/instance bank; binary tables (TCID-style) unparsed
+vfx_ground_fight_skill_attack_range2_e5_iron.bdae,placement-bank,83920,811,node/instance bank; binary tables (TCID-style) unparsed
+vfx_ground_fight_skill_attack_range2_e5_milesmorales.bdae,placement-bank,83952,811,node/instance bank; binary tables (TCID-style) unparsed
+vfx_ground_fight_skill_attack_range2_e5_modenscarlet.bdae,placement-bank,84048,814,node/instance bank; binary tables (TCID-style) unparsed
+vfx_ground_fight_skill_attack_range2_e5_symbiote.bdae,placement-bank,83928,811,node/instance bank; binary tables (TCID-style) unparsed
+vfx_ground_fight_skill_attack_range2_e6.bdae,placement-bank,4544,74,node/instance bank; binary tables (TCID-style) unparsed
+vfx_ground_fight_skill_attack_range2_e6_bagman.bdae,placement-bank,4568,74,node/instance bank; binary tables (TCID-style) unparsed
+vfx_ground_fight_skill_attack_range2_e6_bigtime.bdae,placement-bank,4568,74,node/instance bank; binary tables (TCID-style) unparsed
+vfx_ground_fight_skill_attack_range2_e6_endofearth.bdae,placement-bank,4576,74,node/instance bank; binary tables (TCID-style) unparsed
+vfx_ground_fight_skill_attack_range2_e6_future.bdae,placement-bank,4600,74,node/instance bank; binary tables (TCID-style) unparsed
+vfx_ground_fight_skill_attack_range2_e6_iron.bdae,placement-bank,4344,70,node/instance bank; binary tables (TCID-style) unparsed
+vfx_ground_fight_skill_attack_range2_e6_milesmorales.bdae,placement-bank,4216,70,node/instance bank; binary tables (TCID-style) unparsed
+vfx_ground_fight_skill_attack_range2_e6_modenscarlet.bdae,placement-bank,4216,70,node/instance bank; binary tables (TCID-style) unparsed
+vfx_ground_fight_skill_attack_range2_e6_symbiote.bdae,placement-bank,4360,70,node/instance bank; binary tables (TCID-style) unparsed
+vfx_ground_fight_skill_attack_speed1_d4.bdae,placement-bank,20896,243,node/instance bank; binary tables (TCID-style) unparsed
+vfx_ground_fight_skill_attack_speed1_d4_iron.bdae,placement-bank,16560,192,node/instance bank; binary tables (TCID-style) unparsed
+vfx_ground_fight_skill_attack_speed1_d4_milesmorales.bdae,placement-bank,23840,267,node/instance bank; binary tables (TCID-style) unparsed
+vfx_ground_fight_skill_attack_speed1_d4_modenscarlet.bdae,placement-bank,17896,212,node/instance bank; binary tables (TCID-style) unparsed
+vfx_ground_fight_skill_attack_speed1_d4_symbiote.bdae,placement-bank,17648,212,node/instance bank; binary tables (TCID-style) unparsed
+vfx_ground_fight_skill_attack_speed1_d5.bdae,placement-bank,118144,1316,node/instance bank; binary tables (TCID-style) unparsed
+vfx_ground_fight_skill_attack_speed1_d5_bagman.bdae,placement-bank,118432,1322,node/instance bank; binary tables (TCID-style) unparsed
+vfx_ground_fight_skill_attack_speed1_d5_bigtime.bdae,placement-bank,118432,1322,node/instance bank; binary tables (TCID-style) unparsed
+vfx_ground_fight_skill_attack_speed1_d5_endofearth.bdae,placement-bank,118440,1322,node/instance bank; binary tables (TCID-style) unparsed
+vfx_ground_fight_skill_attack_speed1_d5_future.bdae,placement-bank,118400,1322,node/instance bank; binary tables (TCID-style) unparsed
+vfx_ground_fight_skill_attack_speed1_d5_iron.bdae,placement-bank,117232,1300,node/instance bank; binary tables (TCID-style) unparsed
+vfx_ground_fight_skill_attack_speed1_d5_milesmorales.bdae,placement-bank,144416,1649,node/instance bank; binary tables (TCID-style) unparsed
+vfx_ground_fight_skill_attack_speed1_d5_modenscarlet.bdae,placement-bank,90720,991,node/instance bank; binary tables (TCID-style) unparsed
+vfx_ground_fight_skill_attack_speed1_d5_symbiote.bdae,placement-bank,92168,1010,node/instance bank; binary tables (TCID-style) unparsed
+vfx_ground_fight_skill_attact_range2_e6.bdae,placement-bank,4520,74,node/instance bank; binary tables (TCID-style) unparsed
+vfx_ground_fight_special_skill_attack_range1_e7.bdae,placement-bank,75072,478,node/instance bank; binary tables (TCID-style) unparsed
+vfx_ground_fight_special_skill_attack_range1_e7_bagman.bdae,placement-bank,75128,478,node/instance bank; binary tables (TCID-style) unparsed
+vfx_ground_fight_special_skill_attack_range1_e7_bigtime.bdae,placement-bank,75128,478,node/instance bank; binary tables (TCID-style) unparsed
+vfx_ground_fight_special_skill_attack_range1_e7_endofearth.bdae,placement-bank,75136,478,node/instance bank; binary tables (TCID-style) unparsed
+vfx_ground_fight_special_skill_attack_range1_e7_future.bdae,placement-bank,75128,478,node/instance bank; binary tables (TCID-style) unparsed
+vfx_ground_fight_special_skill_attack_range1_e7_iron.bdae,placement-bank,75128,478,node/instance bank; binary tables (TCID-style) unparsed
+vfx_ground_fight_special_skill_attack_range1_e7_milesmorales.bdae,placement-bank,67832,282,node/instance bank; binary tables (TCID-style) unparsed
+vfx_ground_fight_special_skill_attack_range1_e7_modenscarlet.bdae,placement-bank,75256,481,node/instance bank; binary tables (TCID-style) unparsed
+vfx_ground_fight_special_skill_attack_range1_e7_symbiote.bdae,placement-bank,75136,478,node/instance bank; binary tables (TCID-style) unparsed
+vfx_ground_fight_special_skill_attack_rangel_e7.bdae,placement-bank,21280,63,node/instance bank; binary tables (TCID-style) unparsed
+vfx_ground_fight_special_skill_attack_rangel_e7_bagman.bdae,placement-bank,21328,63,node/instance bank; binary tables (TCID-style) unparsed
+vfx_ground_fight_special_skill_attack_rangel_e7_bigtime.bdae,placement-bank,21336,63,node/instance bank; binary tables (TCID-style) unparsed
+vfx_ground_fight_special_skill_attack_rangel_e7_endofearth.bdae,placement-bank,21344,63,node/instance bank; binary tables (TCID-style) unparsed
+vfx_ground_fight_special_skill_attack_rangel_e7_future.bdae,placement-bank,21328,63,node/instance bank; binary tables (TCID-style) unparsed
+vfx_ground_fight_special_skill_attack_rangel_e7_iron.bdae,placement-bank,21296,63,node/instance bank; binary tables (TCID-style) unparsed
+vfx_ground_fight_special_skill_attack_rangel_e7_milesmorales.bdae,placement-bank,21320,63,node/instance bank; binary tables (TCID-style) unparsed
+vfx_ground_fight_special_skill_attack_rangel_e7_modenscarlet.bdae,placement-bank,21320,63,node/instance bank; binary tables (TCID-style) unparsed
+vfx_ground_fight_special_skill_attack_rangel_e7_symbiote.bdae,placement-bank,75136,478,node/instance bank; binary tables (TCID-style) unparsed
+vfx_ground_fight_special_skill_attact_range1_e7_symbiote.bdae,placement-bank,74896,478,node/instance bank; binary tables (TCID-style) unparsed
+vfx_haloring.bdae,placement-bank,8456,106,node/instance bank; binary tables (TCID-style) unparsed
+vfx_haloring_disappear.bdae,placement-bank,11200,141,node/instance bank; binary tables (TCID-style) unparsed
+vfx_handgun_infrared.bdae,placement-bank,7144,106,node/instance bank; binary tables (TCID-style) unparsed
+vfx_handgun_infrared01.bdae,placement-bank,7752,114,node/instance bank; binary tables (TCID-style) unparsed
+vfx_handgun_infrared_flicker.bdae,placement-bank,8968,115,node/instance bank; binary tables (TCID-style) unparsed
+vfx_jammer_oscorp.bdae,placement-bank,44344,233,node/instance bank; binary tables (TCID-style) unparsed
+vfx_kraven_appear.bdae,placement-bank,16600,185,node/instance bank; binary tables (TCID-style) unparsed
+vfx_kraven_blade_light.bdae,placement-bank,5848,74,node/instance bank; binary tables (TCID-style) unparsed
+vfx_kraven_blade_light_01.bdae,placement-bank,13072,69,node/instance bank; binary tables (TCID-style) unparsed
+vfx_kraven_blade_light_02.bdae,placement-bank,5840,74,node/instance bank; binary tables (TCID-style) unparsed
+vfx_kraven_blade_scratch.bdae,placement-bank,10264,197,node/instance bank; binary tables (TCID-style) unparsed
+vfx_kraven_sword_halo.bdae,placement-bank,10808,170,node/instance bank; binary tables (TCID-style) unparsed
+vfx_limitzone_eletric.bdae,placement-bank,29152,347,node/instance bank; binary tables (TCID-style) unparsed
+vfx_limitzone_normal.bdae,other-blob,22096,292,valid BRES + blob; no vertex grids; content not yet identified
+vfx_manholecover.bdae,other-blob,11624,130,valid BRES + blob; no vertex grids; content not yet identified
+vfx_mc_spider_sense_icon.bdae,placement-bank,7120,115,node/instance bank; binary tables (TCID-style) unparsed
+vfx_mc_spider_sense_icon01.bdae,placement-bank,4144,63,node/instance bank; binary tables (TCID-style) unparsed
+vfx_mc_spider_sense_icon02.bdae,placement-bank,4144,63,node/instance bank; binary tables (TCID-style) unparsed
+vfx_mc_spider_sense_icon03.bdae,placement-bank,4144,63,node/instance bank; binary tables (TCID-style) unparsed
+vfx_mccombat_web_fly.bdae,placement-bank,6192,94,node/instance bank; binary tables (TCID-style) unparsed
+vfx_mccombat_web_fly__iron.bdae,placement-bank,6200,94,node/instance bank; binary tables (TCID-style) unparsed
+vfx_mccombat_web_fly_bagman.bdae,placement-bank,6208,94,node/instance bank; binary tables (TCID-style) unparsed
+vfx_mccombat_web_fly_bigtime.bdae,placement-bank,6216,94,node/instance bank; binary tables (TCID-style) unparsed
+vfx_mccombat_web_fly_endofearth.bdae,placement-bank,6216,94,node/instance bank; binary tables (TCID-style) unparsed
+vfx_mccombat_web_fly_future.bdae,placement-bank,6208,94,node/instance bank; binary tables (TCID-style) unparsed
+vfx_mccombat_web_fly_iron.bdae,placement-bank,6200,94,node/instance bank; binary tables (TCID-style) unparsed
+vfx_mccombat_web_fly_milesmorales.bdae,placement-bank,6192,94,node/instance bank; binary tables (TCID-style) unparsed
+vfx_mccombat_web_fly_modenscarlet.bdae,placement-bank,6248,94,node/instance bank; binary tables (TCID-style) unparsed
+vfx_mccombat_web_fly_symbiote.bdae,placement-bank,6216,94,node/instance bank; binary tables (TCID-style) unparsed
+vfx_mission_waypoint.bdae,placement-bank,4280,51,node/instance bank; binary tables (TCID-style) unparsed
+vfx_mission_waypoint_blue.bdae,placement-bank,4952,53,node/instance bank; binary tables (TCID-style) unparsed
+vfx_mission_waypoint_short.bdae,placement-bank,4312,44,node/instance bank; binary tables (TCID-style) unparsed
+vfx_object_box.bdae,placement-bank,88656,442,node/instance bank; binary tables (TCID-style) unparsed
+vfx_object_newspaper.bdae,other-blob,21712,178,valid BRES + blob; no vertex grids; content not yet identified
+vfx_prop_hint.bdae,other-blob,10824,117,valid BRES + blob; no vertex grids; content not yet identified
+vfx_prop_unclearbarrgls.bdae,placement-bank,13376,154,node/instance bank; binary tables (TCID-style) unparsed
+vfx_pumpkin_bomb.bdae,other-blob,33528,187,valid BRES + blob; no vertex grids; content not yet identified
+vfx_quest_camera_flash.bdae,other-header,3280,2880154523,size field mismatch — transform-encoded raw record (95 decoded twins in decoded_logic)
+vfx_rhino_light01.bdae,placement-bank,4528,66,node/instance bank; binary tables (TCID-style) unparsed
+vfx_rock_fall.bdae,placement-bank,28768,308,node/instance bank; binary tables (TCID-style) unparsed
+vfx_rock_ground.bdae,placement-bank,116904,562,node/instance bank; binary tables (TCID-style) unparsed
+vfx_rock_idle.bdae,placement-bank,9720,59,node/instance bank; binary tables (TCID-style) unparsed
+vfx_rock_idle_hang.bdae,placement-bank,9736,59,node/instance bank; binary tables (TCID-style) unparsed
+vfx_rock_small.bdae,placement-bank,22952,248,node/instance bank; binary tables (TCID-style) unparsed
+vfx_runfast.bdae,placement-bank,22928,290,node/instance bank; binary tables (TCID-style) unparsed
+vfx_spiderman_catapult_shoot_in_air.bdae,placement-bank,31664,336,node/instance bank; binary tables (TCID-style) unparsed
+vfx_stun01.bdae,placement-bank,40768,381,node/instance bank; binary tables (TCID-style) unparsed
+vfx_stun02.bdae,placement-bank,53888,537,node/instance bank; binary tables (TCID-style) unparsed
+vfx_stun03.bdae,placement-bank,83008,808,node/instance bank; binary tables (TCID-style) unparsed
+vfx_stun04.bdae,placement-bank,91936,884,node/instance bank; binary tables (TCID-style) unparsed
+vfx_transformer_mission_broken.bdae,placement-bank,78448,291,node/instance bank; binary tables (TCID-style) unparsed
+vfx_venom_air_boom_shoot.bdae,placement-bank,30272,413,node/instance bank; binary tables (TCID-style) unparsed
+vfx_venom_appear.bdae,placement-bank,57720,504,node/instance bank; binary tables (TCID-style) unparsed
+vfx_venom_combat_darkweb_charge.bdae,placement-bank,8384,136,node/instance bank; binary tables (TCID-style) unparsed
+vfx_venom_combat_darkweb_hit.bdae,placement-bank,10872,185,node/instance bank; binary tables (TCID-style) unparsed
+vfx_venom_dark_silk_hold.bdae,placement-bank,139024,427,node/instance bank; binary tables (TCID-style) unparsed
+vfx_venom_dark_silk_shoot.bdae,placement-bank,69864,244,node/instance bank; binary tables (TCID-style) unparsed
+vfx_venom_hand01.bdae,placement-bank,8496,126,node/instance bank; binary tables (TCID-style) unparsed
+vfx_venom_hand02.bdae,placement-bank,8352,126,node/instance bank; binary tables (TCID-style) unparsed
+vfx_venom_rage_in.bdae,other-blob,38520,418,valid BRES + blob; no vertex grids; content not yet identified
+vfx_venom_rage_loop.bdae,placement-bank,9592,127,node/instance bank; binary tables (TCID-style) unparsed
+vfx_venom_triple_attack01.bdae,other-blob,68184,826,valid BRES + blob; no vertex grids; content not yet identified
+vfx_venom_triple_attack02.bdae,other-blob,68080,825,valid BRES + blob; no vertex grids; content not yet identified
+vfx_venom_triple_attack03.bdae,placement-bank,244648,1740,node/instance bank; binary tables (TCID-style) unparsed
+vfx_venom_triple_attack03_01.bdae,other-blob,142760,1520,valid BRES + blob; no vertex grids; content not yet identified
+vfx_venom_triple_attack_leg_l.bdae,other-blob,58000,729,valid BRES + blob; no vertex grids; content not yet identified
+vfx_venom_triple_attack_leg_r.bdae,other-blob,55504,706,valid BRES + blob; no vertex grids; content not yet identified
+vfx_waypoint.bdae,other-header,122792,2880154503,size field mismatch — transform-encoded raw record (95 decoded twins in decoded_logic)
+AlphaTest.bdae,other-header,2624,2880154504,size field mismatch — transform-encoded raw record (95 decoded twins in decoded_logic)
+CascadedShadow.bdae,placement-bank,4824,157,node/instance bank; binary tables (TCID-style) unparsed
+DefaultEffects.bdae,placement-bank,45176,865,node/instance bank; binary tables (TCID-style) unparsed
+DirectIndirectCombine.bdae,other-header,1376,2880154555,size field mismatch — transform-encoded raw record (95 decoded twins in decoded_logic)
+GIAlphaAsset.bdae,other-header,1448,2880154554,size field mismatch — transform-encoded raw record (95 decoded twins in decoded_logic)
+GIAlphaRenderer.bdae,placement-bank,36928,1747,node/instance bank; binary tables (TCID-style) unparsed
+GIAsset.bdae,other-header,1296,2880154533,size field mismatch — transform-encoded raw record (95 decoded twins in decoded_logic)
+GIBaker.bdae,other-header,1960,2880154551,size field mismatch — transform-encoded raw record (95 decoded twins in decoded_logic)
+GIObjectAsset.bdae,other-header,1304,2880154533,size field mismatch — transform-encoded raw record (95 decoded twins in decoded_logic)
+GIObjectRenderer.bdae,placement-bank,34848,1619,node/instance bank; binary tables (TCID-style) unparsed
+GIStaticAsset.bdae,other-header,1304,2880154533,size field mismatch — transform-encoded raw record (95 decoded twins in decoded_logic)
+GIStaticRenderer.bdae,placement-bank,44288,2195,node/instance bank; binary tables (TCID-style) unparsed
+GL_GenericLighting.bdae,other-header,2048,2880154505,size field mismatch — transform-encoded raw record (95 decoded twins in decoded_logic)
+LiSPShadow.bdae,other-header,3888,2880154586,size field mismatch — transform-encoded raw record (95 decoded twins in decoded_logic)
+LiSPShadow_debug.bdae,other-header,3920,2880154586,size field mismatch — transform-encoded raw record (95 decoded twins in decoded_logic)
+LightMapCubeMapShadow.bdae,other-header,1728,2880154556,size field mismatch — transform-encoded raw record (95 decoded twins in decoded_logic)
+LightMapDirectionalShadow.bdae,other-header,1752,2880154557,size field mismatch — transform-encoded raw record (95 decoded twins in decoded_logic)
+MultiPassDeferredShading.bdae,placement-bank,6872,208,node/instance bank; binary tables (TCID-style) unparsed
+PVSTest.bdae,other-header,1368,2880154554,size field mismatch — transform-encoded raw record (95 decoded twins in decoded_logic)
+QueryPassThrough.bdae,other-header,2232,2880154507,size field mismatch — transform-encoded raw record (95 decoded twins in decoded_logic)
+RadialBlur.bdae,other-header,1624,2880154557,size field mismatch — transform-encoded raw record (95 decoded twins in decoded_logic)
+SSAODeferred.bdae,other-header,3408,2880154620,size field mismatch — transform-encoded raw record (95 decoded twins in decoded_logic)
+SSDeferredShading.bdae,placement-bank,5560,146,node/instance bank; binary tables (TCID-style) unparsed
+SetAlpha.bdae,other-header,1120,2880154535,size field mismatch — transform-encoded raw record (95 decoded twins in decoded_logic)
+ShadowMapDepth.bdae,other-header,1624,2880154557,size field mismatch — transform-encoded raw record (95 decoded twins in decoded_logic)
+ShadowMapNoDepth.bdae,other-header,2248,2880154548,size field mismatch — transform-encoded raw record (95 decoded twins in decoded_logic)
+ShadowProjection.bdae,placement-bank,5360,89,node/instance bank; binary tables (TCID-style) unparsed
+ShadowVolume.bdae,placement-bank,7480,119,node/instance bank; binary tables (TCID-style) unparsed
+StreamDebug.bdae,other-header,2552,2880154527,size field mismatch — transform-encoded raw record (95 decoded twins in decoded_logic)
+TextureCombine.bdae,other-header,2144,2880154551,size field mismatch — transform-encoded raw record (95 decoded twins in decoded_logic)
+UnlitCubeMapReflection.bdae,other-header,2304,2880154505,size field mismatch — transform-encoded raw record (95 decoded twins in decoded_logic)
+UnlitCubeMapShadow.bdae,placement-bank,4568,115,node/instance bank; binary tables (TCID-style) unparsed
+UnlitTextureAddDepth.bdae,other-header,1544,2880154554,size field mismatch — transform-encoded raw record (95 decoded twins in decoded_logic)
+UnlitTextured3D.bdae,other-header,3432,2880154512,size field mismatch — transform-encoded raw record (95 decoded twins in decoded_logic)
+beast_classic.bdae,placement-bank,16968,602,node/instance bank; binary tables (TCID-style) unparsed
+boxfilter.bdae,other-header,3160,2880154516,size field mismatch — transform-encoded raw record (95 decoded twins in decoded_logic)
+character.bdae,other-header,2600,2880154496,size field mismatch — transform-encoded raw record (95 decoded twins in decoded_logic)
+character_lit.bdae,placement-bank,5448,133,node/instance bank; binary tables (TCID-style) unparsed
+character_lit_cel.bdae,placement-bank,5112,125,node/instance bank; binary tables (TCID-style) unparsed
+character_lit_cel_rim.bdae,placement-bank,5392,133,node/instance bank; binary tables (TCID-style) unparsed
+character_lit_cel_spec.bdae,placement-bank,5368,132,node/instance bank; binary tables (TCID-style) unparsed
+character_lit_nm.bdae,placement-bank,9552,299,node/instance bank; binary tables (TCID-style) unparsed
+character_lit_nm_cel.bdae,placement-bank,7952,244,node/instance bank; binary tables (TCID-style) unparsed
+character_lit_nm_cel_rim.bdae,placement-bank,8248,253,node/instance bank; binary tables (TCID-style) unparsed
+character_lit_nm_fx.bdae,placement-bank,11416,369,node/instance bank; binary tables (TCID-style) unparsed
+character_lit_spec.bdae,other-header,3352,2880154602,size field mismatch — transform-encoded raw record (95 decoded twins in decoded_logic)
+chd_blit.bdae,other-header,1576,2880154557,size field mismatch — transform-encoded raw record (95 decoded twins in decoded_logic)
+chd_colored.bdae,other-header,1112,2880154535,size field mismatch — transform-encoded raw record (95 decoded twins in decoded_logic)
+chd_radialblur.bdae,other-header,1824,2880154551,size field mismatch — transform-encoded raw record (95 decoded twins in decoded_logic)
+chd_skybox.bdae,other-header,2560,2880154607,size field mismatch — transform-encoded raw record (95 decoded twins in decoded_logic)
+compose.bdae,other-header,2456,2880154497,size field mismatch — transform-encoded raw record (95 decoded twins in decoded_logic)
+dof.bdae,other-header,2368,2880154509,size field mismatch — transform-encoded raw record (95 decoded twins in decoded_logic)
+dot3.bdae,placement-bank,6736,98,node/instance bank; binary tables (TCID-style) unparsed
+filter.bdae,other-header,2592,2880154526,size field mismatch — transform-encoded raw record (95 decoded twins in decoded_logic)
+fx_sihouette_transparent.bdae,other-header,2240,2880154509,size field mismatch — transform-encoded raw record (95 decoded twins in decoded_logic)
+gameswf_effects.bdae,placement-bank,26952,579,node/instance bank; binary tables (TCID-style) unparsed
+gauss_5x5_faked.bdae,other-header,1744,2880154546,size field mismatch — transform-encoded raw record (95 decoded twins in decoded_logic)
+irradiance.bdae,other-header,1856,2880154556,size field mismatch — transform-encoded raw record (95 decoded twins in decoded_logic)
+lightmap.bdae,other-header,1344,2880154555,size field mismatch — transform-encoded raw record (95 decoded twins in decoded_logic)
+lightmap_2-sided.bdae,other-header,1344,2880154555,size field mismatch — transform-encoded raw record (95 decoded twins in decoded_logic)
+lightmap_alphatest.bdae,other-header,1424,2880154553,size field mismatch — transform-encoded raw record (95 decoded twins in decoded_logic)
+lightmap_alphatest_no_shadowmap.bdae,other-header,1480,2880154559,size field mismatch — transform-encoded raw record (95 decoded twins in decoded_logic)
+lightmap_alphatest_vertexanim.bdae,other-header,1496,2880154559,size field mismatch — transform-encoded raw record (95 decoded twins in decoded_logic)
+lightmap_env.bdae,other-header,1560,2880154557,size field mismatch — transform-encoded raw record (95 decoded twins in decoded_logic)
+lightmap_env_alphamap.bdae,other-header,1744,2880154545,size field mismatch — transform-encoded raw record (95 decoded twins in decoded_logic)
+lightmap_env_alphamap_no_shadowmap.bdae,other-header,1832,2880154549,size field mismatch — transform-encoded raw record (95 decoded twins in decoded_logic)
+lightmap_env_no_shadowmap.bdae,other-header,1648,2880154545,size field mismatch — transform-encoded raw record (95 decoded twins in decoded_logic)
+lightmap_env_spec.bdae,other-header,1648,2880154545,size field mismatch — transform-encoded raw record (95 decoded twins in decoded_logic)
+lightmap_env_spec_alphamap.bdae,other-header,1840,2880154549,size field mismatch — transform-encoded raw record (95 decoded twins in decoded_logic)
+lightmap_env_spec_alphamap_no_shadowmap.bdae,other-header,1920,2880154505,size field mismatch — transform-encoded raw record (95 decoded twins in decoded_logic)
+lightmap_env_spec_no_shadowmap.bdae,other-header,1736,2880154549,size field mismatch — transform-encoded raw record (95 decoded twins in decoded_logic)
+lightmap_env_transparent.bdae,other-header,1632,2880154547,size field mismatch — transform-encoded raw record (95 decoded twins in decoded_logic)
+lightmap_env_transparent_alphamap.bdae,other-header,1816,2880154551,size field mismatch — transform-encoded raw record (95 decoded twins in decoded_logic)
+lightmap_layered.bdae,other-header,1696,2880154547,size field mismatch — transform-encoded raw record (95 decoded twins in decoded_logic)
+lightmap_layered_bright.bdae,other-header,2352,2880154498,size field mismatch — transform-encoded raw record (95 decoded twins in decoded_logic)
+lightmap_layered_no_shadowmap.bdae,other-header,1752,2880154545,size field mismatch — transform-encoded raw record (95 decoded twins in decoded_logic)
+lightmap_layered_spec.bdae,other-header,1784,2880154551,size field mismatch — transform-encoded raw record (95 decoded twins in decoded_logic)
+lightmap_layered_spec_no_shadowmap.bdae,other-header,1840,2880154549,size field mismatch — transform-encoded raw record (95 decoded twins in decoded_logic)
+lightmap_no_shadowmap.bdae,other-header,1408,2880154553,size field mismatch — transform-encoded raw record (95 decoded twins in decoded_logic)
+lightmap_spec.bdae,other-header,1448,2880154559,size field mismatch — transform-encoded raw record (95 decoded twins in decoded_logic)
+lightmap_spec_no_shadowmap.bdae,other-header,1528,2880154547,size field mismatch — transform-encoded raw record (95 decoded twins in decoded_logic)
+lightmap_transparent.bdae,other-header,1424,2880154553,size field mismatch — transform-encoded raw record (95 decoded twins in decoded_logic)
+lightmap_transparent_no_shadowmap.bdae,other-header,1480,2880154559,size field mismatch — transform-encoded raw record (95 decoded twins in decoded_logic)
+lightmap_transparent_singlesided.bdae,other-header,1448,2880154553,size field mismatch — transform-encoded raw record (95 decoded twins in decoded_logic)
+lightmap_transparent_vertexanim.bdae,other-header,1456,2880154553,size field mismatch — transform-encoded raw record (95 decoded twins in decoded_logic)
+lightmap_waterfx.bdae,other-header,2016,2880154506,size field mismatch — transform-encoded raw record (95 decoded twins in decoded_logic)
+mask_velmap.bdae,other-header,1344,2880154555,size field mismatch — transform-encoded raw record (95 decoded twins in decoded_logic)
+particle.bdae,other-header,3208,2880154599,size field mismatch — transform-encoded raw record (95 decoded twins in decoded_logic)
+pfx_motionblur.bdae,other-header,1568,2880154557,size field mismatch — transform-encoded raw record (95 decoded twins in decoded_logic)
+pfx_twisted.bdae,placement-bank,4408,91,node/instance bank; binary tables (TCID-style) unparsed
+refl_env.bdae,other-header,1536,2880154557,size field mismatch — transform-encoded raw record (95 decoded twins in decoded_logic)
+refl_fake_ssr.bdae,other-header,2136,2880154498,size field mismatch — transform-encoded raw record (95 decoded twins in decoded_logic)
+refl_fake_ssr_falloff.bdae,other-header,3520,2880154617,size field mismatch — transform-encoded raw record (95 decoded twins in decoded_logic)
+refl_fake_ssr_falloff_lit.bdae,placement-bank,4208,106,node/instance bank; binary tables (TCID-style) unparsed
+refl_fake_ssr_falloff_lit_mm.bdae,placement-bank,5032,129,node/instance bank; binary tables (TCID-style) unparsed
+refl_fake_ssr_falloff_lit_spec.bdae,placement-bank,9840,330,node/instance bank; binary tables (TCID-style) unparsed
+refl_fake_ssr_falloff_lit_spec_mm.bdae,placement-bank,9960,334,node/instance bank; binary tables (TCID-style) unparsed
+refl_fake_ssr_falloff_mm.bdae,placement-bank,4272,104,node/instance bank; binary tables (TCID-style) unparsed
+textured.bdae,other-header,3584,2880154618,size field mismatch — transform-encoded raw record (95 decoded twins in decoded_logic)
+textured_alphatest.bdae,other-header,2960,2880154601,size field mismatch — transform-encoded raw record (95 decoded twins in decoded_logic)
+textured_alphatest_vc.bdae,other-header,2832,2880154519,size field mismatch — transform-encoded raw record (95 decoded twins in decoded_logic)
+textured_blend.bdae,other-header,2384,2880154508,size field mismatch — transform-encoded raw record (95 decoded twins in decoded_logic)
+textured_blend_pc.bdae,other-header,2728,2880154513,size field mismatch — transform-encoded raw record (95 decoded twins in decoded_logic)
+textured_blend_pc_uv.bdae,placement-bank,4360,114,node/instance bank; binary tables (TCID-style) unparsed
+textured_blend_vc.bdae,other-header,2664,2880154514,size field mismatch — transform-encoded raw record (95 decoded twins in decoded_logic)
+textured_pc_uv.bdae,other-header,2448,2880154520,size field mismatch — transform-encoded raw record (95 decoded twins in decoded_logic)
+textured_vc_vanim.bdae,other-header,2008,2880154498,size field mismatch — transform-encoded raw record (95 decoded twins in decoded_logic)

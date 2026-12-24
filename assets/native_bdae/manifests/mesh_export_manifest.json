@@ -1,0 +1,431 @@
+[
+ {
+  "file": "spiderman_mesh",
+  "source": "obb_main_extracted/spiderman_mesh.bdae",
+  "nverts": 2370,
+  "vertex_stride": 56,
+  "vertex_grids": [
+   {
+    "rel": 13848,
+    "count": 2370
+   }
+  ],
+  "bounds_gltf": [
+   [
+    -0.63404780626297,
+    0.0013153839390724897,
+    -0.18807856738567352
+   ],
+   [
+    0.634099006652832,
+    1.8397636413574219,
+    0.1424224078655243
+   ]
+  ],
+  "index_runs": [
+   {
+    "rel": 146568,
+    "count": 11184
+   }
+  ],
+  "validation": {
+   "stride56": true,
+   "normals_unit_uv_range": true,
+   "bounds_character_like": true,
+   "indices_u16": true,
+   "status": "mesh-geometry decoded; skin/skeleton/anims pending"
+  }
+ },
+ {
+  "file": "boss_venom_mesh",
+  "source": "obb_main_extracted/boss_venom_mesh.bdae",
+  "nverts": 1560,
+  "vertex_stride": 56,
+  "vertex_grids": [
+   {
+    "rel": 20760,
+    "count": 114
+   },
+   {
+    "rel": 28432,
+    "count": 50
+   },
+   {
+    "rel": 31288,
+    "count": 69
+   },
+   {
+    "rel": 39184,
+    "count": 288
+   },
+   {
+    "rel": 56992,
+    "count": 436
+   },
+   {
+    "rel": 81464,
+    "count": 184
+   },
+   {
+    "rel": 91936,
+    "count": 419
+   }
+  ],
+  "bounds_gltf": [
+   [
+    -1.3187540769577026,
+    -0.000883599859662354,
+    -0.3596017062664032
+   ],
+   [
+    1.3187540769577026,
+    2.928574800491333,
+    0.7769770622253418
+   ]
+  ],
+  "index_runs": [
+   {
+    "rel": 18852,
+    "count": 660
+   },
+   {
+    "rel": 115400,
+    "count": 7089
+   }
+  ],
+  "validation": {
+   "stride56": true,
+   "normals_unit_uv_range": true,
+   "bounds_character_like": true,
+   "indices_u16": true,
+   "status": "mesh-geometry decoded; skin/skeleton/anims pending"
+  }
+ },
+ {
+  "file": "boss_rhino_mesh",
+  "source": "obb_main_extracted/boss_rhino_mesh.bdae",
+  "nverts": 3865,
+  "vertex_stride": 56,
+  "vertex_grids": [
+   {
+    "rel": 17336,
+    "count": 63
+   },
+   {
+    "rel": 23216,
+    "count": 179
+   },
+   {
+    "rel": 33296,
+    "count": 111
+   },
+   {
+    "rel": 39568,
+    "count": 67
+   },
+   {
+    "rel": 43376,
+    "count": 206
+   },
+   {
+    "rel": 57488,
+    "count": 248
+   },
+   {
+    "rel": 74064,
+    "count": 94
+   },
+   {
+    "rel": 79384,
+    "count": 262
+   },
+   {
+    "rel": 94112,
+    "count": 358
+   },
+   {
+    "rel": 114272,
+    "count": 89
+   },
+   {
+    "rel": 126480,
+    "count": 369
+   },
+   {
+    "rel": 147368,
+    "count": 87
+   },
+   {
+    "rel": 159520,
+    "count": 307
+   },
+   {
+    "rel": 176768,
+    "count": 74
+   },
+   {
+    "rel": 180968,
+    "count": 658
+   },
+   {
+    "rel": 219832,
+    "count": 693
+   }
+  ],
+  "bounds_gltf": [
+   [
+    -1.8904176950454712,
+    -0.02173931710422039,
+    -2.9119668006896973
+   ],
+   [
+    2.0391616821289062,
+    8.46357250213623,
+    1.705732822418213
+   ]
+  ],
+  "index_runs": [],
+  "validation": {
+   "stride56": true,
+   "normals_unit_uv_range": true,
+   "bounds_character_like": false,
+   "indices_u16": false,
+   "status": "mesh-geometry decoded; skin/skeleton/anims pending"
+  }
+ },
+ {
+  "file": "boss_electro_mesh",
+  "source": "obb_main_extracted/boss_electro_mesh.bdae",
+  "nverts": 1708,
+  "vertex_stride": 56,
+  "vertex_grids": [
+   {
+    "rel": 20448,
+    "count": 205
+   },
+   {
+    "rel": 31984,
+    "count": 308
+   },
+   {
+    "rel": 49288,
+    "count": 253
+   },
+   {
+    "rel": 66424,
+    "count": 317
+   },
+   {
+    "rel": 86920,
+    "count": 391
+   },
+   {
+    "rel": 108872,
+    "count": 75
+   },
+   {
+    "rel": 114920,
+    "count": 85
+   },
+   {
+    "rel": 119736,
+    "count": 74
+   }
+  ],
+  "bounds_gltf": [
+   [
+    -0.580375611782074,
+    -7.1999997075522515e-09,
+    -0.15179355442523956
+   ],
+   [
+    0.580375611782074,
+    1.8321099281311035,
+    0.18859151005744934
+   ]
+  ],
+  "index_runs": [
+   {
+    "rel": 18792,
+    "count": 654
+   },
+   {
+    "rel": 126960,
+    "count": 7914
+   },
+   {
+    "rel": 154972,
+    "count": 210
+   }
+  ],
+  "validation": {
+   "stride56": true,
+   "normals_unit_uv_range": true,
+   "bounds_character_like": true,
+   "indices_u16": true,
+   "status": "mesh-geometry decoded; skin/skeleton/anims pending"
+  }
+ },
+ {
+  "file": "boss_goblin_mesh",
+  "source": "obb_main_extracted/boss_goblin_mesh.bdae",
+  "nverts": 2076,
+  "vertex_stride": 56,
+  "vertex_grids": [
+   {
+    "rel": 22248,
+    "count": 443
+   },
+   {
+    "rel": 47112,
+    "count": 54
+   },
+   {
+    "rel": 59880,
+    "count": 99
+   },
+   {
+    "rel": 65480,
+    "count": 53
+   },
+   {
+    "rel": 73768,
+    "count": 86
+   },
+   {
+    "rel": 95296,
+    "count": 148
+   },
+   {
+    "rel": 103640,
+    "count": 110
+   },
+   {
+    "rel": 109856,
+    "count": 121
+   },
+   {
+    "rel": 122176,
+    "count": 241
+   },
+   {
+    "rel": 135728,
+    "count": 160
+   },
+   {
+    "rel": 144744,
+    "count": 54
+   },
+   {
+    "rel": 147824,
+    "count": 51
+   },
+   {
+    "rel": 153032,
+    "count": 106
+   },
+   {
+    "rel": 163392,
+    "count": 240
+   },
+   {
+    "rel": 189672,
+    "count": 110
+   }
+  ],
+  "bounds_gltf": [
+   [
+    -0.8887654542922974,
+    -0.2827615439891815,
+    -1.0106585025787354
+   ],
+   [
+    0.8887654542922974,
+    1.9299066066741943,
+    0.6343172192573547
+   ]
+  ],
+  "index_runs": [
+   {
+    "rel": 195832,
+    "count": 300
+   }
+  ],
+  "validation": {
+   "stride56": true,
+   "normals_unit_uv_range": true,
+   "bounds_character_like": true,
+   "indices_u16": true,
+   "status": "mesh-geometry decoded; skin/skeleton/anims pending"
+  }
+ },
+ {
+  "file": "boss_hammerhead_mesh",
+  "source": "obb_main_extracted/boss_hammerhead_mesh.bdae",
+  "nverts": 1677,
+  "vertex_stride": 56,
+  "vertex_grids": [
+   {
+    "rel": 27144,
+    "count": 911
+   },
+   {
+    "rel": 83256,
+    "count": 203
+   },
+   {
+    "rel": 94680,
+    "count": 51
+   },
+   {
+    "rel": 99776,
+    "count": 512
+   }
+  ],
+  "bounds_gltf": [
+   [
+    -0.5909145474433899,
+    -0.003992356825619936,
+    -0.22371244430541992
+   ],
+   [
+    0.5909145474433899,
+    2.197972297668457,
+    0.22371232509613037
+   ]
+  ],
+  "index_runs": [
+   {
+    "rel": 24688,
+    "count": 1050
+   },
+   {
+    "rel": 149362,
+    "count": 207
+   }
+  ],
+  "validation": {
+   "stride56": true,
+   "normals_unit_uv_range": true,
+   "bounds_character_like": true,
+   "indices_u16": true,
+   "status": "mesh-geometry decoded; skin/skeleton/anims pending"
+  }
+ },
+ {
+  "file": "/home/z/my-project/work/asm2/obb_main_extracted/building_empire.bdae",
+  "error": "no vertex grids found"
+ },
+ {
+  "file": "/home/z/my-project/work/asm2/obb_main_extracted/building_flatiron.bdae",
+  "error": "no vertex grids found"
+ },
+ {
+  "file": "/home/z/my-project/work/asm2/obb_main_extracted/building_nypd.bdae",
+  "error": "no vertex grids found"
+ },
+ {
+  "file": "/home/z/my-project/work/asm2/obb_main_extracted/building_oscorp.bdae",
+  "error": "no vertex grids found"
+ }
+]

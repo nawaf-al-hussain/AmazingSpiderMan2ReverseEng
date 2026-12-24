@@ -1,0 +1,1653 @@
+{
+ "clip": "attack_box",
+ "channels": [
+  {
+   "channel": 0,
+   "node": "Bip001",
+   "path": "translation",
+   "keys": 27,
+   "bdae_value_block": "0x3d06c",
+   "exact_fraction": 1.0,
+   "decoded": true
+  },
+  {
+   "channel": 1,
+   "node": "Bip001_Footsteps",
+   "path": "translation",
+   "keys": 27,
+   "bdae_value_block": "0x6a784",
+   "exact_fraction": 1.0,
+   "decoded": true
+  },
+  {
+   "channel": 2,
+   "node": "Bip001_Head",
+   "path": "translation",
+   "keys": 2,
+   "bdae_value_block": "0x7171c",
+   "exact_fraction": 1.0,
+   "decoded": true
+  },
+  {
+   "channel": 3,
+   "node": "Bip001_L_Calf",
+   "path": "translation",
+   "keys": 2,
+   "bdae_value_block": "0x72708",
+   "exact_fraction": 1.0,
+   "decoded": true
+  },
+  {
+   "channel": 4,
+   "node": "Bip001_L_Clavicle",
+   "path": "translation",
+   "keys": 22,
+   "bdae_value_block": "0x90970",
+   "exact_fraction": 1.0,
+   "decoded": true
+  },
+  {
+   "channel": 5,
+   "node": "Bip001_L_Finger0",
+   "path": "translation",
+   "keys": 2,
+   "bdae_value_block": null,
+   "exact_fraction": 0.0,
+   "decoded": false
+  },
+  {
+   "channel": 6,
+   "node": "Bip001_L_Finger01",
+   "path": "translation",
+   "keys": 2,
+   "bdae_value_block": null,
+   "exact_fraction": 0.0,
+   "decoded": false
+  },
+  {
+   "channel": 7,
+   "node": "Bip001_L_Finger02",
+   "path": "translation",
+   "keys": 2,
+   "bdae_value_block": null,
+   "exact_fraction": 0.0,
+   "decoded": false
+  },
+  {
+   "channel": 8,
+   "node": "Bip001_L_Finger1",
+   "path": "translation",
+   "keys": 2,
+   "bdae_value_block": null,
+   "exact_fraction": 0.0,
+   "decoded": false
+  },
+  {
+   "channel": 9,
+   "node": "Bip001_L_Finger11",
+   "path": "translation",
+   "keys": 2,
+   "bdae_value_block": "0x9c860",
+   "exact_fraction": 1.0,
+   "decoded": true
+  },
+  {
+   "channel": 10,
+   "node": "Bip001_L_Finger12",
+   "path": "translation",
+   "keys": 2,
+   "bdae_value_block": null,
+   "exact_fraction": 0.0,
+   "decoded": false
+  },
+  {
+   "channel": 11,
+   "node": "Bip001_L_Finger2",
+   "path": "translation",
+   "keys": 2,
+   "bdae_value_block": "0x9fe60",
+   "exact_fraction": 1.0,
+   "decoded": true
+  },
+  {
+   "channel": 12,
+   "node": "Bip001_L_Finger21",
+   "path": "translation",
+   "keys": 2,
+   "bdae_value_block": null,
+   "exact_fraction": 0.0,
+   "decoded": false
+  },
+  {
+   "channel": 13,
+   "node": "Bip001_L_Finger22",
+   "path": "translation",
+   "keys": 2,
+   "bdae_value_block": null,
+   "exact_fraction": 0.0,
+   "decoded": false
+  },
+  {
+   "channel": 14,
+   "node": "Bip001_L_Finger3",
+   "path": "translation",
+   "keys": 2,
+   "bdae_value_block": null,
+   "exact_fraction": 0.0,
+   "decoded": false
+  },
+  {
+   "channel": 15,
+   "node": "Bip001_L_Finger31",
+   "path": "translation",
+   "keys": 2,
+   "bdae_value_block": null,
+   "exact_fraction": 0.0,
+   "decoded": false
+  },
+  {
+   "channel": 16,
+   "node": "Bip001_L_Finger32",
+   "path": "translation",
+   "keys": 2,
+   "bdae_value_block": null,
+   "exact_fraction": 0.0,
+   "decoded": false
+  },
+  {
+   "channel": 17,
+   "node": "Bip001_L_Finger4",
+   "path": "translation",
+   "keys": 2,
+   "bdae_value_block": null,
+   "exact_fraction": 0.0,
+   "decoded": false
+  },
+  {
+   "channel": 18,
+   "node": "Bip001_L_Finger41",
+   "path": "translation",
+   "keys": 2,
+   "bdae_value_block": "0xa96d8",
+   "exact_fraction": 1.0,
+   "decoded": true
+  },
+  {
+   "channel": 19,
+   "node": "Bip001_L_Finger42",
+   "path": "translation",
+   "keys": 2,
+   "bdae_value_block": null,
+   "exact_fraction": 0.0,
+   "decoded": false
+  },
+  {
+   "channel": 20,
+   "node": "Bip001_L_Foot",
+   "path": "translation",
+   "keys": 2,
+   "bdae_value_block": null,
+   "exact_fraction": 0.0,
+   "decoded": false
+  },
+  {
+   "channel": 21,
+   "node": "Bip001_L_ForeTwist",
+   "path": "translation",
+   "keys": 2,
+   "bdae_value_block": null,
+   "exact_fraction": 0.0,
+   "decoded": false
+  },
+  {
+   "channel": 22,
+   "node": "Bip001_L_ForeTwist1",
+   "path": "translation",
+   "keys": 2,
+   "bdae_value_block": "0xb00d8",
+   "exact_fraction": 1.0,
+   "decoded": true
+  },
+  {
+   "channel": 23,
+   "node": "Bip001_L_Forearm",
+   "path": "translation",
+   "keys": 2,
+   "bdae_value_block": null,
+   "exact_fraction": 0.0,
+   "decoded": false
+  },
+  {
+   "channel": 24,
+   "node": "Bip001_L_Hand",
+   "path": "translation",
+   "keys": 2,
+   "bdae_value_block": "0xb2254",
+   "exact_fraction": 1.0,
+   "decoded": true
+  },
+  {
+   "channel": 25,
+   "node": "Bip001_L_Thigh",
+   "path": "translation",
+   "keys": 27,
+   "bdae_value_block": "0xd8ac4",
+   "exact_fraction": 1.0,
+   "decoded": true
+  },
+  {
+   "channel": 26,
+   "node": "Bip001_L_Toe0",
+   "path": "translation",
+   "keys": 2,
+   "bdae_value_block": null,
+   "exact_fraction": 0.0,
+   "decoded": false
+  },
+  {
+   "channel": 27,
+   "node": "Bip001_L_UpperArm",
+   "path": "translation",
+   "keys": 2,
+   "bdae_value_block": null,
+   "exact_fraction": 0.0,
+   "decoded": false
+  },
+  {
+   "channel": 28,
+   "node": "Bip001_Neck",
+   "path": "translation",
+   "keys": 16,
+   "bdae_value_block": "0xf9cb4",
+   "exact_fraction": 1.0,
+   "decoded": true
+  },
+  {
+   "channel": 29,
+   "node": "Bip001_Pelvis",
+   "path": "translation",
+   "keys": 2,
+   "bdae_value_block": "0xc281",
+   "exact_fraction": 1.0,
+   "decoded": true
+  },
+  {
+   "channel": 30,
+   "node": "Bip001_R_Calf",
+   "path": "translation",
+   "keys": 2,
+   "bdae_value_block": null,
+   "exact_fraction": 0.0,
+   "decoded": false
+  },
+  {
+   "channel": 31,
+   "node": "Bip001_R_Clavicle",
+   "path": "translation",
+   "keys": 22,
+   "bdae_value_block": "0x11c010",
+   "exact_fraction": 1.0,
+   "decoded": true
+  },
+  {
+   "channel": 32,
+   "node": "Bip001_R_Finger0",
+   "path": "translation",
+   "keys": 2,
+   "bdae_value_block": null,
+   "exact_fraction": 0.0,
+   "decoded": false
+  },
+  {
+   "channel": 33,
+   "node": "Bip001_R_Finger01",
+   "path": "translation",
+   "keys": 2,
+   "bdae_value_block": null,
+   "exact_fraction": 0.0,
+   "decoded": false
+  },
+  {
+   "channel": 34,
+   "node": "Bip001_R_Finger02",
+   "path": "translation",
+   "keys": 2,
+   "bdae_value_block": "0x99af8",
+   "exact_fraction": 1.0,
+   "decoded": true
+  },
+  {
+   "channel": 35,
+   "node": "Bip001_R_Finger1",
+   "path": "translation",
+   "keys": 2,
+   "bdae_value_block": null,
+   "exact_fraction": 0.0,
+   "decoded": false
+  },
+  {
+   "channel": 36,
+   "node": "Bip001_R_Finger11",
+   "path": "translation",
+   "keys": 2,
+   "bdae_value_block": null,
+   "exact_fraction": 0.0,
+   "decoded": false
+  },
+  {
+   "channel": 37,
+   "node": "Bip001_R_Finger12",
+   "path": "translation",
+   "keys": 2,
+   "bdae_value_block": null,
+   "exact_fraction": 0.0,
+   "decoded": false
+  },
+  {
+   "channel": 38,
+   "node": "Bip001_R_Finger2",
+   "path": "translation",
+   "keys": 2,
+   "bdae_value_block": null,
+   "exact_fraction": 0.0,
+   "decoded": false
+  },
+  {
+   "channel": 39,
+   "node": "Bip001_R_Finger21",
+   "path": "translation",
+   "keys": 2,
+   "bdae_value_block": null,
+   "exact_fraction": 0.0,
+   "decoded": false
+  },
+  {
+   "channel": 40,
+   "node": "Bip001_R_Finger22",
+   "path": "translation",
+   "keys": 2,
+   "bdae_value_block": "0x12cb7c",
+   "exact_fraction": 1.0,
+   "decoded": true
+  },
+  {
+   "channel": 41,
+   "node": "Bip001_R_Finger3",
+   "path": "translation",
+   "keys": 2,
+   "bdae_value_block": null,
+   "exact_fraction": 0.0,
+   "decoded": false
+  },
+  {
+   "channel": 42,
+   "node": "Bip001_R_Finger31",
+   "path": "translation",
+   "keys": 2,
+   "bdae_value_block": null,
+   "exact_fraction": 0.0,
+   "decoded": false
+  },
+  {
+   "channel": 43,
+   "node": "Bip001_R_Finger32",
+   "path": "translation",
+   "keys": 2,
+   "bdae_value_block": null,
+   "exact_fraction": 0.0,
+   "decoded": false
+  },
+  {
+   "channel": 44,
+   "node": "Bip001_R_Finger4",
+   "path": "translation",
+   "keys": 2,
+   "bdae_value_block": null,
+   "exact_fraction": 0.0,
+   "decoded": false
+  },
+  {
+   "channel": 45,
+   "node": "Bip001_R_Finger41",
+   "path": "translation",
+   "keys": 2,
+   "bdae_value_block": "0xa93fc",
+   "exact_fraction": 1.0,
+   "decoded": true
+  },
+  {
+   "channel": 46,
+   "node": "Bip001_R_Finger42",
+   "path": "translation",
+   "keys": 2,
+   "bdae_value_block": null,
+   "exact_fraction": 0.0,
+   "decoded": false
+  },
+  {
+   "channel": 47,
+   "node": "Bip001_R_Foot",
+   "path": "translation",
+   "keys": 2,
+   "bdae_value_block": null,
+   "exact_fraction": 0.0,
+   "decoded": false
+  },
+  {
+   "channel": 48,
+   "node": "Bip001_R_ForeTwist",
+   "path": "translation",
+   "keys": 2,
+   "bdae_value_block": "0xae1d0",
+   "exact_fraction": 1.0,
+   "decoded": true
+  },
+  {
+   "channel": 49,
+   "node": "Bip001_R_ForeTwist1",
+   "path": "translation",
+   "keys": 2,
+   "bdae_value_block": "0xaf6c4",
+   "exact_fraction": 1.0,
+   "decoded": true
+  },
+  {
+   "channel": 50,
+   "node": "Bip001_R_Forearm",
+   "path": "translation",
+   "keys": 2,
+   "bdae_value_block": "0xae1d0",
+   "exact_fraction": 1.0,
+   "decoded": true
+  },
+  {
+   "channel": 51,
+   "node": "Bip001_R_Hand",
+   "path": "translation",
+   "keys": 2,
+   "bdae_value_block": null,
+   "exact_fraction": 0.0,
+   "decoded": false
+  },
+  {
+   "channel": 52,
+   "node": "Bip001_R_Thigh",
+   "path": "translation",
+   "keys": 27,
+   "bdae_value_block": "0x163a74",
+   "exact_fraction": 1.0,
+   "decoded": true
+  },
+  {
+   "channel": 53,
+   "node": "Bip001_R_Toe0",
+   "path": "translation",
+   "keys": 2,
+   "bdae_value_block": null,
+   "exact_fraction": 0.0,
+   "decoded": false
+  },
+  {
+   "channel": 54,
+   "node": "Bip001_R_UpperArm",
+   "path": "translation",
+   "keys": 2,
+   "bdae_value_block": null,
+   "exact_fraction": 0.0,
+   "decoded": false
+  },
+  {
+   "channel": 55,
+   "node": "Bip001_Spine",
+   "path": "translation",
+   "keys": 27,
+   "bdae_value_block": "0x190354",
+   "exact_fraction": 1.0,
+   "decoded": true
+  },
+  {
+   "channel": 56,
+   "node": "Bip001_Spine1",
+   "path": "translation",
+   "keys": 27,
+   "bdae_value_block": "0x1b9bac",
+   "exact_fraction": 1.0,
+   "decoded": true
+  },
+  {
+   "channel": 57,
+   "node": "Bip001_Spine2",
+   "path": "translation",
+   "keys": 27,
+   "bdae_value_block": "0x1e3e84",
+   "exact_fraction": 1.0,
+   "decoded": true
+  },
+  {
+   "channel": 58,
+   "node": "Point_GroundFight_f6",
+   "path": "translation",
+   "keys": 2,
+   "bdae_value_block": null,
+   "exact_fraction": 0.0,
+   "decoded": false
+  },
+  {
+   "channel": 59,
+   "node": "camerapoint",
+   "path": "translation",
+   "keys": 27,
+   "bdae_value_block": null,
+   "exact_fraction": 0.0,
+   "decoded": false
+  },
+  {
+   "channel": 60,
+   "node": "enemy_point01",
+   "path": "translation",
+   "keys": 2,
+   "bdae_value_block": "0xc281",
+   "exact_fraction": 1.0,
+   "decoded": true
+  },
+  {
+   "channel": 61,
+   "node": "Bip001",
+   "path": "rotation",
+   "keys": 27,
+   "bdae_value_block": null,
+   "exact_fraction": 0.0,
+   "decoded": false
+  },
+  {
+   "channel": 62,
+   "node": "Bip001_Footsteps",
+   "path": "rotation",
+   "keys": 27,
+   "bdae_value_block": null,
+   "exact_fraction": 0.0,
+   "decoded": false
+  },
+  {
+   "channel": 63,
+   "node": "Bip001_Head",
+   "path": "rotation",
+   "keys": 27,
+   "bdae_value_block": null,
+   "exact_fraction": 0.0,
+   "decoded": false
+  },
+  {
+   "channel": 64,
+   "node": "Bip001_L_Calf",
+   "path": "rotation",
+   "keys": 27,
+   "bdae_value_block": "0x2d5890",
+   "exact_fraction": 1.0,
+   "decoded": true
+  },
+  {
+   "channel": 65,
+   "node": "Bip001_L_Clavicle",
+   "path": "rotation",
+   "keys": 27,
+   "bdae_value_block": null,
+   "exact_fraction": 0.0,
+   "decoded": false
+  },
+  {
+   "channel": 66,
+   "node": "Bip001_L_Finger0",
+   "path": "rotation",
+   "keys": 27,
+   "bdae_value_block": null,
+   "exact_fraction": 0.0,
+   "decoded": false
+  },
+  {
+   "channel": 67,
+   "node": "Bip001_L_Finger01",
+   "path": "rotation",
+   "keys": 27,
+   "bdae_value_block": null,
+   "exact_fraction": 0.0,
+   "decoded": false
+  },
+  {
+   "channel": 68,
+   "node": "Bip001_L_Finger02",
+   "path": "rotation",
+   "keys": 27,
+   "bdae_value_block": null,
+   "exact_fraction": 0.0,
+   "decoded": false
+  },
+  {
+   "channel": 69,
+   "node": "Bip001_L_Finger1",
+   "path": "rotation",
+   "keys": 27,
+   "bdae_value_block": null,
+   "exact_fraction": 0.0,
+   "decoded": false
+  },
+  {
+   "channel": 70,
+   "node": "Bip001_L_Finger11",
+   "path": "rotation",
+   "keys": 27,
+   "bdae_value_block": null,
+   "exact_fraction": 0.0,
+   "decoded": false
+  },
+  {
+   "channel": 71,
+   "node": "Bip001_L_Finger12",
+   "path": "rotation",
+   "keys": 27,
+   "bdae_value_block": null,
+   "exact_fraction": 0.0,
+   "decoded": false
+  },
+  {
+   "channel": 72,
+   "node": "Bip001_L_Finger2",
+   "path": "rotation",
+   "keys": 20,
+   "bdae_value_block": null,
+   "exact_fraction": 0.0,
+   "decoded": false
+  },
+  {
+   "channel": 73,
+   "node": "Bip001_L_Finger21",
+   "path": "rotation",
+   "keys": 20,
+   "bdae_value_block": null,
+   "exact_fraction": 0.0,
+   "decoded": false
+  },
+  {
+   "channel": 74,
+   "node": "Bip001_L_Finger22",
+   "path": "rotation",
+   "keys": 20,
+   "bdae_value_block": null,
+   "exact_fraction": 0.0,
+   "decoded": false
+  },
+  {
+   "channel": 75,
+   "node": "Bip001_L_Finger3",
+   "path": "rotation",
+   "keys": 20,
+   "bdae_value_block": null,
+   "exact_fraction": 0.0,
+   "decoded": false
+  },
+  {
+   "channel": 76,
+   "node": "Bip001_L_Finger31",
+   "path": "rotation",
+   "keys": 20,
+   "bdae_value_block": null,
+   "exact_fraction": 0.0,
+   "decoded": false
+  },
+  {
+   "channel": 77,
+   "node": "Bip001_L_Finger32",
+   "path": "rotation",
+   "keys": 20,
+   "bdae_value_block": null,
+   "exact_fraction": 0.0,
+   "decoded": false
+  },
+  {
+   "channel": 78,
+   "node": "Bip001_L_Finger4",
+   "path": "rotation",
+   "keys": 20,
+   "bdae_value_block": null,
+   "exact_fraction": 0.0,
+   "decoded": false
+  },
+  {
+   "channel": 79,
+   "node": "Bip001_L_Finger41",
+   "path": "rotation",
+   "keys": 20,
+   "bdae_value_block": null,
+   "exact_fraction": 0.0,
+   "decoded": false
+  },
+  {
+   "channel": 80,
+   "node": "Bip001_L_Finger42",
+   "path": "rotation",
+   "keys": 20,
+   "bdae_value_block": null,
+   "exact_fraction": 0.0,
+   "decoded": false
+  },
+  {
+   "channel": 81,
+   "node": "Bip001_L_Foot",
+   "path": "rotation",
+   "keys": 27,
+   "bdae_value_block": null,
+   "exact_fraction": 0.0,
+   "decoded": false
+  },
+  {
+   "channel": 82,
+   "node": "Bip001_L_ForeTwist",
+   "path": "rotation",
+   "keys": 27,
+   "bdae_value_block": null,
+   "exact_fraction": 0.0,
+   "decoded": false
+  },
+  {
+   "channel": 83,
+   "node": "Bip001_L_ForeTwist1",
+   "path": "rotation",
+   "keys": 27,
+   "bdae_value_block": "0x658038",
+   "exact_fraction": 1.0,
+   "decoded": true
+  },
+  {
+   "channel": 84,
+   "node": "Bip001_L_Forearm",
+   "path": "rotation",
+   "keys": 27,
+   "bdae_value_block": "0x68f738",
+   "exact_fraction": 1.0,
+   "decoded": true
+  },
+  {
+   "channel": 85,
+   "node": "Bip001_L_Hand",
+   "path": "rotation",
+   "keys": 27,
+   "bdae_value_block": "0x6c75a8",
+   "exact_fraction": 0.917,
+   "decoded": true
+  },
+  {
+   "channel": 86,
+   "node": "Bip001_L_Thigh",
+   "path": "rotation",
+   "keys": 27,
+   "bdae_value_block": null,
+   "exact_fraction": 0.0,
+   "decoded": false
+  },
+  {
+   "channel": 87,
+   "node": "Bip001_L_Toe0",
+   "path": "rotation",
+   "keys": 27,
+   "bdae_value_block": null,
+   "exact_fraction": 0.0,
+   "decoded": false
+  },
+  {
+   "channel": 88,
+   "node": "Bip001_L_UpperArm",
+   "path": "rotation",
+   "keys": 27,
+   "bdae_value_block": null,
+   "exact_fraction": 0.0,
+   "decoded": false
+  },
+  {
+   "channel": 89,
+   "node": "Bip001_Neck",
+   "path": "rotation",
+   "keys": 22,
+   "bdae_value_block": null,
+   "exact_fraction": 0.0,
+   "decoded": false
+  },
+  {
+   "channel": 90,
+   "node": "Bip001_Pelvis",
+   "path": "rotation",
+   "keys": 27,
+   "bdae_value_block": "0x7c14a0",
+   "exact_fraction": 0.917,
+   "decoded": true
+  },
+  {
+   "channel": 91,
+   "node": "Bip001_R_Calf",
+   "path": "rotation",
+   "keys": 27,
+   "bdae_value_block": null,
+   "exact_fraction": 0.0,
+   "decoded": false
+  },
+  {
+   "channel": 92,
+   "node": "Bip001_R_Clavicle",
+   "path": "rotation",
+   "keys": 27,
+   "bdae_value_block": null,
+   "exact_fraction": 0.0,
+   "decoded": false
+  },
+  {
+   "channel": 93,
+   "node": "Bip001_R_Finger0",
+   "path": "rotation",
+   "keys": 27,
+   "bdae_value_block": null,
+   "exact_fraction": 0.0,
+   "decoded": false
+  },
+  {
+   "channel": 94,
+   "node": "Bip001_R_Finger01",
+   "path": "rotation",
+   "keys": 27,
+   "bdae_value_block": null,
+   "exact_fraction": 0.0,
+   "decoded": false
+  },
+  {
+   "channel": 95,
+   "node": "Bip001_R_Finger02",
+   "path": "rotation",
+   "keys": 27,
+   "bdae_value_block": null,
+   "exact_fraction": 0.0,
+   "decoded": false
+  },
+  {
+   "channel": 96,
+   "node": "Bip001_R_Finger1",
+   "path": "rotation",
+   "keys": 27,
+   "bdae_value_block": null,
+   "exact_fraction": 0.0,
+   "decoded": false
+  },
+  {
+   "channel": 97,
+   "node": "Bip001_R_Finger11",
+   "path": "rotation",
+   "keys": 27,
+   "bdae_value_block": null,
+   "exact_fraction": 0.0,
+   "decoded": false
+  },
+  {
+   "channel": 98,
+   "node": "Bip001_R_Finger12",
+   "path": "rotation",
+   "keys": 27,
+   "bdae_value_block": null,
+   "exact_fraction": 0.0,
+   "decoded": false
+  },
+  {
+   "channel": 99,
+   "node": "Bip001_R_Finger2",
+   "path": "rotation",
+   "keys": 20,
+   "bdae_value_block": null,
+   "exact_fraction": 0.0,
+   "decoded": false
+  },
+  {
+   "channel": 100,
+   "node": "Bip001_R_Finger21",
+   "path": "rotation",
+   "keys": 20,
+   "bdae_value_block": null,
+   "exact_fraction": 0.0,
+   "decoded": false
+  },
+  {
+   "channel": 101,
+   "node": "Bip001_R_Finger22",
+   "path": "rotation",
+   "keys": 20,
+   "bdae_value_block": null,
+   "exact_fraction": 0.0,
+   "decoded": false
+  },
+  {
+   "channel": 102,
+   "node": "Bip001_R_Finger3",
+   "path": "rotation",
+   "keys": 20,
+   "bdae_value_block": null,
+   "exact_fraction": 0.0,
+   "decoded": false
+  },
+  {
+   "channel": 103,
+   "node": "Bip001_R_Finger31",
+   "path": "rotation",
+   "keys": 20,
+   "bdae_value_block": null,
+   "exact_fraction": 0.0,
+   "decoded": false
+  },
+  {
+   "channel": 104,
+   "node": "Bip001_R_Finger32",
+   "path": "rotation",
+   "keys": 20,
+   "bdae_value_block": "0xa487f0",
+   "exact_fraction": 1.0,
+   "decoded": true
+  },
+  {
+   "channel": 105,
+   "node": "Bip001_R_Finger4",
+   "path": "rotation",
+   "keys": 20,
+   "bdae_value_block": null,
+   "exact_fraction": 0.0,
+   "decoded": false
+  },
+  {
+   "channel": 106,
+   "node": "Bip001_R_Finger41",
+   "path": "rotation",
+   "keys": 20,
+   "bdae_value_block": null,
+   "exact_fraction": 0.0,
+   "decoded": false
+  },
+  {
+   "channel": 107,
+   "node": "Bip001_R_Finger42",
+   "path": "rotation",
+   "keys": 20,
+   "bdae_value_block": null,
+   "exact_fraction": 0.0,
+   "decoded": false
+  },
+  {
+   "channel": 108,
+   "node": "Bip001_R_Foot",
+   "path": "rotation",
+   "keys": 27,
+   "bdae_value_block": null,
+   "exact_fraction": 0.0,
+   "decoded": false
+  },
+  {
+   "channel": 109,
+   "node": "Bip001_R_ForeTwist",
+   "path": "rotation",
+   "keys": 27,
+   "bdae_value_block": null,
+   "exact_fraction": 0.0,
+   "decoded": false
+  },
+  {
+   "channel": 110,
+   "node": "Bip001_R_ForeTwist1",
+   "path": "rotation",
+   "keys": 27,
+   "bdae_value_block": "0xb75b88",
+   "exact_fraction": 1.0,
+   "decoded": true
+  },
+  {
+   "channel": 111,
+   "node": "Bip001_R_Forearm",
+   "path": "rotation",
+   "keys": 27,
+   "bdae_value_block": null,
+   "exact_fraction": 0.0,
+   "decoded": false
+  },
+  {
+   "channel": 112,
+   "node": "Bip001_R_Hand",
+   "path": "rotation",
+   "keys": 27,
+   "bdae_value_block": null,
+   "exact_fraction": 0.0,
+   "decoded": false
+  },
+  {
+   "channel": 113,
+   "node": "Bip001_R_Thigh",
+   "path": "rotation",
+   "keys": 27,
+   "bdae_value_block": null,
+   "exact_fraction": 0.0,
+   "decoded": false
+  },
+  {
+   "channel": 114,
+   "node": "Bip001_R_Toe0",
+   "path": "rotation",
+   "keys": 11,
+   "bdae_value_block": null,
+   "exact_fraction": 0.0,
+   "decoded": false
+  },
+  {
+   "channel": 115,
+   "node": "Bip001_R_UpperArm",
+   "path": "rotation",
+   "keys": 27,
+   "bdae_value_block": null,
+   "exact_fraction": 0.0,
+   "decoded": false
+  },
+  {
+   "channel": 116,
+   "node": "Bip001_Spine",
+   "path": "rotation",
+   "keys": 27,
+   "bdae_value_block": null,
+   "exact_fraction": 0.0,
+   "decoded": false
+  },
+  {
+   "channel": 117,
+   "node": "Bip001_Spine1",
+   "path": "rotation",
+   "keys": 27,
+   "bdae_value_block": "0xcf2228",
+   "exact_fraction": 1.0,
+   "decoded": true
+  },
+  {
+   "channel": 118,
+   "node": "Bip001_Spine2",
+   "path": "rotation",
+   "keys": 27,
+   "bdae_value_block": "0xd2aaf8",
+   "exact_fraction": 1.0,
+   "decoded": true
+  },
+  {
+   "channel": 119,
+   "node": "Point_GroundFight_f6",
+   "path": "rotation",
+   "keys": 2,
+   "bdae_value_block": null,
+   "exact_fraction": 0.0,
+   "decoded": false
+  },
+  {
+   "channel": 120,
+   "node": "camerapoint",
+   "path": "rotation",
+   "keys": 2,
+   "bdae_value_block": "0x379ef0",
+   "exact_fraction": 1.0,
+   "decoded": true
+  },
+  {
+   "channel": 121,
+   "node": "enemy_point01",
+   "path": "rotation",
+   "keys": 2,
+   "bdae_value_block": "0x379ef0",
+   "exact_fraction": 1.0,
+   "decoded": true
+  },
+  {
+   "channel": 122,
+   "node": "Bip001",
+   "path": "scale",
+   "keys": 2,
+   "bdae_value_block": null,
+   "exact_fraction": 0.0,
+   "decoded": false
+  },
+  {
+   "channel": 123,
+   "node": "Bip001_Footsteps",
+   "path": "scale",
+   "keys": 2,
+   "bdae_value_block": null,
+   "exact_fraction": 0.0,
+   "decoded": false
+  },
+  {
+   "channel": 124,
+   "node": "Bip001_Head",
+   "path": "scale",
+   "keys": 2,
+   "bdae_value_block": null,
+   "exact_fraction": 0.0,
+   "decoded": false
+  },
+  {
+   "channel": 125,
+   "node": "Bip001_L_Calf",
+   "path": "scale",
+   "keys": 2,
+   "bdae_value_block": null,
+   "exact_fraction": 0.0,
+   "decoded": false
+  },
+  {
+   "channel": 126,
+   "node": "Bip001_L_Clavicle",
+   "path": "scale",
+   "keys": 2,
+   "bdae_value_block": null,
+   "exact_fraction": 0.0,
+   "decoded": false
+  },
+  {
+   "channel": 127,
+   "node": "Bip001_L_Finger0",
+   "path": "scale",
+   "keys": 2,
+   "bdae_value_block": null,
+   "exact_fraction": 0.0,
+   "decoded": false
+  },
+  {
+   "channel": 128,
+   "node": "Bip001_L_Finger01",
+   "path": "scale",
+   "keys": 2,
+   "bdae_value_block": null,
+   "exact_fraction": 0.0,
+   "decoded": false
+  },
+  {
+   "channel": 129,
+   "node": "Bip001_L_Finger02",
+   "path": "scale",
+   "keys": 2,
+   "bdae_value_block": null,
+   "exact_fraction": 0.0,
+   "decoded": false
+  },
+  {
+   "channel": 130,
+   "node": "Bip001_L_Finger1",
+   "path": "scale",
+   "keys": 2,
+   "bdae_value_block": null,
+   "exact_fraction": 0.0,
+   "decoded": false
+  },
+  {
+   "channel": 131,
+   "node": "Bip001_L_Finger11",
+   "path": "scale",
+   "keys": 2,
+   "bdae_value_block": null,
+   "exact_fraction": 0.0,
+   "decoded": false
+  },
+  {
+   "channel": 132,
+   "node": "Bip001_L_Finger12",
+   "path": "scale",
+   "keys": 2,
+   "bdae_value_block": null,
+   "exact_fraction": 0.0,
+   "decoded": false
+  },
+  {
+   "channel": 133,
+   "node": "Bip001_L_Finger2",
+   "path": "scale",
+   "keys": 2,
+   "bdae_value_block": null,
+   "exact_fraction": 0.0,
+   "decoded": false
+  },
+  {
+   "channel": 134,
+   "node": "Bip001_L_Finger21",
+   "path": "scale",
+   "keys": 2,
+   "bdae_value_block": null,
+   "exact_fraction": 0.0,
+   "decoded": false
+  },
+  {
+   "channel": 135,
+   "node": "Bip001_L_Finger22",
+   "path": "scale",
+   "keys": 2,
+   "bdae_value_block": null,
+   "exact_fraction": 0.0,
+   "decoded": false
+  },
+  {
+   "channel": 136,
+   "node": "Bip001_L_Finger3",
+   "path": "scale",
+   "keys": 2,
+   "bdae_value_block": null,
+   "exact_fraction": 0.0,
+   "decoded": false
+  },
+  {
+   "channel": 137,
+   "node": "Bip001_L_Finger31",
+   "path": "scale",
+   "keys": 2,
+   "bdae_value_block": null,
+   "exact_fraction": 0.0,
+   "decoded": false
+  },
+  {
+   "channel": 138,
+   "node": "Bip001_L_Finger32",
+   "path": "scale",
+   "keys": 2,
+   "bdae_value_block": null,
+   "exact_fraction": 0.0,
+   "decoded": false
+  },
+  {
+   "channel": 139,
+   "node": "Bip001_L_Finger4",
+   "path": "scale",
+   "keys": 2,
+   "bdae_value_block": null,
+   "exact_fraction": 0.0,
+   "decoded": false
+  },
+  {
+   "channel": 140,
+   "node": "Bip001_L_Finger41",
+   "path": "scale",
+   "keys": 2,
+   "bdae_value_block": null,
+   "exact_fraction": 0.0,
+   "decoded": false
+  },
+  {
+   "channel": 141,
+   "node": "Bip001_L_Finger42",
+   "path": "scale",
+   "keys": 2,
+   "bdae_value_block": null,
+   "exact_fraction": 0.0,
+   "decoded": false
+  },
+  {
+   "channel": 142,
+   "node": "Bip001_L_Foot",
+   "path": "scale",
+   "keys": 2,
+   "bdae_value_block": null,
+   "exact_fraction": 0.0,
+   "decoded": false
+  },
+  {
+   "channel": 143,
+   "node": "Bip001_L_ForeTwist",
+   "path": "scale",
+   "keys": 2,
+   "bdae_value_block": null,
+   "exact_fraction": 0.0,
+   "decoded": false
+  },
+  {
+   "channel": 144,
+   "node": "Bip001_L_ForeTwist1",
+   "path": "scale",
+   "keys": 2,
+   "bdae_value_block": null,
+   "exact_fraction": 0.0,
+   "decoded": false
+  },
+  {
+   "channel": 145,
+   "node": "Bip001_L_Forearm",
+   "path": "scale",
+   "keys": 2,
+   "bdae_value_block": null,
+   "exact_fraction": 0.0,
+   "decoded": false
+  },
+  {
+   "channel": 146,
+   "node": "Bip001_L_Hand",
+   "path": "scale",
+   "keys": 2,
+   "bdae_value_block": null,
+   "exact_fraction": 0.0,
+   "decoded": false
+  },
+  {
+   "channel": 147,
+   "node": "Bip001_L_Thigh",
+   "path": "scale",
+   "keys": 2,
+   "bdae_value_block": null,
+   "exact_fraction": 0.0,
+   "decoded": false
+  },
+  {
+   "channel": 148,
+   "node": "Bip001_L_Toe0",
+   "path": "scale",
+   "keys": 2,
+   "bdae_value_block": null,
+   "exact_fraction": 0.0,
+   "decoded": false
+  },
+  {
+   "channel": 149,
+   "node": "Bip001_L_UpperArm",
+   "path": "scale",
+   "keys": 2,
+   "bdae_value_block": null,
+   "exact_fraction": 0.0,
+   "decoded": false
+  },
+  {
+   "channel": 150,
+   "node": "Bip001_Neck",
+   "path": "scale",
+   "keys": 2,
+   "bdae_value_block": null,
+   "exact_fraction": 0.0,
+   "decoded": false
+  },
+  {
+   "channel": 151,
+   "node": "Bip001_Pelvis",
+   "path": "scale",
+   "keys": 2,
+   "bdae_value_block": null,
+   "exact_fraction": 0.0,
+   "decoded": false
+  },
+  {
+   "channel": 152,
+   "node": "Bip001_R_Calf",
+   "path": "scale",
+   "keys": 2,
+   "bdae_value_block": null,
+   "exact_fraction": 0.0,
+   "decoded": false
+  },
+  {
+   "channel": 153,
+   "node": "Bip001_R_Clavicle",
+   "path": "scale",
+   "keys": 2,
+   "bdae_value_block": null,
+   "exact_fraction": 0.0,
+   "decoded": false
+  },
+  {
+   "channel": 154,
+   "node": "Bip001_R_Finger0",
+   "path": "scale",
+   "keys": 2,
+   "bdae_value_block": null,
+   "exact_fraction": 0.0,
+   "decoded": false
+  },
+  {
+   "channel": 155,
+   "node": "Bip001_R_Finger01",
+   "path": "scale",
+   "keys": 2,
+   "bdae_value_block": null,
+   "exact_fraction": 0.0,
+   "decoded": false
+  },
+  {
+   "channel": 156,
+   "node": "Bip001_R_Finger02",
+   "path": "scale",
+   "keys": 2,
+   "bdae_value_block": null,
+   "exact_fraction": 0.0,
+   "decoded": false
+  },
+  {
+   "channel": 157,
+   "node": "Bip001_R_Finger1",
+   "path": "scale",
+   "keys": 2,
+   "bdae_value_block": null,
+   "exact_fraction": 0.0,
+   "decoded": false
+  },
+  {
+   "channel": 158,
+   "node": "Bip001_R_Finger11",
+   "path": "scale",
+   "keys": 2,
+   "bdae_value_block": null,
+   "exact_fraction": 0.0,
+   "decoded": false
+  },
+  {
+   "channel": 159,
+   "node": "Bip001_R_Finger12",
+   "path": "scale",
+   "keys": 2,
+   "bdae_value_block": null,
+   "exact_fraction": 0.0,
+   "decoded": false
+  },
+  {
+   "channel": 160,
+   "node": "Bip001_R_Finger2",
+   "path": "scale",
+   "keys": 2,
+   "bdae_value_block": null,
+   "exact_fraction": 0.0,
+   "decoded": false
+  },
+  {
+   "channel": 161,
+   "node": "Bip001_R_Finger21",
+   "path": "scale",
+   "keys": 2,
+   "bdae_value_block": null,
+   "exact_fraction": 0.0,
+   "decoded": false
+  },
+  {
+   "channel": 162,
+   "node": "Bip001_R_Finger22",
+   "path": "scale",
+   "keys": 2,
+   "bdae_value_block": null,
+   "exact_fraction": 0.0,
+   "decoded": false
+  },
+  {
+   "channel": 163,
+   "node": "Bip001_R_Finger3",
+   "path": "scale",
+   "keys": 2,
+   "bdae_value_block": null,
+   "exact_fraction": 0.0,
+   "decoded": false
+  },
+  {
+   "channel": 164,
+   "node": "Bip001_R_Finger31",
+   "path": "scale",
+   "keys": 2,
+   "bdae_value_block": null,
+   "exact_fraction": 0.0,
+   "decoded": false
+  },
+  {
+   "channel": 165,
+   "node": "Bip001_R_Finger32",
+   "path": "scale",
+   "keys": 2,
+   "bdae_value_block": null,
+   "exact_fraction": 0.0,
+   "decoded": false
+  },
+  {
+   "channel": 166,
+   "node": "Bip001_R_Finger4",
+   "path": "scale",
+   "keys": 2,
+   "bdae_value_block": null,
+   "exact_fraction": 0.0,
+   "decoded": false
+  },
+  {
+   "channel": 167,
+   "node": "Bip001_R_Finger41",
+   "path": "scale",
+   "keys": 2,
+   "bdae_value_block": null,
+   "exact_fraction": 0.0,
+   "decoded": false
+  },
+  {
+   "channel": 168,
+   "node": "Bip001_R_Finger42",
+   "path": "scale",
+   "keys": 2,
+   "bdae_value_block": null,
+   "exact_fraction": 0.0,
+   "decoded": false
+  },
+  {
+   "channel": 169,
+   "node": "Bip001_R_Foot",
+   "path": "scale",
+   "keys": 2,
+   "bdae_value_block": null,
+   "exact_fraction": 0.0,
+   "decoded": false
+  },
+  {
+   "channel": 170,
+   "node": "Bip001_R_ForeTwist",
+   "path": "scale",
+   "keys": 2,
+   "bdae_value_block": null,
+   "exact_fraction": 0.0,
+   "decoded": false
+  },
+  {
+   "channel": 171,
+   "node": "Bip001_R_ForeTwist1",
+   "path": "scale",
+   "keys": 2,
+   "bdae_value_block": null,
+   "exact_fraction": 0.0,
+   "decoded": false
+  },
+  {
+   "channel": 172,
+   "node": "Bip001_R_Forearm",
+   "path": "scale",
+   "keys": 2,
+   "bdae_value_block": null,
+   "exact_fraction": 0.0,
+   "decoded": false
+  },
+  {
+   "channel": 173,
+   "node": "Bip001_R_Hand",
+   "path": "scale",
+   "keys": 2,
+   "bdae_value_block": null,
+   "exact_fraction": 0.0,
+   "decoded": false
+  },
+  {
+   "channel": 174,
+   "node": "Bip001_R_Thigh",
+   "path": "scale",
+   "keys": 2,
+   "bdae_value_block": null,
+   "exact_fraction": 0.0,
+   "decoded": false
+  },
+  {
+   "channel": 175,
+   "node": "Bip001_R_Toe0",
+   "path": "scale",
+   "keys": 2,
+   "bdae_value_block": null,
+   "exact_fraction": 0.0,
+   "decoded": false
+  },
+  {
+   "channel": 176,
+   "node": "Bip001_R_UpperArm",
+   "path": "scale",
+   "keys": 2,
+   "bdae_value_block": null,
+   "exact_fraction": 0.0,
+   "decoded": false
+  },
+  {
+   "channel": 177,
+   "node": "Bip001_Spine",
+   "path": "scale",
+   "keys": 2,
+   "bdae_value_block": null,
+   "exact_fraction": 0.0,
+   "decoded": false
+  },
+  {
+   "channel": 178,
+   "node": "Bip001_Spine1",
+   "path": "scale",
+   "keys": 2,
+   "bdae_value_block": null,
+   "exact_fraction": 0.0,
+   "decoded": false
+  },
+  {
+   "channel": 179,
+   "node": "Bip001_Spine2",
+   "path": "scale",
+   "keys": 2,
+   "bdae_value_block": null,
+   "exact_fraction": 0.0,
+   "decoded": false
+  },
+  {
+   "channel": 180,
+   "node": "Point_GroundFight_f6",
+   "path": "scale",
+   "keys": 2,
+   "bdae_value_block": null,
+   "exact_fraction": 0.0,
+   "decoded": false
+  },
+  {
+   "channel": 181,
+   "node": "camerapoint",
+   "path": "scale",
+   "keys": 2,
+   "bdae_value_block": null,
+   "exact_fraction": 0.0,
+   "decoded": false
+  },
+  {
+   "channel": 182,
+   "node": "enemy_point01",
+   "path": "scale",
+   "keys": 2,
+   "bdae_value_block": null,
+   "exact_fraction": 0.0,
+   "decoded": false
+  }
+ ],
+ "_note": "value blocks located by exact f32 matching of community clip keys; all exported key values sourced from BDAE bytes at those offsets."
+}

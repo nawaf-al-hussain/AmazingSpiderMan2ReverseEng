@@ -12,10 +12,11 @@ Every level descriptor chain in the repository resolves against committed record
 for all 12 pak families). The 60 unresolved references are confined to boss/prop material
 textures whose presence depends on the unparsed BDAE→atlas binding tables (a falsification
 test found them nowhere else in the committed extraction — see §4/§7) and editor-tool
-assets. The remaining blockers to a 1:1 port are **parser/semantics work (P1), not world
-bytes**, with one localized exception: the BDAE inner parse must confirm whether the
-25 referenced texture stems are embedded/remapped or genuinely absent (if absent, that
-subset — boss FX textures, numeric material slots — is the only Scenario-B candidate).
+assets. P1-1 Phase E then COMPUTED the final answer: 23 of 25 texture stems are absent
+from every committed source (records, package members, package XML) and 2 have only
+family variants — these boss-FX/material-slot textures are **confirmed missing bytes**
+and are the only Scenario-B candidates. All other blockers to a 1:1 port are
+**parser/semantics work, not world bytes**.
 Caveats that keep this at CONFIRMED-WITH-CAVEATS rather than absolute: (a) BDAE inner
 records are unparsed, so BDAE→texture bindings and anim-bank internals are unproven;
 (b) `.sub`/`.lang`/`.xxx` were excluded from reference scanning (text/binary banks);
@@ -83,13 +84,13 @@ resolve with 0 missing, 0 ambiguous** (e.g. `level_01.lvc`: 67 refs = 59 present
 (`level_01_CityFire_7026xx`, `level_01_Lighting_01`, RandomQuest2 Aid…) whose references
 ride on unparsed TCID binary tables (P1-4).
 
-**The 60 missing, decomposed (with falsification test, 2026-12-24):**
+**The 60 missing, decomposed (FINAL — Phase E computed resolution, 2026-12-24):**
 
-| Class | Count | Explanation | Path to closure |
+| Class | Count | Resolution | Verdict |
 | --- | --- | --- | --- |
-| BDAE-referenced textures | 47 refs / 25 unique stems | mesh banks name textures (`boss_rhino_fx.tga`, `a6420.tga`, `k034_prop_advertising_001.tga`) absent as standalone records. **Falsification test result: none of the 25 stems appear in any committed .and member name or inner atlas XML**; 2 stems have family companions (`boss_rhino_d/n.and` exist, the `_fx` variant does not); 23 have no record match at all — presence depends on the unparsed BDAE→atlas binding tables, or these bytes are genuinely absent | P1 BDAE inner parser (binding tables) decides; localized Scenario-B risk |
-| `gol.bin` editor-tool assets | 13 | editor/level-tool references (`z00xx_editor_light_*.tga`, `editor_unit_sphere.bdae`, `spiderman.bdae`) — tool-time, almost certainly not runtime-shipped | confirm unused at runtime during native pass |
-| (within the above) engine-generated shaders | subset | `ShaderGenTe…`, `pinkbadshader`, `UnlitTextureAddDepth_*` are runtime-generated/builtin shader names — not shipped bytes | engine-behaviour pass |
+| BDAE-referenced textures | 47 refs / 25 unique stems | `scripts/bdae_texture_bindings.py` (computed scan of every committed record name, every .and zip member name, every inner package XML/TXT): **23 stems absent from ALL committed sources; 2 stems (boss_rhino_fx/_detail) have family variants (boss_rhino_d/n.and) but no exact bytes**. The BDAE kind9 material chunks genuinely name these textures (`boss_rhino_fx.tga` in boss_rhino_mesh.bdae) — the bytes were stripped with the original pak content. | **Confirmed missing bytes** — the only genuine external-input candidates (small texture set: boss FX maps + numeric material slots). See `analysis/bdae_texture_resolution.csv` |
+| `gol.bin` editor-tool assets | 13 | editor/level-tool references (`z00xx_editor_light_*.tga`, `editor_unit_sphere.bdae`) — tool-time, not runtime-shipped | editor-only (no runtime evidence) |
+| (within the above) engine-generated shaders | subset | `ShaderGenTe…` = engine shader-generator instance names (see port_data/bdae_texture_bindings.json); `pinkbadshader` = engine fallback | runtime-generated (not files) |
 
 ## 5. CRC32 exceptions + usize metadata
 

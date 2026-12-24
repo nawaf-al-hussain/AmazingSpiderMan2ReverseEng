@@ -55,3 +55,23 @@ python3 scripts/decode_asset.py <obb_out>/MC.graphml            # -> binary grap
 python3 scripts/unpack_obb.py <obb> out/ && python3 scripts/extract_assets.py
 strings lib/armeabi-v7a/libtasm2.so | grep -E '^(swing|wall_|ground_fight|float_fight)'
 ```
+
+## Native animation format (P1-1, 2026-12-24 — `scripts/bdae_probe_anim.py`, `bdae_anim_export.py`)
+
+`spiderman_anim.bdae` (13.85 MB, declared 2,183 records) decode status:
+
+- **Times**: u16 frame indices at 30 fps, shared per clip (u16 array located at
+  blob-relative 0x16b78; times*30 matches exactly).
+- **Translation keys**: raw f32 VEC3 — the `attack_box` clip's Bip001 translation
+  track matches the community export **27/27 keys exactly** (no axis remap at
+  key level; node scale 0.01 applied at bind level).
+- **Rotation keys**: f32 VEC4 quats — block located (0x208668); 7/27 exact,
+  remainder sign-flipped/renormalized variants (|dot|≈1).
+- Blob = track headers `(u32 flag, u32 rel-offset)` pairs (stride 20, alternating
+  type 1/0) → meta chains → keyframe blocks; bone-index u16 tables; 70.2% of the
+  blob is unit-quaternion data (3,400 runs ≥16 quats, longest 13,117).
+- **Open**: the clip directory (community export shows 403 clips × 183 channels;
+  the BDAE-native mapping of clips→track records is the remaining crack — 36/183
+  channels of `attack_box` located at exact file offsets so far).
+- Per-channel offset map: `assets/native_bdae/validation/anim_attack_box_validation.json`;
+  validation CSV: `analysis/bdae_animation_validation.csv`.
