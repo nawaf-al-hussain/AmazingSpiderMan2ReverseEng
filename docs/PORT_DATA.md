@@ -43,6 +43,7 @@ python3 -m http.server -d site                # viewer (models + textures tabs)
 | `graphml_frames.json` | **Framing layer PROVEN**: 16-byte header + strictly alternating (len,name)/typed-block stream, byte-exact on 318/427 graphs; 26-root **graph include map** (`scripts/graphml_frames.py`) | `decoded_logic/*.graphml` |
 | `bdae_anim_census.json` | Outer-chunk census of the 12 largest game `.bdae`: **4-5 outer chunks**; declared section count = inner payload record count (`scripts/bdae_anim_census.py`) | `obb_main_extracted/*.bdae` |
 | `lvc_sections.json` | Header field map (TCID, per-file ids, unit-scale vector at +52) + string census for all 161 `.lvc` (`scripts/lvc_sections.py`) | `decoded_logic/*.lvc` |
+| `obb_crc32_key.json` | **OBB crc32 slot SOLVED**: `crc32(member content as the game sees it) ^ 0x03454017`, verified 7209/7403 records across main.12032 + patch.12723 containers; exceptions = repacker stubs referencing absent CDN content (`scripts/obb_crc32_verify2.py`) | OBB records (analysis/obb_record_crcs.csv) |
 | `gameplay_constants.json` | Merged highlights + provenance + open items | all of the above |
 
 ## assets/web_audio_kit/

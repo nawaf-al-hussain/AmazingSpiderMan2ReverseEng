@@ -46,6 +46,8 @@ Reverse engineering of **The Amazing Spider-Man 2** (Gameloft, 2014, Android) �
 │   ├── graphml_frames.py        # framing parse + graph include map (318/427 byte-exact)
 │   ├── bdae_anim_census.py      # outer-chunk census of game .bdae containers
 │   ├── lvc_sections.py          # lvc header field map + string census
+│   ├── obb_crc32_probe.py       # crc32-slot battery (constant-key discovery)
+│   ├── obb_crc32_verify2.py     # SOLVED semantics: crc32(member content) ^ 0x03454017
 │   ├── bdae_schema.py           # BRES container reverse (section table + chunk census)
 │   ├── build_audio_web_kit.py   # audio catalog + MPC→OGG verify subset
 │   ├── capstone_disasm.py       # native pass: 92 JNI bridges + swing-state xrefs

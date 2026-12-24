@@ -22,7 +22,7 @@ offset  size  field              encoding
 +8      2     method             u16le ^ 0xC242   (STALE in this repack — do not trust)
 +10     2     DOS mod time       u16le ^ 0xC242
 +12     2     DOS mod date       u16le ^ 0xC242   (main[0] decodes to 2014-05-21)
-+14     4     crc32              u32le — encoding UNRESOLVED (see §5)
++14     4     crc32              u32le = crc32(member content) ^ 0x03454017 (SOLVED — see §5)
 +18     4     csize              u32le — STALE original-CDN value (see §4)
 +22     4     usize              u32le — STALE original-CDN value
 +26     2     namesz             u16le ^ 0xC242
@@ -68,9 +68,34 @@ The aluigi script (saved as `scripts/unpack_obb.bms`) extracts `SIZE = next_sig 
 
 **Rule: never trust method/csize/usize in this repack; trust only the next-signature extent.**
 
-## 5. Unresolved: crc32 slot
+## 5. SOLVED: crc32 slot (2026-12-24)
 
-The u32 at +14 does not equal `crc32(record data)` for any of 1,035 plaintext-verified records, nor under XOR decodes 0xC2C2C2C2 / 0x42424242 / byte-reversal / 16-bit-halves-XOR-0xC242. Candidates left open: CRC of the original (pre-flattening) pak member, position-keyed obfuscation, or garbage from the repacker. **Extraction does not depend on it** (tiling + magic-byte verification is used instead). Listed in `docs/FILE_FORMATS.md` as an open item. **2026-12-22: marked BLOCKED** — the original container bytes are not retained (dlvr.sh bundle expired; only extracted outputs + manifests kept), so no further hypothesis is testable until a `main.*.obb` of the same build is re-acquired.
+`crc_slot (+14, u32le) == zlib.crc32(member content as the game sees it) XOR 0x03454017`
+
+"Member content as the game sees it" = the per-record decode from
+`analysis/decoded_manifest.csv` applied to the stored bytes:
+`inflate^0xAB` → raw-inflate(xor0xAB(data)); `inflate^0x00` → raw-inflate(data);
+`xor0xAB+stored` → xor0xAB(data); `plain+stored` → identity.
+
+Verification (scripts/obb_crc32_verify2.py, bundle
+`eed53446f2b802e960b8386a288293cc…` = Spider-Man-2-1.2.8d-arm64-v8a-APKVision.apk
+with main.12032 (1179 MiB, 4751 records) and patch.12723 (94 MiB, 2652 records)
+inside assets/cache/): **main 4587/4751, patch 2622/2652 — 97.4% overall**
+(full table: `analysis/obb_record_crcs.csv`; feed: `port_data/obb_crc32_key.json`).
+
+The remaining 194 exceptions are one class: repacker stubs and re-flattened
+members — e.g. the 0-byte `.pak` stubs (`automat.pak`, `levels.pak`, …) carry
+the csize/usize/crc32 of a 33-221 MB original CDN member that does not exist in
+this container; the slot correctly covers that absent original content, so it
+cannot be recomputed locally. For every record the repacker carried faithfully,
+the formula holds exactly.
+
+The 2026-12-21 session's negative result ("equals no crc32(record data)") was
+correct but incomplete — it tested raw equality only; the solve came from
+constant-key discovery on the `crc_slot ^ crc32(data)` distribution of the
+re-acquired container (scripts/obb_crc32_probe.py: a single 0x03454017 key
+across all plain+stored records), then extending the scope to the decoded
+member content for the transformed records.
 
 ## 6. Extraction results (verified)
 
