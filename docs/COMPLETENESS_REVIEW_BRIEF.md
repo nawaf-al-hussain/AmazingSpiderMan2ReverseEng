@@ -69,3 +69,38 @@ Open (the project's own list): graphml **field-level semantics**; BDAE **mesh/an
 5. **Judge the repo's documentation honestly against the self-sufficiency bar**: could a competent web developer start today from docs/ + port_data/ alone, and at which task would they hit a wall first?
 
 **Verdict format:** V1/V2/V3 as in §1; then the ranked backlog; then a one-paragraph bottom line the owner can act on. Be adversarial with our claims, concrete with your alternatives — the prior review brief (EXTERNAL_REVIEW_BRIEF.md) shows the evidence standard we expect (claims tied to committed artifacts, no hand-waving).
+
+
+## Addendum — post-review corrections (2026-12-24, after Claude's completeness review)
+
+Three corrections to this brief, all accepted after verification:
+
+1. **G-A downgraded.** "World content absent from the APK" was too strong. The
+   21 empty `.pak` ARCHIVES are real (14 main / 7 patch), but their members
+   were most likely flattened into the containers' loose record stream — the
+   extension census (2,880 .sub, 1,283 .and, 1,270 .bdae, 854 .graphml,
+   109 .nav, 84 .bullet, 224 .glsl) is exactly the content those paks would
+   have held, and 114 `building_*.bdae` + Central Park environment `.and`
+   records confirm native world resources are present. The defensible claim:
+   **dependency completeness is unproven** — P0-1 (resource-reference audit)
+   decides between Scenario A (no further input needed) and Scenario B
+   (post-download device capture). The crc32 slot validates candidates but
+   cannot regenerate absent bytes either way.
+2. **Texture counting error (G-F).** "1,472 .and packages" double-counted:
+   the 189 `decoded_logic/*.and` are decoded representations of records in
+   the raw 905-name set (patch's 378 .and overlay names already in main —
+   patch adds no new .and name). Unique .and resources = 905 names.
+3. **Community animations (G-B).** The substitutes are richer than stated:
+   site/models.json = 173 model entries, 3,371 animation clips (61 glTF,
+   12 DAE-only, 100 SMU characters). Native BDAE mesh/animation decoding
+   remains the actual gap (the 95 decoded .bdae are shader-technique
+   containers, not meshes).
+
+Also fixed in this pass: `port_data/obb_crc32_key.json` main-container byte
+count corrected to the measured 1,236,510,228 (the old 1,236,357,120 was
+inferred from the 1179-MiB figure instead of measured; APK_RECON's
+overhead+data arithmetic was correct all along), and the doc-consistency
+items from the review's audit table (GAMEPLAY_LOGIC 7209→7369, README
+2826→2837, PORT_DATA raw/merged/decoded distinction, FILE_FORMATS crc-slot
+open item, BROWSER_PORT ammo.js importer caveat, PORT_SUITE_ASSESSMENT DATA
+row) are applied.

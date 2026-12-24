@@ -34,7 +34,7 @@ python3 -m http.server -d site                # viewer (models + textures tabs)
 
 | File | Contents | Source |
 | --- | --- | --- |
-| `logic_census.json` | 4,750 OBB records (2,100 main / 2,650 patch), transforms (xor0xAB+inflate vs stored), validity flags; 2,826 decoded logic files by type | `analysis/decoded_manifest.csv` |
+| `logic_census.json` | decode-side census: 4,750 merged manifest rows (main names; the 2,652 patch records overlay those same names) with transform + validity flags; `decoded_logic/` = 2,837 files by type. Raw container census is separate: 7,403 records (4,751 main / 2,652 patch; 7,401 unique files) — see `analysis/obb_record_crcs.csv` | `analysis/decoded_manifest.csv` |
 | `behavior_graphs.json` | **427 compiled .graphml behavior graphs** with `(u32 len, name)` record extraction — per-graph state/action names. `MC.graphml` (player controller): 244 records (`start`, `CheckInstantAction`, `InstantToDock`, `FallToDockPoint`…), 23 graph-side swing names. Edge/float payloads stay binary (schema §7 `[I]`) | `decoded_logic/*.graphml` |
 | `missions_scenes.json` | **161 .lvc mission/scene descriptors**: TCID section counts + readable strings per scene | `decoded_logic/*.lvc` |
 | `native_state_bindings.json` | Engine-side evidence: 92 JNI bridges disassembled, **56 `swing_*` state names in libtasm2.so rodata** (mirror of the graph vocabulary), 1,248 state-name-region code refs → 462 consumer functions | `code/ghidra_project/` |

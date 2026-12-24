@@ -1,5 +1,5 @@
 {
- "_provenance": "analysis/decoded_manifest.csv (4,751 OBB records) + decoded_logic/ (2,826 decoded files). 'valid=False' means the decoded output did not match a known container magic / printable heuristic \u2014 NOT a decode failure (out_size > in_size proves inflate ran).",
+ "_provenance": "analysis/decoded_manifest.csv (4,750 merged main-name rows; raw containers hold 7,403 records / 7,401 unique files incl. patch) + decoded_logic/ (2,837 decoded files; refreshed 2026-12-24 from directory census). 'valid=False' means the decoded output did not match a known container magic / printable heuristic \u2014 NOT a decode failure (out_size > in_size proves inflate ran).",
  "obb_records": {
   "total": 4750,
   "by_source": {
@@ -47,27 +47,28 @@
   }
  },
  "decoded_logic": {
-  "total": 2826,
+  "total": 2837,
   "by_extension": {
-   "and": 180,
-   "csv": 10,
    "sub": 1440,
-   "nav": 109,
-   "lvc": 161,
    "graphml": 427,
+   "and": 189,
+   "lvc": 161,
+   "nav": 109,
+   "bdae": 95,
    "mat": 84,
    "bullet": 84,
    "xml": 82,
-   "bdae": 95,
-   "bin": 48,
    "glsl": 68,
+   "bin": 49,
    "json": 17,
    "lang": 15,
-   "dat": 1,
-   "soc": 1,
+   "csv": 10,
+   "in": 1,
    "xxx": 1,
-   "bar": 1,
+   "soc": 1,
    "conf": 1,
+   "dat": 1,
+   "bar": 1,
    "docc": 1
   }
  }

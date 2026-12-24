@@ -10,7 +10,7 @@ is not the port itself.
 | --- | --- | --- |
 | Behavior (states/actions) | `[D]` data-driven, recovered | `port_data/behavior_graphs.json` (427 graphs, `(u32 len, name)` records), `decoded_logic/*.graphml` |
 | Missions/scenes | `[D]` structure recovered | `port_data/missions_scenes.json` (161 lvc), `decoded_logic/*.lvc` |
-| Physics entities | `[D]` committed scenes | `decoded_logic/*.bullet` (standard Bullet v281 — loads in ammo.js directly) |
+| Physics entities | `[D]` committed scenes | `decoded_logic/*.bullet` (standard Bullet v281; **NOT loadable in default ammo.js builds** — ammo.idl exposes no btBulletWorldImporter; requires a custom Ammo build, plain-Bullet WASM, or a JS .bullet parser feeding shape constructors) |
 | Materials/shaders | `[D]` | `decoded_logic/*.mat` (XML) + `decoded_logic/*.glsl` (plaintext GLSL) |
 | Textures | `[D]` **fully decoded to WebP** | `assets/web_textures/` (843/843, index + viewer) |
 | Audio | `[S]` catalog + verify subset converted | `assets/web_audio_kit/` — `audio_catalog.json` (5,445 files, 5,439 sdd-matched) + 48 OGG (q4) samples; full set converts locally (`build_audio_web_kit.py --all`, ffmpeg mpc8→libvorbis — verified) |
@@ -41,7 +41,7 @@ is not the port itself.
 | Bosses (Venom, Rhino, Electro, Goblin, Hammerhead, Kraven, Aleksei, EddieBrock) | per-boss graphml + BossData | `bosses/*` | `behavior_graphs.json` |
 | Clashmob (async MP boss HP) | configs in decoded layer | `meta/clashmob.ts` | `behavior_graphs.json` |
 | Suits (8 unlockables) | progression layer | `meta/suits.ts` | GAMEPLAY_LOGIC §5 |
-| Physics scenes | `*.bullet` (Bullet v281) | ammo.js world | `decoded_logic/` |
+| Physics scenes | `*.bullet` (Bullet v281) | custom-importer ammo.js build or converted scene format | `decoded_logic/` |
 | UI/localization | `.sub`, `localization_EN_dump.txt` | `ui/i18n.ts` | `decoded_logic/` |
 | Anti-piracy/GDRM | `GDRMPolicy` JNI bridges (disassembled) | omit (port re-implements entitlement) | `jni_bridges/` |
 

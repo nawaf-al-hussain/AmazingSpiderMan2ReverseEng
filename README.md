@@ -17,7 +17,7 @@ Reverse engineering of **The Amazing Spider-Man 2** (Gameloft, 2014, Android) �
 1. **Engine: proprietary Gameloft (Goliath/GLF family) — NOT Unity.** No `libunity/libmono/libil2cpp`, no `assets/bin/Data/`. The game is `libtasm2.so` (ARMv7, 20.2 MB, stripped, zlib+OpenSSL bundled). The "Unity3D" claim in some reviews is wrong. → docs/APK_RECON.md
 2. **OBB = obfuscated ZIP**: magic `0D F0 AD 8B`, 16-bit fields XOR `0xC242`, filenames XOR `0xCD`, data stored uncompressed, flat stream (no central dir). The community QuickBMS script works, but `method/csize/usize` fields are **stale** in this repack — trust only next-signature extents. → docs/OBB_FORMAT.md
 3. **Payload obfuscation layer**: many files additionally XOR `0xAB`, and most data formats are raw-DEFLATE compressed. `.graphml` = compiled behavior graphs (not XML), `.bullet` = standard Bullet v281 physics scenes, `.lang` = localization dicts, `.mat` = XML materials. → docs/FILE_FORMATS.md
-4. **The behavior surface is fully recoverable**: 427 compiled `.graphml` automat graphs, 161 `.lvc` mission/scene descriptors, player combat counter system, 54 swing states, 15 wall states, 9 bosses (Venom/Rhino/Electro/Goblin/HammerHead/Karlven/Kraven/Aleksei/EddieBrock), 97 side missions, 8 unlockable suits, Clashmob async-multiplayer boss HP configs. → docs/GAMEPLAY_LOGIC.md, docs/ANIMATIONS.md
+4. **The behavior surface is recoverable in principle** (vocabulary, framing and payload floats extracted; executable graph semantics still pending — COMPLETENESS_REVIEW_BRIEF P0-3): 427 compiled `.graphml` automat graphs, 161 `.lvc` mission/scene descriptors, player combat counter system, 54 swing states, 15 wall states, 9 bosses (Venom/Rhino/Electro/Goblin/HammerHead/Karlven/Kraven/Aleksei/EddieBrock), 97 side missions, 8 unlockable suits, Clashmob async-multiplayer boss HP configs. → docs/GAMEPLAY_LOGIC.md, docs/ANIMATIONS.md
 5. **Both ABIs present but misleading**: `arm64-v8a/` contains community-built shims (NDK r28c, 2025-era); actual game code is the 32-bit ARMv7 `libtasm2.so` — matching the Switch-port's use of the original ARM32 library.
 6. **Audio** = `audio.bin` plain ZIP with 5,445 Musepack SV8 tracks + Gameloft VX containers.
 
@@ -29,7 +29,7 @@ Reverse engineering of **The Amazing Spider-Man 2** (Gameloft, 2014, Android) �
 ├── obb_main_extracted/         # full main OBB record extraction (4748 records: .and packages, .bdae, .bin, graphs)
 ├── obb_patch_extracted/        # full patch OBB record extraction (2650 records)
 ├── audio_soundpack_unpacked/   # unpacked audio.bin soundpack (5445 Musepack SV8 tracks + 57 VX containers)
-├── decoded_logic/              # decoded game logic layer (2826 files: graphml/lvc/sub/bdae/bullet/mat/glsl)
+├── decoded_logic/              # decoded game logic layer (2837 files: graphml/lvc/sub/bdae/bullet/mat/glsl)
 ├── analysis/                   # analysis reports, decoded_manifest.csv, format census, texture previews, BUNDLE_PROVENANCE.txt
 ├── audio_check/                # audio format verification samples
 ├── docs/{APK_RECON, OBB_FORMAT, ASSETS, ANIMATIONS, GAMEPLAY_LOGIC, FILE_FORMATS, PORT_DATA, BROWSER_PORT, PORT_SUITE_ASSESSMENT}.md

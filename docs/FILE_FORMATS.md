@@ -7,7 +7,7 @@ Consolidated format reference. Evidence per section; `[I]` = inference.
 - Signature `0D F0 AD 8B` replaces `PK\x03\x04`; no central directory; flat `[header][name][data]` stream to EOF.
 - 16-bit header fields XOR `0xC242`; filenames XOR `0xCD`; payloads **stored** (uncompressed).
 - Full layout, worked example, tiling proof, and the stale `method/csize/usize` trap: **docs/OBB_FORMAT.md**.
-- Open item: u32 at header +14 (crc slot) — no decode found.
+- **SOLVED 2026-12-24**: u32 at header +14 = `crc32(member content as the game sees it) ^ 0x03454017` — 7,369/7,403 records (99.54%) verified; the 34 exceptions are exhaustively 0-byte repacker stubs. See OBB_FORMAT.md §5.
 
 ## 2. Payload-level obfuscation (per file, mixed) — verified
 
