@@ -78,3 +78,16 @@ GLSL sources; header comment `// Do not modify this file directly, plz check *.g
 
 - `classes.dex` ×4 — GLF bootstrap + SDKs; 9,982 class descriptors (`code/mono_dump/dex_class_descriptors.txt`).
 - `libtasm2.so` — stripped ARMv7 ELF, zlib + OpenSSL bundled; 839 exports (`code/mono_dump/libtasm2_dynsyms.txt`).
+
+## 7. Animation containers: `*_anim.bdae` (BRES family) — decoded (P3, 2026-12-24)
+
+Despite the `.bdae` extension these are **BRES containers** (`BRES`, 0xFFFE,
+64, filesize, track_count): section table @0x20, clip directory @0x40–0xB40
+(stride-gated `(key_off, 0, meta_off, 0)` pairs — aleksei: 173 clips,
+Δ56/Δ40), length-prefixed padded-to-4 name records @0x1170 (bone tracks
+`<bone>-node-translation` / `<bone>-node`, attachment dummies, clip labels
+like `walk_loop`). Clip meta @meta_off = `[first_track_name_off, 0, 1,
+track_end_off, 1, …]` — track slices of the name table. Decoder:
+`scripts/bres_anim_decode.py` → `port_data/bres_clip_registry_*.json` (56
+files). Community-clip overlap 403/403 proves the registry. Key-data layout
+within sections: open (P1-1.D anchors apply).

@@ -74,3 +74,26 @@ word0 = 1. Same overall name/node alternation; full grammar = open item
 3. Variant-grammar (header 78) full decode.
 4. Edge multiplicity: only the 4-word tail edge is decoded; fan-out edges
    (nodes with multiple outgoing links) likely use repeated tails — verify.
+
+## 7. Pin semantics (P3, 2026-12-24)
+
+Pins are **signed i32** (values ≥ 0x80000000 = negatives, e.g. -800, -12).
+Per-class roles from corpus-wide connected-pin distributions:
+
+- **pin3 = engine event/action id** across classes: cid15 → {622, 244, 321,
+  638…}, cid193 (scream) → {243, 242…}, cid247 (disarm) → {355, 347, 342},
+  cid38 → {131, 158…} — one global engine event registry.
+- **pin0–2 = class parameters**: cid412 (MoveToTargetPos) pin1 ∈ {280, 410,
+  600, 2700} (movement tuning), pin2 ∈ {140001, 140215, 140219} (target/
+  waypoint ids, 140xxx family); cid193 pin0 ∈ {100, 1000, 2000, 3000}
+  (durations/distances).
+
+## 8. Gameplay→animation wiring (P3.D, 2026-12-24)
+
+Graph events match the native animation clip registry (BRES `*_anim.bdae`
+name tables, `scripts/bres_anim_decode.py`): 403/403 community Spider-Man
+clip names appear verbatim in `spiderman_anim.bdae`; **114 graphs carry 425
+event→clip references across 40 anim files** (70 unique events). Artifact:
+`port_data/gameplay_animation_wiring.json`. The behavior→animation loop for
+the port is closed: graph event → clip name → BRES clip directory → key
+data (key-data layout = P1-1.D anchors: u16 @30 fps times, f32 keys).
