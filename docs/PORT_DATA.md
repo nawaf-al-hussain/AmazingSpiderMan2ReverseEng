@@ -43,7 +43,8 @@ python3 -m http.server -d site                # viewer (models + textures tabs)
 | `graphml_frames.json` | **Framing layer PROVEN**: 16-byte header + strictly alternating (len,name)/typed-block stream, byte-exact on 318/427 graphs; 26-root **graph include map** (`scripts/graphml_frames.py`) | `decoded_logic/*.graphml` |
 | `bdae_anim_census.json` | Outer-chunk census of the 12 largest game `.bdae`: **4-5 outer chunks**; declared section count = inner payload record count (`scripts/bdae_anim_census.py`) | `obb_main_extracted/*.bdae` |
 | `lvc_sections.json` | Header field map (TCID, per-file ids, unit-scale vector at +52) + string census for all 161 `.lvc` (`scripts/lvc_sections.py`) | `decoded_logic/*.lvc` |
-| `obb_crc32_key.json` | **OBB crc32 slot SOLVED**: `crc32(member content as the game sees it) ^ 0x03454017`, verified 7209/7403 records across main.12032 + patch.12723 containers; exceptions = repacker stubs referencing absent CDN content (`scripts/obb_crc32_verify2.py`) | OBB records (analysis/obb_record_crcs.csv) |
+| `obb_crc32_key.json` | **OBB crc32 slot SOLVED**: `crc32(member content as the game sees it) ^ 0x03454017`, verified 7369/7403 records (99.54%) across main.12032 + patch.12723; 34 exceptions exhaustively = repacker stubs referencing absent CDN content (`scripts/obb_crc32_tryboth.py`, `scripts/obb_crc32_verify2.py`) | OBB records (analysis/obb_record_crcs.csv, matched_as schema) |
+| `obb_transform_corrections_bad.csv` + `obb_duplicate_records.csv` | 162 transform corrections (slot proves a different storage transform than the manifest guess); 130 decoded_logic files repaired (`scripts/obb_fix_decoded.py`); duplicate-name inventory (GameOptions.json, tasm2_events.json) | decoded_logic/ + decoded_manifest.csv (transform_crc column) |
 | `gameplay_constants.json` | Merged highlights + provenance + open items | all of the above |
 
 ## assets/web_audio_kit/

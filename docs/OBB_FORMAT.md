@@ -77,18 +77,32 @@ The aluigi script (saved as `scripts/unpack_obb.bms`) extracts `SIZE = next_sig 
 `inflate^0xAB` → raw-inflate(xor0xAB(data)); `inflate^0x00` → raw-inflate(data);
 `xor0xAB+stored` → xor0xAB(data); `plain+stored` → identity.
 
-Verification (scripts/obb_crc32_verify2.py, bundle
+Verification, refined the same day by the try-both pass (scripts/obb_crc32_tryboth.py, which tests ALL four storage transforms
+per record instead of trusting the decode-side manifest): bundle
 `eed53446f2b802e960b8386a288293cc…` = Spider-Man-2-1.2.8d-arm64-v8a-APKVision.apk
 with main.12032 (1179 MiB, 4751 records) and patch.12723 (94 MiB, 2652 records)
-inside assets/cache/): **main 4587/4751, patch 2622/2652 — 97.4% overall**
-(full table: `analysis/obb_record_crcs.csv`; feed: `port_data/obb_crc32_key.json`).
+inside assets/cache/ — **main 4727/4751, patch 2642/2652 = 7369/7403 (99.54%)**
+(per-record table with the matching transform: `analysis/obb_record_crcs.csv`;
+feed: `port_data/obb_crc32_key.json`).
 
-The remaining 194 exceptions are one class: repacker stubs and re-flattened
-members — e.g. the 0-byte `.pak` stubs (`automat.pak`, `levels.pak`, …) carry
-the csize/usize/crc32 of a 33-221 MB original CDN member that does not exist in
-this container; the slot correctly covers that absent original content, so it
-cannot be recomputed locally. For every record the repacker carried faithfully,
-the formula holds exactly.
+The remaining 34 exceptions are exhaustively ONE class (not a sample): every
+one has csize==usize>4096 while the stored data is 0 bytes or rewritten —
+repacker stubs (0-byte `.pak` like `automat.pak`, `levels.pak`, `meshes.pak`,
+plus re-flattened members like `Iphone5_Trophy_atlas0.and`) carrying the
+csize/usize/crc32 of an absent 33-410 MB original CDN member; the slot
+correctly covers that absent content and cannot be recomputed locally. For
+every record the repacker carried faithfully, the formula holds exactly.
+
+Bonus finding (2026-12-24): the slot doubles as ground truth for the true
+storage transform. 162 records matched under a DIFFERENT transform than the
+decode-side manifest guess (141 main / 21 patch) — 130 committed
+decoded_logic files were byte-wrong and were repaired by
+scripts/obb_fix_decoded.py (2 duplicate-name cases kept after occurrence
+analysis: GameOptions.json idx747, tasm2_events.json idx806; 11 names
+extracted for the first time). Post-fix, 141/141 annotated files on disk
+satisfy the slot arithmetic. Inventory: analysis/obb_duplicate_records.csv,
+analysis/obb_transform_corrections_bad.csv; patch container adds exactly
+one new name (RenderTarget_android.xml).
 
 The 2026-12-21 session's negative result ("equals no crc32(record data)") was
 correct but incomplete — it tested raw equality only; the solve came from

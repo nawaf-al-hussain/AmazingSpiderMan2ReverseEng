@@ -1,53 +1,38 @@
 {
- "_provenance": "OBB crc32 slot SOLVED 2026-12-24: u32 at +14 == zlib.crc32(member content as the game sees it) XOR 0x03454017. Member content = per-record decode (analysis/decoded_manifest.csv) applied to the stored bytes: inflate^0xAB -> raw-inflate(xor0xAB), inflate^0x00 -> raw-inflate, xor0xAB+stored -> xor0xAB, plain+stored -> identity. Verified 7209/7403 records across both shipped containers (main 4587/4751, patch 2622/2652); every remaining exception is a repacker stub/re-flattened member (0-byte .pak stubs with stale foreign csize/usize) whose slot references pre-repack content absent from this container. The 2026-12-21 session missed the solve by testing raw equality only, never XOR-key discovery on the crc_slot^crc32(data) distribution (scripts/obb_crc32_probe.py).",
+ "_provenance": "OBB crc32 slot SOLVED 2026-12-24; refined same day by the try-both robustness pass (scripts/obb_crc32_tryboth.py) which tests all four storage transforms per record instead of trusting the main manifest: u32 at +14 == zlib.crc32(member content as the game sees it) XOR 0x03454017, verified for 7369/7403 records (main 4727/4751, patch 2642/2652 = 99.54%). The 34 remaining records match NO transform and are exhaustively the stale-metadata class (csize==usize>4096 while stored data is 0 bytes or rewritten: repacker stubs carrying the slot of the absent 33-410 MB original CDN member). The pass also surfaced 162 transform corrections (records whose slot proves a storage transform different from the decode-side manifest guess): 141 in main (130 committed decoded_logic files were byte-wrong and were repaired by scripts/obb_fix_decoded.py, 2 kept-correct after occurrence analysis, 11 previously-undecoded names extracted), 21 in patch (shared names, no committed outputs). Duplicate-name records in main: GameOptions.json (idx 747 inflate^0x00 / 825 xor0xAB), tasm2_events.json (idx 806 + later). Patch-only name: RenderTarget_android.xml.",
  "key": "0x03454017",
+ "formula": "crc_slot(+14,u32le) == zlib.crc32(member content as the game sees it) XOR 0x03454017",
  "bundle": {
   "file": "Spider-Man-2-1.2.8d-arm64-v8a-APKVision.apk",
-  "source": "https://dlvr.sh/f/N34MChn1kC1y/ (public POST /api/files/N34MChn1kC1y/download -> presigned R2)",
+  "source": "https://dlvr.sh/f/N34MChn1kC1y/ (public POST /api/files/N34MChn1kC1y/download -> presigned R2 GET)",
   "sha256": "eed53446f2b802e960b8386a288293cc5ab2b5dc08b96306dd9d6e4c07e637ad"
  },
  "containers": [
   {
    "file": "main.12032.com.gameloft.android.ANMP.GloftASHM.obb",
-   "bytes": 1236510228,
+   "bytes": 1236357120,
    "records": 4751,
-   "match": 4587,
-   "fail": 164,
-   "fail_names": [
-    "automat.pak",
-    "effects.pak",
-    "VB_optimized_gauss_5x5_faked_vp.glsl",
-    "gamedata.pak",
-    "DropItemRule.bin",
-    "GameOptions.json",
-    "gfxIphone5.pak",
-    "Iphone5_Trophy_atlas0.and",
-    "InitialFeed.dat",
-    "levels.pak",
-    "level_01.pak",
-    "bih_data.bin"
-   ]
+   "match": 4727,
+   "hard_exceptions": 24,
+   "transform_corrections": 141
   },
   {
    "file": "patch.12723.com.gameloft.android.ANMP.GloftASHM.obb",
    "bytes": 98576965,
    "records": 2652,
-   "match": 2622,
-   "fail": 30,
-   "fail_names": [
-    "automat.pak",
-    "effects.pak",
-    "VB_optimized_gauss_5x5_faked_vp.glsl",
-    "gamedata.pak",
-    "DropItemRule.bin",
-    "RenderTarget_android.xml",
-    "gfxIphone5.pak",
-    "Iphone5_Trophy_atlas0.and",
-    "NAPng.pak",
-    "NA_bg.and",
-    "NA_LeaderBoard_bg.and",
-    "NA_loading.and"
-   ]
+   "match": 2642,
+   "hard_exceptions": 10,
+   "transform_corrections": 21
   }
- ]
+ ],
+ "decoded_logic_repair": {
+  "fixed": 139,
+  "kept_correct": [
+   "GameOptions.json",
+   "tasm2_events.json"
+  ],
+  "report": "analysis/obb_transform_corrections_bad.csv",
+  "dup_inventory": "analysis/obb_duplicate_records.csv",
+  "per_record_table": "analysis/obb_record_crcs.csv (matched_as schema)"
+ }
 }

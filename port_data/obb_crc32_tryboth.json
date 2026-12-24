@@ -1,0 +1,1575 @@
+{
+ "_note": "try-both robustness pass 2026-12-24",
+ "corrections": [
+  {
+   "obb": "main.12032.com.gameloft.android.ANMP.GloftASHM.obb",
+   "name": "DropItemRule.bin",
+   "manifest": "inflate^0x00",
+   "matched": [
+    "xor0xAB+stored"
+   ]
+  },
+  {
+   "obb": "main.12032.com.gameloft.android.ANMP.GloftASHM.obb",
+   "name": "GameOptions.json",
+   "manifest": "inflate^0x00",
+   "matched": [
+    "xor0xAB+stored"
+   ]
+  },
+  {
+   "obb": "main.12032.com.gameloft.android.ANMP.GloftASHM.obb",
+   "name": "InitialFeed.dat",
+   "manifest": "xor0xAB+stored",
+   "matched": [
+    "plain+stored"
+   ]
+  },
+  {
+   "obb": "main.12032.com.gameloft.android.ANMP.GloftASHM.obb",
+   "name": "bih_data.bin",
+   "manifest": "xor0xAB+stored",
+   "matched": [
+    "plain+stored"
+   ]
+  },
+  {
+   "obb": "main.12032.com.gameloft.android.ANMP.GloftASHM.obb",
+   "name": "batch_info.bin",
+   "manifest": "xor0xAB+stored",
+   "matched": [
+    "plain+stored"
+   ]
+  },
+  {
+   "obb": "main.12032.com.gameloft.android.ANMP.GloftASHM.obb",
+   "name": "stream_info.bin",
+   "manifest": "plain+stored",
+   "matched": [
+    "xor0xAB+stored"
+   ]
+  },
+  {
+   "obb": "main.12032.com.gameloft.android.ANMP.GloftASHM.obb",
+   "name": "lod_table.bin",
+   "manifest": "xor0xAB+stored",
+   "matched": [
+    "plain+stored"
+   ]
+  },
+  {
+   "obb": "main.12032.com.gameloft.android.ANMP.GloftASHM.obb",
+   "name": "macaroane.in",
+   "manifest": "plain+stored",
+   "matched": [
+    "xor0xAB+stored"
+   ]
+  },
+  {
+   "obb": "main.12032.com.gameloft.android.ANMP.GloftASHM.obb",
+   "name": "NA_bg.and",
+   "manifest": "xor0xAB+stored",
+   "matched": [
+    "plain+stored"
+   ]
+  },
+  {
+   "obb": "main.12032.com.gameloft.android.ANMP.GloftASHM.obb",
+   "name": "NA_LeaderBoard_bg.and",
+   "manifest": "xor0xAB+stored",
+   "matched": [
+    "plain+stored"
+   ]
+  },
+  {
+   "obb": "main.12032.com.gameloft.android.ANMP.GloftASHM.obb",
+   "name": "NA_loading.and",
+   "manifest": "xor0xAB+stored",
+   "matched": [
+    "plain+stored"
+   ]
+  },
+  {
+   "obb": "main.12032.com.gameloft.android.ANMP.GloftASHM.obb",
+   "name": "NA_LoadingLogo.and",
+   "manifest": "xor0xAB+stored",
+   "matched": [
+    "plain+stored"
+   ]
+  },
+  {
+   "obb": "main.12032.com.gameloft.android.ANMP.GloftASHM.obb",
+   "name": "NA_LoadingLogo_BR.and",
+   "manifest": "xor0xAB+stored",
+   "matched": [
+    "plain+stored"
+   ]
+  },
+  {
+   "obb": "main.12032.com.gameloft.android.ANMP.GloftASHM.obb",
+   "name": "NA_LoadingLogo_CN.and",
+   "manifest": "xor0xAB+stored",
+   "matched": [
+    "plain+stored"
+   ]
+  },
+  {
+   "obb": "main.12032.com.gameloft.android.ANMP.GloftASHM.obb",
+   "name": "NA_LoadingLogo_EN.and",
+   "manifest": "xor0xAB+stored",
+   "matched": [
+    "plain+stored"
+   ]
+  },
+  {
+   "obb": "main.12032.com.gameloft.android.ANMP.GloftASHM.obb",
+   "name": "NA_LoadingLogo_JP.and",
+   "manifest": "xor0xAB+stored",
+   "matched": [
+    "plain+stored"
+   ]
+  },
+  {
+   "obb": "main.12032.com.gameloft.android.ANMP.GloftASHM.obb",
+   "name": "NA_LoadingLogo_KR.and",
+   "manifest": "xor0xAB+stored",
+   "matched": [
+    "plain+stored"
+   ]
+  },
+  {
+   "obb": "main.12032.com.gameloft.android.ANMP.GloftASHM.obb",
+   "name": "NA_LoadingLogo_RU.and",
+   "manifest": "xor0xAB+stored",
+   "matched": [
+    "plain+stored"
+   ]
+  },
+  {
+   "obb": "main.12032.com.gameloft.android.ANMP.GloftASHM.obb",
+   "name": "NA_LoadingLogo_SP.and",
+   "manifest": "xor0xAB+stored",
+   "matched": [
+    "plain+stored"
+   ]
+  },
+  {
+   "obb": "main.12032.com.gameloft.android.ANMP.GloftASHM.obb",
+   "name": "NA_LoadingLogo_TC.and",
+   "manifest": "xor0xAB+stored",
+   "matched": [
+    "plain+stored"
+   ]
+  },
+  {
+   "obb": "main.12032.com.gameloft.android.ANMP.GloftASHM.obb",
+   "name": "NA_LoadingLogo_TH.and",
+   "manifest": "xor0xAB+stored",
+   "matched": [
+    "plain+stored"
+   ]
+  },
+  {
+   "obb": "main.12032.com.gameloft.android.ANMP.GloftASHM.obb",
+   "name": "NA_loadingSpider.and",
+   "manifest": "xor0xAB+stored",
+   "matched": [
+    "plain+stored"
+   ]
+  },
+  {
+   "obb": "main.12032.com.gameloft.android.ANMP.GloftASHM.obb",
+   "name": "NA_loadingWeb.and",
+   "manifest": "xor0xAB+stored",
+   "matched": [
+    "plain+stored"
+   ]
+  },
+  {
+   "obb": "main.12032.com.gameloft.android.ANMP.GloftASHM.obb",
+   "name": "NA_Map.and",
+   "manifest": "xor0xAB+stored",
+   "matched": [
+    "plain+stored"
+   ]
+  },
+  {
+   "obb": "main.12032.com.gameloft.android.ANMP.GloftASHM.obb",
+   "name": "NA_SkillTree_bg.and",
+   "manifest": "xor0xAB+stored",
+   "matched": [
+    "plain+stored"
+   ]
+  },
+  {
+   "obb": "main.12032.com.gameloft.android.ANMP.GloftASHM.obb",
+   "name": "NA_Skill_bg.and",
+   "manifest": "xor0xAB+stored",
+   "matched": [
+    "plain+stored"
+   ]
+  },
+  {
+   "obb": "main.12032.com.gameloft.android.ANMP.GloftASHM.obb",
+   "name": "tasm2_events.json",
+   "manifest": "inflate^0x00",
+   "matched": [
+    "plain+stored"
+   ]
+  },
+  {
+   "obb": "main.12032.com.gameloft.android.ANMP.GloftASHM.obb",
+   "name": "a1036_object_gps.and",
+   "manifest": "xor0xAB+stored",
+   "matched": [
+    "plain+stored"
+   ]
+  },
+  {
+   "obb": "main.12032.com.gameloft.android.ANMP.GloftASHM.obb",
+   "name": "a6006.and",
+   "manifest": "plain+stored",
+   "matched": [
+    "xor0xAB+stored"
+   ]
+  },
+  {
+   "obb": "main.12032.com.gameloft.android.ANMP.GloftASHM.obb",
+   "name": "a6159.and",
+   "manifest": "xor0xAB+stored",
+   "matched": [
+    "plain+stored"
+   ]
+  },
+  {
+   "obb": "main.12032.com.gameloft.android.ANMP.GloftASHM.obb",
+   "name": "a6160.and",
+   "manifest": "xor0xAB+stored",
+   "matched": [
+    "plain+stored"
+   ]
+  },
+  {
+   "obb": "main.12032.com.gameloft.android.ANMP.GloftASHM.obb",
+   "name": "a6424.and",
+   "manifest": "xor0xAB+stored",
+   "matched": [
+    "plain+stored"
+   ]
+  },
+  {
+   "obb": "main.12032.com.gameloft.android.ANMP.GloftASHM.obb",
+   "name": "alpha_opaque.and",
+   "manifest": "plain+stored",
+   "matched": [
+    "xor0xAB+stored"
+   ]
+  },
+  {
+   "obb": "main.12032.com.gameloft.android.ANMP.GloftASHM.obb",
+   "name": "boss_golin_flyboard_d.and",
+   "manifest": "xor0xAB+stored",
+   "matched": [
+    "plain+stored"
+   ]
+  },
+  {
+   "obb": "main.12032.com.gameloft.android.ANMP.GloftASHM.obb",
+   "name": "boss_golin_flyboard_s.and",
+   "manifest": "xor0xAB+stored",
+   "matched": [
+    "plain+stored"
+   ]
+  },
+  {
+   "obb": "main.12032.com.gameloft.android.ANMP.GloftASHM.obb",
+   "name": "boss_hammerhead_gun_s.and",
+   "manifest": "xor0xAB+stored",
+   "matched": [
+    "plain+stored"
+   ]
+  },
+  {
+   "obb": "main.12032.com.gameloft.android.ANMP.GloftASHM.obb",
+   "name": "boss_hammerhead_s.and",
+   "manifest": "xor0xAB+stored",
+   "matched": [
+    "plain+stored"
+   ]
+  },
+  {
+   "obb": "main.12032.com.gameloft.android.ANMP.GloftASHM.obb",
+   "name": "boss_kraven_s.and",
+   "manifest": "xor0xAB+stored",
+   "matched": [
+    "plain+stored"
+   ]
+  },
+  {
+   "obb": "main.12032.com.gameloft.android.ANMP.GloftASHM.obb",
+   "name": "boss_kraven_weapon_n.and",
+   "manifest": "xor0xAB+stored",
+   "matched": [
+    "plain+stored"
+   ]
+  },
+  {
+   "obb": "main.12032.com.gameloft.android.ANMP.GloftASHM.obb",
+   "name": "boss_venom_d.and",
+   "manifest": "xor0xAB+stored",
+   "matched": [
+    "plain+stored"
+   ]
+  },
+  {
+   "obb": "main.12032.com.gameloft.android.ANMP.GloftASHM.obb",
+   "name": "boss_venom_n.and",
+   "manifest": "xor0xAB+stored",
+   "matched": [
+    "plain+stored"
+   ]
+  },
+  {
+   "obb": "main.12032.com.gameloft.android.ANMP.GloftASHM.obb",
+   "name": "c016_centralpark_lake_nm.and",
+   "manifest": "xor0xAB+stored",
+   "matched": [
+    "plain+stored"
+   ]
+  },
+  {
+   "obb": "main.12032.com.gameloft.android.ANMP.GloftASHM.obb",
+   "name": "c0196_ramp.and",
+   "manifest": "plain+stored",
+   "matched": [
+    "xor0xAB+stored"
+   ]
+  },
+  {
+   "obb": "main.12032.com.gameloft.android.ANMP.GloftASHM.obb",
+   "name": "c0199_refl_falloff.and",
+   "manifest": "xor0xAB+stored",
+   "matched": [
+    "plain+stored"
+   ]
+  },
+  {
+   "obb": "main.12032.com.gameloft.android.ANMP.GloftASHM.obb",
+   "name": "c019_centralpark_wall.and",
+   "manifest": "xor0xAB+stored",
+   "matched": [
+    "plain+stored"
+   ]
+  },
+  {
+   "obb": "main.12032.com.gameloft.android.ANMP.GloftASHM.obb",
+   "name": "c0200_lighttest.and",
+   "manifest": "xor0xAB+stored",
+   "matched": [
+    "plain+stored"
+   ]
+  },
+  {
+   "obb": "main.12032.com.gameloft.android.ANMP.GloftASHM.obb",
+   "name": "c_0197_blank.and",
+   "manifest": "plain+stored",
+   "matched": [
+    "xor0xAB+stored"
+   ]
+  },
+  {
+   "obb": "main.12032.com.gameloft.android.ANMP.GloftASHM.obb",
+   "name": "fx_bulletrail_mm.and",
+   "manifest": "xor0xAB+stored",
+   "matched": [
+    "plain+stored"
+   ]
+  },
+  {
+   "obb": "main.12032.com.gameloft.android.ANMP.GloftASHM.obb",
+   "name": "g003_building_windows_001.and",
+   "manifest": "xor0xAB+stored",
+   "matched": [
+    "plain+stored"
+   ]
+  },
+  {
+   "obb": "main.12032.com.gameloft.android.ANMP.GloftASHM.obb",
+   "name": "g004_building_windows_001_amap.and",
+   "manifest": "xor0xAB+stored",
+   "matched": [
+    "plain+stored"
+   ]
+  },
+  {
+   "obb": "main.12032.com.gameloft.android.ANMP.GloftASHM.obb",
+   "name": "g007_building_windows_001_amap.and",
+   "manifest": "xor0xAB+stored",
+   "matched": [
+    "plain+stored"
+   ]
+  },
+  {
+   "obb": "main.12032.com.gameloft.android.ANMP.GloftASHM.obb",
+   "name": "g009_building_windows_001_amap.and",
+   "manifest": "xor0xAB+stored",
+   "matched": [
+    "plain+stored"
+   ]
+  },
+  {
+   "obb": "main.12032.com.gameloft.android.ANMP.GloftASHM.obb",
+   "name": "GameloftLogo.and",
+   "manifest": "xor0xAB+stored",
+   "matched": [
+    "plain+stored"
+   ]
+  },
+  {
+   "obb": "main.12032.com.gameloft.android.ANMP.GloftASHM.obb",
+   "name": "k029_building_wall_001.and",
+   "manifest": "xor0xAB+stored",
+   "matched": [
+    "plain+stored"
+   ]
+  },
+  {
+   "obb": "main.12032.com.gameloft.android.ANMP.GloftASHM.obb",
+   "name": "k035_prop_advertising_001.and",
+   "manifest": "xor0xAB+stored",
+   "matched": [
+    "plain+stored"
+   ]
+  },
+  {
+   "obb": "main.12032.com.gameloft.android.ANMP.GloftASHM.obb",
+   "name": "k040_building_shop_001.and",
+   "manifest": "xor0xAB+stored",
+   "matched": [
+    "plain+stored"
+   ]
+  },
+  {
+   "obb": "main.12032.com.gameloft.android.ANMP.GloftASHM.obb",
+   "name": "k045_building_windows_001_amap.and",
+   "manifest": "xor0xAB+stored",
+   "matched": [
+    "plain+stored"
+   ]
+  },
+  {
+   "obb": "main.12032.com.gameloft.android.ANMP.GloftASHM.obb",
+   "name": "k046_building_windows_001.and",
+   "manifest": "xor0xAB+stored",
+   "matched": [
+    "plain+stored"
+   ]
+  },
+  {
+   "obb": "main.12032.com.gameloft.android.ANMP.GloftASHM.obb",
+   "name": "k049_building_windows_001.and",
+   "manifest": "xor0xAB+stored",
+   "matched": [
+    "plain+stored"
+   ]
+  },
+  {
+   "obb": "main.12032.com.gameloft.android.ANMP.GloftASHM.obb",
+   "name": "k052_building_wall_001.and",
+   "manifest": "xor0xAB+stored",
+   "matched": [
+    "plain+stored"
+   ]
+  },
+  {
+   "obb": "main.12032.com.gameloft.android.ANMP.GloftASHM.obb",
+   "name": "Marvel_Logo.and",
+   "manifest": "xor0xAB+stored",
+   "matched": [
+    "plain+stored"
+   ]
+  },
+  {
+   "obb": "main.12032.com.gameloft.android.ANMP.GloftASHM.obb",
+   "name": "Marvel_Logo_alone.and",
+   "manifest": "xor0xAB+stored",
+   "matched": [
+    "plain+stored"
+   ]
+  },
+  {
+   "obb": "main.12032.com.gameloft.android.ANMP.GloftASHM.obb",
+   "name": "mc_special_suit_1_n.and",
+   "manifest": "xor0xAB+stored",
+   "matched": [
+    "plain+stored"
+   ]
+  },
+  {
+   "obb": "main.12032.com.gameloft.android.ANMP.GloftASHM.obb",
+   "name": "mc_special_suit_1_s.and",
+   "manifest": "xor0xAB+stored",
+   "matched": [
+    "plain+stored"
+   ]
+  },
+  {
+   "obb": "main.12032.com.gameloft.android.ANMP.GloftASHM.obb",
+   "name": "mc_special_suit_2_n.and",
+   "manifest": "xor0xAB+stored",
+   "matched": [
+    "plain+stored"
+   ]
+  },
+  {
+   "obb": "main.12032.com.gameloft.android.ANMP.GloftASHM.obb",
+   "name": "mc_special_suit_2_s.and",
+   "manifest": "xor0xAB+stored",
+   "matched": [
+    "plain+stored"
+   ]
+  },
+  {
+   "obb": "main.12032.com.gameloft.android.ANMP.GloftASHM.obb",
+   "name": "mc_special_suit_3_n.and",
+   "manifest": "xor0xAB+stored",
+   "matched": [
+    "plain+stored"
+   ]
+  },
+  {
+   "obb": "main.12032.com.gameloft.android.ANMP.GloftASHM.obb",
+   "name": "mc_special_suit_3_s.and",
+   "manifest": "xor0xAB+stored",
+   "matched": [
+    "plain+stored"
+   ]
+  },
+  {
+   "obb": "main.12032.com.gameloft.android.ANMP.GloftASHM.obb",
+   "name": "mc_special_suit_4_n.and",
+   "manifest": "xor0xAB+stored",
+   "matched": [
+    "plain+stored"
+   ]
+  },
+  {
+   "obb": "main.12032.com.gameloft.android.ANMP.GloftASHM.obb",
+   "name": "mc_special_suit_4_s.and",
+   "manifest": "xor0xAB+stored",
+   "matched": [
+    "plain+stored"
+   ]
+  },
+  {
+   "obb": "main.12032.com.gameloft.android.ANMP.GloftASHM.obb",
+   "name": "mc_special_suit_5_n.and",
+   "manifest": "xor0xAB+stored",
+   "matched": [
+    "plain+stored"
+   ]
+  },
+  {
+   "obb": "main.12032.com.gameloft.android.ANMP.GloftASHM.obb",
+   "name": "mc_special_suit_6_n.and",
+   "manifest": "xor0xAB+stored",
+   "matched": [
+    "plain+stored"
+   ]
+  },
+  {
+   "obb": "main.12032.com.gameloft.android.ANMP.GloftASHM.obb",
+   "name": "mc_special_suit_8_n.and",
+   "manifest": "xor0xAB+stored",
+   "matched": [
+    "plain+stored"
+   ]
+  },
+  {
+   "obb": "main.12032.com.gameloft.android.ANMP.GloftASHM.obb",
+   "name": "npc_all1_d.and",
+   "manifest": "xor0xAB+stored",
+   "matched": [
+    "plain+stored"
+   ]
+  },
+  {
+   "obb": "main.12032.com.gameloft.android.ANMP.GloftASHM.obb",
+   "name": "npc_black_cat_s.and",
+   "manifest": "plain+stored",
+   "matched": [
+    "xor0xAB+stored"
+   ]
+  },
+  {
+   "obb": "main.12032.com.gameloft.android.ANMP.GloftASHM.obb",
+   "name": "object_helicopter.and",
+   "manifest": "xor0xAB+stored",
+   "matched": [
+    "plain+stored"
+   ]
+  },
+  {
+   "obb": "main.12032.com.gameloft.android.ANMP.GloftASHM.obb",
+   "name": "prop_boat_amap.and",
+   "manifest": "xor0xAB+stored",
+   "matched": [
+    "plain+stored"
+   ]
+  },
+  {
+   "obb": "main.12032.com.gameloft.android.ANMP.GloftASHM.obb",
+   "name": "prop_oscrop_mast02.and",
+   "manifest": "xor0xAB+stored",
+   "matched": [
+    "plain+stored"
+   ]
+  },
+  {
+   "obb": "main.12032.com.gameloft.android.ANMP.GloftASHM.obb",
+   "name": "prop_rocket_idle_d.and",
+   "manifest": "xor0xAB+stored",
+   "matched": [
+    "plain+stored"
+   ]
+  },
+  {
+   "obb": "main.12032.com.gameloft.android.ANMP.GloftASHM.obb",
+   "name": "prop_rocket_idle_m.and",
+   "manifest": "xor0xAB+stored",
+   "matched": [
+    "plain+stored"
+   ]
+  },
+  {
+   "obb": "main.12032.com.gameloft.android.ANMP.GloftASHM.obb",
+   "name": "prop_rocket_idle_n.and",
+   "manifest": "xor0xAB+stored",
+   "matched": [
+    "plain+stored"
+   ]
+  },
+  {
+   "obb": "main.12032.com.gameloft.android.ANMP.GloftASHM.obb",
+   "name": "prop_rocket_idle_s.and",
+   "manifest": "xor0xAB+stored",
+   "matched": [
+    "plain+stored"
+   ]
+  },
+  {
+   "obb": "main.12032.com.gameloft.android.ANMP.GloftASHM.obb",
+   "name": "q006_building_wall_amap.and",
+   "manifest": "xor0xAB+stored",
+   "matched": [
+    "plain+stored"
+   ]
+  },
+  {
+   "obb": "main.12032.com.gameloft.android.ANMP.GloftASHM.obb",
+   "name": "q007_building_wall_amap.and",
+   "manifest": "xor0xAB+stored",
+   "matched": [
+    "plain+stored"
+   ]
+  },
+  {
+   "obb": "main.12032.com.gameloft.android.ANMP.GloftASHM.obb",
+   "name": "q008_building_wall.and",
+   "manifest": "xor0xAB+stored",
+   "matched": [
+    "plain+stored"
+   ]
+  },
+  {
+   "obb": "main.12032.com.gameloft.android.ANMP.GloftASHM.obb",
+   "name": "q008_building_wall_amap.and",
+   "manifest": "xor0xAB+stored",
+   "matched": [
+    "plain+stored"
+   ]
+  },
+  {
+   "obb": "main.12032.com.gameloft.android.ANMP.GloftASHM.obb",
+   "name": "q010_building_wall.and",
+   "manifest": "xor0xAB+stored",
+   "matched": [
+    "plain+stored"
+   ]
+  },
+  {
+   "obb": "main.12032.com.gameloft.android.ANMP.GloftASHM.obb",
+   "name": "q010_building_wall_amap.and",
+   "manifest": "xor0xAB+stored",
+   "matched": [
+    "plain+stored"
+   ]
+  },
+  {
+   "obb": "main.12032.com.gameloft.android.ANMP.GloftASHM.obb",
+   "name": "q011_building_wall_amap.and",
+   "manifest": "xor0xAB+stored",
+   "matched": [
+    "plain+stored"
+   ]
+  },
+  {
+   "obb": "main.12032.com.gameloft.android.ANMP.GloftASHM.obb",
+   "name": "q013_prop_timeboom.and",
+   "manifest": "xor0xAB+stored",
+   "matched": [
+    "plain+stored"
+   ]
+  },
+  {
+   "obb": "main.12032.com.gameloft.android.ANMP.GloftASHM.obb",
+   "name": "q013_prop_timeboom_amap.and",
+   "manifest": "xor0xAB+stored",
+   "matched": [
+    "plain+stored"
+   ]
+  },
+  {
+   "obb": "main.12032.com.gameloft.android.ANMP.GloftASHM.obb",
+   "name": "r010_landscape_gray.and",
+   "manifest": "plain+stored",
+   "matched": [
+    "xor0xAB+stored"
+   ]
+  },
+  {
+   "obb": "main.12032.com.gameloft.android.ANMP.GloftASHM.obb",
+   "name": "r050_skybox_dusk.and",
+   "manifest": "xor0xAB+stored",
+   "matched": [
+    "plain+stored"
+   ]
+  },
+  {
+   "obb": "main.12032.com.gameloft.android.ANMP.GloftASHM.obb",
+   "name": "r090_prop_001.and",
+   "manifest": "xor0xAB+stored",
+   "matched": [
+    "plain+stored"
+   ]
+  },
+  {
+   "obb": "main.12032.com.gameloft.android.ANMP.GloftASHM.obb",
+   "name": "r091_prop_newsstand_001_amap.and",
+   "manifest": "xor0xAB+stored",
+   "matched": [
+    "plain+stored"
+   ]
+  },
+  {
+   "obb": "main.12032.com.gameloft.android.ANMP.GloftASHM.obb",
+   "name": "shore_pier_shor_lod02.and",
+   "manifest": "xor0xAB+stored",
+   "matched": [
+    "plain+stored"
+   ]
+  },
+  {
+   "obb": "main.12032.com.gameloft.android.ANMP.GloftASHM.obb",
+   "name": "sky_yuanjing02.and",
+   "manifest": "xor0xAB+stored",
+   "matched": [
+    "plain+stored"
+   ]
+  },
+  {
+   "obb": "main.12032.com.gameloft.android.ANMP.GloftASHM.obb",
+   "name": "spiderlogolod.and",
+   "manifest": "plain+stored",
+   "matched": [
+    "xor0xAB+stored"
+   ]
+  },
+  {
+   "obb": "main.12032.com.gameloft.android.ANMP.GloftASHM.obb",
+   "name": "spiderman_d.and",
+   "manifest": "xor0xAB+stored",
+   "matched": [
+    "plain+stored"
+   ]
+  },
+  {
+   "obb": "main.12032.com.gameloft.android.ANMP.GloftASHM.obb",
+   "name": "spiderman_falloff.and",
+   "manifest": "xor0xAB+stored",
+   "matched": [
+    "plain+stored"
+   ]
+  },
+  {
+   "obb": "main.12032.com.gameloft.android.ANMP.GloftASHM.obb",
+   "name": "spiderman_n.and",
+   "manifest": "xor0xAB+stored",
+   "matched": [
+    "plain+stored"
+   ]
+  },
+  {
+   "obb": "main.12032.com.gameloft.android.ANMP.GloftASHM.obb",
+   "name": "spiderman_ramp.and",
+   "manifest": "xor0xAB+stored",
+   "matched": [
+    "plain+stored"
+   ]
+  },
+  {
+   "obb": "main.12032.com.gameloft.android.ANMP.GloftASHM.obb",
+   "name": "spiderman_s.and",
+   "manifest": "xor0xAB+stored",
+   "matched": [
+    "plain+stored"
+   ]
+  },
+  {
+   "obb": "main.12032.com.gameloft.android.ANMP.GloftASHM.obb",
+   "name": "t008_building_wall.and",
+   "manifest": "xor0xAB+stored",
+   "matched": [
+    "plain+stored"
+   ]
+  },
+  {
+   "obb": "main.12032.com.gameloft.android.ANMP.GloftASHM.obb",
+   "name": "t008_zeppelin_airship.and",
+   "manifest": "xor0xAB+stored",
+   "matched": [
+    "plain+stored"
+   ]
+  },
+  {
+   "obb": "main.12032.com.gameloft.android.ANMP.GloftASHM.obb",
+   "name": "vehicle_01_mm.and",
+   "manifest": "xor0xAB+stored",
+   "matched": [
+    "plain+stored"
+   ]
+  },
+  {
+   "obb": "main.12032.com.gameloft.android.ANMP.GloftASHM.obb",
+   "name": "vehicle_02_mm.and",
+   "manifest": "xor0xAB+stored",
+   "matched": [
+    "plain+stored"
+   ]
+  },
+  {
+   "obb": "main.12032.com.gameloft.android.ANMP.GloftASHM.obb",
+   "name": "vfx_collect_treasurbox_cm.and",
+   "manifest": "xor0xAB+stored",
+   "matched": [
+    "plain+stored"
+   ]
+  },
+  {
+   "obb": "main.12032.com.gameloft.android.ANMP.GloftASHM.obb",
+   "name": "w002_building_wall_001.and",
+   "manifest": "xor0xAB+stored",
+   "matched": [
+    "plain+stored"
+   ]
+  },
+  {
+   "obb": "main.12032.com.gameloft.android.ANMP.GloftASHM.obb",
+   "name": "y001_bridge_01.and",
+   "manifest": "xor0xAB+stored",
+   "matched": [
+    "plain+stored"
+   ]
+  },
+  {
+   "obb": "main.12032.com.gameloft.android.ANMP.GloftASHM.obb",
+   "name": "y001_bridge_02.and",
+   "manifest": "xor0xAB+stored",
+   "matched": [
+    "plain+stored"
+   ]
+  },
+  {
+   "obb": "main.12032.com.gameloft.android.ANMP.GloftASHM.obb",
+   "name": "y001_bridge_03.and",
+   "manifest": "xor0xAB+stored",
+   "matched": [
+    "plain+stored"
+   ]
+  },
+  {
+   "obb": "main.12032.com.gameloft.android.ANMP.GloftASHM.obb",
+   "name": "y001_building_medium_g_01.and",
+   "manifest": "xor0xAB+stored",
+   "matched": [
+    "plain+stored"
+   ]
+  },
+  {
+   "obb": "main.12032.com.gameloft.android.ANMP.GloftASHM.obb",
+   "name": "y001_building_medium_g_01_amap.and",
+   "manifest": "xor0xAB+stored",
+   "matched": [
+    "plain+stored"
+   ]
+  },
+  {
+   "obb": "main.12032.com.gameloft.android.ANMP.GloftASHM.obb",
+   "name": "y001_building_northsquare_tower_03_01.and",
+   "manifest": "xor0xAB+stored",
+   "matched": [
+    "plain+stored"
+   ]
+  },
+  {
+   "obb": "main.12032.com.gameloft.android.ANMP.GloftASHM.obb",
+   "name": "y001_building_northsquare_tower_03_01_amap.and",
+   "manifest": "xor0xAB+stored",
+   "matched": [
+    "plain+stored"
+   ]
+  },
+  {
+   "obb": "main.12032.com.gameloft.android.ANMP.GloftASHM.obb",
+   "name": "y001_building_northsquare_tower_05_02.and",
+   "manifest": "xor0xAB+stored",
+   "matched": [
+    "plain+stored"
+   ]
+  },
+  {
+   "obb": "main.12032.com.gameloft.android.ANMP.GloftASHM.obb",
+   "name": "y001_building_northsquare_tower_08_01.and",
+   "manifest": "xor0xAB+stored",
+   "matched": [
+    "plain+stored"
+   ]
+  },
+  {
+   "obb": "main.12032.com.gameloft.android.ANMP.GloftASHM.obb",
+   "name": "y001_building_oscorp_01.and",
+   "manifest": "xor0xAB+stored",
+   "matched": [
+    "plain+stored"
+   ]
+  },
+  {
+   "obb": "main.12032.com.gameloft.android.ANMP.GloftASHM.obb",
+   "name": "y001_building_overpassbuilding_009_amap.and",
+   "manifest": "xor0xAB+stored",
+   "matched": [
+    "plain+stored"
+   ]
+  },
+  {
+   "obb": "main.12032.com.gameloft.android.ANMP.GloftASHM.obb",
+   "name": "y001_building_retro_low_c2_01.and",
+   "manifest": "xor0xAB+stored",
+   "matched": [
+    "plain+stored"
+   ]
+  },
+  {
+   "obb": "main.12032.com.gameloft.android.ANMP.GloftASHM.obb",
+   "name": "y001_building_retro_low_c2_02.and",
+   "manifest": "xor0xAB+stored",
+   "matched": [
+    "plain+stored"
+   ]
+  },
+  {
+   "obb": "main.12032.com.gameloft.android.ANMP.GloftASHM.obb",
+   "name": "y001_building_retro_low_c2_03.and",
+   "manifest": "xor0xAB+stored",
+   "matched": [
+    "plain+stored"
+   ]
+  },
+  {
+   "obb": "main.12032.com.gameloft.android.ANMP.GloftASHM.obb",
+   "name": "y001_building_southsouare_tower_01_01_amap.and",
+   "manifest": "xor0xAB+stored",
+   "matched": [
+    "plain+stored"
+   ]
+  },
+  {
+   "obb": "main.12032.com.gameloft.android.ANMP.GloftASHM.obb",
+   "name": "y001_building_southsouare_tower_03_01_amap.and",
+   "manifest": "plain+stored",
+   "matched": [
+    "xor0xAB+stored"
+   ]
+  },
+  {
+   "obb": "main.12032.com.gameloft.android.ANMP.GloftASHM.obb",
+   "name": "y001_building_the_standard_hotel_02_amap.and",
+   "manifest": "xor0xAB+stored",
+   "matched": [
+    "plain+stored"
+   ]
+  },
+  {
+   "obb": "main.12032.com.gameloft.android.ANMP.GloftASHM.obb",
+   "name": "z0100_car_body_reflection_falloff_body.and",
+   "manifest": "xor0xAB+stored",
+   "matched": [
+    "plain+stored"
+   ]
+  },
+  {
+   "obb": "main.12032.com.gameloft.android.ANMP.GloftASHM.obb",
+   "name": "z0101_car_body_reflection_falloff_glass.and",
+   "manifest": "xor0xAB+stored",
+   "matched": [
+    "plain+stored"
+   ]
+  },
+  {
+   "obb": "main.12032.com.gameloft.android.ANMP.GloftASHM.obb",
+   "name": "z0102_white.and",
+   "manifest": "plain+stored",
+   "matched": [
+    "xor0xAB+stored"
+   ]
+  },
+  {
+   "obb": "main.12032.com.gameloft.android.ANMP.GloftASHM.obb",
+   "name": "g0000_lm.and",
+   "manifest": "xor0xAB+stored",
+   "matched": [
+    "plain+stored"
+   ]
+  },
+  {
+   "obb": "main.12032.com.gameloft.android.ANMP.GloftASHM.obb",
+   "name": "g0001_lm.and",
+   "manifest": "xor0xAB+stored",
+   "matched": [
+    "plain+stored"
+   ]
+  },
+  {
+   "obb": "main.12032.com.gameloft.android.ANMP.GloftASHM.obb",
+   "name": "g0002_lm.and",
+   "manifest": "xor0xAB+stored",
+   "matched": [
+    "plain+stored"
+   ]
+  },
+  {
+   "obb": "main.12032.com.gameloft.android.ANMP.GloftASHM.obb",
+   "name": "g0004_lm.and",
+   "manifest": "xor0xAB+stored",
+   "matched": [
+    "plain+stored"
+   ]
+  },
+  {
+   "obb": "main.12032.com.gameloft.android.ANMP.GloftASHM.obb",
+   "name": "g0005_lm.and",
+   "manifest": "xor0xAB+stored",
+   "matched": [
+    "plain+stored"
+   ]
+  },
+  {
+   "obb": "main.12032.com.gameloft.android.ANMP.GloftASHM.obb",
+   "name": "g0007_lm.and",
+   "manifest": "xor0xAB+stored",
+   "matched": [
+    "plain+stored"
+   ]
+  },
+  {
+   "obb": "main.12032.com.gameloft.android.ANMP.GloftASHM.obb",
+   "name": "g0008_lm.and",
+   "manifest": "xor0xAB+stored",
+   "matched": [
+    "plain+stored"
+   ]
+  },
+  {
+   "obb": "main.12032.com.gameloft.android.ANMP.GloftASHM.obb",
+   "name": "g0011_lm.and",
+   "manifest": "xor0xAB+stored",
+   "matched": [
+    "plain+stored"
+   ]
+  },
+  {
+   "obb": "main.12032.com.gameloft.android.ANMP.GloftASHM.obb",
+   "name": "g0016_lm.and",
+   "manifest": "xor0xAB+stored",
+   "matched": [
+    "plain+stored"
+   ]
+  },
+  {
+   "obb": "main.12032.com.gameloft.android.ANMP.GloftASHM.obb",
+   "name": "g0017_lm.and",
+   "manifest": "xor0xAB+stored",
+   "matched": [
+    "plain+stored"
+   ]
+  },
+  {
+   "obb": "main.12032.com.gameloft.android.ANMP.GloftASHM.obb",
+   "name": "g0021_lm.and",
+   "manifest": "xor0xAB+stored",
+   "matched": [
+    "plain+stored"
+   ]
+  },
+  {
+   "obb": "main.12032.com.gameloft.android.ANMP.GloftASHM.obb",
+   "name": "g0022_lm.and",
+   "manifest": "xor0xAB+stored",
+   "matched": [
+    "plain+stored"
+   ]
+  },
+  {
+   "obb": "patch.12723.com.gameloft.android.ANMP.GloftASHM.obb",
+   "name": "ControllerSpecifics.xml",
+   "manifest": "inflate^0x00",
+   "matched": [
+    "plain+stored"
+   ]
+  },
+  {
+   "obb": "patch.12723.com.gameloft.android.ANMP.GloftASHM.obb",
+   "name": "DropItemRule.bin",
+   "manifest": "inflate^0x00",
+   "matched": [
+    "xor0xAB+stored"
+   ]
+  },
+  {
+   "obb": "patch.12723.com.gameloft.android.ANMP.GloftASHM.obb",
+   "name": "RenderTarget_android.xml",
+   "manifest": "xor0xAB+stored",
+   "matched": [
+    "inflate^0xAB"
+   ]
+  },
+  {
+   "obb": "patch.12723.com.gameloft.android.ANMP.GloftASHM.obb",
+   "name": "NA_bg.and",
+   "manifest": "xor0xAB+stored",
+   "matched": [
+    "plain+stored"
+   ]
+  },
+  {
+   "obb": "patch.12723.com.gameloft.android.ANMP.GloftASHM.obb",
+   "name": "NA_LeaderBoard_bg.and",
+   "manifest": "xor0xAB+stored",
+   "matched": [
+    "plain+stored"
+   ]
+  },
+  {
+   "obb": "patch.12723.com.gameloft.android.ANMP.GloftASHM.obb",
+   "name": "NA_loading.and",
+   "manifest": "xor0xAB+stored",
+   "matched": [
+    "plain+stored"
+   ]
+  },
+  {
+   "obb": "patch.12723.com.gameloft.android.ANMP.GloftASHM.obb",
+   "name": "NA_LoadingLogo.and",
+   "manifest": "xor0xAB+stored",
+   "matched": [
+    "plain+stored"
+   ]
+  },
+  {
+   "obb": "patch.12723.com.gameloft.android.ANMP.GloftASHM.obb",
+   "name": "NA_LoadingLogo_BR.and",
+   "manifest": "xor0xAB+stored",
+   "matched": [
+    "plain+stored"
+   ]
+  },
+  {
+   "obb": "patch.12723.com.gameloft.android.ANMP.GloftASHM.obb",
+   "name": "NA_LoadingLogo_CN.and",
+   "manifest": "xor0xAB+stored",
+   "matched": [
+    "plain+stored"
+   ]
+  },
+  {
+   "obb": "patch.12723.com.gameloft.android.ANMP.GloftASHM.obb",
+   "name": "NA_LoadingLogo_EN.and",
+   "manifest": "xor0xAB+stored",
+   "matched": [
+    "plain+stored"
+   ]
+  },
+  {
+   "obb": "patch.12723.com.gameloft.android.ANMP.GloftASHM.obb",
+   "name": "NA_LoadingLogo_JP.and",
+   "manifest": "xor0xAB+stored",
+   "matched": [
+    "plain+stored"
+   ]
+  },
+  {
+   "obb": "patch.12723.com.gameloft.android.ANMP.GloftASHM.obb",
+   "name": "NA_LoadingLogo_KR.and",
+   "manifest": "xor0xAB+stored",
+   "matched": [
+    "plain+stored"
+   ]
+  },
+  {
+   "obb": "patch.12723.com.gameloft.android.ANMP.GloftASHM.obb",
+   "name": "NA_LoadingLogo_RU.and",
+   "manifest": "xor0xAB+stored",
+   "matched": [
+    "plain+stored"
+   ]
+  },
+  {
+   "obb": "patch.12723.com.gameloft.android.ANMP.GloftASHM.obb",
+   "name": "NA_LoadingLogo_SP.and",
+   "manifest": "xor0xAB+stored",
+   "matched": [
+    "plain+stored"
+   ]
+  },
+  {
+   "obb": "patch.12723.com.gameloft.android.ANMP.GloftASHM.obb",
+   "name": "NA_LoadingLogo_TC.and",
+   "manifest": "xor0xAB+stored",
+   "matched": [
+    "plain+stored"
+   ]
+  },
+  {
+   "obb": "patch.12723.com.gameloft.android.ANMP.GloftASHM.obb",
+   "name": "NA_LoadingLogo_TH.and",
+   "manifest": "xor0xAB+stored",
+   "matched": [
+    "plain+stored"
+   ]
+  },
+  {
+   "obb": "patch.12723.com.gameloft.android.ANMP.GloftASHM.obb",
+   "name": "NA_loadingSpider.and",
+   "manifest": "xor0xAB+stored",
+   "matched": [
+    "plain+stored"
+   ]
+  },
+  {
+   "obb": "patch.12723.com.gameloft.android.ANMP.GloftASHM.obb",
+   "name": "NA_loadingWeb.and",
+   "manifest": "xor0xAB+stored",
+   "matched": [
+    "plain+stored"
+   ]
+  },
+  {
+   "obb": "patch.12723.com.gameloft.android.ANMP.GloftASHM.obb",
+   "name": "NA_Map.and",
+   "manifest": "xor0xAB+stored",
+   "matched": [
+    "plain+stored"
+   ]
+  },
+  {
+   "obb": "patch.12723.com.gameloft.android.ANMP.GloftASHM.obb",
+   "name": "NA_SkillTree_bg.and",
+   "manifest": "xor0xAB+stored",
+   "matched": [
+    "plain+stored"
+   ]
+  },
+  {
+   "obb": "patch.12723.com.gameloft.android.ANMP.GloftASHM.obb",
+   "name": "NA_Skill_bg.and",
+   "manifest": "xor0xAB+stored",
+   "matched": [
+    "plain+stored"
+   ]
+  }
+ ],
+ "hard_exceptions": [
+  {
+   "obb": "main.12032.com.gameloft.android.ANMP.GloftASHM.obb",
+   "name": "automat.pak",
+   "len": 0,
+   "csize": 54732362,
+   "usize": 54732362,
+   "slot": "7ba66c9b"
+  },
+  {
+   "obb": "main.12032.com.gameloft.android.ANMP.GloftASHM.obb",
+   "name": "effects.pak",
+   "len": 0,
+   "csize": 56108903,
+   "usize": 56108903,
+   "slot": "718652ab"
+  },
+  {
+   "obb": "main.12032.com.gameloft.android.ANMP.GloftASHM.obb",
+   "name": "VB_optimized_gauss_5x5_faked_vp.glsl",
+   "len": 28401,
+   "csize": 54874585,
+   "usize": 54874585,
+   "slot": "82654d69"
+  },
+  {
+   "obb": "main.12032.com.gameloft.android.ANMP.GloftASHM.obb",
+   "name": "gamedata.pak",
+   "len": 0,
+   "csize": 54834086,
+   "usize": 54834086,
+   "slot": "4844efdb"
+  },
+  {
+   "obb": "main.12032.com.gameloft.android.ANMP.GloftASHM.obb",
+   "name": "gfxIphone5.pak",
+   "len": 0,
+   "csize": 122549985,
+   "usize": 122549985,
+   "slot": "e90f2c5a"
+  },
+  {
+   "obb": "main.12032.com.gameloft.android.ANMP.GloftASHM.obb",
+   "name": "Iphone5_Trophy_atlas0.and",
+   "len": 663262,
+   "csize": 55525767,
+   "usize": 55525767,
+   "slot": "83265e99"
+  },
+  {
+   "obb": "main.12032.com.gameloft.android.ANMP.GloftASHM.obb",
+   "name": "levels.pak",
+   "len": 0,
+   "csize": 33919369,
+   "usize": 33919369,
+   "slot": "5421acf2"
+  },
+  {
+   "obb": "main.12032.com.gameloft.android.ANMP.GloftASHM.obb",
+   "name": "level_01.pak",
+   "len": 0,
+   "csize": 221643806,
+   "usize": 221643806,
+   "slot": "71cf07f6"
+  },
+  {
+   "obb": "main.12032.com.gameloft.android.ANMP.GloftASHM.obb",
+   "name": "version.txt",
+   "len": 569,
+   "csize": 54870036,
+   "usize": 54870036,
+   "slot": "f635917b"
+  },
+  {
+   "obb": "main.12032.com.gameloft.android.ANMP.GloftASHM.obb",
+   "name": "meshes.pak",
+   "len": 0,
+   "csize": 410266809,
+   "usize": 410266809,
+   "slot": "834ef3ef"
+  },
+  {
+   "obb": "main.12032.com.gameloft.android.ANMP.GloftASHM.obb",
+   "name": "vfx_waypoint.bdae",
+   "len": 122792,
+   "csize": 54874047,
+   "usize": 54874047,
+   "slot": "1a04089c"
+  },
+  {
+   "obb": "main.12032.com.gameloft.android.ANMP.GloftASHM.obb",
+   "name": "NAPng.pak",
+   "len": 0,
+   "csize": 35106973,
+   "usize": 35106973,
+   "slot": "8ad523a4"
+  },
+  {
+   "obb": "main.12032.com.gameloft.android.ANMP.GloftASHM.obb",
+   "name": "NA_You_Icon.and",
+   "len": 31704,
+   "csize": 54871687,
+   "usize": 54871687,
+   "slot": "8394aab6"
+  },
+  {
+   "obb": "main.12032.com.gameloft.android.ANMP.GloftASHM.obb",
+   "name": "subtext.pak",
+   "len": 0,
+   "csize": 56086092,
+   "usize": 56086092,
+   "slot": "5b8ec692"
+  },
+  {
+   "obb": "main.12032.com.gameloft.android.ANMP.GloftASHM.obb",
+   "name": "text.pak",
+   "len": 0,
+   "csize": 56020691,
+   "usize": 56020691,
+   "slot": "f4a82520"
+  },
+  {
+   "obb": "main.12032.com.gameloft.android.ANMP.GloftASHM.obb",
+   "name": "textures.pak",
+   "len": 0,
+   "csize": 79598299,
+   "usize": 79598299,
+   "slot": "2d779d0e"
+  },
+  {
+   "obb": "main.12032.com.gameloft.android.ANMP.GloftASHM.obb",
+   "name": "zzw_b002.and",
+   "len": 105799,
+   "csize": 54892311,
+   "usize": 54892311,
+   "slot": "8516cd8a"
+  },
+  {
+   "obb": "main.12032.com.gameloft.android.ANMP.GloftASHM.obb",
+   "name": "textures_level_atlas.pak",
+   "len": 0,
+   "csize": 55580557,
+   "usize": 55580557,
+   "slot": "dbf1ce7c"
+  },
+  {
+   "obb": "main.12032.com.gameloft.android.ANMP.GloftASHM.obb",
+   "name": "atlas0.and",
+   "len": 1398642,
+   "csize": 55580439,
+   "usize": 55580439,
+   "slot": "e5da822c"
+  },
+  {
+   "obb": "main.12032.com.gameloft.android.ANMP.GloftASHM.obb",
+   "name": "textures_level_far_lm.pak",
+   "len": 0,
+   "csize": 55044997,
+   "usize": 55044997,
+   "slot": "77d3881d"
+  },
+  {
+   "obb": "main.12032.com.gameloft.android.ANMP.GloftASHM.obb",
+   "name": "g0000_far_lm.and",
+   "len": 174948,
+   "csize": 55044859,
+   "usize": 55044859,
+   "slot": "91bdf5f8"
+  },
+  {
+   "obb": "main.12032.com.gameloft.android.ANMP.GloftASHM.obb",
+   "name": "textures_level_lm.pak",
+   "len": 0,
+   "csize": 38097633,
+   "usize": 38097633,
+   "slot": "41b886d6"
+  },
+  {
+   "obb": "main.12032.com.gameloft.android.ANMP.GloftASHM.obb",
+   "name": "g0023_lm.and",
+   "len": 701394,
+   "csize": 55569147,
+   "usize": 55569147,
+   "slot": "6f7273d1"
+  },
+  {
+   "obb": "main.12032.com.gameloft.android.ANMP.GloftASHM.obb",
+   "name": "ZEKTON_RG.TTF",
+   "len": 73469,
+   "csize": 54804543,
+   "usize": 54804543,
+   "slot": "6d9c5771"
+  },
+  {
+   "obb": "patch.12723.com.gameloft.android.ANMP.GloftASHM.obb",
+   "name": "automat.pak",
+   "len": 0,
+   "csize": 54732529,
+   "usize": 54732529,
+   "slot": "69430d92"
+  },
+  {
+   "obb": "patch.12723.com.gameloft.android.ANMP.GloftASHM.obb",
+   "name": "effects.pak",
+   "len": 0,
+   "csize": 56108903,
+   "usize": 56108903,
+   "slot": "e96509ed"
+  },
+  {
+   "obb": "patch.12723.com.gameloft.android.ANMP.GloftASHM.obb",
+   "name": "VB_optimized_gauss_5x5_faked_vp.glsl",
+   "len": 28401,
+   "csize": 54874585,
+   "usize": 54874585,
+   "slot": "82654d69"
+  },
+  {
+   "obb": "patch.12723.com.gameloft.android.ANMP.GloftASHM.obb",
+   "name": "gamedata.pak",
+   "len": 0,
+   "csize": 54834759,
+   "usize": 54834759,
+   "slot": "aa4cf961"
+  },
+  {
+   "obb": "patch.12723.com.gameloft.android.ANMP.GloftASHM.obb",
+   "name": "gfxIphone5.pak",
+   "len": 0,
+   "csize": 122549985,
+   "usize": 122549985,
+   "slot": "6751eba5"
+  },
+  {
+   "obb": "patch.12723.com.gameloft.android.ANMP.GloftASHM.obb",
+   "name": "Iphone5_Trophy_atlas0.and",
+   "len": 663262,
+   "csize": 55525767,
+   "usize": 55525767,
+   "slot": "d025b48e"
+  },
+  {
+   "obb": "patch.12723.com.gameloft.android.ANMP.GloftASHM.obb",
+   "name": "NAPng.pak",
+   "len": 0,
+   "csize": 35106973,
+   "usize": 35106973,
+   "slot": "68133951"
+  },
+  {
+   "obb": "patch.12723.com.gameloft.android.ANMP.GloftASHM.obb",
+   "name": "NA_You_Icon.and",
+   "len": 31704,
+   "csize": 54871687,
+   "usize": 54871687,
+   "slot": "02aa86a7"
+  },
+  {
+   "obb": "patch.12723.com.gameloft.android.ANMP.GloftASHM.obb",
+   "name": "subtext.pak",
+   "len": 0,
+   "csize": 56086092,
+   "usize": 56086092,
+   "slot": "d57691a6"
+  },
+  {
+   "obb": "patch.12723.com.gameloft.android.ANMP.GloftASHM.obb",
+   "name": "text.pak",
+   "len": 0,
+   "csize": 56028749,
+   "usize": 56028749,
+   "slot": "fc57762b"
+  }
+ ]
+}
