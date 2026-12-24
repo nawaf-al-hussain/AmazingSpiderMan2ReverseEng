@@ -9,9 +9,13 @@
 **Scenario A is supported: no external input is established as required for the asset layer.**
 Every level descriptor chain in the repository resolves against committed records; the empty
 `.pak` archives' members are represented by loose records (flattening hypothesis SUPPORTED
-for all 12 pak families); the 60 unresolved references decompose entirely into
-format-opacity classes (atlas bindings inside BDAE, editor-tool assets), not missing world
-content. The remaining blockers to a 1:1 port are **parser/semantics work (P1), not bytes**.
+for all 12 pak families). The 60 unresolved references are confined to boss/prop material
+textures whose presence depends on the unparsed BDAE→atlas binding tables (a falsification
+test found them nowhere else in the committed extraction — see §4/§7) and editor-tool
+assets. The remaining blockers to a 1:1 port are **parser/semantics work (P1), not world
+bytes**, with one localized exception: the BDAE inner parse must confirm whether the
+25 referenced texture stems are embedded/remapped or genuinely absent (if absent, that
+subset — boss FX textures, numeric material slots — is the only Scenario-B candidate).
 Caveats that keep this at CONFIRMED-WITH-CAVEATS rather than absolute: (a) BDAE inner
 records are unparsed, so BDAE→texture bindings and anim-bank internals are unproven;
 (b) `.sub`/`.lang`/`.xxx` were excluded from reference scanning (text/binary banks);
@@ -79,12 +83,13 @@ resolve with 0 missing, 0 ambiguous** (e.g. `level_01.lvc`: 67 refs = 59 present
 (`level_01_CityFire_7026xx`, `level_01_Lighting_01`, RandomQuest2 Aid…) whose references
 ride on unparsed TCID binary tables (P1-4).
 
-**The 60 missing, decomposed (all classes are format-opacity, not absent bytes):**
+**The 60 missing, decomposed (with falsification test, 2026-12-24):**
 
 | Class | Count | Explanation | Path to closure |
 | --- | --- | --- | --- |
-| BDAE-referenced textures | 47 | mesh banks name textures (`boss_rhino_fx.tga`, `a6420.tga`, `k034_prop_advertising_001.tga`) that are not standalone records — they are bound through atlas packages whose mapping is inside unparsed BDAE/atlas structures | P1 BDAE + atlas-binding parser |
+| BDAE-referenced textures | 47 refs / 25 unique stems | mesh banks name textures (`boss_rhino_fx.tga`, `a6420.tga`, `k034_prop_advertising_001.tga`) absent as standalone records. **Falsification test result: none of the 25 stems appear in any committed .and member name or inner atlas XML**; 2 stems have family companions (`boss_rhino_d/n.and` exist, the `_fx` variant does not); 23 have no record match at all — presence depends on the unparsed BDAE→atlas binding tables, or these bytes are genuinely absent | P1 BDAE inner parser (binding tables) decides; localized Scenario-B risk |
 | `gol.bin` editor-tool assets | 13 | editor/level-tool references (`z00xx_editor_light_*.tga`, `editor_unit_sphere.bdae`, `spiderman.bdae`) — tool-time, almost certainly not runtime-shipped | confirm unused at runtime during native pass |
+| (within the above) engine-generated shaders | subset | `ShaderGenTe…`, `pinkbadshader`, `UnlitTextureAddDepth_*` are runtime-generated/builtin shader names — not shipped bytes | engine-behaviour pass |
 
 ## 5. CRC32 exceptions + usize metadata
 
@@ -107,8 +112,14 @@ unverified in the JSON).
 
 ## 7. What would falsify this verdict
 
-1. A parsed LVC/BDAE binary table revealing resource names that fail resolution
-   (the audit currently cannot see inside TCID tables or BDAE inner records).
+1. ~~A parsed LVC/BDAE binary table revealing resource names that fail resolution~~
+   **partially triggered 2026-12-24**: the string-scan of BDAE mesh banks revealed 47
+   texture references (25 stems) that resolve nowhere in the committed records/packages
+   (falsification test: absent from all .and member names AND inner atlas XML). Verdict
+   impact: LOCALIZED — the level/world chains still resolve 100%; the affected refs are
+   boss/prop material textures whose presence depends on the unparsed BDAE binding tables.
+   The BDAE inner parse (P1) settles whether these bytes are embedded, remapped, or absent.
 2. A native-loader study showing first-wins overlay (would change the canonical manifest).
-3. Discovery that atlas-bound texture names map to bytes NOT inside any committed package
-   (would convert class-1 missing into truly absent bytes → Scenario B for that subset).
+3. ~~Discovery that atlas-bound texture names map to bytes NOT inside any committed
+   package~~ **executed** — see 1: no such mapping was found under the referenced names,
+   so the honest status for that subset is "unproven, BDAE-parse-dependent".

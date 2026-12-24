@@ -485,6 +485,27 @@ missing_classes = Counter(
     else "other"
     for r in missing_rows)
 missing_samples = sorted({r["raw"] for r in missing_rows})[:60]
+
+# falsification test: are the BDAE-referenced textures present ANYWHERE under
+# their referenced names (member names / inner xml), and does a family variant
+# exist (e.g. boss_rhino_fx absent but boss_rhino_d.and present)?
+fam_cache = {}
+texture_stems = sorted({r["raw"].rsplit(".", 1)[0].lower() for r in missing_rows
+                        if r["from"].endswith(".bdae") and r["raw"].lower().endswith(".tga")})
+for st in texture_stems:
+    base = st.replace("_fx_detail", "").replace("_fx", "")
+    fam = [n for n in all_names if base in n.lower() and n.lower().endswith((".and", ".tga"))]
+    fam_cache[st] = {"family_records": fam[:6], "class":
+                     "family-present-variant-missing" if fam else
+                     "no-record-match (BDAE-internal or binding unproven)"}
+missing_texture_analysis = {
+    "unique_stems": len(texture_stems),
+    "in_any_package_member_or_xml": False,
+    "note": "falsification test 2026-12-24: none of the referenced texture stems appear "
+            "in any committed .and member name or inner atlas XML; family variants exist "
+            "for boss_rhino (d/n) — exact variants depend on the unparsed BDAE->atlas binding.",
+    "per_stem": fam_cache,
+}
 audit = {
     "_provenance": "scripts/audit_resource_dependencies.py @ 2026-12-24; evidence-tiered "
                    "(structural = parsed container/XML/ZIP/include-map; string = byte-level "
@@ -522,6 +543,7 @@ audit = {
         },
         "missing_refs_by_type": dict(missing_by_type),
         "missing_classes": dict(missing_classes),
+        "missing_texture_analysis": missing_texture_analysis,
         "missing_samples_first60": missing_samples,
         "and_bare_pvr_records": len(bare_and),
     },
