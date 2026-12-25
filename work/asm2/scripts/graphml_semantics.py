@@ -46,7 +46,8 @@ def parse_graph(data):
     names, nodes, edges = [], [], []
     insts = Counter()
     n = len(data) // 4
-    w = lambda i: struct.unpack_from("<I", data, i * 4)[0]
+    w = lambda i: (struct.unpack_from("<I", data, i * 4)[0]
+                   if 0 <= i * 4 + 4 <= len(data) else 0)
     while off < len(data):
         i = off // 4
         w0 = w(i)
@@ -78,7 +79,8 @@ def parse_graph(data):
             if n - i >= ACTION_WORDS and w1 == 1 and w2 == 2:
                 cls, inst = w(i + 3), w(i + 4)
                 pins = [w(i + 9 + k) for k in range(4)]
-                f32 = struct.unpack_from("<f", data, (i + 13) * 4)[0]
+                f32 = (struct.unpack_from("<f", data, (i + 13) * 4)[0]
+                       if (i + 14) * 4 <= len(data) else 0.0)
                 node = {"kind": "action", "class_id": cls,
                         "instance_id": inst, "pins": pins, "f32": f32}
                 end = i + ACTION_WORDS

@@ -121,3 +121,36 @@ data (key-data layout = P1-1.D anchors: u16 @30 fps times, f32 keys).
   name records, but the graph blobs are encrypted (unknown scheme;
   not raw like the BRES blobs). Recovering them will re-enable the
   full 427-graph corpus re-run and variant-78 work.
+
+## 10. Corpus recovery + golden re-run (P8, 2026-12-25)
+
+- The sandbox was recycled (local work/ + git lineage lost); everything
+  was restored from THIS repo (import commit cc0be87c): 427 decoded
+  graphs (decoded_logic/*.graphml), all tooling, and artifacts.
+- **Golden re-run: reproduced exactly** with scripts/graphml_semantics.py
+  on decoded_logic: 400/427 parsed (427 IR files, coverage_ok=400),
+  **8,103 action nodes**, **2,884 unique event names**, class 15 = 7,608,
+  identical per-class naming candidates and event histograms. The
+  P1-2 evidence chain is verified end-to-end (corpus -> parser ->
+  censuses).
+- A strict fixed-word re-implementation of the grammar (built during the
+  recycle, fixture-tested) was **refuted by the corpus**: block-lead
+  words are packed/varied (intra-block words 256=1<<8, 768=3<<8,
+  1024=4<<8 are common), so the lookahead-validated segmentation in this
+  file's parser is the correct model. The fixture tool remains useful
+  as a grammar sketch only.
+- **Header word0 revision**: it is NOT a fixed graph type. Observed
+  values span 1..271 across the corpus; it equals neither the
+  name-record count nor the node count consistently (nodes match in
+  57/427). **New open item 6**: decode header word0 semantics.
+- The 27 coverage-failed graphs are the concrete variant target list
+  (Enemy_Sniper_Passive, Goblin_Instrument, GoThroughYPosition,
+  Lighting, Enemy_Alexi_Passive, RandomQuest_*, Chase_HeliFlyAroundMC,
+  ...). The three A=78 files (BossElectricMan_Fight,
+  SideMission016Racing, SideMission077Code3SaveScientist) contain the
+  documented packed values (61/70 hits of 1<<16 / 3<<16 / 6<<16).
+- The obb_main_extracted/*.graphml carves (854) are XOR-0xAB/deflate
+  encrypted payloads (decode_asset.py model); decoded_logic/ is the
+  decoded layer of the same graphs. Artifact:
+  port_data/graphml_corpus_p8.json (strict-grammar trial), regenerated
+  port_data/graphml_graph_ir/ + analysis censuses.
