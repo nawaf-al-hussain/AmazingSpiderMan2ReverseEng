@@ -91,3 +91,104 @@ track_end_off, 1, …]` — track slices of the name table. Decoder:
 `scripts/bres_anim_decode.py` → `port_data/bres_clip_registry_*.json` (56
 files). Community-clip overlap 403/403 proves the registry. Key-data layout
 within sections: open (P1-1.D anchors apply).
+
+### 7.1 P4 pivot additions (2026-12-25, patch-OBB carve + surviving registries)
+
+**Generic BRES package family.** Anim and FX files share: header
+(`BRES`, 0xFFFE, 64, filesize, count), section table @0x20 (offset,0
+pairs), a version sentinel record `"0,0,0,911"` (v0.0.0, build 911) as the
+FIRST name-table record — a version tag, not a name.
+
+**FX/material variant** (28 files carved from the patch OBB,
+`scripts/carve_bres.py` + `scripts/bres_fx_decode.py` →
+`download/bres_fx_inventory.csv`): name tables (multiple, `ln==0`
+separated) = sentinel, `<MTL>-fx`, `<MTL>`, technique (`Default`), vp/fp
+`.glsl` paths, entry `main`, then uniforms/samplers (e.g.
+`DiffuseMapSampler`, `UseSpecular`, `LightmapScaleOffset`) incl. `EDITOR_*`
+debug params and variant flags (`Default-2-Sided`, `Layered`); 13–80
+params/file.
+
+**Anim X-record fields** (from surviving registries, both characters,
+355 clips): `xrec[13]>>16` = key stride in bytes — **12 = vec3
+(translation), 16 = quat4 (rotation), 4 = scalar** (121/61/3 split
+spiderman+aleksei); `xrec[9]`/`xrec[12]` = strictly-increasing global
+track-slot indices with `w9 = w12-1`; `xrec[6]=xrec[8]=1`, `xrec[10]=6`
+constants; `xrec[7] ∈ {1,3}` sub-track count; `meta[2]=meta[4]=1`.
+Spiderman: 182 clips / 991 track names; aleksei: 173 / 343.
+
+**glTF animation emitter** (`scripts/bres_anim_export.py`): P1-1.D anchor
+codec (u16 ticks @30 fps <-> seconds) + glTF2 animation writer validated
+on a reconstructed 61-bone biped skeleton built from the native track
+names (download/native_anim_export/). Key-data section offsets within anim
+files remain the one open item (needs the anim bdae bytes; see
+RECOVERY_2026-12-25.md).
+
+### 7.2 Key-data layout CONFIRMED (2026-12-25, main OBB recovered)
+
+The main OBB came back inside the fresh APK (`assets/cache/main.12032…obb`,
+1.24 GB, `0x8BADF00D` container): blobs are raw BRES; entry filenames are
+**XOR-0xCD** bytes immediately preceding each blob
+(`scripts/carve_main.py` carved all 1,068 files; single leading filename
+character lost by the backward walk — fixed by rename map). Rebuilt
+decoder verified **golden-identical** to the surviving P3 registries
+(spiderman 2183/991/182; aleksei 550/343/173).
+
+Key-data findings (aleksei_anim.bdae, 2.12 MB):
+- **Key times = u16 frame-index runs (1..N) at 30 fps** — P1-1.D anchor
+  confirmed (29 runs of N=42–43 in aleksei).
+- Per-bone track groups follow: **quat4 keys (stride 16, = X-record
+  `w13>>16`)** then **vec3 translation keys (stride 12)**, one key per
+  frame, values in **centimeters** (pelvis y ≈ 80–120 standing).
+- First decoded track (43 frames @30 fps, stream @0x1E16C): standing
+  y=92.2 → crouch y=31.0 → recover y=38.5, smooth per-frame deltas — a
+  `combat_hurt_crawldown`-family motion, exported as the first real
+  native animation: `native_anim_export/aleksei_native_root_track.gltf`
+  (root translation on Bip001_Pelvis; bone association inferred from
+  plausibility, marked in provenance).
+- Open: exact per-track table linking track names → byte offsets (the
+  stride-8 table @0x82A8 refs the audio/event name region; the
+  per-track directory mapping is the remaining RE item).
+
+### 7.3 Native animation blocks + batch export (2026-12-25, P6)
+
+- Explicit u16 time-runs exist only at 4-aligned offsets: **29 blocks in
+  aleksei_anim.bdae, 40 in spiderman_anim.bdae** (N=42–43 / 40–41
+  frames ≈ 1.3–1.4 s). The registry's 173/182 clips are therefore
+  overlays (event/state/name variants) on these base animation blocks —
+  the block↔clip-name mapping is the remaining open RE item.
+- Per-block classifier (scripts/bres_blocks_decode.py): vec3 streams =
+  all |v|<500, per-frame delta<120, second difference<40 (smooth
+  motion); quat4 streams = every stride-16 group norm≈1, components
+  ≤1.0, not static. High-confidence post-filter keeps the top-K by
+  per-axis range (K=16 vec + 12 quat per block). Critical fix: the scan
+  lattice must be 4-aligned (half the blocks were missed before).
+- Result: **1,104 vec3 + 696 quat4 streams** across 69 blocks, exported
+  as multi-animation glTFs: native_block_library/{aleksei,spiderman}_
+  native_blocks.gltf (+ .bin + per-block catalog CSV with byte-offset
+  provenance, frames, duration, root-y range). Channels per block: 16
+  translation + 12 rotation on the reconstructed biped; stream→bone
+  association INFERRED (order-mapped, documented provenance).
+- Tests: scripts/test_p6_blocks.py — 14/14 (catalogs, animation counts,
+  buffer sizes, monotonic times, quat norms, channel integrity).
+
+### 7.4 Master clip-name table (2026-12-25, P7)
+
+Referencer search (u32 hits on state-name string offsets) found the
+**master clip-name table**: stride-24 records
+`[u32 name-string offset, 0, u32 range_start, u32 range_end, 0, 0]`:
+- aleksei_anim.bdae @0x205850: **79 named clips** (`alert`,
+  `combat_attack01`, `combat_hurt_*`, …)
+- spiderman_anim.bdae @0xD33398: **404 named clips**, including
+  cross-character names (`attack_box`, `bosselectro_attack_ba1/2/3`) —
+  the table is the game's master animation registry, present per file.
+- All `[range_start, range_end]` are ordered, non-overlapping-ish and
+  within their file (79/79, 404/404) = per-clip byte sub-ranges.
+- **Open**: the bytes inside a named range are quantized/encoded
+  (arithmetic +256 u16 pattern, e.g. attack_box @476367..477233), not
+  raw f32 keys — a per-range transform layer remains to be reversed.
+  Until then, glTF animations keep offset-based names; the full name
+  registries ship as `analysis/{char}_clip_names.json` (copied to
+  download/native_block_library/).
+Also confirmed: the stride-8 table @0x82A8 binds per-track EVENT names
+(`attackmove`, `attack`, `movestart`, `moveend` = gameplay notifiers).
+Tests: scripts/test_p7_names.py — 11/11.

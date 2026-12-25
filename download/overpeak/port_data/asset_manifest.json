@@ -1,0 +1,40 @@
+{
+ "engine": "Unity 6000.3.20f1, IL2CPP, arm64-v8a",
+ "game": "com.rusergames.overpeak v0.6 (APKPure; Google Play 0.72 delta documented)",
+ "textures_decoded": {
+  "count": 386,
+  "bytes": 30254702,
+  "mb": 28.9
+ },
+ "rusrtex_pack": {
+  "count": 438,
+  "bytes": 173741023,
+  "mb": 165.7
+ },
+ "vat_data": {
+  "count": 46,
+  "bytes": 4797024,
+  "mb": 4.6
+ },
+ "meshes_obj": {
+  "count": 592,
+  "bytes": 175193220,
+  "mb": 167.1
+ },
+ "audio_wav": {
+  "count": 750,
+  "bytes": 561398166,
+  "mb": 535.4
+ },
+ "sprites": {
+  "count": 283,
+  "bytes": 20433228,
+  "mb": 19.5
+ },
+ "animation_controllers": "controllers_full.json (11 controllers; player PeakController: 10 layers, 230 states, 195 transitions)",
+ "monobehaviours": {
+  "count": 15795,
+  "bytes": 205757511,
+  "mb": 196.2
+ }
+}

@@ -97,3 +97,27 @@ event→clip references across 40 anim files** (70 unique events). Artifact:
 `port_data/gameplay_animation_wiring.json`. The behavior→animation loop for
 the port is closed: graph event → clip name → BRES clip directory → key
 data (key-data layout = P1-1.D anchors: u16 @30 fps times, f32 keys).
+
+## 9. Evidence-script restore + native confirmation (2026-12-25)
+
+- The original `scripts/graphml_semantics.py` was lost in a sandbox
+  recycle. **Rebuilt from §1–3** with a fixture self-test (synthesized
+  graph decodes byte-exactly: header, padded name records, state/
+  action/action+edge/anonymous/root blocks, edges, EOF-exact end).
+  Corpus re-run pending source-graph recovery (below).
+- **Native confirmation** (v1.2.8d APK, `assets/guest/libtasm2.so`,
+  20 MB): 24 compiled-graph filenames in lib strings —
+  `Enemy_Boss_{ElectricMan2,Giant,Goblin,HammerHead,Karlven,Rhino,
+  Venom}_ChooseSkill.graphml`, `Enemy_Boss_Templet_AI_Control`,
+  automats/templates — matching §5 include-tree roots
+  (`analysis/graphml_native_evidence.json`). No behavior class names
+  in lib strings (`libamr64game.so` also 0 hits): the class-id
+  registry is data-driven; co-occurrence naming stands as
+  data-derived (open item 2 unchanged).
+- APK verified: `versionName 1.2.8d`; engine = Gameloft native (no
+  IL2CPP/global-metadata; libs `libamr64game.so`, `libtasm2.so`,
+  `libgenerator.so`).
+- **New open item 5**: `main_12032.obb` holds 854 XOR-0xCD `.graphml`
+  name records, but the graph blobs are encrypted (unknown scheme;
+  not raw like the BRES blobs). Recovering them will re-enable the
+  full 427-graph corpus re-run and variant-78 work.

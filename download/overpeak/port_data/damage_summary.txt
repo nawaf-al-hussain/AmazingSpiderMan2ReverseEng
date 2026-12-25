@@ -1,0 +1,207 @@
+classes with combat-ish numeric fields: 41/400
+
+### AIAirController (6 inst / 6 files)
+  forwardForce [float@0x50] unique=2 values: 50.0, 15.0
+  uprightForce [float@0x74] unique=1 values: 2.0
+
+### AIBoatController (3 inst / 3 files)
+  forwardForce [float@0x50] unique=1 values: 15.0
+  uprightForce [float@0xC4] unique=1 values: 15.0
+
+### AIPedestrianController (1 inst / 1 files)
+  Attacker [bool@0xFD] unique=1 values: 0
+
+### AIVehicleController (11 inst / 11 files)
+  engineForce [float@0x78] unique=4 values: 25.0, 30.0, 50.0, 20.0
+
+### AirWheeler (10 inst / 10 files)
+  EngineExplodeSpeed [?@?] unique=1 values: 1.0
+  Health [?@?] unique=2 values: 100.0, 500.0
+
+### AutoMobileColorGrading (33 inst / 33 files)
+  OveralExposure [float@0x60] unique=1 values: 0.24699999392032623
+  useAutoExposureMode [bool@0x30] unique=1 values: 1
+  white [float@0x3C] unique=1 values: 1.0
+
+### BuidlingFireInstance (1 inst / 1 files)
+  Health [float@0x20] unique=1 values: 100.0
+
+### ChaseQuest (3 inst / 3 files)
+  giveRewards [bool@0xD8] unique=1 values: 0
+
+### CityAmbience (1 inst / 1 files)
+  ForceMuteActionMusic [bool@0xDC] unique=1 values: 0
+  ForcePlayActionMusic [bool@0xDD] unique=1 values: 0
+
+### DailyLoginReward (1 inst / 1 files)
+  BigCoinThreshold [int@0x68] unique=1 values: 500
+  GenericCoins[0] [int[]@0x30] unique=1 values: 100
+  GenericCoins[1] [int[]@0x30] unique=1 values: 150
+  GenericCoins[2] [int[]@0x30] unique=1 values: 200
+  GenericCoins[3] [int[]@0x30] unique=1 values: 250
+  GenericCoins[4] [int[]@0x30] unique=1 values: 300
+  GenericCoins[5] [int[]@0x30] unique=1 values: 500
+  GenericCoins[6] [int[]@0x30] unique=1 values: 1000
+
+### DailyRewardPreset (1 inst / 1 files)
+  Rewards[0].Coins [?@?] unique=1 values: 150
+  Rewards[0].DuplicateCoins [?@?] unique=1 values: 0
+  Rewards[1].Coins [?@?] unique=1 values: 200
+  Rewards[1].DuplicateCoins [?@?] unique=1 values: 0
+  Rewards[2].Coins [?@?] unique=1 values: 250
+  Rewards[2].DuplicateCoins [?@?] unique=1 values: 0
+  Rewards[3].Coins [?@?] unique=1 values: 300
+  Rewards[3].DuplicateCoins [?@?] unique=1 values: 0
+  Rewards[4].Coins [?@?] unique=1 values: 350
+  Rewards[4].DuplicateCoins [?@?] unique=1 values: 0
+  Rewards[5].Coins [?@?] unique=1 values: 400
+  Rewards[5].DuplicateCoins [?@?] unique=1 values: 0
+  Rewards[6].Coins [?@?] unique=1 values: 1000
+  Rewards[6].DuplicateCoins [?@?] unique=1 values: 0
+  Rewards[7].Coins [?@?] unique=1 values: 250
+  Rewards[7].DuplicateCoins [?@?] unique=1 values: 0
+
+### ExplosionForceArray (33 inst / 33 files)
+  explodeOnStart [bool@0x58] unique=1 values: 1
+  force [float@0x34] unique=7 values: 15.0, 8.0, 5.0, 6.0, 13.0, 10.0, 25.0
+  forceMode [ForceMode@0x40] unique=2 values: 2, 1
+  randomizeForceDirection [bool@0x44] unique=1 values: 1
+
+### FourWheeler (11 inst / 11 files)
+  EngineExplodeSpeed [?@?] unique=1 values: 1.0
+  Health [?@?] unique=2 values: 100.0, 110.0
+  frictionForce [float@0x158] unique=1 values: 50.0
+  hoverForce [float@0x150] unique=1 values: 20.0
+
+### GPURendererManager (1 inst / 1 files)
+  FORCE_RENDER_NOW [bool@0x30] unique=1 values: 0
+  ForceNotCullNearRadius [bool@0x40] unique=1 values: 1
+
+### GraphicsEnhancerProfile (1 inst / 1 files)
+  settings.OveralExposure [?@?] unique=1 values: 0.31299999356269836
+  settings.blackAndWhiteFilter [?@?] unique=1 values: 0
+  settings.useAutoExposureMode [?@?] unique=1 values: 1
+  settings.white [?@?] unique=1 values: 1.0
+
+### HealthRestorePoint (1 inst / 1 files)
+  Cost [int@0x28] unique=1 values: 250
+  RestoreHealth [float@0x2C] unique=1 values: 100.0
+
+### HorizontalLayoutGroup (57 inst / 57 files)
+  m_ChildForceExpandHeight [?@?] unique=2 values: 1, 0
+  m_ChildForceExpandWidth [?@?] unique=2 values: 0, 1
+  m_ReverseArrangement [?@?] unique=1 values: 0
+
+### InfantBoss (1 inst / 1 files)
+  DamageFlashDuration [float@0x94] unique=1 values: 0.15000000596046448
+  DamageRadius [float@0x70] unique=1 values: 35.0
+  OverallHealth [float@0x88] unique=1 values: 0.0
+
+### InitialSetupManager (1 inst / 1 files)
+  ForceShowOnStart [bool@0x90] unique=1 values: 0
+
+### LarvaBunch (1 inst / 1 files)
+  ForceKinematicProxies [bool@0x7C] unique=1 values: 1
+  KilledCount [int@0x12C] unique=1 values: 0
+
+### MagicaCloth (16 inst / 16 files)
+  serializeData.springConstraint.springPower [?@?] unique=1 values: 0.03999999910593033
+
+### MapMarker (44 inst / 44 files)
+  BlinkerExpansion [float@0xA0] unique=2 values: 10.0, 125.0
+
+### MobileNotificationManager (1 inst / 1 files)
+  RewardReminderDays [int@0x30] unique=1 values: 3
+
+### Nullem (1 inst / 1 files)
+  footstepDamageRadius [float@0x70] unique=1 values: 5.0
+  globalAttackCooldown [float@0x58] unique=1 values: 5.0
+  groundSlamForce [float@0xB8] unique=1 values: 35.0
+  nearAttackCooldown [float@0xD4] unique=1 values: 2.0
+  nearAttackForce [float@0xD8] unique=1 values: 22.0
+  nearAttackRange [float@0xD0] unique=1 values: 3.25
+  protectedDamageMultiplier [float@0x164] unique=1 values: 0.10000000149011612
+  rockHitForce [float@0x118] unique=1 values: 25.0
+  rockHitRadius [float@0x114] unique=1 values: 2.0
+
+### PeakCombatTarget (36 inst / 36 files)
+  Health [float@0x20] unique=6 values: 100.0, 10.0, 20.0, 600.0, 500.0, 1500.0
+  IncomingDamageMultiplier [float@0x24] unique=1 values: 1.0
+  InvokeOnHit_WhenDead [bool@0x2D] unique=1 values: 1
+
+### PeakLaserTarget (30 inst / 30 files)
+  PeakCombatHitSFX [bool@0x22] unique=1 values: 1
+
+### PeakProjectile (4 inst / 4 files)
+  EnergyConsumption[0] [float[]@0x70] unique=1 values: 60.0
+  EnergyConsumption[1] [float[]@0x70] unique=1 values: 55.0
+  EnergyConsumption[2] [float[]@0x70] unique=1 values: 50.0
+  EnergyConsumption[3] [float[]@0x70] unique=1 values: 45.0
+  EnergyConsumption[4] [float[]@0x70] unique=1 values: 35.0
+  EnergyConsumption[5] [float[]@0x70] unique=1 values: 30.0
+
+### PedestrianFace (42 inst / 42 files)
+  CurrentExpression [PedestrianFace.Expression@0x48] unique=2 values: 0, 3
+  UseExpression [bool@0x44] unique=2 values: 1, 0
+
+### PostProcessLayer (34 inst / 34 files)
+  debugLayer.vectorscope.exposure [?@?] unique=1 values: 0.11999999731779099
+  debugLayer.waveform.exposure [?@?] unique=1 values: 0.11999999731779099
+
+### PreBuildScriptableObject (9 inst / 9 files)
+  sharePreBuildDataList[0].proxyMesh.vertexParentIndices[0] [?@?] unique=5 values: 255, 116, 115, 1, 191
+  sharePreBuildDataList[0].proxyMesh.vertexParentIndices[1] [?@?] unique=2 values: 0, 255
+  sharePreBuildDataList[0].proxyMesh.vertexParentIndices[2] [?@?] unique=2 values: 0, 255
+  sharePreBuildDataList[0].proxyMesh.vertexParentIndices[3] [?@?] unique=2 values: 0, 255
+  sharePreBuildDataList[0].proxyMesh.vertexParentIndices[4] [?@?] unique=4 values: 255, 54, 56, 2
+  sharePreBuildDataList[0].proxyMesh.vertexParentIndices[5] [?@?] unique=2 values: 255, 0
+  sharePreBuildDataList[0].proxyMesh.vertexParentIndices[6] [?@?] unique=2 values: 255, 0
+  sharePreBuildDataList[0].proxyMesh.vertexParentIndices[7] [?@?] unique=2 values: 255, 0
+
+### PropDestruction (5118 inst / 5118 files)
+  Health [float@0x5C] unique=3 values: 1.0, 5.0, 10.0
+  HitCooldown [float@0x68] unique=1 values: 0.10000000149011612
+  HitDamage [float@0x60] unique=1 values: 1.0
+  UseHitCooldown [bool@0x64] unique=1 values: 1
+
+### RUSERGraphicsEnhancer (34 inst / 34 files)
+  internalAdaptiveExposureWeight [float@0x40] unique=2 values: 1.0, 0.0
+  internalBlackAndWhite [bool@0x3C] unique=1 values: 0
+
+### RailWheeler (1 inst / 1 files)
+  EngineExplodeSpeed [?@?] unique=1 values: 15.0
+  Health [?@?] unique=1 values: 100.0
+
+### SequenceInstance (33 inst / 33 files)
+  AdaptiveExposureFadeTime [float@0xAC] unique=1 values: 2.0
+  DisableAdaptiveExposure [bool@0xA9] unique=2 values: 0, 1
+
+### SingleBuilding (927 inst / 927 files)
+  Health [int@0x78] unique=4 values: 75, 100, 50, 125
+
+### SkillData (18 inst / 18 files)
+  Levels[0].Cost [?@?] unique=12 values: 900, 600, 1300, 1700, 1200, 1400, 2200, 2800
+  Levels[1].Cost [?@?] unique=7 values: 1200, 2000, 1700, 2600, 1400, 1300, 1500
+  Levels[2].Cost [?@?] unique=7 values: 2200, 3200, 2900, 4200, 2100, 1900, 1800
+  Levels[3].Cost [?@?] unique=8 values: 4800, 4600, 3600, 6200, 3000, 2800, 3200, 2600
+  Levels[4].Cost [?@?] unique=8 values: 7000, 6900, 5400, 8600, 4200, 3900, 4500, 3600
+  Levels[5].Cost [?@?] unique=4 values: 5700, 5300, 6100, 4900
+
+### StandaloneInputModule (3 inst / 3 files)
+  m_ForceModuleActive [bool@0xC0] unique=1 values: 0
+
+### SuperMutant (1 inst / 1 files)
+  AttackRange [float@0x118] unique=1 values: 50.0
+
+### USERSkyStaticPreset (19 inst / 19 files)
+  CloudCoverageMultiplier [float@0x1C] unique=1 values: 1.0
+
+### VerticalLayoutGroup (54 inst / 54 files)
+  m_ChildForceExpandHeight [?@?] unique=2 values: 0, 1
+  m_ChildForceExpandWidth [?@?] unique=2 values: 1, 0
+  m_ReverseArrangement [?@?] unique=1 values: 0
+
+### WaterWheeler (3 inst / 3 files)
+  EngineExplodeSpeed [?@?] unique=1 values: 1.0
+  Health [?@?] unique=1 values: 100.0
+

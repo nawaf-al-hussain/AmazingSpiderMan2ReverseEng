@@ -1,0 +1,924 @@
+typedefidx	kind	name	basetypes	methods
+0	class	<Module>		0
+1	class	CombatEvents	MonoBehaviour	1
+2	class	CombatTrailEffect		1
+3	class	WayPointGenerator	MonoBehaviour	2
+4	class	WaypointPatrolTimer	MonoBehaviour	1
+5	class	CharacterFrameController	MonoBehaviour	5
+6	class	PerformanceToggleGroup		1
+8	class	PerformanceTogglePanel	MonoBehaviour	8
+9	class	LightControlBehaviour	PlayableBehaviour	1
+10	class	LightControlClip	PlayableAsset, ITimelineClipAsset	3
+11	class	LightControlMixerBehaviour	PlayableBehaviour	3
+12	class	LightControlTrack	TrackAsset	3
+13	class	NavMeshAgentControlBehaviour	PlayableBehaviour	2
+14	class	NavMeshAgentControlClip	PlayableAsset, ITimelineClipAsset	3
+15	class	NavMeshAgentControlMixerBehaviour	PlayableBehaviour	2
+16	class	NavMeshAgentControlTrack	TrackAsset	2
+17	class	ScreenFaderBehaviour	PlayableBehaviour	1
+18	class	ScreenFaderClip	PlayableAsset, ITimelineClipAsset	3
+19	class	ScreenFaderMixerBehaviour	PlayableBehaviour	3
+20	class	ScreenFaderTrack	TrackAsset	3
+21	class	StandardMaterialEmissionBehaviour	PlayableBehaviour	1
+22	class	StandardMaterialEmissionClip	PlayableAsset, ITimelineClipAsset	3
+23	class	StandardMaterialEmissionMixerBehaviour	PlayableBehaviour	4
+24	class	StandardMaterialEmissionTrack	TrackAsset	3
+25	class	TextSwitcherBehaviour	PlayableBehaviour	1
+26	class	TextSwitcherClip	PlayableAsset, ITimelineClipAsset	3
+27	class	TextSwitcherMixerBehaviour	PlayableBehaviour	3
+28	class	TextSwitcherTrack	TrackAsset	3
+29	class	TimeDilationBehaviour	PlayableBehaviour	1
+30	class	TimeDilationClip	PlayableAsset, ITimelineClipAsset	3
+31	class	TimeDilationMixerBehaviour	PlayableBehaviour	5
+32	class	TimeDilationTrack	TrackAsset	2
+33	enum	TransformTweenBehaviour.TweenType		0
+34	class	TransformTweenBehaviour	PlayableBehaviour	2
+35	class	TransformTweenClip	PlayableAsset, ITimelineClipAsset	3
+36	class	TransformTweenMixerBehaviour	PlayableBehaviour	6
+37	class	TransformTweenTrack	TrackAsset	3
+38	class	AnimationSoundClip		1
+39	class	Wind	MonoBehaviour	3
+40	class	m_Animator_Force	StateMachineBehaviour	5
+41	class	m_Animator_ForceRayCheck	StateMachineBehaviour	6
+42	class	AnimForce	StateMachineBehaviour	8
+43	class	Damage	StateMachineBehaviour	9
+44	class	GizmoVisualizer	MonoBehaviour	1
+45	class	HitData		1
+46	class	HitDataExtensions		3
+47	class	MultipleAttack	StateMachineBehaviour	16
+48	enum	AttackData.HitDetectionMode		0
+49	class	AttackData		4
+50	interface	IDamageAble		2
+51	class	m_AnimatorBool_Range	StateMachineBehaviour	4
+52	class	m_AnimatorExitBool	StateMachineBehaviour	2
+53	class	m_AnimatorSetBool	StateMachineBehaviour	4
+54	struct	MinMax		3
+55	class	MinMaxSliderAttribute	PropertyAttribute	1
+56	class	MobileTrafficDamageAdapter	MonoBehaviour, IDamageAble	14
+57	class	InHouseAdsController	MonoBehaviour	8
+58	class	InHouseAppOpen	MonoBehaviour	3
+59	enum	InHouseImageType		0
+60	class	InHouseManager.AppItem		16
+64	class	InHouseManager.AdWeight		27
+69	class	InHouseManager	MonoBehaviour	12
+70	enum	InHouse_AD.InHouse		8
+73	class	InHouse_AD	MonoBehaviour	19
+75	class	InhouseAd	MonoBehaviour	11
+77	class	ScrollViewAdsController	MonoBehaviour	3
+78	class	AppNotification	MonoBehaviour	2
+79	class	GleyNotifications		2
+80	class	NotificationController	MonoBehaviour	3
+81	class	AdsSessionAnalytics.on1minute	MulticastDelegate	2
+82	class	AdsSessionAnalytics.on2minute	MulticastDelegate	2
+83	class	AdsSessionAnalytics.on3minute	MulticastDelegate	2
+84	class	AdsSessionAnalytics.on4minute	MulticastDelegate	2
+85	class	AdsSessionAnalytics.on5minute	MulticastDelegate	2
+86	class	AdsSessionAnalytics.on10minute	MulticastDelegate	2
+87	class	AdsSessionAnalytics.on15minute	MulticastDelegate	2
+88	class	AdsSessionAnalytics.on20minute	MulticastDelegate	2
+89	class	AdsSessionAnalytics.on25minute	MulticastDelegate	2
+90	class	AdsSessionAnalytics.on30minute	MulticastDelegate	2
+91	class	AdsSessionAnalytics.on35minute	MulticastDelegate	2
+92	class	AdsSessionAnalytics.on40minute	MulticastDelegate	8
+94	class	AdsSessionAnalytics	MonoBehaviour	28
+95	class	LTVTracker	MonoBehaviour	23
+97	class	SGSolarEngineAnalyticsManager	MonoBehaviour	14
+98	class	SafeAreaOverlayDebugger	MonoBehaviour	12
+103	class	AdsAnalytics	MonoBehaviour	20
+104	class	AppNotifications	ScriptableObject	1
+105	class	m_Animator_Force_Curve	StateMachineBehaviour	5
+106	class	m_Animator_Integar_Randomizer	StateMachineBehaviour	2
+107	class	m_Animator_JumpBoost	StateMachineBehaviour	3
+108	class	m_Animator_Rigidbody_Kinamatic	StateMachineBehaviour	6
+109	class	LB_CameraMove	MonoBehaviour	3
+110	class	TSP_WindController	MonoBehaviour	2
+111	class	Texture_Switch	MonoBehaviour	3
+112	class	RadarRotator	MonoBehaviour	2
+113	class	ColorGrading	MonoBehaviour	6
+114	class	RadialBlur	MonoBehaviour	28
+115	class	randomParticleRotation	MonoBehaviour	2
+116	class	EGA_DemoLasers	MonoBehaviour	6
+117	class	EGA_Laser	MonoBehaviour	8
+118	class	SpawnEffect	MonoBehaviour	3
+119	class	RampAsset	ScriptableObject	1
+120	class	AdjustTimeScale	MonoBehaviour	4
+121	class	ProximityActivate	MonoBehaviour	4
+122	class	SimpleCharacterMotor	MonoBehaviour	5
+123	class	Readme.Section		1
+124	class	Readme	ScriptableObject	1
+125	class	RandomMaterial	MonoBehaviour	3
+126	class	UnluckDistanceDisabler	MonoBehaviour	5
+127	class	LookAtCamera	MonoBehaviour	4
+128	class	SmoothCameraOrbit	MonoBehaviour	6
+129	class	FlockChild	MonoBehaviour	28
+130	class	FlockChildSound	MonoBehaviour	4
+131	class	FlockController	MonoBehaviour	12
+132	class	FlockScare	MonoBehaviour	7
+133	class	FlockWaypointTrigger	MonoBehaviour	3
+134	class	LandingButtons	MonoBehaviour	8
+136	class	LandingSpot	MonoBehaviour	19
+139	class	LandingSpotController	MonoBehaviour	7
+140	enum	MouseLook.RotationAxes		0
+141	class	MouseLook	MonoBehaviour	3
+142	class	IntegrationDailyRewards	MonoBehaviour	4
+143	class	IntegrationTimedRewards	MonoBehaviour	4
+144	class	ScreenSpacePlacement	MonoBehaviour	2
+145	class	MobileControl	MonoBehaviour, IDragHandler, IEventSystemHandler, IPointerUpHandler, IPointerDownHandler	12
+147	class	FPSDisplay	MonoBehaviour	7
+148	class	RunTimeSample	MonoBehaviour	7
+149	class	SearchUtility		2
+150	class	MainRotorRotation	MonoBehaviour	2
+151	class	WaterSample	MonoBehaviour	3
+152	enum	Cmode		0
+153	class	CameraScript	MonoBehaviour	4
+154	class	GrapplePoint		1
+155	class	FindGrapplePoint	MonoBehaviour	10
+156	class	GrappleInfo	MonoBehaviour	4
+157	class	GrappleHUDDisplay	Singleton<GrappleHUDDisplay>	4
+158	class	GrapplePointResult		2
+159	class	GrappleRegistry		4
+160	class	GrappleTargetFinder	MonoBehaviour	18
+161	class	AppTrackingHandler	MonoBehaviour	7
+162	class	Condition	ScriptableObject	6
+163	class	PrefCondition	Condition	6
+164	class	TrackingCondition	Condition	2
+165	class	DailySubscriptionCoins	MonoBehaviour	18
+167	class	DemoSplash	MonoBehaviour	3
+168	class	GA4Purchases		10
+170	class	IAP_ProductPriceSubscription	IAP_ProductPrice	2
+171	class	IAP_Subscription	IAP_Buy_Product	18
+172	class	IA_SubscribtionUIHandler	MonoBehaviour	5
+173	class	ScriptablePrefInt	Condition	6
+174	class	AdConfig		8
+175	class	LevelPlaySample	MonoBehaviour	31
+176	class	FPD_FixedCurveWindowAttribute	PropertyAttribute	1
+177	class	FPD_HeaderAttribute	PropertyAttribute	1
+178	enum	FPD_SuffixAttribute.SuffixMode		0
+179	class	FPD_SuffixAttribute	PropertyAttribute	1
+180	class	ExampleInteractions	MonoBehaviour	8
+181	class	ExampleCallbackScript	MonoBehaviour	6
+182	class	MultiKeyDictionary<T1,	Dictionary<T1, Dictionary<T2, T3>>	2
+183	class	Images		1
+184	enum	Reporter._LogType		0
+185	class	Reporter.Sample		3
+186	class	Reporter.Log		8
+189	class	Reporter	MonoBehaviour	31
+190	class	ReporterGUI	MonoBehaviour	3
+191	class	ReporterMessageReceiver	MonoBehaviour	3
+192	class	Rotate	MonoBehaviour	3
+193	class	TestReporter	MonoBehaviour	6
+194	class	WatchSelector	MonoBehaviour	4
+195	class	TieSelector	MonoBehaviour	3
+196	class	SkirtSelector	MonoBehaviour	4
+197	class	SkinSelector	MonoBehaviour	4
+198	class	ShoeSelector	MonoBehaviour	4
+199	class	ShirtSelector	MonoBehaviour	4
+200	class	PantSelector	MonoBehaviour	3
+201	class	LegSelector	MonoBehaviour	3
+202	class	JacketSelector	MonoBehaviour	3
+203	class	HeadphoneSelector	MonoBehaviour	4
+204	class	HeadSelector	MonoBehaviour	4
+205	class	HatSelector	MonoBehaviour	4
+206	class	HairSelector	MonoBehaviour	4
+207	class	GlassesSelector	MonoBehaviour	4
+208	class	FatnessLevel	MonoBehaviour	3
+209	class	FannyPackSelector	MonoBehaviour	3
+210	class	EarringSelector	MonoBehaviour	4
+211	class	DressSelector	MonoBehaviour	3
+212	class	ChokerSelector	MonoBehaviour	4
+213	class	BraceletSelector	MonoBehaviour	4
+214	class	BeardSelector	MonoBehaviour	3
+215	class	ApronSelector	MonoBehaviour	3
+216	class	TAnimSoundWriter	MonoBehaviour	3
+217	class	VertexPaintStorage	MonoBehaviour	14
+218	class	ExampleController	MonoBehaviour	5
+219	enum	ExampleMouseLook.RotationAxes		0
+220	class	ExampleMouseLook	MonoBehaviour	4
+221	class	ExampleResetPlayer	MonoBehaviour	2
+222	class	ExampleRotatePrism	MonoBehaviour	2
+223	class	HNSPlayerCamera	MonoBehaviour	2
+224	class	HNSPlayerController	MonoBehaviour	2
+225	class	HUDNavigationCanvas._RadarReferences		1
+226	class	HUDNavigationCanvas._CompassBarReferences		1
+227	class	HUDNavigationCanvas._IndicatorReferences		1
+228	class	HUDNavigationCanvas._MinimapReferences		1
+229	class	HUDNavigationCanvas	MonoBehaviour	22
+230	class	HUDNavigationElement	MonoBehaviour	12
+231	class	HNSPrefabs		1
+232	enum	NavigationElementType		0
+233	class	NavigationElementEvent	UnityEvent<HUDNavigationElement>	1
+234	class	NavigationUpdateEvent	UnityEvent<Vector3, Vector3, float>	1
+235	class	NavigationTypeEvent	UnityEvent<HUDNavigationElement, NavigationElementType>	1
+236	class	HUDNavigationElementSettings	ScriptableObject	4
+238	class	HUDNavigationSceneManager	MonoBehaviour	7
+239	struct	Configuration		0
+240	class	HNSSceneAsset	ISerializationCallbackReceiver	4
+241	class	HUDNavigationSystem	MonoBehaviour	27
+242	enum	_RotationReference		0
+243	enum	_UpdateMode		0
+244	enum	RadarModes		0
+245	enum	MinimapModes		0
+246	class	HNSSceneConfiguration	ScriptableObject	1
+247	class	HNSCompassBarPrefab	HNSPrefab	2
+248	class	HNSIndicatorPrefab	HNSPrefab	4
+249	class	HNSMinimapPrefab	HNSPrefab	5
+251	class	HNSPrefab	MonoBehaviour	4
+252	class	CustomTransform		1
+253	class	HNSRadarPrefab	HNSPrefab	5
+255	class	HNSMapProfile	ScriptableObject	3
+256	class	CustomLayer		1
+257	class	HUDNavigationExtensions		18
+258	class	HUDCurrentDegrees	MonoBehaviour	3
+259	class	HUDKeepRotation	MonoBehaviour	3
+260	class	FEngineering		3
+261	class	FLogicMethods		1
+262	class	FTransformMethods		2
+263	class	SkeletonRecognize.SkeletonInfo		1
+264	class	SkeletonRecognize		2
+265	class	FAnimationClipsPack	FContainerBase	2
+266	class	FContainerBase.AssetReference		1
+267	class	FContainerBase	ScriptableObject	13
+268	class	FIK_ProcessorBase		12
+269	class	FIK_IKBoneBase		6
+270	class	FimpIK_Limb.IKBone	FIK_IKBoneBase	12
+271	enum	FimpIK_Limb.FIK_HintMode		0
+272	class	FimpIK_Limb	FIK_ProcessorBase	28
+273	class	FMuscle_Motor		7
+274	class	FMuscle_Float	FMuscle_Motor	2
+275	class	FMuscle_Angle	FMuscle_Motor	2
+276	class	FMuscle_Vector3		5
+277	class	FMuscle_Quaternion		4
+278	class	FMuscle_Eulers		3
+279	class	UniRotateBone		22
+280	class	FGenerators		2
+281	class	FGeneratorsGizmosDrawer	MonoBehaviour	8
+282	class	LegMotionSettingsPreset	ScriptableObject	4
+284	enum	LegsAnimator.EStepType		0
+285	interface	LegsAnimator.ILegStepReceiver		1
+286	class	LegsAnimator.LegsAnimatorCustomModuleHelper		5
+287	class	LegsAnimator.PelvisImpulseSettings		3
+288	struct	LegsAnimator.ImpulseExecutor		11
+289	enum	LegsAnimator.EHipsHubsHandling		0
+290	class	LegsAnimator.HipsReference.HipsHubBackbone		10
+291	class	LegsAnimator.HipsReference		28
+292	enum	LegsAnimator.EStabilityMode		0
+293	enum	LegsAnimator.EHipsAdjustStyle		4
+296	class	LegsAnimator.Leg.GlueAttachementHandler.LegTransitionAnimation		43
+298	enum	LegsAnimator.Leg.GlueReposeRequest		0
+299	class	LegsAnimator.Leg.LegHelper		2
+300	class	LegsAnimator.Leg		148
+301	enum	LegsAnimator.ELegSide		0
+302	class	LegsAnimator.LegStepAnimatingParameters		7
+303	enum	LegsAnimator.EGlueMode		0
+304	enum	LegsAnimator.Variable.EVariableType		0
+305	class	LegsAnimator.Variable		7
+306	enum	LegsAnimator.ELegsScaleReference		0
+307	enum	LegsAnimator.ERaycastPrecision		0
+308	enum	LegsAnimator.ERaycastStartHeight		0
+309	enum	LegsAnimator.ERaycastStyle		0
+310	enum	LegsAnimator.ERaycastMode		18
+314	class	LegsAnimator	MonoBehaviour, IDropHandler, IEventSystemHandler	204
+315	class	LAM_FadeOnAnimatorStatusBase	LegsAnimatorControlModuleBase	5
+316	class	LegsAnimatorControlModuleBase	ScriptableObject	24
+317	class	LAM_AnimationCurvesGlueCondition	LegsAnimatorControlModuleBase	6
+318	class	LAM_AutoGroundAlignBodyMatrix	LegsAnimatorControlModuleBase	7
+319	class	LAM_BasicPoseAdjust	LegsAnimatorControlModuleBase	3
+320	class	LAM_DesiredDirectionFromTransform	LegsAnimatorControlModuleBase	3
+321	class	LAM_DirectionalMovement.AnglesSetup		5
+323	class	LAM_DirectionalMovement	LegsAnimatorControlModuleBase	22
+324	class	LAM_FadeLegOnAnimator	LegsAnimatorControlModuleBase	4
+325	class	LAM_HardGlueOnStop	LegsAnimatorControlModuleBase	3
+326	class	LAM_HeightStabilizer	LegsAnimatorControlModuleBase	5
+327	class	LAM_ImpulsesOnStopAndOnLand	LegsAnimatorControlModuleBase	7
+328	class	LAM_InsectBodyElevateHelper	LegsAnimatorControlModuleBase	6
+330	class	LAM_InsectLegsHelper	LegsAnimatorControlModuleBase	5
+331	class	LAM_ParamChanger_UnglueOnAngle	LegsAnimatorControlModuleBase	3
+332	class	LAM_RedirectRaycasting	LegsAnimatorControlModuleBase	3
+333	class	LAM_RotationStability	LegsAnimatorControlModuleBase	4
+334	class	LAM_SlopePusher	LegsAnimatorControlModuleBase	3
+335	class	LAM_StabilizePoseOnIdle	LegsAnimatorControlModuleBase	4
+336	class	LAM_StepFurther	LegsAnimatorControlModuleBase	4
+337	class	LAM_FadeGluingOnAnimator	LAM_FadeOnAnimatorStatusBase	2
+338	class	LAM_FadeGluingOnAnimatorParam	LegsAnimatorControlModuleBase	3
+339	class	LAM_FadeLegsSystemOnAnimator	LAM_FadeOnAnimatorStatusBase	2
+340	class	MotionInfluenceProcessor		9
+341	class	HapticsExample	MonoBehaviour	27
+342	enum	MOST_HapticFeedback.HapticTypes		0
+343	struct	MOST_HapticFeedback.IOS_Haptic		0
+344	struct	MOST_HapticFeedback.Android_Haptic		0
+345	struct	MOST_HapticFeedback.CustomHapticPattern		0
+346	struct	MOST_HapticFeedback.iOSHapticCurve		0
+347	struct	MOST_HapticFeedback.AndroidHapticCurve		0
+348	struct	MOST_HapticFeedback.HapticCurve		14
+356	class	MOST_HapticFeedback		30
+357	class	IAPAnalytics		7
+358	class	IAPPendingPurchaseRecord		1
+359	class	IAPPendingPurchaseCollection		3
+361	class	IAPPendingPurchaseStore		32
+366	class	IAPServerClient		5
+367	enum	IAPServerValidationMode		0
+368	class	IAPServerSettings		7
+369	class	IAPServerProductSnapshot		1
+370	class	IAPServerRequest		1
+371	class	IAPServerEntitlement		1
+372	class	IAPServerResponse		1
+373	class	IAPServerResult		2
+374	class	UnityIAPReceiptEnvelope		1
+375	class	IAPServerRequestFactory		11
+377	class	IAP_Buy_Product	MonoBehaviour	14
+378	class	IAP_EventTriggers	MonoBehaviour	11
+380	class	IAP_EventTriggersDelay	MonoBehaviour	4
+381	class	IAP_Helper		22
+382	class	IAP_OfflineMode	IAP_Buy_Product	4
+383	class	IAP_Pop	MonoBehaviour	10
+385	class	IAP_ProductPrice	MonoBehaviour	5
+386	class	IAP_Products		2
+387	enum	IAP_Names		0
+388	class	IAP_RemoveAds	IAP_Buy_Product	58
+400	class	IA_Purchasing	MonoBehaviour, IStoreListener	96
+401	class	OfflineModeEvent	MonoBehaviour	4
+402	class	RemoveAdsEvent	MonoBehaviour	4
+403	class	RemoveAdsUIContainerHandler	MonoBehaviour	6
+404	class	MobileCloudNoiseGenerator		8
+405	enum	MobileVolumetricCloudsController.CloudQuality		0
+406	class	MobileVolumetricCloudsController.LayeredTierSettings		2
+407	class	MobileVolumetricCloudsController	MonoBehaviour	64
+408	class	MobileVolumetricCloudsFeature.Settings		28
+418	class	MobileVolumetricCloudsFeature	ScriptableRendererFeature	6
+419	class	MobileVolumetricCloudsManager	MonoBehaviour	96
+420	enum	CloudRendererMode		0
+421	struct	LayeredCloudFrameSettings		0
+422	class	MobileVolumetricCloudsRuntime		30
+423	class	PlanetaryUpAligner	MonoBehaviour	4
+424	enum	ScaledSpaceTransitionManager.SpaceTravelState		0
+425	enum	ScaledSpaceTransitionManager.EditorPreviewSource		0
+426	enum	ScaledSpaceTransitionManager.EditorPreviewDirection		0
+427	enum	ScaledSpaceTransitionManager.RuntimeAltitudeSource		0
+428	enum	ScaledSpaceTransitionManager.RuntimeAltitudeAxis		0
+429	enum	ScaledSpaceTransitionManager.RuntimeAltitudeReference		0
+430	enum	ScaledSpaceTransitionManager.PlanetSurfacePlacement		0
+431	enum	ScaledSpaceTransitionManager.OrbitalCloudQuality		0
+432	class	ScaledSpaceTransitionManager.FloatEvent	UnityEvent<float>	1
+433	class	ScaledSpaceTransitionManager	MonoBehaviour	230
+434	class	ScaledSpaceTransitionRuntimeBinder	MonoBehaviour	3
+435	class	SpaceTransitionMotionAdapter	MonoBehaviour	2
+436	class	SpaceTransitionRuntime		16
+437	class	EnvironmentCloudFogProfileSet.EarthFadeCloudOverrideProfile		1
+438	class	EnvironmentCloudFogProfileSet	ScriptableObject	14
+439	enum	EnvironmentIntegrationBridge.EnvironmentPhase		0
+440	enum	EnvironmentIntegrationBridge.ReturnCloudActivationMode		0
+441	enum	EnvironmentIntegrationBridge.EnvironmentDriverMode		0
+442	class	EnvironmentIntegrationBridge.EnvironmentPhaseEvent	UnityEvent<EnvironmentIntegrationBridge.EnvironmentPhase>	1
+443	class	EnvironmentIntegrationBridge.PhaseVisibilityGroup		1
+444	struct	EnvironmentIntegrationBridge.TransitionPreviewSnapshot		0
+445	struct	EnvironmentIntegrationBridge.RuntimeProfileSnapshot		0
+446	class	EnvironmentIntegrationBridge.CloudVisualStyle		1
+447	class	EnvironmentIntegrationBridge.CloudRuntimeProfile		11
+452	class	EnvironmentIntegrationBridge	MonoBehaviour	197
+453	class	Planefly	MonoBehaviour	4
+454	class	PackageConfig	ScriptableObject	1
+455	class	AutoQuality	MonoBehaviour	6
+456	class	DayNight	MonoBehaviour	9
+457	class	CharacterControl	MonoBehaviour	5
+458	class	CityGenerator	MonoBehaviour	24
+459	class	FreeCamera	MonoBehaviour	3
+460	class	ShiftAtRuntime	MonoBehaviour	3
+461	class	TFShiftHand	MonoBehaviour	2
+462	class	TFShiftHand2	MonoBehaviour	2
+463	enum	TrafficCar.StatusCar		0
+464	class	TrafficCar.CarWheelsTransform		1
+465	class	TrafficCar.CarSetting		6
+468	class	TrafficCar	MonoBehaviour	22
+469	class	TrafficLight	MonoBehaviour	2
+470	class	TrafficLights.TrafficLightState		1
+471	class	TrafficLights	MonoBehaviour	4
+472	class	TrafficLights2	MonoBehaviour	4
+473	class	TrafficSystem.WpData		1
+474	class	TrafficSystem.WpDataSpawn		1
+475	class	TrafficSystem	MonoBehaviour	10
+476	class	DataSpawn	MonoBehaviour	1
+477	class	FCGWaypointsContainer	MonoBehaviour	18
+478	enum	DailyRewardUI.DailyRewardState		0
+479	class	DailyRewardUI	MonoBehaviour	16
+482	class	DailyRewardsInterface	MonoBehaviour	22
+483	class	TimedRewardUI	MonoBehaviour	13
+487	class	TimedRewardsInterface	MonoBehaviour	16
+488	class	CloudClock		1
+489	class	CloudClockResult		1
+490	enum	CloudClockBuilder.State		16
+494	class	CloudClockBuilder		4
+495	class	DailyRewards.OnClaimPrize	MulticastDelegate	8
+497	class	DailyRewards	DailyRewardsCore<DailyRewards>	17
+498	class	DailyRewardsCore.OnInitialize<T>	MulticastDelegate	8
+500	class	DailyRewardsCore<T>	MonoBehaviour	10
+501	class	Reward		1
+502	class	TimedRewards.OnCanClaim	MulticastDelegate	2
+503	class	TimedRewards.OnClaimPrize	MulticastDelegate	8
+505	class	TimedRewards	DailyRewardsCore<TimedRewards>	17
+507	class	SimpleCameraController	MonoBehaviour	21
+511	class	ParticleHandler	MonoBehaviour	7
+512	class	ParticleShowcase	MonoBehaviour	6
+513	class	DistortionGrabber	MonoBehaviour	14
+516	class	HeroesWorldBoundary	MonoBehaviour	59
+517	class	HeroesWorldBoundaryProfile	ScriptableObject	4
+518	enum	HRCCloudCardSet.Role		0
+519	class	HRCCloudCardSet	ScriptableObject	4
+521	class	HRCCloudField		9
+525	class	HRCCloudLowRes		7
+526	enum	HRCCloudRenderPath		0
+527	enum	HRCCloudRendering.AnalyticCategory		0
+528	class	HRCCloudRendering		56
+533	class	HRCSoftClouds		58
+534	class	HRCAltitudeProfile	ScriptableObject	6
+535	struct	HRCEnvironmentState		2
+536	class	HRCAtmosphereAltitude		18
+538	class	HRCEnvironment	MonoBehaviour	65
+539	enum	EnvironmentMode		0
+540	enum	NearCloudRenderer		0
+541	enum	CloudImmersionRenderer		0
+542	enum	CloudLook		0
+543	enum	EarthRenderer		0
+544	enum	CloudLightingPreset		0
+545	enum	CloudModel		0
+546	class	HRCEnvironmentConfig	ScriptableObject	2
+548	class	HRCNoise		14
+549	enum	HRCShaderSet.Slot		0
+550	class	HRCShaderSet	ScriptableObject	7
+551	class	HRCOceanExtension		5
+552	class	HRCOceanRuntimeData	ScriptableObject	1
+553	class	HRCOceanShoreRuntime		18
+554	class	HRCOceanUnderwater	MonoBehaviour	21
+555	enum	ButtonTypes		0
+556	class	PEButtonScript	MonoBehaviour, IEventSystemHandler, IPointerEnterHandler, IPointerExitHandler	5
+557	class	ParticleEffectsLibrary	MonoBehaviour	6
+558	class	UICanvasManager	MonoBehaviour	10
+559	class	ETFXButtonScript	MonoBehaviour	11
+561	class	ETFXEffectController	MonoBehaviour	16
+563	class	ETFXEffectControllerPooled	MonoBehaviour	16
+565	class	ETFXEffectCycler	MonoBehaviour	4
+566	class	ETFXFireProjectile	MonoBehaviour	12
+568	class	ETFXLoopScript	MonoBehaviour	10
+570	class	ETFXMouseOrbit	MonoBehaviour	9
+571	class	ETFXProjectileScript	MonoBehaviour	3
+572	class	ETFXSceneManager	MonoBehaviour	38
+574	class	ETFXTarget	MonoBehaviour	5
+575	class	ETFXLightFade	MonoBehaviour	3
+576	class	ETFXPitchRandomizer	MonoBehaviour	2
+577	enum	ETFXRotation.spaceEnum		0
+578	class	ETFXRotation	MonoBehaviour	2
+579	class	SpineProxy	MonoBehaviour	3
+580	enum	ThrowingHandGrip		0
+581	enum	ThrowingAction		0
+582	enum	ThrowingMovement		0
+583	class	ThrowingProps		1
+584	class	HumanThrowingAnimationsController	MonoBehaviour	10
+586	class	BasicMotionsRootmotionReset	MonoBehaviour	5
+587	class	JSONNode		27
+589	class	JSONArray	JSONNode, IEnumerable	14
+591	class	JSONClass	JSONNode, IEnumerable	7
+592	class	JSONData	JSONNode	5
+593	class	JSONLazyCreator	JSONNode	13
+594	class	JSON		1
+595	class	NotificationManager	MonoBehaviour	5
+596	class	NotificationSettings	ScriptableObject	1
+597	class	AndroidDialog.OnDialogPopupComplete	MulticastDelegate	2
+598	class	AndroidDialog	MonoBehaviour	8
+599	class	NativeDialog		4
+601	class	AndroidNative		6
+602	enum	MessageState		24
+607	class	PopupView	MonoBehaviour	29
+608	class	AndroidMessage.OnMessagePopupComplete	MulticastDelegate	2
+609	class	AndroidMessage	MonoBehaviour	9
+610	class	NativeMessage		3
+611	class	AndroidRateUsPopUp.OnRateUSPopupComplete	MulticastDelegate	2
+612	class	AndroidRateUsPopUp	MonoBehaviour	8
+613	class	NativeRateUS		3
+614	class	AdsConfigAndroid	ScriptableObject	1
+615	class	AdsConfigIOS	ScriptableObject	1
+616	class	AdsConfigLoader.AdIdsData		8
+618	class	AdsConfigLoader	MonoBehaviour	31
+619	enum	AdsConfigurationState		6
+621	class	AdsLoader	MonoBehaviour	4
+622	class	AdsOrder		1
+623	class	AdsSettings	MonoBehaviour	7
+625	class	AppTracking	MonoBehaviour	7
+626	enum	AppstoreHandler.OrientationLockMode		8
+629	class	AppstoreHandler	Singleton<AppstoreHandler>	19
+630	class	BannerPositionState	MonoBehaviour	2
+631	class	ChangeBannerPosition	MonoBehaviour	3
+632	class	ChangeBannerType	MonoBehaviour	3
+633	enum	ENUM_Device_Type		0
+634	class	DeviceTypeChecker		15
+639	class	GDPRManager	MonoBehaviour	85
+660	class	GoogleAdsManager	MonoBehaviour	129
+668	class	LevelPlayAdsManager	MonoBehaviour	101
+674	class	MaxAdsManager	MonoBehaviour	100
+675	class	NativeAdsController	MonoBehaviour	3
+676	class	NativeAdsManager	MonoBehaviour	3
+677	class	NativeBannerPositionState	MonoBehaviour	2
+678	class	RemoveBannerOnAds	Singleton<RemoveBannerOnAds>	4
+679	class	Singleton<T>	MonoBehaviour	11
+681	class	SplashManager	MonoBehaviour	19
+683	class	TestAdsScript	MonoBehaviour	50
+687	class	AdsV3TestHarness		105
+709	class	AdsV3TestLab	MonoBehaviour	183
+710	struct	AdsV3OptionalIntegrations.ProductStatus		4
+712	class	AdsV3OptionalIntegrations		31
+715	enum	AdsManager.BannerType		0
+716	enum	AdsManager.BannerBehavior		0
+717	enum	AdsManager.NativeBehavior		0
+718	enum	AdsManager.Ram		0
+719	enum	AdsManager.BannerPosition		0
+720	enum	AdsManager.NativeBannerPosition		0
+721	enum	AdsManager.BannerDisplayMode		0
+722	enum	AdsManager.RewardedAdBehaviour		0
+723	enum	AdsManager.BannerRuntimeLayout		0
+724	enum	AdsManager.BannerSlot		1
+726	enum	AdsManager.InternetConnectionState		0
+727	enum	AdsManager.PluginStartupState		104
+753	class	AdsManager	MonoBehaviour	246
+754	class	RewardedAdToast	MonoBehaviour	17
+755	class	MobileTrafficCombatBridge	MonoBehaviour, ICombatHitExtension	20
+756	class	MobileTrafficImpact	StateMachineBehaviour	5
+757	class	TrailFx	MonoBehaviour	2
+758	class	AICharacterController	MonoBehaviour	20
+761	class	AIController	MonoBehaviour	50
+762	class	AnimatorRotateToTarget	StateMachineBehaviour	3
+763	class	AnimatorRotateToTargetPlayer	StateMachineBehaviour	3
+764	class	AttackAction	AIAction	3
+765	class	BattleWanderingAction	AIAction	5
+766	class	CaughtAction	AIAction	3
+767	class	ChaseAction	AIAction	4
+768	class	PatrolAction	AIAction	4
+769	class	ReactionAction	AIAction	3
+770	class	AttackCondition	AICondition	3
+771	class	AttackResetCondition	AICondition	3
+772	class	BattleWanderingCondition	AICondition	3
+773	class	BattleWanderingReadingForAttackCondition	AICondition	3
+774	class	ChaseCondition	AICondition	3
+775	class	DeathCondition	AICondition	3
+776	class	LookForPlayerCondition	AICondition	4
+777	class	NoWayPointCondition	AICondition	3
+778	class	PlayerDeathCondition	AICondition	3
+779	class	TargetCaughtCondition	AICondition	3
+780	class	AIAction	ScriptableObject	3
+781	class	AICondition	ScriptableObject	3
+782	class	AIState	ScriptableObject	7
+783	class	AITransition		1
+784	class	BattleWanderingState	AIState	5
+786	class	Ability	MonoBehaviour	14
+787	class	AbilityButton	MonoBehaviour	2
+788	class	AbilityHold	AbilityTime	3
+789	class	AbilityPress	Ability	8
+791	class	AbilityTime	Ability	5
+792	class	AbilityTimer	AbilityTime	2
+793	class	AbilityToggle	Ability	2
+794	class	FlyAbility	AbilityToggle	18
+796	class	LaserAbility	AbilityHold	20
+797	class	WebZipAttackAbility	AbilityPress	4
+798	class	BannerRemoveHandler	MonoBehaviour	8
+799	class	WatchAdController	Singleton<WatchAdController>	14
+801	class	AS_AdsCalling		5
+802	class	AS_Analytics		2
+803	class	AnalyticFollow	Singleton<AnalyticFollow>	3
+804	class	AnimationEventListener	MonoBehaviour	2
+805	class	AnimationEventTriggers	MonoBehaviour	8
+806	class	AnimationEvents		1
+807	class	AnimatorMoveTimelineFixer	MonoBehaviour	2
+808	class	PlaySfx	MonoBehaviour	4
+809	class	SnapshotTransition	MonoBehaviour	14
+812	class	CameraFocus	MonoBehaviour	10
+815	class	Challenge	MonoBehaviour	22
+819	class	FlyChallenge	Challenge	17
+820	class	FlyRing	MonoBehaviour	7
+821	class	CountdownTimer	Timer	8
+823	class	Timer		10
+824	class	CharacterAction	MonoBehaviour	4
+825	class	CharacterActionData		2
+827	class	HeroCarryStateProvider		3
+828	class	CharacterController	MonoBehaviour	29
+829	class	CharacterSelectionEvents	MonoBehaviour	4
+830	class	ControllerInputManager	MonoBehaviour	15
+831	class	ChallengeInteract	InteractItem	5
+833	class	Civilian	PickableItem	8
+834	interface	IInteractable		5
+835	class	InteractItem	MonoBehaviour, IInteractable	11
+836	class	PickableItem	InteractItem	13
+838	class	PlayerInteractSystem	Singleton<PlayerInteractSystem>	17
+839	enum	LookAtAnimatorParameterType		0
+840	enum	LookAtAnimatorComparison		0
+841	enum	LookAtAnimatorSuppressMatchMode		0
+842	class	LookAtAnimatorSuppressCondition		1
+843	class	PlayerLookAtRigController	MonoBehaviour	35
+844	class	CharacterAbility	ScriptableObject	1
+845	class	Grounder	ScriptableObject	3
+846	class	SpiderCharacterController.CapsuleColliderSetting		2
+847	class	SpiderCharacterController	CharacterController	58
+849	class	SuperCharacterController	CharacterController	42
+850	class	WebCrawlerSelectionEvent	CharacterSelectionEvents	5
+851	class	CharacterData		13
+852	class	CharacterDataSkin	CharacterData	1
+853	class	FlyChallengeData		13
+854	class	IkRigData		2
+855	class	SkillTreeData		14
+857	class	DevelopmentSceneManager	MonoBehaviour	2
+858	class	Dialogue		1
+859	class	DialogueManager	Singleton<DialogueManager>	11
+860	class	DialogueTrigger	MonoBehaviour	3
+861	class	Dialogues		1
+862	class	FocusCameraSettings		1
+863	class	HRCFlightSlipstream	MonoBehaviour	14
+864	class	HRCFlightSlipstreamSettings.Stream		1
+865	class	HRCFlightSlipstreamSettings	ScriptableObject	1
+866	class	HologramAtmosphereFade	MonoBehaviour	9
+867	struct	HRCGroundFractureMark.Settings		0
+868	class	HRCGroundFractureMark	MonoBehaviour	11
+869	enum	HRCLandingImpactVFX.QualityMode		0
+870	enum	HRCLandingImpactVFX.RubbleSurface		0
+873	class	HRCLandingImpactVFX	MonoBehaviour	25
+874	class	DontDestroyOnLoad	MonoBehaviour	2
+875	class	GameEssentials	MonoBehaviour	8
+877	class	EventTriggerDelay	MonoBehaviour	3
+878	class	AnimationEventSound	MonoBehaviour	6
+879	class	AnimationEventSoundMultiple	MonoBehaviour	3
+880	class	SwingMechanics	MonoBehaviour	235
+881	class	WebShoot	MonoBehaviour	3
+882	enum	AerialMeleeApproach.State		0
+883	enum	AerialMeleeApproach.Kind		0
+884	struct	AerialMeleeApproach.StrikeRecord		0
+885	class	AerialMeleeApproach	ICombatHitExtension	70
+886	class	AnimatorSuperHeroLanding	StateMachineBehaviour	3
+887	enum	Attack.HitDetectionMode		0
+888	class	Attack	StateMachineBehaviour	14
+889	enum	CombatHitShape		0
+890	struct	CombatHitContext		1
+891	interface	ICombatHitExtension		1
+892	enum	HitBox.ColliderState		0
+893	enum	HitBox.HitRepeatMode		0
+894	class	HitBox	MonoBehaviour	31
+895	class	HitBoxDamageGiver	MonoBehaviour	14
+896	enum	HitBoxSettings.HitDetectionMode		0
+897	class	HitBoxSettings		5
+898	class	HitboxContactUtil		5
+899	class	BossHealth	CharacterHealth	13
+900	class	SpeedAudioSettings		3
+901	class	CharacterCombatFXProfile	MonoBehaviour	2
+902	class	CombatFXResolver		14
+905	class	CharacterHealth	MonoBehaviour, IDamageAble	27
+906	class	CombatImpactFollower	MonoBehaviour	2
+907	class	CombatImpactParticleProfile	ScriptableObject	1
+908	enum	CombatImpactParticles.TargetClass		0
+909	class	CombatImpactParticles		11
+910	class	CombatMechanics	MonoBehaviour	40
+911	enum	CharacterType		0
+912	class	SpeedVFXColorSet		3
+913	class	SkinSpeedVFXColorOverride		1
+914	class	HeroSpeedVFXProfile		1
+915	struct	ResolvedSpeedVFXColors		1
+916	class	CombatSpeedVFXColorLibrary	ScriptableObject	10
+918	class	HeroSkinIdentity		5
+919	class	EnemyCombatMechanics	CombatMechanics	2
+920	class	EnemyHealth	CharacterHealth	9
+921	class	FlightCombatProfile		2
+922	class	FlightCombatProfileEntry		1
+923	class	FlightCombatProfileLibrary	ScriptableObject	4
+924	enum	GroundMeleeApproach.State		0
+925	struct	GroundMeleeApproach.StrikeRecord		0
+926	class	GroundMeleeApproach	ICombatHitExtension	59
+927	enum	HybridAssistTargeting.Mode		0
+928	enum	HybridAssistTargeting.Category		0
+929	class	HybridAssistTargeting		48
+930	struct	PlayerCombatMechanics.AssistRangeProfile		0
+931	class	PlayerCombatMechanics	CombatMechanics	60
+932	class	PlayerHealth	CharacterHealth	4
+933	class	SpiderPlayerCombatMechanics	PlayerCombatMechanics	108
+934	enum	SuperheroCombatSpeedVFX.Mode		0
+936	class	SuperheroCombatSpeedVFX	MonoBehaviour	85
+937	class	WebZipIconPresenter	MonoBehaviour	9
+938	class	WebZipTargetIndicatorSource	MonoBehaviour, ITrafficInteractionProvider	9
+939	class	ForcedScreenRotate	MonoBehaviour	2
+940	class	GameGizmos		17
+941	class	AS_Log		9
+942	class	GamesLog	MonoBehaviour	2
+943	class	AdsisLoading	Singleton<AdsisLoading>	2
+944	enum	AudioManager.MusicState		7
+948	class	AudioManager	Singleton<AudioManager>	48
+949	class	CameraManager	Singleton<CameraManager>	28
+955	class	CharacterCustomization	Singleton<CharacterCustomization>	35
+956	class	CharacterManager	Singleton<CharacterManager>	7
+957	class	CharacterSkillManager	Singleton<CharacterSkillManager>	12
+958	class	SkillList		1
+959	class	DataManager		42
+960	class	EconomyManager	Singleton<EconomyManager>	14
+961	class	EventManager.SimpleAsyncDelegate	MulticastDelegate	4
+963	class	EventManager		83
+966	class	DelegateHelper		6
+969	class	Fading	Singleton<Fading>	6
+970	class	GameConfig		6
+973	class	GameManager	Singleton<GameManager>	51
+993	class	GameSettingsManager	Singleton<GameSettingsManager>	68
+996	class	GameplaySceneLoadManager	Singleton<GameplaySceneLoadManager>	9
+999	class	SceneData		6
+1000	class	HeroesTabManager	Singleton<HeroesTabManager>	20
+1003	class	LoadingManager	Singleton<LoadingManager>	22
+1011	class	UIManager	Singleton<UIManager>	42
+1012	class	NotificationData		7
+1014	class	NotificationManager	Singleton<NotificationManager>	17
+1016	class	NotificationView	MonoBehaviour	8
+1019	class	ASMethods		12
+1020	class	VideoBillboardVisibility	MonoBehaviour	20
+1022	class	ParticlePoolService	MonoBehaviour	9
+1023	class	PooledParticle	MonoBehaviour	8
+1024	enum	AppSettings.RenderRes		0
+1025	class	AppSettings	MonoBehaviour	8
+1026	class	GraphicsHandler	MonoBehaviour	10
+1027	enum	QualityPresetName		0
+1028	enum	MipmapQuality		0
+1029	class	QualityLevelConfig		1
+1030	enum	QualityGraphicsSettings.RenderRes		0
+1031	class	QualityGraphicsSettings	SerializedScriptableObject	23
+1032	class	BeatThugs	QuestTask	9
+1033	class	BossBattle	BeatThugs	1
+1034	class	CiviliansToSaveData		7
+1036	class	FireBlast	InteractItem	7
+1037	class	FireBlastTask	QuestTask	5
+1038	class	PizzaBag	MonoBehaviour	2
+1039	class	PizzaDeliveryTaskData		4
+1040	class	PizzaTask	TimerTask	17
+1044	class	Quest	MonoBehaviour	11
+1045	class	QuestCategory	ScriptableObject	1
+1046	enum	QuestManager.GamePhase		12
+1050	class	QuestManager	Singleton<QuestManager>	35
+1052	class	QuestTask	MonoBehaviour	13
+1053	class	QuestTrigger	MonoBehaviour	7
+1056	class	QuestUI	MonoBehaviour	12
+1059	class	QuestUIManager	Singleton<QuestUIManager>	7
+1060	class	SaveCivilianTask	QuestTask	4
+1061	class	TimerTask	QuestTask	13
+1063	class	SplashScreen	MonoBehaviour	5
+1065	class	StartScreen	MonoBehaviour	19
+1066	class	AIControllerList	ScriptableList<AIController>	1
+1067	class	AudioClipsList	ScriptableList<AudioClip>	2
+1068	class	CharacterDataList	ScriptableList<CharacterData>	1
+1069	class	CharacterSkillTreeList	ScriptableList<SkillTreeData>	1
+1070	class	FlyChallengeDataList	ScriptableList<FlyChallengeData>	2
+1071	class	GameEvent	ScriptableObject	4
+1072	class	GameEventListener	MonoBehaviour	4
+1073	class	ParticlesList	ScriptableList<ParticleSystem>	7
+1075	class	PickableVar	ScriptableVar	13
+1076	class	RuntimeSet<T>	ScriptableObject	4
+1077	class	RuntimeTransformSet	MonoBehaviour	4
+1078	class	SceneRefferenceList	ScriptableList<SceneDataList>	1
+1079	class	SceneDataList		3
+1081	class	ScriptableList<T>	ScriptableObject	8
+1082	class	ScriptableVar	ScriptableObject	3
+1084	class	SerializeRefferenceScriptableList<T>	ScriptableObject	8
+1085	class	StringVarList	ScriptableList<string>	1
+1086	class	TransformListener	MonoBehaviour	5
+1087	class	TransformRuntimeSet	RuntimeSet<Transform>	4
+1089	class	TransformVar	ScriptableVar	11
+1090	class	TransformVarSet	MonoBehaviour	10
+1092	class	CameraDrawDistancePolicy	MonoBehaviour	23
+1093	enum	DeviceTier		0
+1094	class	DevicePerformanceTier		13
+1096	class	DropdownListScrollToSelected	MonoBehaviour	4
+1097	class	EnvironmentFeatureSettings		4
+1098	class	FpsCounter	MonoBehaviour	35
+1102	class	GameAudioSettings		17
+1103	enum	UpscalerMode		0
+1104	struct	GameSettingsStore.PlatformDefaults		0
+1105	struct	GameSettingsStore.ResolutionOption		0
+1107	class	GameSettingsStore		58
+1108	enum	DistanceTier		0
+1109	class	GraphicsDistanceSettings		25
+1110	class	SettingsTabStrip	MonoBehaviour, IBeginDragHandler, IEventSystemHandler, IEndDragHandler	13
+1111	class	UIPressFeedback	MonoBehaviour, IPointerDownHandler, IEventSystemHandler, IPointerUpHandler, IPointerExitHandler	8
+1112	class	Singleton<T>	MonoBehaviour	3
+1113	class	AirZipSkillCallBack	SkillTreeCallBack	5
+1114	class	AutoDodgeSkill	SkillTreeCallBack	6
+1115	class	DiveSkillCallBack	SkillTreeCallBack	2
+1116	class	FlightBoostSkillCallBack	SkillTreeCallBack	4
+1117	class	HeatVisionSkillCallBack	SkillTreeCallBack	7
+1118	class	JumpBoostSkillCallBack	SkillTreeCallBack	5
+1119	class	SkillTreeButton	MonoBehaviour	5
+1120	class	SkillTreeCallBack	ScriptableObject	12
+1121	class	SpiderLaunchAttackSkillTreeCallBack	SkillTreeCallBack	4
+1122	class	SwingSkillCallBack	SkillTreeCallBack	4
+1123	class	WallCrawlSkillCallBack	SkillTreeCallBack	4
+1124	class	WallRunTopEdgeBoostSkillCallBack	SkillTreeCallBack	2
+1125	class	WebZipAttackSkillCallBack	SkillTreeCallBack	4
+1126	class	StarsText	MonoBehaviour	4
+1127	class	StepTrigger	MonoBehaviour	12
+1128	class	StepsManager	MonoBehaviour	4
+1129	class	TimelineController	MonoBehaviour	5
+1130	class	TimelineEvents	MonoBehaviour	5
+1132	class	TimelineManager	Singleton<TimelineManager>	7
+1134	class	TreeParticleFollower	MonoBehaviour	13
+1135	class	TreeParticleManager	MonoBehaviour	13
+1136	enum	ParticleSpeedState		0
+1137	class	TreeTrigger	MonoBehaviour	4
+1138	class	QuestTriggerZone	TriggerZone	2
+1139	class	TriggerZone	MonoBehaviour	7
+1140	class	TriggerZoneButton	MonoBehaviour	4
+1141	class	CharacterSelectionButton	MonoBehaviour	7
+1142	class	CharacterUIHandler	MonoBehaviour	4
+1143	class	FloatingText	MonoBehaviour	3
+1144	class	FlyChallengeSelection	MonoBehaviour	3
+1145	class	TrafficTransformVarBridge	MonoBehaviour	16
+1146	class	OriginStoryManager	MonoBehaviour	6
+1147	class	DailyRewardsManager	MonoBehaviour	5
+1148	class	CharacterUnlockerIAP	MonoBehaviour	3
+1149	enum	VehicleBypassPlanner.Failure		0
+1150	enum	VehicleBypassPlanner.Kind		0
+1151	struct	VehicleBypassPlanner.Request		0
+1152	struct	VehicleBypassPlanner.Plan		0
+1153	class	VehicleBypassPlanner		16
+1154	class	SubtitleClipTexts.Entry		1
+1155	class	SubtitleClipTexts	ScriptableObject	3
+1156	class	SubtitleManager		11
+1157	enum	SubtitleCategory		0
+1158	struct	SubtitleRequest		0
+1159	class	SubtitleView.Row		1
+1160	struct	SubtitleView.CategoryColor		1
+1162	class	SubtitleView	MonoBehaviour	36
+1164	struct	PoliceAudio.LogEntry		0
+1166	class	PoliceAudio	MonoBehaviour	43
+1167	enum	PoliceAudioCue		0
+1168	enum	PoliceAudioChannel		0
+1169	enum	PoliceVoiceDelivery		0
+1170	class	PoliceVoiceDistance		3
+1171	class	PoliceAudioBank.VoiceClips		1
+1172	class	PoliceAudioBank.Cue		1
+1173	class	PoliceAudioBank	ScriptableObject	2
+1175	class	HeroRocketHitReaction	MonoBehaviour	64
+1176	enum	PoliceUnitKind		0
+1177	interface	IPoliceUnit		2
+1178	struct	PoliceAimIK.RecoilSettings		0
+1179	class	PoliceAimIK	MonoBehaviour	33
+1180	class	PoliceCarryPoseProfile.Entry		1
+1181	class	PoliceCarryPoseProfile	ScriptableObject	10
+1186	class	PoliceCombatCoordinator	MonoBehaviour	180
+1187	class	PoliceFirearm	MonoBehaviour	60
+1188	enum	PoliceImpactReaction.Phase		0
+1189	class	PoliceImpactReaction	MonoBehaviour	119
+1191	class	PoliceOfficer	MonoBehaviour, ITrafficHostGrabTarget, ITrafficHostCarryPoseEditable, ITrafficHostCarryPose, IWantedIndicatorTarget, IWantedZipTarget, IPoliceUnit	232
+1192	enum	PoliceOfficerState		0
+1193	class	PoliceRagdoll	MonoBehaviour	12
+1194	class	PoliceTargetPoint		7
+1195	class	PoliceWeaponAimConstraint	RigConstraint<PoliceWeaponAimJob, PoliceWeaponAimData, PoliceWeaponAimBinder>	1
+1196	struct	PoliceWeaponAimData	IAnimationJobData	24
+1197	struct	PoliceWeaponAimJob	IWeightedAnimationJob, IAnimationJob	7
+1198	class	PoliceWeaponAimBinder	AnimationJobBinder<PoliceWeaponAimJob, PoliceWeaponAimData>	3
+1199	enum	PoliceWeaponKind		0
+1200	class	PoliceWeaponDefinition	ScriptableObject	3
+1201	enum	PoliceJetpackPilot.Phase		0
+1202	enum	PoliceJetpackPilot.PursuitMode		0
+1203	class	PoliceJetpackPilot	MonoBehaviour	113
+1204	class	PoliceJetpackRig	MonoBehaviour	15
+1205	class	PoliceSpaceHelmet	MonoBehaviour	11
+1206	class	PoliceAwarenessModel		46
+1208	class	PoliceDirector	MonoBehaviour	51
+1209	class	PoliceDirectorSettings	ScriptableObject	10
+1210	enum	PoliceAlertState		0
+1211	enum	PoliceReportSource		0
+1212	enum	PoliceStateReason		0
+1213	struct	PoliceReport		0
+1214	struct	PoliceSighting		0
+1215	struct	PoliceAwarenessSnapshot		0
+1216	struct	PoliceDiagnostics		0
+1217	enum	PoliceCarUnit.HoldPhase		0
+1220	enum	PoliceCarUnit.CarState		0
+1221	enum	PoliceCarUnit.BrakeReason		0
+1222	enum	PoliceCarUnit.BypassPhase		0
+1223	class	PoliceCarUnit	MonoBehaviour, ITrafficHostGrabVehicle, ITrafficVehicleIgnitionFire, IWantedIndicatorTarget	460
+1225	class	PoliceVehicleNav		16
+1226	enum	PoliceHelicopterUnit.HeliState		4
+1228	class	PoliceHelicopterUnit	MonoBehaviour, ITrafficHostGrabVehicle, ITrafficHostCarryOffset, ITrafficHostCarryPoseOverride, ITrafficVehicleIgnitionFire, IHeroesWaterEntryReceiver, IWantedZipTarget, IWantedIndicatorTarget	254
+1229	struct	PoliceResponseLevel		0
+1230	class	PoliceResponseCatalog	ScriptableObject	3
+1231	class	PoliceResponseDispatcher	MonoBehaviour	300
+1233	class	PoliceTankTurret	MonoBehaviour	49
+1234	interface	IWantedZipTarget		8
+1235	class	WantedEnemyTarget	MonoBehaviour	6
+1236	enum	WantedUnitType		0
+1237	enum	WantedUnitActivity		0
+1238	interface	IWantedIndicatorTarget		3
+1239	class	WantedIndicatorRegistry		14
+1242	class	WantedIndicatorHUD	MonoBehaviour	74
+1243	class	WantedIndicatorStyle	ScriptableObject	3
+1244	enum	WantedPursuitHUD.HudState		17
+1247	class	WantedPursuitHUD	MonoBehaviour	69
+1248	enum	WantedStarsUI.VisibilityMode		0
+1249	class	WantedStarsUI	MonoBehaviour	7
+1250	class	NativeAdControllerReverse	MonoBehaviour	3
+1251	enum	HeroesWaterEntryClass		0
+1252	struct	HeroesWaterEntry		0
+1253	interface	IHeroesWaterEntryReceiver		1
+1254	enum	HeroesWaterEntryRuntime.Phase		0
+1255	class	HeroesWaterEntryRuntime.Episode		7
+1257	class	HeroesWaterEntryRuntime	MonoBehaviour	99
+1258	class	HeroesWaterEntrySettings	ScriptableObject	1
+1259	class	HRCCrashContext		15
+1261	class	HRCCrashContextRunner	MonoBehaviour	21
+1262	class	HRCGrabPoseAuthoring	MonoBehaviour	4
+1275	class	<PrivateImplementationDetails>		0

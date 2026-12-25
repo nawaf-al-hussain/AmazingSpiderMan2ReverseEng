@@ -1,0 +1,3115 @@
+{
+ "Logo": {
+  "name": "Logo",
+  "tos_count": 9,
+  "tos": {},
+  "layers": [
+   {
+    "binding": 756556552,
+    "default_weight": 0.0,
+    "ik": false,
+    "states": [
+     {
+      "path_id": 2110931097,
+      "name": null,
+      "transitions": 0
+     },
+     {
+      "path_id": 3858084937,
+      "name": null,
+      "transitions": 0
+     },
+     {
+      "path_id": 2059112832,
+      "name": null,
+      "transitions": 0
+     }
+    ],
+    "any_state_transitions": 0,
+    "default_state": null
+   }
+  ],
+  "clips_refs": [
+   {
+    "path_id": null,
+    "name": null
+   },
+   {
+    "path_id": null,
+    "name": null
+   },
+   {
+    "path_id": null,
+    "name": null
+   }
+  ],
+  "state_machine_count": 1,
+  "full_tos": {
+   "2105523844": "GravityWeight",
+   "2110931097": "Base Layer.PingPong",
+   "2059112832": "Base Layer.PingPong_ChildCorner",
+   "756556552": "Base Layer",
+   "0": "",
+   "3858084937": "Base Layer.In",
+   "3395857132": "In",
+   "2548617603": "PingPong",
+   "1422172941": "PingPong_ChildCorner"
+  }
+ },
+ "CameraMenu": {
+  "name": "CameraMenu",
+  "tos_count": 19,
+  "tos": {},
+  "layers": [
+   {
+    "binding": 756556552,
+    "default_weight": 0.0,
+    "ik": false,
+    "states": [
+     {
+      "path_id": 348197829,
+      "name": null,
+      "transitions": 0
+     },
+     {
+      "path_id": 2305082727,
+      "name": null,
+      "transitions": 1
+     },
+     {
+      "path_id": 2215305939,
+      "name": null,
+      "transitions": 1
+     },
+     {
+      "path_id": 633578325,
+      "name": null,
+      "transitions": 0
+     },
+     {
+      "path_id": 3693931023,
+      "name": null,
+      "transitions": 0
+     },
+     {
+      "path_id": 2416304688,
+      "name": null,
+      "transitions": 0
+     }
+    ],
+    "any_state_transitions": 0,
+    "default_state": null
+   }
+  ],
+  "clips_refs": [
+   {
+    "path_id": null,
+    "name": null
+   },
+   {
+    "path_id": null,
+    "name": null
+   },
+   {
+    "path_id": null,
+    "name": null
+   },
+   {
+    "path_id": null,
+    "name": null
+   },
+   {
+    "path_id": null,
+    "name": null
+   }
+  ],
+  "state_machine_count": 1,
+  "full_tos": {
+   "571036400": "C_LightShake",
+   "653266198": "C_Null",
+   "2105523844": "GravityWeight",
+   "3855304089": "C_LightShake -> C_Idle",
+   "2416304688": "Base Layer.C_ActionShake",
+   "633578325": "Base Layer.C_Null",
+   "117601656": "C_Shake -> C_Idle",
+   "3693931023": "Base Layer.C_Idle",
+   "857400044": "Base Layer.C_LightShake -> Base Layer.C_Idle",
+   "756556552": "Base Layer",
+   "1392907480": "C_ActionShake 1",
+   "0": "",
+   "2215305939": "Base Layer.C_LightShake",
+   "2305082727": "Base Layer.C_Shake",
+   "348197829": "Base Layer.C_ActionShake 1",
+   "1723000547": "C_Shake",
+   "3743368268": "C_Idle",
+   "851742962": "C_ActionShake",
+   "949942553": "Base Layer.C_Shake -> Base Layer.C_Idle"
+  }
+ },
+ "Peak MainMenu": {
+  "name": "Peak MainMenu",
+  "tos_count": 13,
+  "tos": {},
+  "layers": [
+   {
+    "binding": 756556552,
+    "default_weight": 0.0,
+    "ik": false,
+    "states": [
+     {
+      "path_id": 3451953714,
+      "name": null,
+      "transitions": 0
+     },
+     {
+      "path_id": 266747141,
+      "name": null,
+      "transitions": 0
+     },
+     {
+      "path_id": 796653375,
+      "name": null,
+      "transitions": 0
+     },
+     {
+      "path_id": 3193296722,
+      "name": null,
+      "transitions": 0
+     },
+     {
+      "path_id": 1432961145,
+      "name": null,
+      "transitions": 0
+     }
+    ],
+    "any_state_transitions": 0,
+    "default_state": null
+   }
+  ],
+  "clips_refs": [
+   {
+    "path_id": null,
+    "name": null
+   },
+   {
+    "path_id": null,
+    "name": null
+   },
+   {
+    "path_id": null,
+    "name": null
+   },
+   {
+    "path_id": null,
+    "name": null
+   },
+   {
+    "path_id": null,
+    "name": null
+   }
+  ],
+  "state_machine_count": 1,
+  "full_tos": {
+   "2319368314": "SKM_Manny_Fly_Max_Forward",
+   "3232617659": "PowerUp",
+   "2105523844": "GravityWeight",
+   "1432961145": "Base Layer.Idle",
+   "3451953714": "Base Layer.SKM_Manny_Fly_Max_Forward",
+   "756556552": "Base Layer",
+   "0": "",
+   "266747141": "Base Layer.MenuPose_01",
+   "796653375": "Base Layer.PowerUp",
+   "991533264": "Hover",
+   "3193296722": "Base Layer.Hover",
+   "2081823275": "Idle",
+   "2952886688": "MenuPose_01"
+  }
+ },
+ "Nullem": {
+  "name": "Nullem",
+  "tos_count": 33,
+  "tos": {},
+  "layers": [
+   {
+    "binding": 756556552,
+    "default_weight": 0.0,
+    "ik": false,
+    "states": [
+     {
+      "path_id": 1432961145,
+      "name": null,
+      "transitions": 1
+     },
+     {
+      "path_id": 81563449,
+      "name": null,
+      "transitions": 1
+     }
+    ],
+    "any_state_transitions": 0,
+    "default_state": null
+   },
+   {
+    "binding": 1080829965,
+    "default_weight": 1.0,
+    "ik": false,
+    "states": [
+     {
+      "path_id": 818730036,
+      "name": null,
+      "transitions": 0
+     },
+     {
+      "path_id": 3139874866,
+      "name": null,
+      "transitions": 1
+     },
+     {
+      "path_id": 667778046,
+      "name": null,
+      "transitions": 1
+     },
+     {
+      "path_id": 2287070891,
+      "name": null,
+      "transitions": 1
+     },
+     {
+      "path_id": 977657113,
+      "name": null,
+      "transitions": 1
+     },
+     {
+      "path_id": 4163002719,
+      "name": null,
+      "transitions": 0
+     }
+    ],
+    "any_state_transitions": 0,
+    "default_state": null
+   }
+  ],
+  "clips_refs": [
+   {
+    "path_id": null,
+    "name": null
+   },
+   {
+    "path_id": null,
+    "name": null
+   },
+   {
+    "path_id": null,
+    "name": null
+   },
+   {
+    "path_id": null,
+    "name": null
+   },
+   {
+    "path_id": null,
+    "name": null
+   },
+   {
+    "path_id": null,
+    "name": null
+   },
+   {
+    "path_id": null,
+    "name": null
+   }
+  ],
+  "state_machine_count": 2,
+  "full_tos": {
+   "3829615260": "Attack.Agro -> Attack.Null",
+   "3565836837": "Agro -> Null",
+   "2387766835": "Throw",
+   "1333262085": "Idle -> Walk",
+   "2287070891": "Attack.Throw",
+   "2182663519": "NearAttack -> Null",
+   "977657113": "Attack.Agro",
+   "1080829965": "Attack",
+   "2105523844": "GravityWeight",
+   "1432961145": "Base Layer.Idle",
+   "765711723": "Walk",
+   "81563449": "Base Layer.Walk",
+   "3809833735": "NearAttack",
+   "667778046": "Attack.GroundSlam",
+   "4134135038": "Throw -> Null",
+   "4114202687": "Attack.Throw -> Attack.Null",
+   "2147399883": "GroundSlam",
+   "2375121493": "walk",
+   "3172016847": "Base Layer.Walk -> Base Layer.Idle",
+   "756556552": "Base Layer",
+   "159282438": "GroundSlam -> Null",
+   "0": "",
+   "2406505052": "Agro",
+   "1293411866": "Dead",
+   "4163002719": "Attack.Dead",
+   "2247709553": "Null",
+   "1115582839": "Walk -> Idle",
+   "3139874866": "Attack.NearAttack",
+   "2918200890": "Attack.GroundSlam -> Attack.Null",
+   "3238967441": "Attack.NearAttack -> Attack.Null",
+   "1389684280": "Base Layer.Idle -> Base Layer.Walk",
+   "2081823275": "Idle",
+   "818730036": "Attack.Null"
+  }
+ },
+ "SkinlessMutant": {
+  "name": "SkinlessMutant",
+  "tos_count": 53,
+  "tos": {},
+  "layers": [
+   {
+    "binding": 756556552,
+    "default_weight": 0.0,
+    "ik": false,
+    "states": [
+     {
+      "path_id": 1199793928,
+      "name": null,
+      "transitions": 0
+     },
+     {
+      "path_id": 3076339457,
+      "name": null,
+      "transitions": 1
+     },
+     {
+      "path_id": 332346406,
+      "name": null,
+      "transitions": 1
+     },
+     {
+      "path_id": 2490130230,
+      "name": null,
+      "transitions": 1
+     },
+     {
+      "path_id": 1871349025,
+      "name": null,
+      "transitions": 0
+     },
+     {
+      "path_id": 3028313030,
+      "name": null,
+      "transitions": 1
+     },
+     {
+      "path_id": 3688950150,
+      "name": null,
+      "transitions": 1
+     },
+     {
+      "path_id": 3036920151,
+      "name": null,
+      "transitions": 1
+     }
+    ],
+    "any_state_transitions": 0,
+    "default_state": null
+   },
+   {
+    "binding": 3218361642,
+    "default_weight": 1.0,
+    "ik": false,
+    "states": [
+     {
+      "path_id": 4197647953,
+      "name": null,
+      "transitions": 0
+     },
+     {
+      "path_id": 1287486199,
+      "name": null,
+      "transitions": 1
+     },
+     {
+      "path_id": 3065137044,
+      "name": null,
+      "transitions": 1
+     }
+    ],
+    "any_state_transitions": 0,
+    "default_state": null
+   },
+   {
+    "binding": 1293411866,
+    "default_weight": 1.0,
+    "ik": false,
+    "states": [
+     {
+      "path_id": 2576678767,
+      "name": null,
+      "transitions": 0
+     },
+     {
+      "path_id": 1366968836,
+      "name": null,
+      "transitions": 0
+     }
+    ],
+    "any_state_transitions": 0,
+    "default_state": null
+   }
+  ],
+  "clips_refs": [
+   {
+    "path_id": null,
+    "name": null
+   },
+   {
+    "path_id": null,
+    "name": null
+   },
+   {
+    "path_id": null,
+    "name": null
+   },
+   {
+    "path_id": null,
+    "name": null
+   },
+   {
+    "path_id": null,
+    "name": null
+   },
+   {
+    "path_id": null,
+    "name": null
+   },
+   {
+    "path_id": null,
+    "name": null
+   },
+   {
+    "path_id": null,
+    "name": null
+   },
+   {
+    "path_id": null,
+    "name": null
+   },
+   {
+    "path_id": null,
+    "name": null
+   },
+   {
+    "path_id": null,
+    "name": null
+   },
+   {
+    "path_id": null,
+    "name": null
+   },
+   {
+    "path_id": null,
+    "name": null
+   },
+   {
+    "path_id": null,
+    "name": null
+   },
+   {
+    "path_id": null,
+    "name": null
+   },
+   {
+    "path_id": null,
+    "name": null
+   }
+  ],
+  "state_machine_count": 3,
+  "full_tos": {
+   "332346406": "Base Layer.FireBlast",
+   "3997693901": "FireBlast",
+   "1752573931": "Lean",
+   "3081909835": "X",
+   "3781591789": "FireBlast -> S_Mutant_Idle",
+   "1871349025": "Base Layer.FireBlastLoop",
+   "3245160649": "TakeHit_R",
+   "3846313418": "S_Mutant_Idle",
+   "2105523844": "GravityWeight",
+   "1076895833": "Assets/Animations/Temp/Superhero_Anim/Hover/F.animF",
+   "2576678767": "Dead.Null",
+   "2490130230": "Base Layer.FireBlastStart",
+   "1619408002": "LeanAdditive.TakeHit_L -> LeanAdditive.Lean",
+   "4197647953": "LeanAdditive.Lean",
+   "2633519423": "HitFly -> S_Mutant_Idle",
+   "1199793928": "Base Layer.S_Mutant_Idle",
+   "449265291": "TakeHit_R -> Lean",
+   "2805132124": "FireBlastEnd -> S_Mutant_Idle",
+   "0": "",
+   "177398480": "Base Layer.FireBlastStart -> Base Layer.FireBlastLoop",
+   "2247709553": "Null",
+   "3218361642": "LeanAdditive",
+   "2126882664": "TakeHit_L -> Lean",
+   "3076339457": "Base Layer.NearBlast",
+   "2430803774": "Base Layer.NearBlast -> Base Layer.S_Mutant_Idle",
+   "805114194": "Base Layer.FireBlastEnd -> Base Layer.S_Mutant_Idle",
+   "1287486199": "LeanAdditive.TakeHit_L",
+   "3785637336": "FireBlastStart",
+   "3065137044": "LeanAdditive.TakeHit_R",
+   "1255535850": "NearBlast",
+   "3688950150": "Base Layer.HeavyPunch",
+   "860339946": "NearBlast -> S_Mutant_Idle",
+   "1635355609": "Base Layer.HeavyPunch -> Base Layer.S_Mutant_Idle",
+   "3380301049": "Assets/Animations/Temp/Superhero_Anim/Hover/R.animR",
+   "996279722": "TakeHit_L",
+   "3233089245": "Y",
+   "3972356789": "HeavyPunch",
+   "756556552": "Base Layer",
+   "1366968836": "Dead.Dead",
+   "3056604948": "HitFly",
+   "639980119": "HeavyPunch -> S_Mutant_Idle",
+   "1293411866": "Dead",
+   "3004350547": "Assets/Animations/Temp/Superhero_Anim/Hover/B.animB",
+   "3028313030": "Base Layer.FireBlastEnd",
+   "3036920151": "Base Layer.HitFly",
+   "447057802": "Base Layer.FireBlast -> Base Layer.S_Mutant_Idle",
+   "2542515917": "Base Layer.HitFly -> Base Layer.S_Mutant_Idle",
+   "3444307939": "FireBlastLoop",
+   "76912137": "Assets/Animations/Temp/Superhero_Anim/Hover/L.animL",
+   "46334531": "LeanAdditive.TakeHit_R -> LeanAdditive.Lean",
+   "310629349": "FireBlastEnd",
+   "650595617": "Assets/Animations/Temp/Superhero_Anim/Hover/I.animI",
+   "3891322816": "FireBlastStart -> FireBlastLoop"
+  }
+ },
+ "Peak Menu": {
+  "name": "Peak Menu",
+  "tos_count": 9,
+  "tos": {},
+  "layers": [
+   {
+    "binding": 756556552,
+    "default_weight": 0.0,
+    "ik": false,
+    "states": [
+     {
+      "path_id": 1432961145,
+      "name": null,
+      "transitions": 0
+     },
+     {
+      "path_id": 266747141,
+      "name": null,
+      "transitions": 0
+     },
+     {
+      "path_id": 796653375,
+      "name": null,
+      "transitions": 0
+     }
+    ],
+    "any_state_transitions": 0,
+    "default_state": null
+   }
+  ],
+  "clips_refs": [
+   {
+    "path_id": null,
+    "name": null
+   },
+   {
+    "path_id": null,
+    "name": null
+   },
+   {
+    "path_id": null,
+    "name": null
+   }
+  ],
+  "state_machine_count": 1,
+  "full_tos": {
+   "3232617659": "PowerUp",
+   "2105523844": "GravityWeight",
+   "1432961145": "Base Layer.Idle",
+   "756556552": "Base Layer",
+   "0": "",
+   "266747141": "Base Layer.MenuPose_01",
+   "796653375": "Base Layer.PowerUp",
+   "2081823275": "Idle",
+   "2952886688": "MenuPose_01"
+  }
+ },
+ "DecorPed": {
+  "name": "DecorPed",
+  "tos_count": 7,
+  "tos": {},
+  "layers": [
+   {
+    "binding": 756556552,
+    "default_weight": 0.0,
+    "ik": false,
+    "states": [
+     {
+      "path_id": 2894465315,
+      "name": null,
+      "transitions": 0
+     },
+     {
+      "path_id": 503976000,
+      "name": null,
+      "transitions": 0
+     }
+    ],
+    "any_state_transitions": 0,
+    "default_state": null
+   }
+  ],
+  "clips_refs": [
+   {
+    "path_id": null,
+    "name": null
+   }
+  ],
+  "state_machine_count": 1,
+  "full_tos": {
+   "2105523844": "GravityWeight",
+   "2894465315": "Base Layer.Null",
+   "756556552": "Base Layer",
+   "2605080514": "Stuck",
+   "0": "",
+   "503976000": "Base Layer.Stuck",
+   "2247709553": "Null"
+  }
+ },
+ "AnimatedAeroplane": {
+  "name": "AnimatedAeroplane",
+  "tos_count": 5,
+  "tos": {},
+  "layers": [
+   {
+    "binding": 756556552,
+    "default_weight": 0.0,
+    "ik": false,
+    "states": [
+     {
+      "path_id": 293679780,
+      "name": null,
+      "transitions": 0
+     }
+    ],
+    "any_state_transitions": 0,
+    "default_state": null
+   }
+  ],
+  "clips_refs": [
+   {
+    "path_id": null,
+    "name": null
+   }
+  ],
+  "state_machine_count": 1,
+  "full_tos": {
+   "2105523844": "GravityWeight",
+   "1467722589": "AnimatedAeroplane_Loop",
+   "756556552": "Base Layer",
+   "0": "",
+   "293679780": "Base Layer.AnimatedAeroplane_Loop"
+  }
+ },
+ "Camera": {
+  "name": "Camera",
+  "tos_count": 24,
+  "tos": {},
+  "layers": [
+   {
+    "binding": 756556552,
+    "default_weight": 0.0,
+    "ik": false,
+    "states": [
+     {
+      "path_id": 3693931023,
+      "name": null,
+      "transitions": 0
+     },
+     {
+      "path_id": 2305082727,
+      "name": null,
+      "transitions": 1
+     },
+     {
+      "path_id": 2215305939,
+      "name": null,
+      "transitions": 1
+     }
+    ],
+    "any_state_transitions": 0,
+    "default_state": null
+   },
+   {
+    "binding": 3759143522,
+    "default_weight": 0.0,
+    "ik": false,
+    "states": [
+     {
+      "path_id": 4062693896,
+      "name": null,
+      "transitions": 1
+     },
+     {
+      "path_id": 2067727759,
+      "name": null,
+      "transitions": 1
+     }
+    ],
+    "any_state_transitions": 0,
+    "default_state": null
+   },
+   {
+    "binding": 642707492,
+    "default_weight": 0.0,
+    "ik": false,
+    "states": [
+     {
+      "path_id": 2480475589,
+      "name": null,
+      "transitions": 0
+     }
+    ],
+    "any_state_transitions": 0,
+    "default_state": null
+   }
+  ],
+  "clips_refs": [
+   {
+    "path_id": null,
+    "name": null
+   },
+   {
+    "path_id": null,
+    "name": null
+   },
+   {
+    "path_id": null,
+    "name": null
+   },
+   {
+    "path_id": null,
+    "name": null
+   },
+   {
+    "path_id": null,
+    "name": null
+   },
+   {
+    "path_id": null,
+    "name": null
+   }
+  ],
+  "state_machine_count": 3,
+  "full_tos": {
+   "571036400": "C_LightShake",
+   "1474035358": "SpeedShake.C_LightShake -> SpeedShake.C_ActionShake",
+   "2105523844": "GravityWeight",
+   "3855304089": "C_LightShake -> C_Idle",
+   "3816861417": "C_LightShake -> C_ActionShake",
+   "2067727759": "SpeedShake.C_LightShake",
+   "642707492": "Glide",
+   "117601656": "C_Shake -> C_Idle",
+   "3693931023": "Base Layer.C_Idle",
+   "4062693896": "SpeedShake.C_ActionShake",
+   "857400044": "Base Layer.C_LightShake -> Base Layer.C_Idle",
+   "1763092284": "FastShake",
+   "756556552": "Base Layer",
+   "0": "",
+   "2215305939": "Base Layer.C_LightShake",
+   "2955218897": "SpeedShake.C_ActionShake -> SpeedShake.C_LightShake",
+   "3759143522": "SpeedShake",
+   "2305082727": "Base Layer.C_Shake",
+   "1723000547": "C_Shake",
+   "3743368268": "C_Idle",
+   "851742962": "C_ActionShake",
+   "3074255346": "C_ActionShake -> C_LightShake",
+   "949942553": "Base Layer.C_Shake -> Base Layer.C_Idle",
+   "2480475589": "Glide.C_ActionShake"
+  }
+ },
+ "PeakController": {
+  "name": "PeakController",
+  "tos_count": 424,
+  "tos": {},
+  "layers": [
+   {
+    "binding": 756556552,
+    "default_weight": 0.0,
+    "ik": true,
+    "states": [
+     {
+      "path_id": 3025529089,
+      "name": null,
+      "transitions": 2
+     },
+     {
+      "path_id": 849927970,
+      "name": null,
+      "transitions": 1
+     },
+     {
+      "path_id": 4043544623,
+      "name": null,
+      "transitions": 1
+     },
+     {
+      "path_id": 1914514016,
+      "name": null,
+      "transitions": 1
+     },
+     {
+      "path_id": 467525078,
+      "name": null,
+      "transitions": 2
+     },
+     {
+      "path_id": 3624934853,
+      "name": null,
+      "transitions": 1
+     },
+     {
+      "path_id": 391565859,
+      "name": null,
+      "transitions": 1
+     },
+     {
+      "path_id": 3518472702,
+      "name": null,
+      "transitions": 1
+     },
+     {
+      "path_id": 2502666882,
+      "name": null,
+      "transitions": 1
+     }
+    ],
+    "any_state_transitions": 0,
+    "default_state": null
+   },
+   {
+    "binding": 2217606683,
+    "default_weight": 0.0,
+    "ik": false,
+    "states": [
+     {
+      "path_id": 1529770739,
+      "name": null,
+      "transitions": 1
+     },
+     {
+      "path_id": 281171415,
+      "name": null,
+      "transitions": 1
+     },
+     {
+      "path_id": 75747479,
+      "name": null,
+      "transitions": 2
+     },
+     {
+      "path_id": 66855493,
+      "name": null,
+      "transitions": 2
+     },
+     {
+      "path_id": 3707493813,
+      "name": null,
+      "transitions": 2
+     },
+     {
+      "path_id": 3143521449,
+      "name": null,
+      "transitions": 1
+     },
+     {
+      "path_id": 1095854538,
+      "name": null,
+      "transitions": 1
+     },
+     {
+      "path_id": 640202172,
+      "name": null,
+      "transitions": 1
+     }
+    ],
+    "any_state_transitions": 0,
+    "default_state": null
+   },
+   {
+    "binding": 1080829965,
+    "default_weight": 1.0,
+    "ik": false,
+    "states": [
+     {
+      "path_id": 818730036,
+      "name": null,
+      "transitions": 1
+     },
+     {
+      "path_id": 2836232723,
+      "name": null,
+      "transitions": 3
+     },
+     {
+      "path_id": 805579689,
+      "name": null,
+      "transitions": 2
+     },
+     {
+      "path_id": 3647442588,
+      "name": null,
+      "transitions": 2
+     },
+     {
+      "path_id": 1191385919,
+      "name": null,
+      "transitions": 2
+     },
+     {
+      "path_id": 2925575690,
+      "name": null,
+      "transitions": 2
+     },
+     {
+      "path_id": 2006491068,
+      "name": null,
+      "transitions": 2
+     },
+     {
+      "path_id": 10465066,
+      "name": null,
+      "transitions": 2
+     },
+     {
+      "path_id": 2667264649,
+      "name": null,
+      "transitions": 2
+     },
+     {
+      "path_id": 3925608991,
+      "name": null,
+      "transitions": 2
+     },
+     {
+      "path_id": 2825447620,
+      "name": null,
+      "transitions": 1
+     },
+     {
+      "path_id": 2168795837,
+      "name": null,
+      "transitions": 1
+     },
+     {
+      "path_id": 3265756644,
+      "name": null,
+      "transitions": 1
+     },
+     {
+      "path_id": 2174459469,
+      "name": null,
+      "transitions": 2
+     },
+     {
+      "path_id": 4137463515,
+      "name": null,
+      "transitions": 2
+     },
+     {
+      "path_id": 1761098616,
+      "name": null,
+      "transitions": 2
+     },
+     {
+      "path_id": 536808430,
+      "name": null,
+      "transitions": 2
+     },
+     {
+      "path_id": 463810387,
+      "name": null,
+      "transitions": 2
+     },
+     {
+      "path_id": 1686947280,
+      "name": null,
+      "transitions": 2
+     },
+     {
+      "path_id": 3342537190,
+      "name": null,
+      "transitions": 2
+     },
+     {
+      "path_id": 2244066032,
+      "name": null,
+      "transitions": 2
+     },
+     {
+      "path_id": 3462018699,
+      "name": null,
+      "transitions": 1
+     },
+     {
+      "path_id": 3000901924,
+      "name": null,
+      "transitions": 1
+     },
+     {
+      "path_id": 2645737275,
+      "name": null,
+      "transitions": 1
+     },
+     {
+      "path_id": 857705191,
+      "name": null,
+      "transitions": 1
+     },
+     {
+      "path_id": 2311625430,
+      "name": null,
+      "transitions": 1
+     },
+     {
+      "path_id": 3241759383,
+      "name": null,
+      "transitions": 1
+     },
+     {
+      "path_id": 1703299935,
+      "name": null,
+      "transitions": 1
+     },
+     {
+      "path_id": 2655925838,
+      "name": null,
+      "transitions": 1
+     },
+     {
+      "path_id": 4202633609,
+      "name": null,
+      "transitions": 1
+     },
+     {
+      "path_id": 106833459,
+      "name": null,
+      "transitions": 1
+     },
+     {
+      "path_id": 682703535,
+      "name": null,
+      "transitions": 2
+     },
+     {
+      "path_id": 949199378,
+      "name": null,
+      "transitions": 1
+     },
+     {
+      "path_id": 4215638499,
+      "name": null,
+      "transitions": 1
+     },
+     {
+      "path_id": 2035517397,
+      "name": null,
+      "transitions": 1
+     }
+    ],
+    "any_state_transitions": 0,
+    "default_state": null
+   },
+   {
+    "binding": 1806956327,
+    "default_weight": 1.0,
+    "ik": false,
+    "states": [
+     {
+      "path_id": 892323130,
+      "name": null,
+      "transitions": 0
+     },
+     {
+      "path_id": 4236788060,
+      "name": null,
+      "transitions": 0
+     },
+     {
+      "path_id": 1935306839,
+      "name": null,
+      "transitions": 0
+     }
+    ],
+    "any_state_transitions": 0,
+    "default_state": null
+   },
+   {
+    "binding": 655877028,
+    "default_weight": 1.0,
+    "ik": false,
+    "states": [
+     {
+      "path_id": 2662283781,
+      "name": null,
+      "transitions": 0
+     },
+     {
+      "path_id": 364533310,
+      "name": null,
+      "transitions": 0
+     },
+     {
+      "path_id": 4113908231,
+      "name": null,
+      "transitions": 0
+     },
+     {
+      "path_id": 1072780636,
+      "name": null,
+      "transitions": 0
+     },
+     {
+      "path_id": 2664322929,
+      "name": null,
+      "transitions": 0
+     },
+     {
+      "path_id": 632802603,
+      "name": null,
+      "transitions": 1
+     },
+     {
+      "path_id": 3315842093,
+      "name": null,
+      "transitions": 1
+     }
+    ],
+    "any_state_transitions": 0,
+    "default_state": null
+   },
+   {
+    "binding": 525181279,
+    "default_weight": 1.0,
+    "ik": false,
+    "states": [
+     {
+      "path_id": 3873627234,
+      "name": null,
+      "transitions": 3
+     },
+     {
+      "path_id": 3641925376,
+      "name": null,
+      "transitions": 2
+     },
+     {
+      "path_id": 3217343105,
+      "name": null,
+      "transitions": 1
+     },
+     {
+      "path_id": 1461156833,
+      "name": null,
+      "transitions": 2
+     }
+    ],
+    "any_state_transitions": 0,
+    "default_state": null
+   },
+   {
+    "binding": 3218361642,
+    "default_weight": 1.0,
+    "ik": false,
+    "states": [
+     {
+      "path_id": 398226123,
+      "name": null,
+      "transitions": 3
+     },
+     {
+      "path_id": 272598883,
+      "name": null,
+      "transitions": 1
+     },
+     {
+      "path_id": 4197647953,
+      "name": null,
+      "transitions": 1
+     },
+     {
+      "path_id": 1055949750,
+      "name": null,
+      "transitions": 1
+     }
+    ],
+    "any_state_transitions": 0,
+    "default_state": null
+   },
+   {
+    "binding": 2159576088,
+    "default_weight": 0.0,
+    "ik": false,
+    "states": [
+     {
+      "path_id": 3098454615,
+      "name": null,
+      "transitions": 0
+     },
+     {
+      "path_id": 67006883,
+      "name": null,
+      "transitions": 0
+     },
+     {
+      "path_id": 2643915506,
+      "name": null,
+      "transitions": 0
+     },
+     {
+      "path_id": 428433680,
+      "name": null,
+      "transitions": 0
+     },
+     {
+      "path_id": 1778876798,
+      "name": null,
+      "transitions": 0
+     }
+    ],
+    "any_state_transitions": 0,
+    "default_state": null
+   },
+   {
+    "binding": 1258570864,
+    "default_weight": 1.0,
+    "ik": false,
+    "states": [
+     {
+      "path_id": 3847158690,
+      "name": null,
+      "transitions": 0
+     },
+     {
+      "path_id": 2848258167,
+      "name": null,
+      "transitions": 1
+     },
+     {
+      "path_id": 364562695,
+      "name": null,
+      "transitions": 1
+     },
+     {
+      "path_id": 1322424607,
+      "name": null,
+      "transitions": 1
+     },
+     {
+      "path_id": 3375088166,
+      "name": null,
+      "transitions": 1
+     },
+     {
+      "path_id": 3914673892,
+      "name": null,
+      "transitions": 1
+     },
+     {
+      "path_id": 60031704,
+      "name": null,
+      "transitions": 1
+     },
+     {
+      "path_id": 3565495336,
+      "name": null,
+      "transitions": 1
+     },
+     {
+      "path_id": 3861522979,
+      "name": null,
+      "transitions": 1
+     },
+     {
+      "path_id": 445714082,
+      "name": null,
+      "transitions": 1
+     }
+    ],
+    "any_state_transitions": 0,
+    "default_state": null
+   },
+   {
+    "binding": 1293411866,
+    "default_weight": 1.0,
+    "ik": false,
+    "states": [
+     {
+      "path_id": 2576678767,
+      "name": null,
+      "transitions": 0
+     },
+     {
+      "path_id": 1531220866,
+      "name": null,
+      "transitions": 0
+     }
+    ],
+    "any_state_transitions": 0,
+    "default_state": null
+   }
+  ],
+  "clips_refs": [
+   {
+    "path_id": null,
+    "name": null
+   },
+   {
+    "path_id": null,
+    "name": null
+   },
+   {
+    "path_id": null,
+    "name": null
+   },
+   {
+    "path_id": null,
+    "name": null
+   },
+   {
+    "path_id": null,
+    "name": null
+   },
+   {
+    "path_id": null,
+    "name": null
+   },
+   {
+    "path_id": null,
+    "name": null
+   },
+   {
+    "path_id": null,
+    "name": null
+   },
+   {
+    "path_id": null,
+    "name": null
+   },
+   {
+    "path_id": null,
+    "name": null
+   },
+   {
+    "path_id": null,
+    "name": null
+   },
+   {
+    "path_id": null,
+    "name": null
+   },
+   {
+    "path_id": null,
+    "name": null
+   },
+   {
+    "path_id": null,
+    "name": null
+   },
+   {
+    "path_id": null,
+    "name": null
+   },
+   {
+    "path_id": null,
+    "name": null
+   },
+   {
+    "path_id": null,
+    "name": null
+   },
+   {
+    "path_id": null,
+    "name": null
+   },
+   {
+    "path_id": null,
+    "name": null
+   },
+   {
+    "path_id": null,
+    "name": null
+   },
+   {
+    "path_id": null,
+    "name": null
+   },
+   {
+    "path_id": null,
+    "name": null
+   },
+   {
+    "path_id": null,
+    "name": null
+   },
+   {
+    "path_id": null,
+    "name": null
+   },
+   {
+    "path_id": null,
+    "name": null
+   },
+   {
+    "path_id": null,
+    "name": null
+   },
+   {
+    "path_id": null,
+    "name": null
+   },
+   {
+    "path_id": null,
+    "name": null
+   },
+   {
+    "path_id": null,
+    "name": null
+   },
+   {
+    "path_id": null,
+    "name": null
+   },
+   {
+    "path_id": null,
+    "name": null
+   },
+   {
+    "path_id": null,
+    "name": null
+   },
+   {
+    "path_id": null,
+    "name": null
+   },
+   {
+    "path_id": null,
+    "name": null
+   },
+   {
+    "path_id": null,
+    "name": null
+   },
+   {
+    "path_id": null,
+    "name": null
+   },
+   {
+    "path_id": null,
+    "name": null
+   },
+   {
+    "path_id": null,
+    "name": null
+   },
+   {
+    "path_id": null,
+    "name": null
+   },
+   {
+    "path_id": null,
+    "name": null
+   },
+   {
+    "path_id": null,
+    "name": null
+   },
+   {
+    "path_id": null,
+    "name": null
+   },
+   {
+    "path_id": null,
+    "name": null
+   },
+   {
+    "path_id": null,
+    "name": null
+   },
+   {
+    "path_id": null,
+    "name": null
+   },
+   {
+    "path_id": null,
+    "name": null
+   },
+   {
+    "path_id": null,
+    "name": null
+   },
+   {
+    "path_id": null,
+    "name": null
+   },
+   {
+    "path_id": null,
+    "name": null
+   },
+   {
+    "path_id": null,
+    "name": null
+   },
+   {
+    "path_id": null,
+    "name": null
+   },
+   {
+    "path_id": null,
+    "name": null
+   },
+   {
+    "path_id": null,
+    "name": null
+   },
+   {
+    "path_id": null,
+    "name": null
+   },
+   {
+    "path_id": null,
+    "name": null
+   },
+   {
+    "path_id": null,
+    "name": null
+   },
+   {
+    "path_id": null,
+    "name": null
+   },
+   {
+    "path_id": null,
+    "name": null
+   },
+   {
+    "path_id": null,
+    "name": null
+   },
+   {
+    "path_id": null,
+    "name": null
+   },
+   {
+    "path_id": null,
+    "name": null
+   },
+   {
+    "path_id": null,
+    "name": null
+   },
+   {
+    "path_id": null,
+    "name": null
+   },
+   {
+    "path_id": null,
+    "name": null
+   },
+   {
+    "path_id": null,
+    "name": null
+   },
+   {
+    "path_id": null,
+    "name": null
+   },
+   {
+    "path_id": null,
+    "name": null
+   },
+   {
+    "path_id": null,
+    "name": null
+   },
+   {
+    "path_id": null,
+    "name": null
+   },
+   {
+    "path_id": null,
+    "name": null
+   },
+   {
+    "path_id": null,
+    "name": null
+   },
+   {
+    "path_id": null,
+    "name": null
+   },
+   {
+    "path_id": null,
+    "name": null
+   },
+   {
+    "path_id": null,
+    "name": null
+   },
+   {
+    "path_id": null,
+    "name": null
+   },
+   {
+    "path_id": null,
+    "name": null
+   },
+   {
+    "path_id": null,
+    "name": null
+   },
+   {
+    "path_id": null,
+    "name": null
+   },
+   {
+    "path_id": null,
+    "name": null
+   },
+   {
+    "path_id": null,
+    "name": null
+   },
+   {
+    "path_id": null,
+    "name": null
+   },
+   {
+    "path_id": null,
+    "name": null
+   },
+   {
+    "path_id": null,
+    "name": null
+   },
+   {
+    "path_id": null,
+    "name": null
+   },
+   {
+    "path_id": null,
+    "name": null
+   },
+   {
+    "path_id": null,
+    "name": null
+   },
+   {
+    "path_id": null,
+    "name": null
+   },
+   {
+    "path_id": null,
+    "name": null
+   },
+   {
+    "path_id": null,
+    "name": null
+   },
+   {
+    "path_id": null,
+    "name": null
+   },
+   {
+    "path_id": null,
+    "name": null
+   },
+   {
+    "path_id": null,
+    "name": null
+   },
+   {
+    "path_id": null,
+    "name": null
+   },
+   {
+    "path_id": null,
+    "name": null
+   },
+   {
+    "path_id": null,
+    "name": null
+   },
+   {
+    "path_id": null,
+    "name": null
+   },
+   {
+    "path_id": null,
+    "name": null
+   },
+   {
+    "path_id": null,
+    "name": null
+   },
+   {
+    "path_id": null,
+    "name": null
+   },
+   {
+    "path_id": null,
+    "name": null
+   },
+   {
+    "path_id": null,
+    "name": null
+   },
+   {
+    "path_id": null,
+    "name": null
+   },
+   {
+    "path_id": null,
+    "name": null
+   },
+   {
+    "path_id": null,
+    "name": null
+   },
+   {
+    "path_id": null,
+    "name": null
+   }
+  ],
+  "state_machine_count": 10,
+  "full_tos": {
+   "2938786492": "OneShotAdditive.CarLift_Impact -> OneShotAdditive.Null",
+   "1527810839": "v2Attack2",
+   "2513769142": "NPC_Smash",
+   "1094091857": "Attack.Attack2 -> Attack.Attack3",
+   "4043544623": "Base Layer.HeroLand2",
+   "365978544": "PropHit",
+   "210459588": "HeroLand2",
+   "1191385919": "Attack.Attack3",
+   "1076895833": "Assets/Animations/Temp/Superhero_Anim/Hover/F.animF",
+   "2232337426": "Brake -> FlyStart",
+   "3173594981": "v2Attack5 -> Null",
+   "2970710640": "Interaction",
+   "3342537190": "Attack.slam1",
+   "3383479458": "Lean -> Null",
+   "2096494674": "Push_Back_Air",
+   "3528091995": "Attack.NPC_Smash -> Attack.Null",
+   "3198595190": "uppercut2 -> slam1",
+   "2643915506": "SecondaryAdditive.Armature_006_Flying",
+   "509291879": "Air.Flight.Turn180_L",
+   "4202633609": "Attack.HeadSmash_E1",
+   "3942942568": "Base Layer.NulliteState -> Base Layer.NulliteDamage_End",
+   "1550675603": "ChargePunch -> ChargePunch_End",
+   "75747479": "Flight.FlyStart",
+   "3641925376": "Additive.Flight",
+   "1531220866": "Dead.LoseControl",
+   "176170734": "Locomotion -> Fall",
+   "2913093609": "Assets/Animations/Temp/Superhero_Anim/Idle.animIdle",
+   "1041383361": "SliceHead_E1",
+   "1039195959": "Assets/Animations/Temp/Superhero Flight/Hover/Lean_R.animLean_R",
+   "2260999221": "Turn180_L -> Flight",
+   "2317333990": "Attack.slam1 -> Attack.Null",
+   "497788330": "Air.Flight.Brake -> Air.Flight.FlyStart",
+   "2332359387": "Attack.punch2 -> Attack.Null",
+   "2633264443": "Null -> Flight",
+   "3993627226": "ChargePunch_End -> Null",
+   "106833459": "Attack.HeadLaser_E1",
+   "2755303795": "Sprint_Stop",
+   "2244149979": "Hover -> FlyStart",
+   "2907796069": "Attack.DapHug_G1 -> Attack.Null",
+   "103301456": "CarryAdd",
+   "2824931207": "LeanAdditive.Null -> LeanAdditive.Lean",
+   "3380301049": "Assets/Animations/Temp/Superhero_Anim/Hover/R.animR",
+   "140165116": "WallHit",
+   "1597594873": "Attack.v2Attack2 -> Attack.Null",
+   "2769001046": "slam1 -> Null",
+   "3257961547": "Attack.Dap_G1 -> Attack.Null",
+   "3518472702": "Base Layer.NulliteState",
+   "3633681215": "Attack.punch4 -> Attack.Null",
+   "12864418": "Attack.v2Attack4 -> Attack.v2Attack5",
+   "2135525051": "punch2",
+   "682703535": "Attack.ChargePunch",
+   "3215238357": "PropHit -> Null",
+   "877949162": "BothArms.CarLift_End -> BothArms.Null",
+   "3972578339": "Attack.kick3 -> Attack.Null",
+   "3707477270": "Dap_G1 -> Null",
+   "3627272246": "ChargePunch_End",
+   "4060946170": "SmashNPCGround",
+   "685902684": "Air.Flight.Flight -> Air.Flight.Brake",
+   "862969536": "Grounded",
+   "3925608991": "Attack.v2Attack4",
+   "1304825111": "punch3 -> Null",
+   "2119880015": "ChargePunch",
+   "640202172": "Flight.WallHit",
+   "2105523844": "GravityWeight",
+   "1430369571": "GrabAdd",
+   "4197647953": "LeanAdditive.Lean",
+   "1754312410": "DapHug_G1",
+   "2210544232": "kick4",
+   "1522342228": "punch2 -> Null",
+   "4247650082": "Attack1",
+   "674134743": "kick4 -> punch5",
+   "2247709553": "Null",
+   "2825447620": "Attack.ChargePunch_Loop",
+   "771802444": "Attack.Attack4 -> Attack.Null",
+   "1072780636": "BothArms.CarLift",
+   "364533310": "BothArms.Lift_NPC_G",
+   "1991512320": "punch2 -> punch3",
+   "632802603": "BothArms.CarLift_End",
+   "4201103161": "Null -> FlightTurbo",
+   "525181279": "Additive",
+   "4013822010": "Lift_NPC_G",
+   "3098454615": "SecondaryAdditive.LaserEye_Lp",
+   "19951894": "Lift_NPC_E",
+   "3545870288": "Air.Hover -> Air.Flight.FlyStart",
+   "1740614436": "Hurt",
+   "1480778105": "Attack.HeadSmash_E1 -> Attack.Null",
+   "3529229462": "ChargePunch_Loop",
+   "602623006": "Additive.FlightTurbo -> Additive.Flight",
+   "3185656154": "Null -> Lean",
+   "1533235073": "punch4 -> kick3",
+   "1376524972": "Base Layer.NulliteDamage_End -> Base Layer.Locomotion",
+   "3312721588": "v2Attack5",
+   "1275869650": "Hug_G1",
+   "2730534028": "Attack.v2Attack5 -> Attack.Null",
+   "991533264": "Hover",
+   "1873068975": "LaserEye_Lp",
+   "1143434812": "Additive.Hover -> Additive.Null",
+   "2821224945": "kick3 -> Null",
+   "3321619256": "Flight",
+   "3847158690": "OneShotAdditive.Null",
+   "2191185085": "Attack.punch3 -> Attack.punch4",
+   "4216741913": "Attack.Null -> Attack.punch2",
+   "321101326": "Attack3",
+   "4215638499": "Hurt.Push_Back_Air",
+   "1055949750": "LeanAdditive.GroundSmash",
+   "4049583069": "GroundSmash",
+   "467525078": "Base Layer.Sprint_Stop",
+   "4198513467": "Attack5",
+   "949199378": "Hurt.Push_Back_Ground",
+   "3217343105": "Additive.Hover",
+   "1375592867": "Turn180_R",
+   "849927970": "Base Layer.CrashLand",
+   "3850138169": "Air.Flight.FlyStart -> Air.Flight.Flight",
+   "2576079264": "Attack2 -> Attack3",
+   "1338058055": "Assets/Animations/Temp/Lean/R.animR",
+   "1566558463": "DapHug_G1 -> Null",
+   "10465066": "Attack.v2Attack2",
+   "3680280869": "Null -> GroundSmash",
+   "1322424607": "OneShotAdditive.SmashNPCGround",
+   "3427341368": "kick4 -> Null",
+   "434262664": "FlyStart -> Flight",
+   "3621982863": "Brake",
+   "3624934853": "Base Layer.HeroLand",
+   "3064289613": "Lift_NPC_G_Kill",
+   "522578844": "LeanAdditive.Lean -> LeanAdditive.Null",
+   "2664322929": "BothArms.Lift_NPC_Grab",
+   "3901702415": "LaserStart -> Null",
+   "3098431220": "Base Layer.Sprint_Stop -> Base Layer.Locomotion",
+   "2006491068": "Attack.v2Attack3",
+   "520327506": "Assets/Animations/Fighting/SK_Male_Body_Hero_SprintRun_SK_Male_Body.animSK_Male_Body_Hero_SprintRun_SK_Male_Body",
+   "1529770739": "Air.Hover",
+   "2263723089": "Assets/Animations/Temp/SKM_Manny_Fly_Max_Forward.animSKM_Manny_Fly_Max_Forward",
+   "1464893005": "Flight -> Brake",
+   "2462406485": "Attack.NPC_Smash_OLD -> Attack.Null",
+   "805579689": "Attack.Attack2",
+   "4259442603": "Air.Flight.Brake -> Air.Hover",
+   "3717805294": "HeroLand2 -> Locomotion",
+   "1514058212": "CarLift",
+   "288441430": "Attack.kick4 -> Attack.Null",
+   "3056604948": "HitFly",
+   "4197499908": "Hug_G1 -> Null",
+   "3375088166": "OneShotAdditive.LandAdd",
+   "1761098616": "Attack.punch4",
+   "3576778989": "Lift_NPC_Grab",
+   "2848258167": "OneShotAdditive.PropHit",
+   "1778876798": "SecondaryAdditive.Armature_006|AFlying",
+   "1680125592": "Attack2",
+   "650595617": "Assets/Animations/Temp/Superhero_Anim/Hover/I.animI",
+   "841649375": "HeroLand",
+   "1631619265": "v2Attack5 -> Attack1",
+   "642123960": "Null -> punch2",
+   "1671012683": "Base Layer.Turn_InPlace -> Base Layer.Locomotion",
+   "3763331840": "Attack.Attack1 -> Attack.v2Attack2",
+   "3459469039": "v2Attack3 -> Null",
+   "4097558541": "Attack.ChargePunch_End -> Attack.Null",
+   "1806956327": "RightArm",
+   "4218288198": "Lift_NPC_E_Kill",
+   "3464693992": "Unreal Take",
+   "2865274870": "Additive.FlightTurbo -> Additive.Null",
+   "1080829965": "Attack",
+   "2184183735": "Assets/Animations/Temp/Lean/L.animL",
+   "1664180599": "HeadLaser_E1 -> Null",
+   "3496256961": "FlightTurbo",
+   "1935306839": "RightArm.Lift_NPC_E_Kill",
+   "2867673238": "Push_Back_Ground -> Exit",
+   "2810286423": "Turn_InPlace -> Locomotion",
+   "364562695": "OneShotAdditive.LaserStart",
+   "463810387": "Attack.kick3",
+   "3565495336": "OneShotAdditive.CarLift_End",
+   "1258570864": "OneShotAdditive",
+   "3025529089": "Base Layer.Locomotion",
+   "4088398198": "Assets/Animations/Temp/Locomotion/walk2.animwalk2",
+   "3474988233": "CrashLand",
+   "4048670056": "Attack.v2Attack3 -> Attack.Null",
+   "1590991759": "GroundSmash -> Null",
+   "1091608805": "Attack.Hurt.Push_Back_Air",
+   "3987135081": "Attack.slam1 -> Attack.kick4",
+   "3777827608": "punch5",
+   "3813222175": "v2Attack4 -> v2Attack5",
+   "3493702050": "FlightTurbo -> Null",
+   "4088199167": "Attack.punch2 -> Attack.punch3",
+   "1686947280": "Attack.uppercut2",
+   "739752833": "v2Attack3",
+   "3077771704": "Assets/Animations/Temp/Superhero_Anim/Unreal Take 1.animUnreal Take 1",
+   "2042355785": "Air.Flight.Turn180_L -> Air.Flight.Flight",
+   "2667264649": "Attack.v2Attack5",
+   "762628694": "Attack.SliceHead_E1 -> Attack.Null",
+   "145789354": "Attack.Attack3 -> Attack.Attack4",
+   "2154321117": "Attack.Attack5 -> Attack.Null",
+   "1402535665": "Air.Flight.Flight",
+   "404851175": "SliceSpine_E1",
+   "3315842093": "BothArms.CarUnlift",
+   "4051942729": "v2Attack3 -> v2Attack4",
+   "189756848": "Air.Flight.FlyStart",
+   "1408391908": "Flight -> Null",
+   "991434092": "HeadSmash_E1 -> Null",
+   "2836232723": "Attack.Attack1",
+   "1703299935": "Attack.SliceSpine_E1",
+   "2993892898": "v2Attack4",
+   "154521298": "LaserStart",
+   "1415125082": "Attack.Attack1 -> Attack.Null",
+   "1073193210": "Air.Flight.FlyStart -> Air.Flight.Brake",
+   "627862346": "Attack.punch3 -> Attack.Null",
+   "310574491": "Attack.punch5 -> Attack.punch3",
+   "1461156833": "Additive.FlightTurbo",
+   "1512247302": "HeadSmash_E1",
+   "60031704": "OneShotAdditive.CarryAdd",
+   "2370243501": "Attack4",
+   "3265756644": "Attack.NPC_Smash_OLD",
+   "841929631": "Attack.Hurt.Push_Back_Air -> Exit",
+   "1996292782": "Attack.punch5 -> Attack.Null",
+   "655877028": "BothArms",
+   "565483171": "Additive.Null -> Additive.Flight",
+   "847657762": "FlightTurbo -> Flight",
+   "203619147": "LeanAdditive.GroundSmash -> LeanAdditive.Null",
+   "1911813710": "Assets/Animations/Fighting/HeavyLand_A.animHeavyLand_A",
+   "1666835594": "Attack.Hurt.Push_Back_Ground",
+   "1963908861": "Laser_E1 -> Null",
+   "272598883": "LeanAdditive.Hover",
+   "3396023123": "Assets/Animations/Temp/Superhero_Anim/1_Fly_Fixed.anim1_Fly_Fixed",
+   "428433680": "SecondaryAdditive.Unreal Take",
+   "1909841981": "uppercut2 -> Null",
+   "2427679272": "Laser_E1",
+   "3869560467": "OneShotAdditive.CarLift_End -> OneShotAdditive.Null",
+   "2244066032": "Attack.kick4",
+   "2884820160": "Turn180_L",
+   "789669586": "NPC_Smash_OLD -> Null",
+   "2940345128": "Base Layer.Fall -> Base Layer.Locomotion",
+   "3462018699": "Attack.NPC_Smash",
+   "3191946411": "Brake -> Hover",
+   "2205178418": "Locomotion",
+   "3722977255": "HiFi_G1",
+   "3204497244": "NPC_Smash_OLD",
+   "1057219053": "uppercut2",
+   "22464647": "Attack4 -> Null",
+   "1866468514": "Attack.HeadLaser_E1 -> Attack.Null",
+   "2705202200": "Attack.ChargePunch -> Attack.ChargePunch_Loop",
+   "2645737275": "Attack.Dap_G1",
+   "1952697687": "ChargePunch -> ChargePunch_Loop",
+   "246791402": "OneShotAdditive.PropHit -> OneShotAdditive.Null",
+   "3117399868": "HeroLand -> Locomotion",
+   "2623070978": "Assets/Animations/Temp/Superhero Flight/Fastmove/Lean/D.animD",
+   "1322834739": "CarUnlift",
+   "536808430": "Attack.punch5",
+   "1970235908": "NulliteState -> NulliteDamage_End",
+   "3143521449": "Flight.Turn180_L",
+   "889426568": "Assets/Animations/Temp/HeroicFlightAnimations.fbxSKM_Manny|Fly_Brake",
+   "3188907813": "SmashNPCGround -> Null",
+   "995751240": "LandBoost -> Flight",
+   "2332076890": "Air.LandBoost -> Air.Flight.Flight",
+   "4236788060": "RightArm.Lift_NPC_E",
+   "3233089245": "Y",
+   "782987860": "Yaw",
+   "897086484": "Armature_006_Flying",
+   "272475584": "Assets/Animations/Temp/HandFrontFlight/U.animU",
+   "1047820998": "Flight -> FlightTurbo",
+   "1274941165": "Assets/Animations/Temp/HandFrontFlight/R.animR",
+   "3509551167": "Assets/Animations/Temp/LandingCrash 1.animLandingCrash 1",
+   "21679497": "Push_Back_Ground",
+   "1920066317": "FlyStart",
+   "391565859": "Base Layer.Turn_InPlace",
+   "3914673892": "OneShotAdditive.GrabAdd",
+   "2035517397": "Hurt.HitFly",
+   "3176551877": "Air.Flight.Brake",
+   "2031550047": "LoseControl",
+   "3861522979": "OneShotAdditive.CarLift",
+   "1533177906": "Fall",
+   "4095939834": "NulliteDamage_End",
+   "3081909835": "X",
+   "1154081012": "Attack.v2Attack5 -> Attack.Attack1",
+   "4207133327": "HiFi_G1 -> Null",
+   "3241759383": "Attack.Laser_E1",
+   "3830714372": "Air.Flight.Turn180_R",
+   "3556326713": "Attack.Attack3 -> Attack.Null",
+   "857705191": "Attack.DapHug_G1",
+   "3139703368": "Assets/Animations/Temp/HandFrontFlight/D.animD",
+   "3842403894": "Attack.Attack5 -> Attack.Attack1",
+   "212350237": "Attack.v2Attack4 -> Attack.Null",
+   "1792222603": "NulliteDamage_End -> Locomotion",
+   "652770762": "slam1 -> kick4",
+   "4109734283": "Attack.HiFi_G1 -> Attack.Null",
+   "2461490566": "LeanAdditive.Hover -> LeanAdditive.Null",
+   "3707493813": "Flight.Brake",
+   "601784205": "BothArms.CarUnlift -> BothArms.Null",
+   "2145231491": "LeanAdditive.Null -> LeanAdditive.Hover",
+   "898181751": "Attack.Attack4 -> Attack.Attack5",
+   "927028362": "Assets/Animations/Temp/Superhero Flight/Fastmove/Lean/U.animU",
+   "2662483921": "Base Layer.Locomotion -> Base Layer.NulliteState",
+   "3682976029": "LandBoost",
+   "2877897846": "Assets/Animations/Temp/Slide.animSlide",
+   "2073368820": "OneShotAdditive.SmashNPCGround -> OneShotAdditive.Null",
+   "3647442588": "Attack.Attack4",
+   "408907169": "FlyStart -> Brake",
+   "428162846": "HitFly -> Exit",
+   "3358623623": "OneShotAdditive.LaserStart -> OneShotAdditive.Null",
+   "2174459469": "Attack.punch2",
+   "1804017531": "Additive.Null -> Additive.FlightTurbo",
+   "418846498": "Attack.Hurt.Push_Back_Ground -> Exit",
+   "2662283781": "BothArms.Null",
+   "600189109": "Armature_006|AFlying",
+   "756556552": "Base Layer",
+   "1237285385": "Sprint_Stop -> Locomotion",
+   "3000901924": "Attack.Hug_G1",
+   "3976928205": "kick3 -> uppercut2",
+   "2925575690": "Attack.Attack5",
+   "3776929271": "Push_Back_Air -> Exit",
+   "2502666882": "Base Layer.NulliteDamage_End",
+   "1293411866": "Dead",
+   "1698145614": "Attack3 -> Null",
+   "2265019939": "Attack.Laser_E1 -> Attack.Null",
+   "3803871329": "Assets/Animations/Temp/F.animF",
+   "372104388": "Attack5 -> Null",
+   "3524942748": "CarUnlift -> Null",
+   "2159576088": "SecondaryAdditive",
+   "2168795837": "Attack.ChargePunch_End",
+   "76912137": "Assets/Animations/Temp/Superhero_Anim/Hover/L.animL",
+   "139376173": "punch3",
+   "963283898": "Base Layer.Locomotion -> Base Layer.Fall",
+   "2785161148": "HeadLaser_E1",
+   "1810961601": "Assets/Animations/Temp/R.animR",
+   "3645397676": "v2Attack2 -> Null",
+   "1483848727": "GrabAdd -> Null",
+   "1752573931": "Lean",
+   "1706420079": "Assets/Animations/Temp/Superhero Flight/Hover/I.animI",
+   "2576678767": "Dead.Null",
+   "698835166": "punch4 -> Null",
+   "572558708": "CarLift_End",
+   "1411085195": "LandAdd -> Null",
+   "2506568302": "Attack.Attack1 -> Attack.Attack2",
+   "2519344014": "punch4",
+   "2957967844": "GlideWindAdd",
+   "926096303": "Assets/Animations/Fighting/LandAdd.animLandAdd",
+   "2202821196": "OneShotAdditive.GrabAdd -> OneShotAdditive.Null",
+   "0": "",
+   "1270975944": "Attack1 -> Null",
+   "3241709950": "slam1",
+   "547101310": "CrashLand -> Sprint_Stop",
+   "2106698920": "Attack.Attack2 -> Attack.Null",
+   "3090919538": "Attack.kick4 -> Attack.punch5",
+   "768177765": "Assets/Animations/Temp/Superhero_Anim/Unreal Take 3.animUnreal Take 3",
+   "52252931": "Attack5 -> Attack1",
+   "1917628685": "Attack2 -> Null",
+   "584506550": "Assets/Animations/Temp/Superhero Flight/Hover/Lean_L.animLean_L",
+   "2857509670": "v2Attack4 -> Null",
+   "1644021169": "Attack.ChargePunch -> Attack.ChargePunch_End",
+   "211731241": "Attack.uppercut2 -> Attack.Null",
+   "2217606683": "Air",
+   "2681592181": "Attack4 -> Attack5",
+   "3112731442": "Assets/Animations/Temp/Superhero_Anim/Hover/Hover.animHover",
+   "2051339256": "Turn180_R -> Flight",
+   "956101361": "Locomotion -> NulliteState",
+   "4075342236": "v2Attack2 -> v2Attack3",
+   "2276101292": "Null -> Hover",
+   "3873627234": "Additive.Null",
+   "1650094945": "Attack.kick3 -> Attack.uppercut2",
+   "3004350547": "Assets/Animations/Temp/Superhero_Anim/Hover/B.animB",
+   "2622039671": "Fall -> Locomotion",
+   "2535603311": "Base Layer.HeroLand -> Base Layer.Locomotion",
+   "3576720083": "ChargePunch_Loop -> ChargePunch_End",
+   "2008289757": "NulliteState",
+   "1640606046": "SliceSpine_E1 -> Null",
+   "3266667085": "Assets/Animations/Temp/HandFrontFlight/F.animF",
+   "2316355324": "OneShotAdditive.LandAdd -> OneShotAdditive.Null",
+   "818730036": "Attack.Null",
+   "2568108998": "Attack1 -> Attack2",
+   "2751541032": "Attack.uppercut2 -> Attack.slam1",
+   "2359275420": "Attack.punch4 -> Attack.kick3",
+   "4286799908": "Attack.SliceSpine_E1 -> Attack.Null",
+   "510148078": "LeanAdditive.Null -> LeanAdditive.GroundSmash",
+   "279090543": "WallHit -> Hover",
+   "4283261232": "Attack1 -> v2Attack2",
+   "1092662356": "Hover -> Null",
+   "1286837575": "Air.Flight.WallHit -> Air.Hover",
+   "3118290062": "OneShotAdditive.CarryAdd -> OneShotAdditive.Null",
+   "1054635165": "punch5 -> Null",
+   "3933513461": "Air.Flight.WallHit",
+   "2040466547": "Base Layer.HeroLand2 -> Base Layer.Locomotion",
+   "151122284": "Base Layer.CrashLand -> Base Layer.Sprint_Stop",
+   "3852279976": "Additive.Flight -> Additive.Null",
+   "66855493": "Flight.Flight",
+   "530246481": "Attack.v2Attack2 -> Attack.v2Attack3",
+   "939059349": "Mode",
+   "1967086049": "LandAdd",
+   "3330951655": "Assets/Animations/Temp/Lean/F.animF",
+   "2532402187": "BrakeVelocity",
+   "3134709543": "CarryAdd -> Null",
+   "2622095468": "Attack3 -> Attack4",
+   "67006883": "SecondaryAdditive.GlideWindAdd",
+   "2730792796": "OneShotAdditive.CarLift -> OneShotAdditive.Null",
+   "3218361642": "LeanAdditive",
+   "1914514016": "Base Layer.Fall",
+   "2975162880": "Turn_InPlace",
+   "874363574": "Additive.Flight -> Additive.FlightTurbo",
+   "2311625430": "Attack.HiFi_G1",
+   "1562230471": "Turn180",
+   "40661435": "Attack.Hug_G1 -> Attack.Null",
+   "2647737640": "CarLift_Impact -> Null",
+   "4137463515": "Attack.punch3",
+   "694049635": "punch3 -> punch4",
+   "469685896": "Air.Flight.Turn180_R -> Air.Flight.Flight",
+   "380579916": "Assets/Animations/Temp/Superhero Flight/Hover/up and down/U.animU",
+   "3182856132": "Assets/Animations/Temp/Superhero Flight/Hover/up and down/D.animD",
+   "892323130": "RightArm.Null",
+   "524837381": "Attack.ChargePunch_Loop -> Attack.ChargePunch_End",
+   "2790164807": "CarLift_Impact",
+   "281171415": "Air.LandBoost",
+   "497463243": "kick3",
+   "398226123": "LeanAdditive.Null",
+   "800616501": "Attack.Hurt.HitFly",
+   "3508148146": "SliceHead_E1 -> Null",
+   "2787102257": "Assets/Animations/Temp/L.animL",
+   "1095854538": "Flight.Turn180_R",
+   "1603208323": "punch5 -> punch3",
+   "2249249821": "Assets/Animations/Temp/HandFrontFlight/L.animL",
+   "340020701": "CarLift_End -> Null",
+   "4113908231": "BothArms.Lift_NPC_G_Kill",
+   "505740652": "Attack.v2Attack3 -> Attack.v2Attack4",
+   "445714082": "OneShotAdditive.CarLift_Impact",
+   "2655925838": "Attack.SliceHead_E1",
+   "3539949548": "NPC_Smash -> Null",
+   "1667278797": "Dap_G1",
+   "2057504860": "Additive.Null -> Additive.Hover",
+   "2759458543": "CarLift -> Null",
+   "1287519337": "Attack.Hurt.HitFly -> Exit"
+  }
+ },
+ "BasePed": {
+  "name": "BasePed",
+  "tos_count": 251,
+  "tos": {},
+  "layers": [
+   {
+    "binding": 756556552,
+    "default_weight": 0.0,
+    "ik": false,
+    "states": [
+     {
+      "path_id": 1432961145,
+      "name": null,
+      "transitions": 2
+     },
+     {
+      "path_id": 4025395416,
+      "name": null,
+      "transitions": 1
+     },
+     {
+      "path_id": 1994914146,
+      "name": null,
+      "transitions": 1
+     },
+     {
+      "path_id": 31508980,
+      "name": null,
+      "transitions": 1
+     },
+     {
+      "path_id": 3784764207,
+      "name": null,
+      "transitions": 1
+     },
+     {
+      "path_id": 2023733909,
+      "name": null,
+      "transitions": 1
+     },
+     {
+      "path_id": 261655043,
+      "name": null,
+      "transitions": 1
+     },
+     {
+      "path_id": 2366726161,
+      "name": null,
+      "transitions": 1
+     },
+     {
+      "path_id": 529118297,
+      "name": null,
+      "transitions": 1
+     },
+     {
+      "path_id": 2611249224,
+      "name": null,
+      "transitions": 0
+     },
+     {
+      "path_id": 2256594403,
+      "name": null,
+      "transitions": 1
+     },
+     {
+      "path_id": 44945906,
+      "name": null,
+      "transitions": 0
+     },
+     {
+      "path_id": 3593839934,
+      "name": null,
+      "transitions": 1
+     },
+     {
+      "path_id": 488233962,
+      "name": null,
+      "transitions": 1
+     },
+     {
+      "path_id": 3537711397,
+      "name": null,
+      "transitions": 1
+     },
+     {
+      "path_id": 234684494,
+      "name": null,
+      "transitions": 1
+     },
+     {
+      "path_id": 2047880459,
+      "name": null,
+      "transitions": 1
+     },
+     {
+      "path_id": 3810098353,
+      "name": null,
+      "transitions": 1
+     },
+     {
+      "path_id": 848407105,
+      "name": null,
+      "transitions": 1
+     },
+     {
+      "path_id": 1034378577,
+      "name": null,
+      "transitions": 1
+     },
+     {
+      "path_id": 2957564462,
+      "name": null,
+      "transitions": 1
+     }
+    ],
+    "any_state_transitions": 0,
+    "default_state": null
+   },
+   {
+    "binding": 2946429080,
+    "default_weight": 0.0,
+    "ik": false,
+    "states": [
+     {
+      "path_id": 3389946810,
+      "name": null,
+      "transitions": 0
+     }
+    ],
+    "any_state_transitions": 0,
+    "default_state": null
+   },
+   {
+    "binding": 3066271096,
+    "default_weight": 0.0,
+    "ik": false,
+    "states": [
+     {
+      "path_id": 2116317610,
+      "name": null,
+      "transitions": 2
+     },
+     {
+      "path_id": 3140823801,
+      "name": null,
+      "transitions": 1
+     },
+     {
+      "path_id": 3423447663,
+      "name": null,
+      "transitions": 1
+     }
+    ],
+    "any_state_transitions": 0,
+    "default_state": null
+   },
+   {
+    "binding": 3258286535,
+    "default_weight": 1.0,
+    "ik": false,
+    "states": [
+     {
+      "path_id": 3386023223,
+      "name": null,
+      "transitions": 0
+     },
+     {
+      "path_id": 2172666429,
+      "name": null,
+      "transitions": 1
+     },
+     {
+      "path_id": 3842056232,
+      "name": null,
+      "transitions": 1
+     },
+     {
+      "path_id": 2519295074,
+      "name": null,
+      "transitions": 1
+     },
+     {
+      "path_id": 3404333054,
+      "name": null,
+      "transitions": 1
+     },
+     {
+      "path_id": 3901861989,
+      "name": null,
+      "transitions": 1
+     },
+     {
+      "path_id": 2161698844,
+      "name": null,
+      "transitions": 1
+     },
+     {
+      "path_id": 4281898554,
+      "name": null,
+      "transitions": 1
+     },
+     {
+      "path_id": 2939172810,
+      "name": null,
+      "transitions": 1
+     }
+    ],
+    "any_state_transitions": 0,
+    "default_state": null
+   },
+   {
+    "binding": 2071291059,
+    "default_weight": 0.0,
+    "ik": false,
+    "states": [
+     {
+      "path_id": 1639772675,
+      "name": null,
+      "transitions": 0
+     },
+     {
+      "path_id": 777016527,
+      "name": null,
+      "transitions": 0
+     },
+     {
+      "path_id": 146586505,
+      "name": null,
+      "transitions": 1
+     },
+     {
+      "path_id": 3870481061,
+      "name": null,
+      "transitions": 1
+     },
+     {
+      "path_id": 1670968772,
+      "name": null,
+      "transitions": 0
+     },
+     {
+      "path_id": 2284199752,
+      "name": null,
+      "transitions": 0
+     },
+     {
+      "path_id": 3320757827,
+      "name": null,
+      "transitions": 0
+     },
+     {
+      "path_id": 4133838822,
+      "name": null,
+      "transitions": 0
+     },
+     {
+      "path_id": 2941494970,
+      "name": null,
+      "transitions": 0
+     },
+     {
+      "path_id": 1564884027,
+      "name": null,
+      "transitions": 0
+     },
+     {
+      "path_id": 2154348561,
+      "name": null,
+      "transitions": 0
+     },
+     {
+      "path_id": 4040447389,
+      "name": null,
+      "transitions": 1
+     },
+     {
+      "path_id": 2389386173,
+      "name": null,
+      "transitions": 0
+     },
+     {
+      "path_id": 993500042,
+      "name": null,
+      "transitions": 1
+     },
+     {
+      "path_id": 1377180374,
+      "name": null,
+      "transitions": 1
+     },
+     {
+      "path_id": 3753429890,
+      "name": null,
+      "transitions": 1
+     },
+     {
+      "path_id": 2740367433,
+      "name": null,
+      "transitions": 0
+     },
+     {
+      "path_id": 997557996,
+      "name": null,
+      "transitions": 0
+     },
+     {
+      "path_id": 3011152694,
+      "name": null,
+      "transitions": 0
+     },
+     {
+      "path_id": 3612058865,
+      "name": null,
+      "transitions": 0
+     },
+     {
+      "path_id": 728406859,
+      "name": null,
+      "transitions": 0
+     },
+     {
+      "path_id": 1627084882,
+      "name": null,
+      "transitions": 0
+     },
+     {
+      "path_id": 1963769549,
+      "name": null,
+      "transitions": 0
+     },
+     {
+      "path_id": 2941207586,
+      "name": null,
+      "transitions": 0
+     },
+     {
+      "path_id": 2590534017,
+      "name": null,
+      "transitions": 0
+     },
+     {
+      "path_id": 919045855,
+      "name": null,
+      "transitions": 0
+     },
+     {
+      "path_id": 3283338030,
+      "name": null,
+      "transitions": 1
+     },
+     {
+      "path_id": 2384041965,
+      "name": null,
+      "transitions": 0
+     }
+    ],
+    "any_state_transitions": 0,
+    "default_state": null
+   },
+   {
+    "binding": 525181279,
+    "default_weight": 0.0,
+    "ik": false,
+    "states": [
+     {
+      "path_id": 3873627234,
+      "name": null,
+      "transitions": 0
+     },
+     {
+      "path_id": 894994923,
+      "name": null,
+      "transitions": 1
+     }
+    ],
+    "any_state_transitions": 0,
+    "default_state": null
+   },
+   {
+    "binding": 3331536224,
+    "default_weight": 0.0,
+    "ik": false,
+    "states": [
+     {
+      "path_id": 2442924896,
+      "name": null,
+      "transitions": 0
+     }
+    ],
+    "any_state_transitions": 0,
+    "default_state": null
+   }
+  ],
+  "clips_refs": [
+   {
+    "path_id": null,
+    "name": null
+   },
+   {
+    "path_id": null,
+    "name": null
+   },
+   {
+    "path_id": null,
+    "name": null
+   },
+   {
+    "path_id": null,
+    "name": null
+   },
+   {
+    "path_id": null,
+    "name": null
+   },
+   {
+    "path_id": null,
+    "name": null
+   },
+   {
+    "path_id": null,
+    "name": null
+   },
+   {
+    "path_id": null,
+    "name": null
+   },
+   {
+    "path_id": null,
+    "name": null
+   },
+   {
+    "path_id": null,
+    "name": null
+   },
+   {
+    "path_id": null,
+    "name": null
+   },
+   {
+    "path_id": null,
+    "name": null
+   },
+   {
+    "path_id": null,
+    "name": null
+   },
+   {
+    "path_id": null,
+    "name": null
+   },
+   {
+    "path_id": null,
+    "name": null
+   },
+   {
+    "path_id": null,
+    "name": null
+   },
+   {
+    "path_id": null,
+    "name": null
+   },
+   {
+    "path_id": null,
+    "name": null
+   },
+   {
+    "path_id": null,
+    "name": null
+   },
+   {
+    "path_id": null,
+    "name": null
+   },
+   {
+    "path_id": null,
+    "name": null
+   },
+   {
+    "path_id": null,
+    "name": null
+   },
+   {
+    "path_id": null,
+    "name": null
+   },
+   {
+    "path_id": null,
+    "name": null
+   },
+   {
+    "path_id": null,
+    "name": null
+   },
+   {
+    "path_id": null,
+    "name": null
+   },
+   {
+    "path_id": null,
+    "name": null
+   },
+   {
+    "path_id": null,
+    "name": null
+   },
+   {
+    "path_id": null,
+    "name": null
+   },
+   {
+    "path_id": null,
+    "name": null
+   },
+   {
+    "path_id": null,
+    "name": null
+   },
+   {
+    "path_id": null,
+    "name": null
+   },
+   {
+    "path_id": null,
+    "name": null
+   },
+   {
+    "path_id": null,
+    "name": null
+   },
+   {
+    "path_id": null,
+    "name": null
+   },
+   {
+    "path_id": null,
+    "name": null
+   },
+   {
+    "path_id": null,
+    "name": null
+   },
+   {
+    "path_id": null,
+    "name": null
+   },
+   {
+    "path_id": null,
+    "name": null
+   },
+   {
+    "path_id": null,
+    "name": null
+   },
+   {
+    "path_id": null,
+    "name": null
+   },
+   {
+    "path_id": null,
+    "name": null
+   },
+   {
+    "path_id": null,
+    "name": null
+   },
+   {
+    "path_id": null,
+    "name": null
+   },
+   {
+    "path_id": null,
+    "name": null
+   },
+   {
+    "path_id": null,
+    "name": null
+   },
+   {
+    "path_id": null,
+    "name": null
+   },
+   {
+    "path_id": null,
+    "name": null
+   },
+   {
+    "path_id": null,
+    "name": null
+   },
+   {
+    "path_id": null,
+    "name": null
+   },
+   {
+    "path_id": null,
+    "name": null
+   },
+   {
+    "path_id": null,
+    "name": null
+   },
+   {
+    "path_id": null,
+    "name": null
+   },
+   {
+    "path_id": null,
+    "name": null
+   },
+   {
+    "path_id": null,
+    "name": null
+   },
+   {
+    "path_id": null,
+    "name": null
+   },
+   {
+    "path_id": null,
+    "name": null
+   },
+   {
+    "path_id": null,
+    "name": null
+   },
+   {
+    "path_id": null,
+    "name": null
+   },
+   {
+    "path_id": null,
+    "name": null
+   },
+   {
+    "path_id": null,
+    "name": null
+   },
+   {
+    "path_id": null,
+    "name": null
+   },
+   {
+    "path_id": null,
+    "name": null
+   }
+  ],
+  "state_machine_count": 7,
+  "full_tos": {
+   "262303036": "Override.Vehicle.SportBoat",
+   "2941494970": "Override.NPC_Smash",
+   "2513769142": "NPC_Smash",
+   "2154348561": "Override.NPC_Smash_o",
+   "2384041965": "Quest.Stuck",
+   "2422791187": "WalkMode",
+   "536538149": "LegsGone_Back -> LegsGone_Back_Loop",
+   "44945906": "Reaction.ScaredShit_2",
+   "777016527": "Override.Lift_NPC_E_Loop",
+   "3251386986": "Override.Lift_NPC_G -> Override.Lift_NPC_G_Loop",
+   "1627084882": "Vehicle.Jetski",
+   "3810098353": "Run.RunPanic_Var2",
+   "1606780279": "Cheer1 -> Exit",
+   "1242245417": "Override.Lift_NPC_E -> Override.Lift_NPC_E_Loop",
+   "3623180207": "Shoot -> Null",
+   "2736896822": "Base Layer.Reaction.Boo3",
+   "1656961481": "LegsGone_Back_Loop -> Exit",
+   "2069742760": "Base Layer.Run.LegsGone_Back_Loop",
+   "2071291059": "Override",
+   "1623701963": "Override.Quest.StruggleSwim",
+   "2427679272": "Laser_E1",
+   "3703211041": "Base Layer.Run.RunPanic_Var1 -> Exit",
+   "1903268213": "Cheer3",
+   "181111621": "Null -> WalkCarry",
+   "4042045821": "Base Layer.Idle -> Exit",
+   "3846306586": "AimOffset",
+   "3320757827": "Override.Lift_NPC_G_Kill",
+   "2803422656": "Base Layer.Run.LegsGone_Back_Loop -> Exit",
+   "3722977255": "HiFi_G1",
+   "2196564326": "Override.Dap_G1 -> Override.Null",
+   "1864353861": "Additive.Shoot -> Additive.Null",
+   "1377180374": "Override.DapHug_G1",
+   "3257257644": "Bump.Bump_S_Left -> Bump.Null",
+   "1041383361": "SliceHead_E1",
+   "2761591752": "HoldLayer.WalkCarry -> HoldLayer.Null",
+   "282268362": "Lift_NPC_G_Loop",
+   "993500042": "Override.HiFi_G1",
+   "3386023223": "Bump.Null",
+   "259567563": "Lift_NPC_G -> Lift_NPC_G_Loop",
+   "1333262085": "Idle -> Walk",
+   "1963769549": "Vehicle.SpeedBoat",
+   "1202429119": "Throw -> Exit",
+   "847294823": "Bump_H_Right -> Null",
+   "2208449434": "StruggleSwim",
+   "1034378577": "Run.LegsGone_Back_Loop",
+   "1418808492": "Bump.Bump_S_Back -> Bump.Null",
+   "1115112759": "RunMode",
+   "765711723": "Walk",
+   "2957564462": "Walk.Walk",
+   "2172666429": "Bump.Bump_S_Left",
+   "919045855": "Quest.Drown",
+   "2674770271": "RunPanic_Var2 -> Exit",
+   "2355733979": "Bump_H_Front -> Null",
+   "1407484435": "Bump_H_Back -> Null",
+   "1314847430": "Jetski",
+   "850612210": "WalkTo",
+   "2978337722": "Shoot",
+   "1323005913": "Override.Quest.StandF",
+   "2675961945": "Cheer1",
+   "3537711397": "Reaction.LegsGone_Back",
+   "2673632363": "Bump_H_Left -> Null",
+   "3140823801": "HoldLayer.WalkCarry",
+   "4003501554": "Override.Quest.Stuck",
+   "1214221598": "Base Layer.Reaction.Cheer3",
+   "3707477270": "Dap_G1 -> Null",
+   "1451132096": "Override.Quest.Drown",
+   "597184240": "Drown",
+   "1822491237": "Base Layer.Reaction.Boo1 -> Exit",
+   "4207133327": "HiFi_G1 -> Null",
+   "2105523844": "GravityWeight",
+   "2256594403": "Reaction.Stumble_2",
+   "3011152694": "Override.SliceHead_E1",
+   "1040110165": "ScaredShit_2",
+   "2023733909": "Reaction.Cheer2",
+   "3404333054": "Bump.Bump_H_Right",
+   "330520570": "Bump.Bump_H_Front -> Bump.Null",
+   "2442924896": "BlowProtect.BlowBlock",
+   "3072637185": "RunPanic_Var2",
+   "1754312410": "DapHug_G1",
+   "2366726161": "Reaction.Photo",
+   "3995314667": "Boo3 -> Exit",
+   "2820049110": "Bump_S_Right -> Null",
+   "3258286535": "Bump",
+   "2946429080": "Upper",
+   "1230082303": "Bump_H_Right",
+   "2247709553": "Null",
+   "4040447389": "Override.Hug_G1",
+   "2205906546": "Bump_H_Left",
+   "1094075881": "Base Layer.Reaction.Stumble_1",
+   "234684494": "Reaction.LegsGone_Front",
+   "1994914146": "Reaction.Boo2",
+   "389950051": "Bump.Bump_S_Right -> Bump.Null",
+   "2387766835": "Throw",
+   "2441761117": "Base Layer.Reaction.ScaredShit_2",
+   "774760635": "RunPanic_Var1",
+   "2695410282": "Override.HiFi_G1 -> Override.Null",
+   "525181279": "Additive",
+   "1613670567": "Assets/Animations/Pedestrians/Rifle/Aim_U.animAim_U",
+   "2519295074": "Bump.Bump_S_Back",
+   "707192211": "Photo -> Exit",
+   "1988742063": "LayerMode",
+   "2611249224": "Reaction.ScaredShit_1",
+   "19951894": "Lift_NPC_E",
+   "4013822010": "Lift_NPC_G",
+   "1899212273": "Cheer3 -> Exit",
+   "3932849194": "Bump_S_Left",
+   "3857492299": "Base Layer.Reaction.Stumble_1 -> Exit",
+   "1590425262": "WalkHold -> Null",
+   "3765023973": "Boo1",
+   "3067503594": "Bump_S_Left -> Null",
+   "2161698844": "Bump.Bump_H_Front",
+   "1428962976": "Base Layer.Reaction.Boo2 -> Exit",
+   "1239179278": "Base Layer.Reaction.Throw -> Exit",
+   "774628082": "HoldLayer.Null -> HoldLayer.WalkHold",
+   "756556552": "Base Layer",
+   "2182202057": "Base Layer.Run.RunPanic_Var2",
+   "1275869650": "Hug_G1",
+   "2073063050": "Bump.Bump_H_Left -> Bump.Null",
+   "4281898554": "Bump.Bump_H_Back",
+   "3445315863": "Base Layer.Reaction.Cheer3 -> Exit",
+   "2081823275": "Idle",
+   "1723420457": "Bump_S_Front",
+   "3845634276": "Base Layer.Run.RunPanic_Var2 -> Exit",
+   "2785161148": "HeadLaser_E1",
+   "2799762842": "RunPanic_Var1 -> Exit",
+   "3066271096": "HoldLayer",
+   "3559295904": "Base Layer.Reaction.Boo2",
+   "2790386738": "Base Layer.Reaction.Cheer1",
+   "1676722332": "Scared",
+   "4257456757": "Bump_S_Back",
+   "2284199752": "Override.Lift_NPC_E_Kill",
+   "261655043": "Reaction.Cheer3",
+   "3753429890": "Override.Dap_G1",
+   "0": "",
+   "1752670655": "StandF",
+   "2660738530": "LegsGone_Back_Loop",
+   "1566558463": "DapHug_G1 -> Null",
+   "1716042162": "Cheer2 -> Exit",
+   "4144682453": "Override.Vehicle.Jetski",
+   "3064289613": "Lift_NPC_G_Kill",
+   "3423447663": "HoldLayer.WalkHold",
+   "896131912": "HoldLayer.Null -> HoldLayer.WalkCarry",
+   "3842056232": "Bump.Bump_S_Front",
+   "2590534017": "Quest.StruggleSwim",
+   "3870481061": "Override.Lift_NPC_G",
+   "1564884027": "Override.RagdollFall",
+   "1308604968": "LegsGone_Front -> LegsGone_Front_Loop",
+   "2496811053": "Bump_H_Back",
+   "1627673468": "Idle -> Run",
+   "31508980": "Reaction.Boo3",
+   "3235217773": "Boo1 -> Exit",
+   "1113008867": "Base Layer.Reaction.Boo3 -> Exit",
+   "2786877497": "Stumble_2",
+   "464160449": "Base Layer.Reaction.Scared -> Exit",
+   "2588955757": "LegsGone_Back",
+   "894994923": "Additive.Shoot",
+   "728406859": "Override.HeadLaser_E1",
+   "1432961145": "Base Layer.Idle",
+   "56657693": "Bump_H_Front",
+   "2751317968": "Base Layer.Reaction.Throw",
+   "108437987": "Cheer2",
+   "3386552431": "Base Layer.Reaction.LegsGone_Front",
+   "2767684591": "ScaredShit_1",
+   "3314162238": "Bump.Bump_H_Right -> Bump.Null",
+   "1974617225": "LegsGone_Front",
+   "3901861989": "Bump.Bump_H_Left",
+   "2740367433": "Override.Laser_E1",
+   "3873627234": "Additive.Null",
+   "2047880459": "Run.RunPanic_Var1",
+   "2843429524": "Base Layer.Walk.Walk -> Exit",
+   "3046844355": "SpeedBoat",
+   "1649606143": "State",
+   "2036393311": "Boo2",
+   "1119352051": "Stumble_2 -> Exit",
+   "1304435141": "Base Layer.Walk.Walk",
+   "4197499908": "Hug_G1 -> Null",
+   "2002244032": "Override.Quest.StandF -> Exit",
+   "2659700680": "Override.DapHug_G1 -> Override.Null",
+   "3784764207": "Reaction.Cheer1",
+   "3576778989": "Lift_NPC_Grab",
+   "848407105": "Run.LegsGone_Front_Loop",
+   "609294626": "Base Layer.Reaction.Photo -> Exit",
+   "2116317610": "HoldLayer.Null",
+   "385850474": "Bump_S_Front -> Null",
+   "3593839934": "Reaction.Throw",
+   "1432110630": "Override.Hug_G1 -> Override.Null",
+   "1195367439": "WalkCarry -> Null",
+   "4133838822": "Override.Lift_NPC_Grab",
+   "2939172810": "Bump.Bump_S_Right",
+   "1562096577": "Lift_NPC_E_Loop",
+   "4218288198": "Lift_NPC_E_Kill",
+   "3581324060": "Photo",
+   "2941207586": "Vehicle.SportBoat",
+   "1616541839": "LegsGone_Front_Loop",
+   "2389386173": "Override.WalkTo",
+   "4183342504": "Boo2 -> Exit",
+   "3331536224": "BlowProtect",
+   "409507519": "WalkHold",
+   "488233962": "Reaction.Scared",
+   "1058353539": "Stumble_1",
+   "1709609822": "Assets/Animations/Pedestrians/Rifle/Aim_D.animAim_D",
+   "960836180": "Null -> WalkHold",
+   "1026727185": "WalkCarry",
+   "2054063506": "Bump_S_Back -> Null",
+   "2485627100": "Base Layer.Reaction.LegsGone_Back",
+   "747133131": "Bump_S_Right",
+   "3771843086": "NPC_Smash_o",
+   "3108703600": "LegsGone_Front_Loop -> Exit",
+   "142803175": "Base Layer.Reaction.ScaredShit_1",
+   "1876483372": "SportBoat",
+   "3978620042": "Bump.Bump_H_Back -> Bump.Null",
+   "1294981658": "Base Layer.Reaction.Boo1",
+   "3612058865": "Override.HeadSmash_E1",
+   "2114503829": "BlowBlock",
+   "1738285764": "Assets/Animations/Pedestrians/Rifle/Aim_N.animAim_N",
+   "1062780296": "Base Layer.Reaction.Cheer2",
+   "3588331475": "Override.Vehicle.SpeedBoat",
+   "741564982": "AssultRifle",
+   "2415151398": "HoldLayer.WalkHold -> HoldLayer.Null",
+   "4025395416": "Reaction.Boo1",
+   "241685961": "Boo3",
+   "3628012627": "Base Layer.Reaction.Stumble_2",
+   "2289989708": "Lift_NPC_E -> Lift_NPC_E_Loop",
+   "529118297": "Reaction.Stumble_1",
+   "1327354524": "Base Layer.Reaction.LegsGone_Back -> Base Layer.Run.LegsGone_Back_Loop",
+   "2067449910": "Stumble_1 -> Exit",
+   "3238487975": "Bump.Bump_S_Front -> Bump.Null",
+   "4139129440": "Base Layer.Run.LegsGone_Front_Loop",
+   "1639772675": "Override.Null",
+   "1524554999": "Base Layer.Reaction.Scared",
+   "3697382798": "Base Layer.Reaction.Stumble_2 -> Exit",
+   "1670968772": "Override.Lift_NPC_G_Loop",
+   "404851175": "SliceSpine_E1",
+   "454595443": "Base Layer.Run.RunPanic_Var1",
+   "2605080514": "Stuck",
+   "1040137764": "RagdollFall",
+   "2308916658": "StandF -> Exit",
+   "2814538279": "Scared -> Exit",
+   "3283338030": "Quest.StandF",
+   "173228140": "Walk -> Exit",
+   "3389946810": "Upper.AssultRifle",
+   "3676004840": "Base Layer.Reaction.LegsGone_Front -> Base Layer.Run.LegsGone_Front_Loop",
+   "1570858401": "Reaction",
+   "3659550036": "Base Layer.Reaction.Cheer2 -> Exit",
+   "3226627640": "Base Layer.Run.LegsGone_Front_Loop -> Exit",
+   "146586505": "Override.Lift_NPC_E",
+   "1667278797": "Dap_G1",
+   "997557996": "Override.SliceSpine_E1",
+   "3819794833": "Base Layer.Reaction.Cheer1 -> Exit",
+   "4174971647": "Base Layer.Reaction.Photo",
+   "1512247302": "HeadSmash_E1"
+  }
+ }
+}

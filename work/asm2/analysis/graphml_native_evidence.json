@@ -1,0 +1,37 @@
+{
+ "_provenance": "scripts/graphml_native_evidence.py 2026-12-25 \u2014 strings of assets/guest/libtasm2.so (v1.2.8d APK, dlvr.sh build); native-side confirmation that the engine loads compiled .graphml behavior graphs by these filenames",
+ "lib": "assets/guest/libtasm2.so",
+ "graph_names": [
+  "Enemy_Automat_Controller_For_Defeat_Enemy_Template.graphml",
+  "Enemy_Boss_ElectricMan2_ChooseSkill.graphml",
+  "Enemy_Boss_Giant_ChooseSkill.graphml",
+  "Enemy_Boss_Goblin_ChooseSkill.graphml",
+  "Enemy_Boss_HammerHead_ChooseSkill.graphml",
+  "Enemy_Boss_Karlven_ChooseSkill.graphml",
+  "Enemy_Boss_Rhino_ChooseSkill.graphml",
+  "Enemy_Boss_Templet_AI_Control.graphml",
+  "Enemy_Boss_Templet_Active_SubAS.graphml",
+  "Enemy_Boss_Venom_ChooseSkill.graphml",
+  "Enemy_Controller_For_Defeat_Enemy_template.graphml",
+  "Enemy_Controller_For_Steal_Car_template.graphml",
+  "Enemy_Move_By_WayPoint.graphml",
+  "Enemy_RandMission_GangWar.graphml",
+  "Enemy_Rushed_To_MC.graphml",
+  "Enemy_SpecialHurt_State.graphml",
+  "FirstAidWoman_Script.graphml",
+  "GangWarFight.graphml",
+  "HelpFightWoman_Script.graphml",
+  "Lighting.graphml",
+  "Lighting_ChaseElectric.graphml",
+  "Obj_FacetoMC.graphml",
+  "WorldCollection_Script.graphml",
+  "goblinring.graphml"
+ ],
+ "count": 24,
+ "clip_name_overlaps": [],
+ "notes": [
+  "Boss graphs present: Enemy_Boss_{ElectricMan2,Giant,Goblin,HammerHead,Karlven,Rhino,Venom}_ChooseSkill + Enemy_Boss_Templet_AI_Control \u2014 matches the include-tree roots documented in GRAPHML.md \u00a75.",
+  "No behavior CLASS names exist in lib strings (main libamr64game.so also checked, 0 hits) \u2014 the class-id registry is data-driven; corpus co-occurrence naming remains the only naming source (data-derived).",
+  "OBB (main_12032.obb) stores 854 XOR-0xCD '.graphml' name hits but their blobs are encrypted (unknown scheme) \u2014 recovery open item; source graphs for a corpus re-run are not currently available in the sandbox."
+ ]
+}

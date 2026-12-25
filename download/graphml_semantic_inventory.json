@@ -1,0 +1,9550 @@
+{
+ "_provenance": "scripts/graphml_semantics.py 2026-12-24 \u2014 structured parse of all compiled .graphml behavior graphs (P1-2). Node model: action nodes [0,1,2,class_id,instance_id,...pins(-1=unconnected)...,f32,edges]; event/state name nodes [1|3,0,0]. class_id names are EMPIRICAL (co-occurrence with node name stems), not from a native class table.",
+ "coverage": {
+  "files": 427,
+  "parsed_ok": 400
+ },
+ "unique_event_names": 2884,
+ "per_graph_ir_dir": "port_data/graphml_graph_ir/",
+ "class_id_histogram": [
+  [
+   15,
+   7608
+  ],
+  [
+   370,
+   130
+  ],
+  [
+   193,
+   71
+  ],
+  [
+   190,
+   37
+  ],
+  [
+   371,
+   32
+  ],
+  [
+   38,
+   25
+  ],
+  [
+   395,
+   25
+  ],
+  [
+   247,
+   23
+  ],
+  [
+   412,
+   17
+  ],
+  [
+   16,
+   14
+  ],
+  [
+   413,
+   13
+  ],
+  [
+   192,
+   13
+  ],
+  [
+   37,
+   7
+  ],
+  [
+   46,
+   6
+  ],
+  [
+   467,
+   5
+  ],
+  [
+   318,
+   5
+  ],
+  [
+   364,
+   5
+  ],
+  [
+   429,
+   5
+  ],
+  [
+   415,
+   4
+  ],
+  [
+   319,
+   4
+  ],
+  [
+   200,
+   4
+  ],
+  [
+   152,
+   3
+  ],
+  [
+   117,
+   3
+  ],
+  [
+   270,
+   3
+  ],
+  [
+   227,
+   2
+  ],
+  [
+   98,
+   2
+  ],
+  [
+   118,
+   2
+  ],
+  [
+   414,
+   2
+  ],
+  [
+   206,
+   2
+  ],
+  [
+   182,
+   1
+  ],
+  [
+   485,
+   1
+  ],
+  [
+   399,
+   1
+  ],
+  [
+   42,
+   1
+  ],
+  [
+   326,
+   1
+  ],
+  [
+   321,
+   1
+  ],
+  [
+   322,
+   1
+  ],
+  [
+   323,
+   1
+  ],
+  [
+   324,
+   1
+  ],
+  [
+   157,
+   1
+  ],
+  [
+   155,
+   1
+  ]
+ ],
+ "class_id_name_candidates": {
+  "15": [
+   [
+    "unnamed",
+    7029
+   ],
+   [
+    "End",
+    74
+   ],
+   [
+    "Begin",
+    29
+   ]
+  ],
+  "370": [
+   [
+    "unnamed",
+    130
+   ]
+  ],
+  "193": [
+   [
+    "unnamed",
+    53
+   ],
+   [
+    "screem_black",
+    9
+   ],
+   [
+    "screem_white",
+    9
+   ]
+  ],
+  "190": [
+   [
+    "unnamed",
+    37
+   ]
+  ],
+  "371": [
+   [
+    "unnamed",
+    32
+   ]
+  ],
+  "38": [
+   [
+    "unnamed",
+    18
+   ],
+   [
+    "",
+    1
+   ],
+   [
+    "WaitAttackEnd",
+    1
+   ]
+  ],
+  "395": [
+   [
+    "unnamed",
+    25
+   ]
+  ],
+  "247": [
+   [
+    "unnamed",
+    18
+   ],
+   [
+    "Idle_to_disarm",
+    4
+   ],
+   [
+    "Disarm_to_idle",
+    1
+   ]
+  ],
+  "412": [
+   [
+    "MoveToTargetPos",
+    17
+   ]
+  ],
+  "16": [
+   [
+    "FakeAttack",
+    6
+   ],
+   [
+    "unnamed",
+    5
+   ],
+   [
+    "Running_Secondary_Automat",
+    2
+   ]
+  ],
+  "413": [
+   [
+    "unnamed",
+    13
+   ]
+  ],
+  "192": [
+   [
+    "unnamed",
+    13
+   ]
+  ],
+  "37": [
+   [
+    "point",
+    4
+   ],
+   [
+    "CrossOverDockPoint",
+    1
+   ],
+   [
+    "ReadyLaunch",
+    1
+   ]
+  ],
+  "46": [
+   [
+    "unnamed",
+    6
+   ]
+  ],
+  "467": [
+   [
+    "unnamed",
+    5
+   ]
+  ],
+  "318": [
+   [
+    "unnamed",
+    5
+   ]
+  ],
+  "364": [
+   [
+    "unnamed",
+    5
+   ]
+  ],
+  "429": [
+   [
+    "unnamed",
+    5
+   ]
+  ],
+  "415": [
+   [
+    "unnamed",
+    4
+   ]
+  ],
+  "319": [
+   [
+    "unnamed",
+    4
+   ]
+  ],
+  "200": [
+   [
+    "unnamed",
+    4
+   ]
+  ],
+  "152": [
+   [
+    "Run",
+    2
+   ],
+   [
+    "unnamed",
+    1
+   ]
+  ],
+  "117": [
+   [
+    "OnWallChangeSide",
+    1
+   ],
+   [
+    "WallRunToRoof",
+    1
+   ],
+   [
+    "RunOutOfWall",
+    1
+   ]
+  ],
+  "270": [
+   [
+    "unnamed",
+    3
+   ]
+  ],
+  "227": [
+   [
+    "Running_Secondary_Automat",
+    1
+   ],
+   [
+    "_Running_Secondary_Automat",
+    1
+   ]
+  ],
+  "98": [
+   [
+    "MoveToTargetMC",
+    1
+   ],
+   [
+    "MoveToTreasureBox",
+    1
+   ]
+  ],
+  "118": [
+   [
+    "Start",
+    1
+   ],
+   [
+    "unnamed",
+    1
+   ]
+  ],
+  "414": [
+   [
+    "unnamed",
+    2
+   ]
+  ],
+  "206": [
+   [
+    "unnamed",
+    2
+   ]
+  ],
+  "182": [
+   [
+    "Running_Secondary_Automat",
+    1
+   ]
+  ],
+  "485": [
+   [
+    "ChangeSkinColor",
+    1
+   ]
+  ],
+  "399": [
+   [
+    "MoveToTargetPos",
+    1
+   ]
+  ],
+  "42": [
+   [
+    "unnamed",
+    1
+   ]
+  ],
+  "326": [
+   [
+    "unnamed",
+    1
+   ]
+  ],
+  "321": [
+   [
+    "unnamed",
+    1
+   ]
+  ],
+  "322": [
+   [
+    "unnamed",
+    1
+   ]
+  ],
+  "323": [
+   [
+    "unnamed",
+    1
+   ]
+  ],
+  "324": [
+   [
+    "unnamed",
+    1
+   ]
+  ],
+  "157": [
+   [
+    "Running_Secondary_Automat",
+    1
+   ]
+  ],
+  "155": [
+   [
+    "Running_Secondary_Automat",
+    1
+   ]
+  ],
+  "246": [
+   [
+    "unnamed",
+    1
+   ]
+  ],
+  "468": [
+   [
+    "unnamed",
+    1
+   ]
+  ],
+  "217": [
+   [
+    "unnamed",
+    1
+   ]
+  ],
+  "216": [
+   [
+    "unnamed",
+    1
+   ]
+  ],
+  "402": [
+   [
+    "unnamed",
+    1
+   ]
+  ],
+  "124": [
+   [
+    "RunStunt",
+    1
+   ]
+  ],
+  "231": [
+   [
+    "unnamed",
+    1
+   ]
+  ],
+  "481": [
+   [
+    "unnamed",
+    1
+   ]
+  ],
+  "229": [
+   [
+    "unnamed",
+    1
+   ]
+  ],
+  "404": [
+   [
+    "unnamed",
+    1
+   ]
+  ],
+  "435": [
+   [
+    "unnamed",
+    1
+   ]
+  ],
+  "424": [
+   [
+    "checktimebeforerespawn",
+    1
+   ]
+  ],
+  "422": [
+   [
+    "checktimeeveryround",
+    1
+   ]
+  ],
+  "420": [
+   [
+    "unnamed",
+    1
+   ]
+  ],
+  "201": [
+   [
+    "unnamed",
+    1
+   ]
+  ],
+  "237": [
+   [
+    "unnamed",
+    1
+   ]
+  ],
+  "202": [
+   [
+    "unnamed",
+    1
+   ]
+  ],
+  "203": [
+   [
+    "unnamed",
+    1
+   ]
+  ],
+  "134": [
+   [
+    "unnamed",
+    1
+   ]
+  ],
+  "263": [
+   [
+    "unnamed",
+    1
+   ]
+  ]
+ },
+ "event_name_top": [
+  [
+   "mission_waypoint_blue",
+   155
+  ],
+  [
+   "unnamed3",
+   100
+  ],
+  [
+   "unnamed5",
+   92
+  ],
+  [
+   "QuestBoby",
+   78
+  ],
+  [
+   "unnamed2",
+   76
+  ],
+  [
+   "unnamed0",
+   76
+  ],
+  [
+   "unnamed1",
+   74
+  ],
+  [
+   "unnamed7",
+   70
+  ],
+  [
+   "unnamed4",
+   67
+  ],
+  [
+   "idle",
+   66
+  ],
+  [
+   "idle_loop",
+   62
+  ],
+  [
+   "mission_waypoint_short",
+   58
+  ],
+  [
+   "back:hangpoint",
+   52
+  ],
+  [
+   "unnamed6",
+   49
+  ],
+  [
+   "bottom:bottom_npc",
+   48
+  ],
+  [
+   "unnamed8",
+   47
+  ],
+  [
+   "QuestBody",
+   43
+  ],
+  [
+   "unnamed9",
+   40
+  ],
+  [
+   "WhiteSilhouette001",
+   36
+  ],
+  [
+   "unnamed17",
+   34
+  ],
+  [
+   "unnamed13",
+   34
+  ],
+  [
+   "unnamed15",
+   32
+  ],
+  [
+   "unnamed18",
+   29
+  ],
+  [
+   "unnamed16",
+   28
+  ],
+  [
+   "enemy_all_gas_01_d.tga",
+   28
+  ],
+  [
+   "unnamed12",
+   27
+  ],
+  [
+   "unnamed11",
+   26
+  ],
+  [
+   "unnamed24",
+   26
+  ],
+  [
+   "outro",
+   26
+  ],
+  [
+   "unnamed19",
+   25
+  ]
+ ],
+ "param_event_top": [
+  [
+   "ev_sfx_phone_ring_lp",
+   10
+  ],
+  [
+   "ev_sfx_chopper_loop",
+   3
+  ],
+  [
+   "ev_sfx_explosion_generic",
+   2
+  ],
+  [
+   "ev_sfx_explosion_echo_generic",
+   2
+  ],
+  [
+   "ev_sfx_collectable_loop",
+   2
+  ],
+  [
+   "ev_sfx_venom_trap_loop",
+   1
+  ],
+  [
+   "ev_sfx_npc_machinegun_core_loop",
+   1
+  ],
+  [
+   "ev_sfx_npc_machinegun_echo_loop",
+   1
+  ],
+  [
+   "ev_sfx_goblin_gate_emitter_loop",
+   1
+  ],
+  [
+   "ev_sfx_gate_fire_emitter_loop",
+   1
+  ],
+  [
+   "ev_sfx_drone_race_idle_loop",
+   1
+  ],
+  [
+   "ev_sfx_drone_race_loop",
+   1
+  ],
+  [
+   "ev_sfx_idle_flying_bot",
+   1
+  ],
+  [
+   "ev_sfx_chopper_slow_motion_loop",
+   1
+  ],
+  [
+   "ev_sfx_chopper_alarm_rise_tension",
+   1
+  ],
+  [
+   "ev_sfx_low_hp_loop",
+   1
+  ]
+ ],
+ "edges_total_heuristic": 0,
+ "graphs": [
+  {
+   "file": "AleksePlan.graphml",
+   "bytes": 893,
+   "header": [
+    9,
+    1,
+    0,
+    0
+   ],
+   "nodes": 16,
+   "actions": 8,
+   "events": 7,
+   "class_hist": {
+    "413": 2,
+    "15": 4,
+    "412": 2
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "Alexsei_Boss.graphml",
+   "bytes": 1500,
+   "header": [
+    14,
+    1,
+    0,
+    0
+   ],
+   "nodes": 23,
+   "actions": 4,
+   "events": 12,
+   "class_hist": {
+    "15": 4
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "AlwaysFaceTo.graphml",
+   "bytes": 104,
+   "header": [
+    1,
+    1,
+    0,
+    0
+   ],
+   "nodes": 1,
+   "actions": 0,
+   "events": 1,
+   "class_hist": {},
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "AutoGraphNpc_Script.graphml",
+   "bytes": 372,
+   "header": [
+    4,
+    1,
+    0,
+    0
+   ],
+   "nodes": 4,
+   "actions": 1,
+   "events": 2,
+   "class_hist": {
+    "15": 1
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "AutomatTest.graphml",
+   "bytes": 157,
+   "header": [
+    2,
+    1,
+    0,
+    0
+   ],
+   "nodes": 2,
+   "actions": 1,
+   "events": 0,
+   "class_hist": {
+    "15": 1
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "BirdsAroundCity.graphml",
+   "bytes": 157,
+   "header": [
+    2,
+    1,
+    0,
+    0
+   ],
+   "nodes": 1,
+   "actions": 1,
+   "events": 0,
+   "class_hist": {
+    "15": 1
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "BlackCat_FaceAndMove.graphml",
+   "bytes": 636,
+   "header": [
+    7,
+    1,
+    0,
+    0
+   ],
+   "nodes": 9,
+   "actions": 6,
+   "events": 3,
+   "class_hist": {
+    "15": 3,
+    "415": 1,
+    "413": 1,
+    "412": 1
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "Bomb.graphml",
+   "bytes": 2641,
+   "header": [
+    28,
+    1,
+    0,
+    0
+   ],
+   "nodes": 34,
+   "actions": 20,
+   "events": 12,
+   "class_hist": {
+    "15": 19,
+    "247": 1
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "BossChaseVehicle.graphml",
+   "bytes": 521,
+   "header": [
+    6,
+    1,
+    0,
+    0
+   ],
+   "nodes": 7,
+   "actions": 5,
+   "events": 1,
+   "class_hist": {
+    "15": 5
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "BossElectricMan_Fight.graphml",
+   "bytes": 8259,
+   "header": [
+    78,
+    1,
+    0,
+    0
+   ],
+   "nodes": 0,
+   "actions": 0,
+   "events": 0,
+   "class_hist": {},
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": false
+  },
+  {
+   "file": "BossElectricMan_Move.graphml",
+   "bytes": 376,
+   "header": [
+    4,
+    1,
+    0,
+    0
+   ],
+   "nodes": 4,
+   "actions": 2,
+   "events": 1,
+   "class_hist": {
+    "15": 1,
+    "182": 1
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "BossElectricMan_Passive.graphml",
+   "bytes": 19317,
+   "header": [
+    190,
+    1,
+    0,
+    0
+   ],
+   "nodes": 219,
+   "actions": 123,
+   "events": 70,
+   "class_hist": {
+    "15": 120,
+    "190": 1,
+    "38": 2
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "BossElectricMan_RunAway.graphml",
+   "bytes": 331,
+   "header": [
+    3,
+    1,
+    1,
+    0
+   ],
+   "nodes": 4,
+   "actions": 0,
+   "events": 3,
+   "class_hist": {},
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "BossElectro_Car.graphml",
+   "bytes": 735,
+   "header": [
+    7,
+    1,
+    0,
+    0
+   ],
+   "nodes": 12,
+   "actions": 4,
+   "events": 6,
+   "class_hist": {
+    "15": 4
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "BossElectro_CarFly.graphml",
+   "bytes": 704,
+   "header": [
+    7,
+    1,
+    0,
+    0
+   ],
+   "nodes": 12,
+   "actions": 4,
+   "events": 6,
+   "class_hist": {
+    "15": 4
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "BossGoblin_chase.graphml",
+   "bytes": 604,
+   "header": [
+    7,
+    1,
+    0,
+    0
+   ],
+   "nodes": 9,
+   "actions": 5,
+   "events": 2,
+   "class_hist": {
+    "15": 3,
+    "413": 1,
+    "412": 1
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "BossVenom_CorruptingAI.graphml",
+   "bytes": 1624,
+   "header": [
+    16,
+    1,
+    0,
+    0
+   ],
+   "nodes": 25,
+   "actions": 6,
+   "events": 10,
+   "class_hist": {
+    "15": 5,
+    "485": 1
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "ChasePoliceVehicleForRandomQuest.graphml",
+   "bytes": 454,
+   "header": [
+    5,
+    1,
+    0,
+    0
+   ],
+   "nodes": 6,
+   "actions": 2,
+   "events": 3,
+   "class_hist": {
+    "15": 2
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "ChaseVehicle.graphml",
+   "bytes": 353,
+   "header": [
+    4,
+    1,
+    0,
+    0
+   ],
+   "nodes": 5,
+   "actions": 3,
+   "events": 1,
+   "class_hist": {
+    "15": 2,
+    "399": 1
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "ChaseVehicleForRandomQuest.graphml",
+   "bytes": 2468,
+   "header": [
+    26,
+    1,
+    0,
+    0
+   ],
+   "nodes": 28,
+   "actions": 19,
+   "events": 7,
+   "class_hist": {
+    "15": 19
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "ChaseVehicleForSideMission033.graphml",
+   "bytes": 2184,
+   "header": [
+    23,
+    1,
+    0,
+    0
+   ],
+   "nodes": 0,
+   "actions": 0,
+   "events": 0,
+   "class_hist": {},
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": false
+  },
+  {
+   "file": "ChaseVehicleForSideQuest.graphml",
+   "bytes": 2334,
+   "header": [
+    25,
+    1,
+    0,
+    0
+   ],
+   "nodes": 21,
+   "actions": 12,
+   "events": 7,
+   "class_hist": {
+    "190": 1,
+    "15": 11
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "ChaseVehicleForSideQuest004.graphml",
+   "bytes": 2419,
+   "header": [
+    26,
+    1,
+    0,
+    0
+   ],
+   "nodes": 22,
+   "actions": 13,
+   "events": 7,
+   "class_hist": {
+    "190": 1,
+    "15": 12
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "Chase_HammarHeadHeli.graphml",
+   "bytes": 6101,
+   "header": [
+    62,
+    1,
+    0,
+    0
+   ],
+   "nodes": 0,
+   "actions": 0,
+   "events": 0,
+   "class_hist": {},
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": false
+  },
+  {
+   "file": "Chase_HeliFlyAroundMC.graphml",
+   "bytes": 168,
+   "header": [
+    2,
+    1,
+    0,
+    0
+   ],
+   "nodes": 0,
+   "actions": 0,
+   "events": 0,
+   "class_hist": {},
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": false
+  },
+  {
+   "file": "CityFireNpc_Script.graphml",
+   "bytes": 428,
+   "header": [
+    5,
+    1,
+    0,
+    0
+   ],
+   "nodes": 5,
+   "actions": 3,
+   "events": 1,
+   "class_hist": {
+    "15": 2,
+    "415": 1
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "ClashmobEnterTrigger.graphml",
+   "bytes": 1092,
+   "header": [
+    11,
+    1,
+    0,
+    0
+   ],
+   "nodes": 6,
+   "actions": 2,
+   "events": 4,
+   "class_hist": {
+    "15": 2
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "ClashmobRadar.graphml",
+   "bytes": 382,
+   "header": [
+    4,
+    1,
+    0,
+    0
+   ],
+   "nodes": 0,
+   "actions": 0,
+   "events": 0,
+   "class_hist": {},
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": false
+  },
+  {
+   "file": "CollectionDailybugle.graphml",
+   "bytes": 657,
+   "header": [
+    7,
+    1,
+    0,
+    0
+   ],
+   "nodes": 4,
+   "actions": 3,
+   "events": 1,
+   "class_hist": {
+    "15": 3
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "CollectionMission001MysteryItem.graphml",
+   "bytes": 2183,
+   "header": [
+    15,
+    1,
+    0,
+    0
+   ],
+   "nodes": 23,
+   "actions": 9,
+   "events": 13,
+   "class_hist": {
+    "15": 9
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "CollectionMission002DestoyBox.graphml",
+   "bytes": 1988,
+   "header": [
+    13,
+    1,
+    0,
+    0
+   ],
+   "nodes": 21,
+   "actions": 7,
+   "events": 13,
+   "class_hist": {
+    "15": 7
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "CollectionMission003CollectDailyBugle.graphml",
+   "bytes": 2108,
+   "header": [
+    13,
+    1,
+    0,
+    0
+   ],
+   "nodes": 16,
+   "actions": 5,
+   "events": 10,
+   "class_hist": {
+    "15": 5
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "CollectionMission004CollectionRihino.graphml",
+   "bytes": 4223,
+   "header": [
+    33,
+    1,
+    0,
+    0
+   ],
+   "nodes": 51,
+   "actions": 26,
+   "events": 24,
+   "class_hist": {
+    "15": 25,
+    "370": 1
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "CollectionMission005CollectionPumpkin.graphml",
+   "bytes": 3765,
+   "header": [
+    29,
+    1,
+    0,
+    0
+   ],
+   "nodes": 39,
+   "actions": 20,
+   "events": 18,
+   "class_hist": {
+    "15": 19,
+    "370": 1
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "CollectionMission006DamageElecBox.graphml",
+   "bytes": 2051,
+   "header": [
+    13,
+    1,
+    0,
+    0
+   ],
+   "nodes": 16,
+   "actions": 5,
+   "events": 10,
+   "class_hist": {
+    "15": 5
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "CollectionMission007BlackCatPhoto.graphml",
+   "bytes": 2215,
+   "header": [
+    15,
+    1,
+    0,
+    0
+   ],
+   "nodes": 18,
+   "actions": 7,
+   "events": 10,
+   "class_hist": {
+    "15": 7
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "CollectionMission008Venom.graphml",
+   "bytes": 5031,
+   "header": [
+    42,
+    1,
+    0,
+    0
+   ],
+   "nodes": 65,
+   "actions": 34,
+   "events": 30,
+   "class_hist": {
+    "15": 33,
+    "370": 1
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "CollectionObjectBox.graphml",
+   "bytes": 1390,
+   "header": [
+    14,
+    1,
+    0,
+    0
+   ],
+   "nodes": 13,
+   "actions": 5,
+   "events": 7,
+   "class_hist": {
+    "15": 5
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "ConditionPoint.graphml",
+   "bytes": 823,
+   "header": [
+    9,
+    1,
+    0,
+    0
+   ],
+   "nodes": 10,
+   "actions": 6,
+   "events": 3,
+   "class_hist": {
+    "15": 6
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "ConditionPointEffect.graphml",
+   "bytes": 475,
+   "header": [
+    5,
+    1,
+    0,
+    0
+   ],
+   "nodes": 6,
+   "actions": 3,
+   "events": 2,
+   "class_hist": {
+    "15": 3
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "ConditionPointForRandomQuest.graphml",
+   "bytes": 679,
+   "header": [
+    7,
+    1,
+    0,
+    0
+   ],
+   "nodes": 9,
+   "actions": 4,
+   "events": 4,
+   "class_hist": {
+    "15": 4
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "ConditionPointLargeDistanceDelete.graphml",
+   "bytes": 811,
+   "header": [
+    9,
+    1,
+    0,
+    0
+   ],
+   "nodes": 10,
+   "actions": 7,
+   "events": 2,
+   "class_hist": {
+    "15": 7
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "ConditionZone.graphml",
+   "bytes": 635,
+   "header": [
+    7,
+    1,
+    0,
+    0
+   ],
+   "nodes": 8,
+   "actions": 4,
+   "events": 3,
+   "class_hist": {
+    "15": 4
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "DamageElec.graphml",
+   "bytes": 3898,
+   "header": [
+    41,
+    1,
+    0,
+    0
+   ],
+   "nodes": 50,
+   "actions": 28,
+   "events": 21,
+   "class_hist": {
+    "15": 25,
+    "467": 1,
+    "247": 2
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "DamageElecBox.graphml",
+   "bytes": 4118,
+   "header": [
+    43,
+    1,
+    0,
+    0
+   ],
+   "nodes": 55,
+   "actions": 30,
+   "events": 24,
+   "class_hist": {
+    "15": 28,
+    "247": 2
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "DamageTrigger_ScriptLst.graphml",
+   "bytes": 73,
+   "header": [
+    1,
+    1,
+    0,
+    0
+   ],
+   "nodes": 0,
+   "actions": 0,
+   "events": 0,
+   "class_hist": {},
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": false
+  },
+  {
+   "file": "Eddie_Brock2.graphml",
+   "bytes": 273,
+   "header": [
+    3,
+    3,
+    0,
+    0
+   ],
+   "nodes": 5,
+   "actions": 1,
+   "events": 2,
+   "class_hist": {
+    "412": 1
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "EffectCollect.graphml",
+   "bytes": 167,
+   "header": [
+    2,
+    1,
+    0,
+    0
+   ],
+   "nodes": 1,
+   "actions": 1,
+   "events": 0,
+   "class_hist": {
+    "15": 1
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "EffectRoundMC.graphml",
+   "bytes": 277,
+   "header": [
+    3,
+    1,
+    0,
+    0
+   ],
+   "nodes": 2,
+   "actions": 0,
+   "events": 2,
+   "class_hist": {},
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "EffectRoundMC_ChaseElectric.graphml",
+   "bytes": 265,
+   "header": [
+    3,
+    1,
+    0,
+    0
+   ],
+   "nodes": 2,
+   "actions": 1,
+   "events": 1,
+   "class_hist": {
+    "15": 1
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "ElectricBall.graphml",
+   "bytes": 338,
+   "header": [
+    4,
+    1,
+    0,
+    0
+   ],
+   "nodes": 4,
+   "actions": 3,
+   "events": 0,
+   "class_hist": {
+    "15": 2,
+    "42": 1
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "ElectricityBox.graphml",
+   "bytes": 244,
+   "header": [
+    3,
+    1,
+    0,
+    0
+   ],
+   "nodes": 3,
+   "actions": 2,
+   "events": 0,
+   "class_hist": {
+    "15": 2
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "Enemy_Air_FakeAttack.graphml",
+   "bytes": 436,
+   "header": [
+    5,
+    1,
+    0,
+    0
+   ],
+   "nodes": 0,
+   "actions": 0,
+   "events": 0,
+   "class_hist": {},
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": false
+  },
+  {
+   "file": "Enemy_Air_Fight.graphml",
+   "bytes": 2093,
+   "header": [
+    21,
+    1,
+    0,
+    0
+   ],
+   "nodes": 24,
+   "actions": 8,
+   "events": 12,
+   "class_hist": {
+    "16": 1,
+    "15": 6,
+    "152": 1
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "Enemy_Air_Move.graphml",
+   "bytes": 4525,
+   "header": [
+    40,
+    1,
+    0,
+    0
+   ],
+   "nodes": 43,
+   "actions": 11,
+   "events": 22,
+   "class_hist": {
+    "15": 11
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "Enemy_Air_Passive.graphml",
+   "bytes": 3698,
+   "header": [
+    36,
+    1,
+    0,
+    0
+   ],
+   "nodes": 0,
+   "actions": 0,
+   "events": 0,
+   "class_hist": {},
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": false
+  },
+  {
+   "file": "Enemy_Alexi_Passive.graphml",
+   "bytes": 7452,
+   "header": [
+    76,
+    1,
+    0,
+    0
+   ],
+   "nodes": 0,
+   "actions": 0,
+   "events": 0,
+   "class_hist": {},
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": false
+  },
+  {
+   "file": "Enemy_Automat_Controller_For_Defeat_Enemy_Template.graphml",
+   "bytes": 1229,
+   "header": [
+    13,
+    1,
+    0,
+    0
+   ],
+   "nodes": 13,
+   "actions": 9,
+   "events": 3,
+   "class_hist": {
+    "15": 9
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "Enemy_Bat_Fight.graphml",
+   "bytes": 2333,
+   "header": [
+    22,
+    1,
+    0,
+    0
+   ],
+   "nodes": 25,
+   "actions": 3,
+   "events": 16,
+   "class_hist": {
+    "16": 1,
+    "15": 2
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "Enemy_Boss_ElectricMan2_Attack_Counter.graphml",
+   "bytes": 997,
+   "header": [
+    11,
+    1,
+    0,
+    0
+   ],
+   "nodes": 11,
+   "actions": 9,
+   "events": 2,
+   "class_hist": {
+    "15": 7,
+    "318": 1,
+    "319": 1
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "Enemy_Boss_ElectricMan2_Attack_Flux.graphml",
+   "bytes": 1106,
+   "header": [
+    12,
+    1,
+    0,
+    0
+   ],
+   "nodes": 9,
+   "actions": 6,
+   "events": 2,
+   "class_hist": {
+    "15": 5,
+    "318": 1
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "Enemy_Boss_ElectricMan2_Attack_Jump.graphml",
+   "bytes": 1816,
+   "header": [
+    19,
+    1,
+    0,
+    0
+   ],
+   "nodes": 20,
+   "actions": 13,
+   "events": 7,
+   "class_hist": {
+    "15": 11,
+    "318": 1,
+    "319": 1
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "Enemy_Boss_ElectricMan2_AttakEndMove.graphml",
+   "bytes": 2159,
+   "header": [
+    21,
+    1,
+    0,
+    0
+   ],
+   "nodes": 28,
+   "actions": 15,
+   "events": 10,
+   "class_hist": {
+    "15": 15
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "Enemy_Boss_ElectricMan2_ChooseSkill.graphml",
+   "bytes": 1041,
+   "header": [
+    11,
+    1,
+    0,
+    0
+   ],
+   "nodes": 8,
+   "actions": 5,
+   "events": 3,
+   "class_hist": {
+    "15": 5
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "Enemy_Boss_ElectricMan2_Move.graphml",
+   "bytes": 1792,
+   "header": [
+    18,
+    1,
+    0,
+    0
+   ],
+   "nodes": 23,
+   "actions": 11,
+   "events": 9,
+   "class_hist": {
+    "15": 11
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "Enemy_Boss_ElectricMan2_Move_Wave.graphml",
+   "bytes": 1205,
+   "header": [
+    13,
+    1,
+    0,
+    0
+   ],
+   "nodes": 16,
+   "actions": 9,
+   "events": 5,
+   "class_hist": {
+    "15": 9
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "Enemy_Boss_ElectricMan2_P1_Passive.graphml",
+   "bytes": 3873,
+   "header": [
+    40,
+    1,
+    0,
+    0
+   ],
+   "nodes": 45,
+   "actions": 28,
+   "events": 12,
+   "class_hist": {
+    "15": 28
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "Enemy_Boss_ElectricMan2_Passive.graphml",
+   "bytes": 4522,
+   "header": [
+    47,
+    1,
+    0,
+    0
+   ],
+   "nodes": 50,
+   "actions": 29,
+   "events": 16,
+   "class_hist": {
+    "15": 29
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "Enemy_Boss_ElectricMan2_Passive_cm.graphml",
+   "bytes": 4364,
+   "header": [
+    46,
+    1,
+    0,
+    0
+   ],
+   "nodes": 45,
+   "actions": 28,
+   "events": 12,
+   "class_hist": {
+    "46": 1,
+    "15": 27
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "Enemy_Boss_Giant_ChooseSkill.graphml",
+   "bytes": 727,
+   "header": [
+    8,
+    1,
+    0,
+    0
+   ],
+   "nodes": 4,
+   "actions": 3,
+   "events": 1,
+   "class_hist": {
+    "15": 3
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "Enemy_Boss_Giant_Move.graphml",
+   "bytes": 2030,
+   "header": [
+    22,
+    1,
+    0,
+    0
+   ],
+   "nodes": 25,
+   "actions": 16,
+   "events": 6,
+   "class_hist": {
+    "15": 16
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "Enemy_Boss_Giant_Passive.graphml",
+   "bytes": 2633,
+   "header": [
+    27,
+    1,
+    0,
+    0
+   ],
+   "nodes": 30,
+   "actions": 13,
+   "events": 12,
+   "class_hist": {
+    "15": 13
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "Enemy_Boss_Goblin_ChaseAI.graphml",
+   "bytes": 2390,
+   "header": [
+    24,
+    1,
+    0,
+    0
+   ],
+   "nodes": 27,
+   "actions": 18,
+   "events": 6,
+   "class_hist": {
+    "15": 18
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "Enemy_Boss_Goblin_ChooseSkill.graphml",
+   "bytes": 1115,
+   "header": [
+    12,
+    1,
+    0,
+    0
+   ],
+   "nodes": 4,
+   "actions": 3,
+   "events": 1,
+   "class_hist": {
+    "15": 3
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "Enemy_Boss_Goblin_Move.graphml",
+   "bytes": 4740,
+   "header": [
+    48,
+    1,
+    0,
+    0
+   ],
+   "nodes": 51,
+   "actions": 21,
+   "events": 18,
+   "class_hist": {
+    "15": 20,
+    "38": 1
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "Enemy_Boss_Goblin_Passive.graphml",
+   "bytes": 4351,
+   "header": [
+    44,
+    1,
+    0,
+    0
+   ],
+   "nodes": 39,
+   "actions": 18,
+   "events": 18,
+   "class_hist": {
+    "15": 18
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "Enemy_Boss_Goblin_Passive_cm.graphml",
+   "bytes": 3327,
+   "header": [
+    35,
+    1,
+    0,
+    0
+   ],
+   "nodes": 17,
+   "actions": 12,
+   "events": 2,
+   "class_hist": {
+    "46": 1,
+    "15": 11
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "Enemy_Boss_Goblin_PumpkinFire.graphml",
+   "bytes": 859,
+   "header": [
+    9,
+    1,
+    0,
+    0
+   ],
+   "nodes": 12,
+   "actions": 5,
+   "events": 6,
+   "class_hist": {
+    "15": 5
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "Enemy_Boss_Goblin_Satellite.graphml",
+   "bytes": 1511,
+   "header": [
+    15,
+    1,
+    0,
+    0
+   ],
+   "nodes": 21,
+   "actions": 3,
+   "events": 13,
+   "class_hist": {
+    "15": 3
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "Enemy_Boss_Goblin_SatelliteFire.graphml",
+   "bytes": 1341,
+   "header": [
+    13,
+    1,
+    0,
+    0
+   ],
+   "nodes": 20,
+   "actions": 9,
+   "events": 10,
+   "class_hist": {
+    "15": 9
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "Enemy_Boss_HammerHead_Attack.graphml",
+   "bytes": 1468,
+   "header": [
+    14,
+    1,
+    0,
+    0
+   ],
+   "nodes": 20,
+   "actions": 11,
+   "events": 9,
+   "class_hist": {
+    "15": 9,
+    "318": 1,
+    "319": 1
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "Enemy_Boss_HammerHead_BulletSpark.graphml",
+   "bytes": 270,
+   "header": [
+    3,
+    1,
+    0,
+    0
+   ],
+   "nodes": 0,
+   "actions": 0,
+   "events": 0,
+   "class_hist": {},
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": false
+  },
+  {
+   "file": "Enemy_Boss_HammerHead_ChooseSkill.graphml",
+   "bytes": 727,
+   "header": [
+    8,
+    1,
+    0,
+    0
+   ],
+   "nodes": 4,
+   "actions": 3,
+   "events": 1,
+   "class_hist": {
+    "15": 3
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "Enemy_Boss_HammerHead_Move.graphml",
+   "bytes": 1444,
+   "header": [
+    15,
+    1,
+    0,
+    0
+   ],
+   "nodes": 21,
+   "actions": 8,
+   "events": 7,
+   "class_hist": {
+    "15": 8
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "Enemy_Boss_HammerHead_Passive.graphml",
+   "bytes": 2771,
+   "header": [
+    29,
+    1,
+    0,
+    0
+   ],
+   "nodes": 25,
+   "actions": 14,
+   "events": 7,
+   "class_hist": {
+    "15": 14
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "Enemy_Boss_HammerHead_Passive_cm.graphml",
+   "bytes": 2934,
+   "header": [
+    31,
+    1,
+    0,
+    0
+   ],
+   "nodes": 14,
+   "actions": 6,
+   "events": 5,
+   "class_hist": {
+    "46": 1,
+    "15": 5
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "Enemy_Boss_KarlVen_ChooseSkill.graphml",
+   "bytes": 1310,
+   "header": [
+    14,
+    1,
+    0,
+    0
+   ],
+   "nodes": 5,
+   "actions": 4,
+   "events": 1,
+   "class_hist": {
+    "15": 4
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "Enemy_Boss_Karlven_Arrow.graphml",
+   "bytes": 289,
+   "header": [
+    3,
+    1,
+    0,
+    0
+   ],
+   "nodes": 4,
+   "actions": 1,
+   "events": 2,
+   "class_hist": {
+    "15": 1
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "Enemy_Boss_Karlven_ChaseAI.graphml",
+   "bytes": 2714,
+   "header": [
+    27,
+    1,
+    0,
+    0
+   ],
+   "nodes": 30,
+   "actions": 19,
+   "events": 8,
+   "class_hist": {
+    "15": 19
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "Enemy_Boss_Karlven_Move.graphml",
+   "bytes": 4801,
+   "header": [
+    48,
+    1,
+    0,
+    0
+   ],
+   "nodes": 57,
+   "actions": 28,
+   "events": 19,
+   "class_hist": {
+    "15": 25,
+    "38": 3
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "Enemy_Boss_Karlven_Passive.graphml",
+   "bytes": 3765,
+   "header": [
+    38,
+    1,
+    0,
+    0
+   ],
+   "nodes": 26,
+   "actions": 13,
+   "events": 10,
+   "class_hist": {
+    "15": 13
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "Enemy_Boss_Karlven_Passive_cm.graphml",
+   "bytes": 3498,
+   "header": [
+    36,
+    1,
+    0,
+    0
+   ],
+   "nodes": 4,
+   "actions": 2,
+   "events": 1,
+   "class_hist": {
+    "46": 1,
+    "15": 1
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "Enemy_Boss_Karlven_PoisonSmoke.graphml",
+   "bytes": 386,
+   "header": [
+    4,
+    1,
+    0,
+    0
+   ],
+   "nodes": 5,
+   "actions": 2,
+   "events": 3,
+   "class_hist": {
+    "15": 2
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "Enemy_Boss_RhinoP2_Chase01.graphml",
+   "bytes": 468,
+   "header": [
+    5,
+    1,
+    0,
+    0
+   ],
+   "nodes": 6,
+   "actions": 4,
+   "events": 1,
+   "class_hist": {
+    "15": 4
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "Enemy_Boss_RhinoP2_Chase01_Top.graphml",
+   "bytes": 97,
+   "header": [
+    1,
+    1,
+    1,
+    0
+   ],
+   "nodes": 1,
+   "actions": 0,
+   "events": 0,
+   "class_hist": {},
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "Enemy_Boss_RhinoP2_Chase02.graphml",
+   "bytes": 468,
+   "header": [
+    5,
+    1,
+    0,
+    0
+   ],
+   "nodes": 6,
+   "actions": 4,
+   "events": 1,
+   "class_hist": {
+    "15": 4
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "Enemy_Boss_RhinoP2_Chase02_Top.graphml",
+   "bytes": 97,
+   "header": [
+    1,
+    1,
+    1,
+    0
+   ],
+   "nodes": 1,
+   "actions": 0,
+   "events": 0,
+   "class_hist": {},
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "Enemy_Boss_RhinoP2_Move.graphml",
+   "bytes": 2033,
+   "header": [
+    22,
+    1,
+    0,
+    0
+   ],
+   "nodes": 25,
+   "actions": 14,
+   "events": 8,
+   "class_hist": {
+    "15": 14
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "Enemy_Boss_RhinoP2_Passive.graphml",
+   "bytes": 2473,
+   "header": [
+    26,
+    1,
+    0,
+    0
+   ],
+   "nodes": 28,
+   "actions": 13,
+   "events": 11,
+   "class_hist": {
+    "15": 13
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "Enemy_Boss_RhinoP2_Passive_cm.graphml",
+   "bytes": 2317,
+   "header": [
+    25,
+    1,
+    0,
+    0
+   ],
+   "nodes": 21,
+   "actions": 12,
+   "events": 5,
+   "class_hist": {
+    "46": 1,
+    "15": 11
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "Enemy_Boss_Rhino_BigStone_ThrowOut.graphml",
+   "bytes": 106,
+   "header": [
+    1,
+    1,
+    0,
+    0
+   ],
+   "nodes": 2,
+   "actions": 0,
+   "events": 1,
+   "class_hist": {},
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "Enemy_Boss_Rhino_BigStone_Throwable.graphml",
+   "bytes": 808,
+   "header": [
+    8,
+    1,
+    0,
+    0
+   ],
+   "nodes": 10,
+   "actions": 5,
+   "events": 4,
+   "class_hist": {
+    "15": 5
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "Enemy_Boss_Rhino_ChooseSkill.graphml",
+   "bytes": 1115,
+   "header": [
+    12,
+    1,
+    0,
+    0
+   ],
+   "nodes": 4,
+   "actions": 3,
+   "events": 1,
+   "class_hist": {
+    "15": 3
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "Enemy_Boss_Rhino_FallingBigStone.graphml",
+   "bytes": 957,
+   "header": [
+    10,
+    1,
+    0,
+    0
+   ],
+   "nodes": 0,
+   "actions": 0,
+   "events": 0,
+   "class_hist": {},
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": false
+  },
+  {
+   "file": "Enemy_Boss_Rhino_FallingSmallStone.graphml",
+   "bytes": 776,
+   "header": [
+    8,
+    1,
+    0,
+    0
+   ],
+   "nodes": 0,
+   "actions": 0,
+   "events": 0,
+   "class_hist": {},
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": false
+  },
+  {
+   "file": "Enemy_Boss_Rhino_Missile.graphml",
+   "bytes": 419,
+   "header": [
+    4,
+    1,
+    0,
+    0
+   ],
+   "nodes": 7,
+   "actions": 2,
+   "events": 4,
+   "class_hist": {
+    "15": 2
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "Enemy_Boss_Rhino_Move.graphml",
+   "bytes": 1460,
+   "header": [
+    14,
+    1,
+    0,
+    0
+   ],
+   "nodes": 17,
+   "actions": 7,
+   "events": 7,
+   "class_hist": {
+    "15": 7
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "Enemy_Boss_Rhino_Passive.graphml",
+   "bytes": 2914,
+   "header": [
+    30,
+    1,
+    0,
+    0
+   ],
+   "nodes": 14,
+   "actions": 5,
+   "events": 7,
+   "class_hist": {
+    "15": 5
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "Enemy_Boss_Templet_AI_Control.graphml",
+   "bytes": 314,
+   "header": [
+    3,
+    1,
+    0,
+    0
+   ],
+   "nodes": 3,
+   "actions": 0,
+   "events": 3,
+   "class_hist": {},
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "Enemy_Boss_Templet_Active.graphml",
+   "bytes": 1904,
+   "header": [
+    19,
+    1,
+    0,
+    0
+   ],
+   "nodes": 19,
+   "actions": 10,
+   "events": 9,
+   "class_hist": {
+    "15": 10
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "Enemy_Boss_Templet_Active_SubAS.graphml",
+   "bytes": 191,
+   "header": [
+    2,
+    1,
+    0,
+    0
+   ],
+   "nodes": 1,
+   "actions": 1,
+   "events": 0,
+   "class_hist": {
+    "15": 1
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "Enemy_Boss_Templet_ChaseAI.graphml",
+   "bytes": 1522,
+   "header": [
+    15,
+    1,
+    0,
+    0
+   ],
+   "nodes": 17,
+   "actions": 10,
+   "events": 5,
+   "class_hist": {
+    "15": 10
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "Enemy_Boss_Templet_Passive.graphml",
+   "bytes": 3566,
+   "header": [
+    36,
+    1,
+    0,
+    0
+   ],
+   "nodes": 29,
+   "actions": 13,
+   "events": 12,
+   "class_hist": {
+    "15": 13
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "Enemy_Boss_Templet_Passive_cm.graphml",
+   "bytes": 3410,
+   "header": [
+    35,
+    1,
+    0,
+    0
+   ],
+   "nodes": 22,
+   "actions": 12,
+   "events": 6,
+   "class_hist": {
+    "46": 1,
+    "15": 11
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "Enemy_Boss_Venom_Attack.graphml",
+   "bytes": 730,
+   "header": [
+    8,
+    1,
+    0,
+    0
+   ],
+   "nodes": 8,
+   "actions": 6,
+   "events": 2,
+   "class_hist": {
+    "15": 4,
+    "318": 1,
+    "319": 1
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "Enemy_Boss_Venom_ChaseAI.graphml",
+   "bytes": 3407,
+   "header": [
+    33,
+    1,
+    0,
+    0
+   ],
+   "nodes": 38,
+   "actions": 22,
+   "events": 13,
+   "class_hist": {
+    "15": 22
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "Enemy_Boss_Venom_ChooseSkill.graphml",
+   "bytes": 1113,
+   "header": [
+    12,
+    1,
+    0,
+    0
+   ],
+   "nodes": 4,
+   "actions": 3,
+   "events": 1,
+   "class_hist": {
+    "15": 3
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "Enemy_Boss_Venom_GroundSpikes.graphml",
+   "bytes": 1131,
+   "header": [
+    11,
+    1,
+    0,
+    0
+   ],
+   "nodes": 19,
+   "actions": 5,
+   "events": 8,
+   "class_hist": {
+    "326": 1,
+    "15": 4
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "Enemy_Boss_Venom_Move.graphml",
+   "bytes": 3781,
+   "header": [
+    37,
+    1,
+    0,
+    0
+   ],
+   "nodes": 48,
+   "actions": 21,
+   "events": 16,
+   "class_hist": {
+    "15": 17,
+    "38": 4
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "Enemy_Boss_Venom_PoisonWave.graphml",
+   "bytes": 194,
+   "header": [
+    2,
+    1,
+    0,
+    0
+   ],
+   "nodes": 3,
+   "actions": 0,
+   "events": 1,
+   "class_hist": {},
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "Enemy_Boss_Venom_PoisonWave_Rage.graphml",
+   "bytes": 313,
+   "header": [
+    3,
+    1,
+    0,
+    0
+   ],
+   "nodes": 6,
+   "actions": 0,
+   "events": 3,
+   "class_hist": {},
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "Enemy_Boss_Venom_PostAttack.graphml",
+   "bytes": 728,
+   "header": [
+    8,
+    1,
+    0,
+    0
+   ],
+   "nodes": 8,
+   "actions": 7,
+   "events": 1,
+   "class_hist": {
+    "15": 5,
+    "321": 1,
+    "322": 1
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "Enemy_Boss_Venom_Weak.graphml",
+   "bytes": 714,
+   "header": [
+    8,
+    1,
+    0,
+    0
+   ],
+   "nodes": 8,
+   "actions": 7,
+   "events": 1,
+   "class_hist": {
+    "15": 5,
+    "323": 1,
+    "324": 1
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "Enemy_Chase_Target.graphml",
+   "bytes": 670,
+   "header": [
+    7,
+    3,
+    0,
+    0
+   ],
+   "nodes": 9,
+   "actions": 3,
+   "events": 3,
+   "class_hist": {
+    "15": 3
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "Enemy_Controller_ForGiant.graphml",
+   "bytes": 749,
+   "header": [
+    8,
+    1,
+    1,
+    0
+   ],
+   "nodes": 10,
+   "actions": 5,
+   "events": 3,
+   "class_hist": {
+    "157": 1,
+    "15": 4
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "Enemy_Controller_For_Defeat_Enemy_template.graphml",
+   "bytes": 1985,
+   "header": [
+    20,
+    1,
+    0,
+    0
+   ],
+   "nodes": 23,
+   "actions": 10,
+   "events": 8,
+   "class_hist": {
+    "15": 9,
+    "155": 1
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "Enemy_Controller_For_Steal_Car_template.graphml",
+   "bytes": 625,
+   "header": [
+    7,
+    1,
+    0,
+    0
+   ],
+   "nodes": 8,
+   "actions": 5,
+   "events": 2,
+   "class_hist": {
+    "246": 1,
+    "15": 4
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "Enemy_Electric_Fight.graphml",
+   "bytes": 2301,
+   "header": [
+    22,
+    1,
+    0,
+    0
+   ],
+   "nodes": 25,
+   "actions": 4,
+   "events": 15,
+   "class_hist": {
+    "16": 1,
+    "15": 3
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "Enemy_Escape_Controller.graphml",
+   "bytes": 1256,
+   "header": [
+    13,
+    1,
+    1,
+    0
+   ],
+   "nodes": 16,
+   "actions": 7,
+   "events": 6,
+   "class_hist": {
+    "227": 1,
+    "15": 6
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "Enemy_Escape_Controller_No_Threaten.graphml",
+   "bytes": 1658,
+   "header": [
+    18,
+    1,
+    1,
+    0
+   ],
+   "nodes": 21,
+   "actions": 12,
+   "events": 5,
+   "class_hist": {
+    "227": 1,
+    "15": 11
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "Enemy_Fist_FakeAttack.graphml",
+   "bytes": 895,
+   "header": [
+    9,
+    1,
+    0,
+    0
+   ],
+   "nodes": 0,
+   "actions": 0,
+   "events": 0,
+   "class_hist": {},
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": false
+  },
+  {
+   "file": "Enemy_Fist_Fight.graphml",
+   "bytes": 2736,
+   "header": [
+    26,
+    1,
+    0,
+    0
+   ],
+   "nodes": 19,
+   "actions": 3,
+   "events": 10,
+   "class_hist": {
+    "16": 1,
+    "15": 2
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "Enemy_Fist_Move.graphml",
+   "bytes": 6651,
+   "header": [
+    57,
+    1,
+    0,
+    0
+   ],
+   "nodes": 73,
+   "actions": 15,
+   "events": 38,
+   "class_hist": {
+    "15": 14,
+    "16": 1
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "Enemy_Fist_Passive.graphml",
+   "bytes": 7464,
+   "header": [
+    76,
+    1,
+    0,
+    0
+   ],
+   "nodes": 0,
+   "actions": 0,
+   "events": 0,
+   "class_hist": {},
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": false
+  },
+  {
+   "file": "Enemy_GetOff_And_Rushed_To_MC.graphml",
+   "bytes": 703,
+   "header": [
+    7,
+    1,
+    0,
+    0
+   ],
+   "nodes": 9,
+   "actions": 2,
+   "events": 4,
+   "class_hist": {
+    "15": 2
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "Enemy_Handgun_Fight.graphml",
+   "bytes": 1234,
+   "header": [
+    13,
+    1,
+    0,
+    0
+   ],
+   "nodes": 19,
+   "actions": 7,
+   "events": 7,
+   "class_hist": {
+    "15": 7
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "Enemy_Handgun_Move.graphml",
+   "bytes": 2336,
+   "header": [
+    25,
+    1,
+    0,
+    0
+   ],
+   "nodes": 31,
+   "actions": 17,
+   "events": 9,
+   "class_hist": {
+    "15": 17
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "Enemy_Handgun_Passive.graphml",
+   "bytes": 6659,
+   "header": [
+    68,
+    1,
+    0,
+    0
+   ],
+   "nodes": 0,
+   "actions": 0,
+   "events": 0,
+   "class_hist": {},
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": false
+  },
+  {
+   "file": "Enemy_Knife_Fight.graphml",
+   "bytes": 2939,
+   "header": [
+    29,
+    1,
+    0,
+    0
+   ],
+   "nodes": 33,
+   "actions": 8,
+   "events": 19,
+   "class_hist": {
+    "16": 1,
+    "15": 7
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "Enemy_Missile_Entry.graphml",
+   "bytes": 2009,
+   "header": [
+    20,
+    1,
+    0,
+    0
+   ],
+   "nodes": 25,
+   "actions": 12,
+   "events": 8,
+   "class_hist": {
+    "15": 10,
+    "152": 1,
+    "38": 1
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "Enemy_Missile_FakeAttack.graphml",
+   "bytes": 799,
+   "header": [
+    8,
+    1,
+    0,
+    0
+   ],
+   "nodes": 0,
+   "actions": 0,
+   "events": 0,
+   "class_hist": {},
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": false
+  },
+  {
+   "file": "Enemy_Missile_Fight.graphml",
+   "bytes": 2177,
+   "header": [
+    22,
+    1,
+    0,
+    0
+   ],
+   "nodes": 21,
+   "actions": 6,
+   "events": 8,
+   "class_hist": {
+    "15": 5,
+    "152": 1
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "Enemy_Missile_Move.graphml",
+   "bytes": 3698,
+   "header": [
+    37,
+    1,
+    0,
+    0
+   ],
+   "nodes": 37,
+   "actions": 9,
+   "events": 19,
+   "class_hist": {
+    "15": 9
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "Enemy_Missile_Passive.graphml",
+   "bytes": 2636,
+   "header": [
+    28,
+    1,
+    0,
+    0
+   ],
+   "nodes": 31,
+   "actions": 16,
+   "events": 9,
+   "class_hist": {
+    "15": 15,
+    "38": 1
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "Enemy_Move_By_WayPoint.graphml",
+   "bytes": 627,
+   "header": [
+    6,
+    1,
+    0,
+    0
+   ],
+   "nodes": 8,
+   "actions": 2,
+   "events": 4,
+   "class_hist": {
+    "15": 2
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "Enemy_RandMission_GangWar.graphml",
+   "bytes": 3344,
+   "header": [
+    30,
+    1,
+    1,
+    0
+   ],
+   "nodes": 44,
+   "actions": 24,
+   "events": 18,
+   "class_hist": {
+    "15": 23,
+    "370": 1
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "Enemy_Rushed_To_MC.graphml",
+   "bytes": 400,
+   "header": [
+    4,
+    1,
+    0,
+    0
+   ],
+   "nodes": 5,
+   "actions": 1,
+   "events": 2,
+   "class_hist": {
+    "15": 1
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "Enemy_Shield_Fight.graphml",
+   "bytes": 2179,
+   "header": [
+    21,
+    1,
+    0,
+    0
+   ],
+   "nodes": 23,
+   "actions": 4,
+   "events": 14,
+   "class_hist": {
+    "16": 1,
+    "15": 3
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "Enemy_Shotgun_Fight.graphml",
+   "bytes": 2069,
+   "header": [
+    20,
+    1,
+    0,
+    0
+   ],
+   "nodes": 22,
+   "actions": 5,
+   "events": 12,
+   "class_hist": {
+    "16": 1,
+    "15": 3,
+    "38": 1
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "Enemy_Sniper_Fight.graphml",
+   "bytes": 1069,
+   "header": [
+    11,
+    1,
+    0,
+    0
+   ],
+   "nodes": 16,
+   "actions": 4,
+   "events": 7,
+   "class_hist": {
+    "15": 4
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "Enemy_Sniper_Move.graphml",
+   "bytes": 1030,
+   "header": [
+    11,
+    1,
+    0,
+    0
+   ],
+   "nodes": 12,
+   "actions": 8,
+   "events": 3,
+   "class_hist": {
+    "15": 8
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "Enemy_Sniper_Passive.graphml",
+   "bytes": 6082,
+   "header": [
+    62,
+    1,
+    0,
+    0
+   ],
+   "nodes": 0,
+   "actions": 0,
+   "events": 0,
+   "class_hist": {},
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": false
+  },
+  {
+   "file": "Enemy_SpecialHurt_State.graphml",
+   "bytes": 722,
+   "header": [
+    7,
+    1,
+    0,
+    0
+   ],
+   "nodes": 8,
+   "actions": 3,
+   "events": 3,
+   "class_hist": {
+    "15": 3
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "Fake_cop.graphml",
+   "bytes": 513,
+   "header": [
+    5,
+    1,
+    0,
+    0
+   ],
+   "nodes": 9,
+   "actions": 0,
+   "events": 5,
+   "class_hist": {},
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "FirstAidMan_Script.graphml",
+   "bytes": 428,
+   "header": [
+    5,
+    1,
+    0,
+    0
+   ],
+   "nodes": 5,
+   "actions": 3,
+   "events": 1,
+   "class_hist": {
+    "15": 2,
+    "364": 1
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "FirstAidWoman_Script.graphml",
+   "bytes": 241,
+   "header": [
+    3,
+    1,
+    0,
+    0
+   ],
+   "nodes": 2,
+   "actions": 2,
+   "events": 0,
+   "class_hist": {
+    "15": 1,
+    "364": 1
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "Fly_enemy_1st_appear.graphml",
+   "bytes": 293,
+   "header": [
+    3,
+    1,
+    0,
+    0
+   ],
+   "nodes": 4,
+   "actions": 0,
+   "events": 2,
+   "class_hist": {},
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "Fly_enemy_1st_appear_400128.graphml",
+   "bytes": 382,
+   "header": [
+    4,
+    1,
+    0,
+    0
+   ],
+   "nodes": 3,
+   "actions": 0,
+   "events": 2,
+   "class_hist": {},
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "Fly_enemy_1st_appear_400129.graphml",
+   "bytes": 394,
+   "header": [
+    4,
+    1,
+    0,
+    0
+   ],
+   "nodes": 3,
+   "actions": 0,
+   "events": 2,
+   "class_hist": {},
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "ForPullCar.graphml",
+   "bytes": 7140,
+   "header": [
+    73,
+    1,
+    0,
+    0
+   ],
+   "nodes": 91,
+   "actions": 51,
+   "events": 39,
+   "class_hist": {
+    "15": 48,
+    "200": 1,
+    "370": 1,
+    "16": 1
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "GangWarFight.graphml",
+   "bytes": 763,
+   "header": [
+    9,
+    1,
+    0,
+    0
+   ],
+   "nodes": 10,
+   "actions": 8,
+   "events": 1,
+   "class_hist": {
+    "15": 6,
+    "468": 1,
+    "467": 1
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "GoThroughYPosition.graphml",
+   "bytes": 2381,
+   "header": [
+    24,
+    1,
+    0,
+    0
+   ],
+   "nodes": 0,
+   "actions": 0,
+   "events": 0,
+   "class_hist": {},
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": false
+  },
+  {
+   "file": "GoblinRing.graphml",
+   "bytes": 1444,
+   "header": [
+    16,
+    1,
+    0,
+    0
+   ],
+   "nodes": 20,
+   "actions": 15,
+   "events": 4,
+   "class_hist": {
+    "15": 12,
+    "217": 1,
+    "216": 1,
+    "38": 1
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "Goblin_Instrument.graphml",
+   "bytes": 3241,
+   "header": [
+    29,
+    1,
+    0,
+    0
+   ],
+   "nodes": 0,
+   "actions": 0,
+   "events": 0,
+   "class_hist": {},
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": false
+  },
+  {
+   "file": "GoldRing.graphml",
+   "bytes": 2044,
+   "header": [
+    20,
+    1,
+    0,
+    0
+   ],
+   "nodes": 27,
+   "actions": 18,
+   "events": 8,
+   "class_hist": {
+    "15": 18
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "GroupFight.graphml",
+   "bytes": 1943,
+   "header": [
+    19,
+    1,
+    0,
+    0
+   ],
+   "nodes": 24,
+   "actions": 15,
+   "events": 8,
+   "class_hist": {
+    "15": 14,
+    "467": 1
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "GunBullet.graphml",
+   "bytes": 362,
+   "header": [
+    4,
+    1,
+    0,
+    0
+   ],
+   "nodes": 4,
+   "actions": 2,
+   "events": 1,
+   "class_hist": {
+    "15": 2
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "HelicopterAroundCity.graphml",
+   "bytes": 204,
+   "header": [
+    2,
+    1,
+    0,
+    0
+   ],
+   "nodes": 3,
+   "actions": 0,
+   "events": 2,
+   "class_hist": {},
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "HelpFightMan_Script.graphml",
+   "bytes": 682,
+   "header": [
+    7,
+    1,
+    0,
+    0
+   ],
+   "nodes": 10,
+   "actions": 3,
+   "events": 5,
+   "class_hist": {
+    "364": 1,
+    "15": 2
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "HelpFightWoman_Script.graphml",
+   "bytes": 592,
+   "header": [
+    6,
+    1,
+    0,
+    0
+   ],
+   "nodes": 4,
+   "actions": 1,
+   "events": 2,
+   "class_hist": {
+    "402": 1
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "HelpFight_Enemy.graphml",
+   "bytes": 517,
+   "header": [
+    4,
+    1,
+    0,
+    0
+   ],
+   "nodes": 6,
+   "actions": 0,
+   "events": 3,
+   "class_hist": {},
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "ItemCoin.graphml",
+   "bytes": 299,
+   "header": [
+    3,
+    1,
+    0,
+    0
+   ],
+   "nodes": 3,
+   "actions": 1,
+   "events": 1,
+   "class_hist": {
+    "15": 1
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "JammerInstall.graphml",
+   "bytes": 4082,
+   "header": [
+    42,
+    1,
+    0,
+    0
+   ],
+   "nodes": 38,
+   "actions": 26,
+   "events": 11,
+   "class_hist": {
+    "15": 25,
+    "247": 1
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "KeyCollectionMission001MechanicalPart.graphml",
+   "bytes": 3641,
+   "header": [
+    31,
+    1,
+    0,
+    0
+   ],
+   "nodes": 42,
+   "actions": 25,
+   "events": 16,
+   "class_hist": {
+    "15": 24,
+    "370": 1
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "KeyCollection_Script.graphml",
+   "bytes": 552,
+   "header": [
+    6,
+    1,
+    0,
+    0
+   ],
+   "nodes": 4,
+   "actions": 2,
+   "events": 2,
+   "class_hist": {
+    "15": 2
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "Lighting.graphml",
+   "bytes": 2348,
+   "header": [
+    24,
+    1,
+    0,
+    0
+   ],
+   "nodes": 0,
+   "actions": 0,
+   "events": 0,
+   "class_hist": {},
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": false
+  },
+  {
+   "file": "Lighting_ChaseElectric.graphml",
+   "bytes": 1567,
+   "header": [
+    17,
+    1,
+    0,
+    0
+   ],
+   "nodes": 0,
+   "actions": 0,
+   "events": 0,
+   "class_hist": {},
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": false
+  },
+  {
+   "file": "MC.graphml",
+   "bytes": 23236,
+   "header": [
+    149,
+    1,
+    0,
+    0
+   ],
+   "nodes": 174,
+   "actions": 33,
+   "events": 95,
+   "class_hist": {
+    "15": 23,
+    "38": 4,
+    "117": 3,
+    "124": 1,
+    "37": 2
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "MCAerialCombo.graphml",
+   "bytes": 1607,
+   "header": [
+    12,
+    1,
+    0,
+    0
+   ],
+   "nodes": 19,
+   "actions": 2,
+   "events": 9,
+   "class_hist": {
+    "15": 2
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "MCAvoidLight.graphml",
+   "bytes": 1232,
+   "header": [
+    13,
+    1,
+    0,
+    0
+   ],
+   "nodes": 17,
+   "actions": 9,
+   "events": 5,
+   "class_hist": {
+    "15": 9
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "MCCombat.graphml",
+   "bytes": 8956,
+   "header": [
+    60,
+    1,
+    0,
+    0
+   ],
+   "nodes": 103,
+   "actions": 7,
+   "events": 54,
+   "class_hist": {
+    "15": 6,
+    "38": 1
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "MCCutScene.graphml",
+   "bytes": 8212,
+   "header": [
+    75,
+    1,
+    0,
+    0
+   ],
+   "nodes": 99,
+   "actions": 48,
+   "events": 44,
+   "class_hist": {
+    "15": 40,
+    "38": 2,
+    "98": 1,
+    "16": 1,
+    "190": 1,
+    "370": 1,
+    "231": 1,
+    "371": 1
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "MCForceToNearestSavePoint.graphml",
+   "bytes": 785,
+   "header": [
+    9,
+    1,
+    0,
+    0
+   ],
+   "nodes": 10,
+   "actions": 4,
+   "events": 4,
+   "class_hist": {
+    "15": 4
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "MCLaunchPoint.graphml",
+   "bytes": 1345,
+   "header": [
+    14,
+    1,
+    0,
+    0
+   ],
+   "nodes": 17,
+   "actions": 8,
+   "events": 9,
+   "class_hist": {
+    "118": 1,
+    "481": 1,
+    "15": 6
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "MCOpenTreasureBox.graphml",
+   "bytes": 856,
+   "header": [
+    9,
+    1,
+    0,
+    0
+   ],
+   "nodes": 12,
+   "actions": 5,
+   "events": 4,
+   "class_hist": {
+    "15": 3,
+    "98": 1,
+    "37": 1
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "MCPassive.graphml",
+   "bytes": 3705,
+   "header": [
+    32,
+    1,
+    0,
+    0
+   ],
+   "nodes": 49,
+   "actions": 15,
+   "events": 23,
+   "class_hist": {
+    "15": 15
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "MC_BossFight_Electri.graphml",
+   "bytes": 2050,
+   "header": [
+    15,
+    41,
+    0,
+    0
+   ],
+   "nodes": 21,
+   "actions": 2,
+   "events": 9,
+   "class_hist": {
+    "38": 1,
+    "15": 1
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "MC_BossFight_Electri_End_Qte.graphml",
+   "bytes": 4335,
+   "header": [
+    38,
+    41,
+    0,
+    0
+   ],
+   "nodes": 44,
+   "actions": 7,
+   "events": 19,
+   "class_hist": {
+    "15": 7
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "MainMission001.graphml",
+   "bytes": 28394,
+   "header": [
+    271,
+    1,
+    0,
+    0
+   ],
+   "nodes": 321,
+   "actions": 207,
+   "events": 113,
+   "class_hist": {
+    "15": 201,
+    "16": 1,
+    "192": 2,
+    "395": 3
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "MainMission001_EnemyB_Missile_Entry.graphml",
+   "bytes": 1618,
+   "header": [
+    16,
+    1,
+    0,
+    0
+   ],
+   "nodes": 21,
+   "actions": 10,
+   "events": 6,
+   "class_hist": {
+    "15": 9,
+    "38": 1
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "MainMission001_Enemy_Missile_Entry.graphml",
+   "bytes": 2389,
+   "header": [
+    23,
+    1,
+    0,
+    0
+   ],
+   "nodes": 25,
+   "actions": 12,
+   "events": 8,
+   "class_hist": {
+    "15": 10,
+    "38": 2
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "MainMission001_SubCarChaseStep.graphml",
+   "bytes": 10144,
+   "header": [
+    98,
+    1,
+    0,
+    0
+   ],
+   "nodes": 118,
+   "actions": 73,
+   "events": 43,
+   "class_hist": {
+    "15": 70,
+    "193": 2,
+    "192": 1
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "MainMission002.graphml",
+   "bytes": 9851,
+   "header": [
+    104,
+    1,
+    0,
+    0
+   ],
+   "nodes": 127,
+   "actions": 92,
+   "events": 34,
+   "class_hist": {
+    "15": 90,
+    "190": 2
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "MainMission003.graphml",
+   "bytes": 7542,
+   "header": [
+    79,
+    1,
+    0,
+    0
+   ],
+   "nodes": 90,
+   "actions": 66,
+   "events": 22,
+   "class_hist": {
+    "15": 62,
+    "190": 3,
+    "370": 1
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "MainMission004.graphml",
+   "bytes": 4842,
+   "header": [
+    48,
+    1,
+    0,
+    0
+   ],
+   "nodes": 64,
+   "actions": 34,
+   "events": 29,
+   "class_hist": {
+    "15": 30,
+    "193": 3,
+    "395": 1
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "MainMission005.graphml",
+   "bytes": 8593,
+   "header": [
+    81,
+    1,
+    0,
+    0
+   ],
+   "nodes": 107,
+   "actions": 60,
+   "events": 45,
+   "class_hist": {
+    "15": 56,
+    "270": 1,
+    "190": 3
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "MainMission006.graphml",
+   "bytes": 11349,
+   "header": [
+    106,
+    1,
+    0,
+    0
+   ],
+   "nodes": 156,
+   "actions": 86,
+   "events": 69,
+   "class_hist": {
+    "15": 84,
+    "193": 2
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "MainMission007.graphml",
+   "bytes": 7956,
+   "header": [
+    72,
+    1,
+    0,
+    0
+   ],
+   "nodes": 95,
+   "actions": 43,
+   "events": 49,
+   "class_hist": {
+    "15": 43
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "MainMission008.graphml",
+   "bytes": 8066,
+   "header": [
+    80,
+    1,
+    0,
+    0
+   ],
+   "nodes": 110,
+   "actions": 63,
+   "events": 46,
+   "class_hist": {
+    "15": 60,
+    "190": 3
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "MainMission009.graphml",
+   "bytes": 15882,
+   "header": [
+    163,
+    1,
+    0,
+    0
+   ],
+   "nodes": 195,
+   "actions": 140,
+   "events": 53,
+   "class_hist": {
+    "15": 131,
+    "190": 7,
+    "192": 2
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "MysteryPersonAidWoman_Script.graphml",
+   "bytes": 661,
+   "header": [
+    7,
+    1,
+    0,
+    0
+   ],
+   "nodes": 9,
+   "actions": 4,
+   "events": 4,
+   "class_hist": {
+    "15": 3,
+    "364": 1
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "Obj_FacetoMC.graphml",
+   "bytes": 332,
+   "header": [
+    4,
+    1,
+    0,
+    0
+   ],
+   "nodes": 4,
+   "actions": 2,
+   "events": 1,
+   "class_hist": {
+    "15": 1,
+    "415": 1
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "QTEBomb.graphml",
+   "bytes": 1758,
+   "header": [
+    18,
+    1,
+    0,
+    0
+   ],
+   "nodes": 0,
+   "actions": 0,
+   "events": 0,
+   "class_hist": {},
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": false
+  },
+  {
+   "file": "QuestButton.graphml",
+   "bytes": 984,
+   "header": [
+    10,
+    1,
+    0,
+    0
+   ],
+   "nodes": 10,
+   "actions": 6,
+   "events": 3,
+   "class_hist": {
+    "15": 6
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "QuestButtonFPP.graphml",
+   "bytes": 1297,
+   "header": [
+    13,
+    1,
+    0,
+    0
+   ],
+   "nodes": 16,
+   "actions": 9,
+   "events": 6,
+   "class_hist": {
+    "15": 9
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "QuestButtonIgnoreDirection.graphml",
+   "bytes": 936,
+   "header": [
+    10,
+    1,
+    0,
+    0
+   ],
+   "nodes": 10,
+   "actions": 6,
+   "events": 3,
+   "class_hist": {
+    "15": 6
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "QuestCollection.graphml",
+   "bytes": 808,
+   "header": [
+    9,
+    1,
+    0,
+    0
+   ],
+   "nodes": 7,
+   "actions": 5,
+   "events": 2,
+   "class_hist": {
+    "15": 5
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "QuestCollectionRe.graphml",
+   "bytes": 2093,
+   "header": [
+    21,
+    1,
+    0,
+    0
+   ],
+   "nodes": 12,
+   "actions": 9,
+   "events": 3,
+   "class_hist": {
+    "15": 9
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "QuestCollectionTutorial.graphml",
+   "bytes": 936,
+   "header": [
+    10,
+    1,
+    0,
+    0
+   ],
+   "nodes": 9,
+   "actions": 6,
+   "events": 3,
+   "class_hist": {
+    "15": 6
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "QuestElectricityLeak.graphml",
+   "bytes": 4543,
+   "header": [
+    47,
+    1,
+    0,
+    0
+   ],
+   "nodes": 64,
+   "actions": 33,
+   "events": 30,
+   "class_hist": {
+    "15": 31,
+    "247": 2
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "QuestElectricityLeak_002.graphml",
+   "bytes": 4519,
+   "header": [
+    47,
+    1,
+    0,
+    0
+   ],
+   "nodes": 62,
+   "actions": 33,
+   "events": 28,
+   "class_hist": {
+    "15": 31,
+    "247": 2
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "QuestEnemy_controlEnable.graphml",
+   "bytes": 277,
+   "header": [
+    3,
+    1,
+    0,
+    0
+   ],
+   "nodes": 4,
+   "actions": 2,
+   "events": 1,
+   "class_hist": {
+    "15": 1,
+    "229": 1
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "QuestGroupFight.graphml",
+   "bytes": 2196,
+   "header": [
+    22,
+    1,
+    0,
+    0
+   ],
+   "nodes": 26,
+   "actions": 17,
+   "events": 8,
+   "class_hist": {
+    "15": 17
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "QuestGroupFightRescue.graphml",
+   "bytes": 6308,
+   "header": [
+    65,
+    1,
+    0,
+    0
+   ],
+   "nodes": 86,
+   "actions": 46,
+   "events": 39,
+   "class_hist": {
+    "15": 44,
+    "467": 1,
+    "370": 1
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "QuestIcon.graphml",
+   "bytes": 704,
+   "header": [
+    8,
+    1,
+    0,
+    0
+   ],
+   "nodes": 8,
+   "actions": 5,
+   "events": 2,
+   "class_hist": {
+    "429": 1,
+    "15": 4
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "QuestIconBoss.graphml",
+   "bytes": 700,
+   "header": [
+    8,
+    1,
+    0,
+    0
+   ],
+   "nodes": 8,
+   "actions": 5,
+   "events": 2,
+   "class_hist": {
+    "429": 1,
+    "15": 4
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "QuestIconDamageElec.graphml",
+   "bytes": 784,
+   "header": [
+    9,
+    1,
+    0,
+    0
+   ],
+   "nodes": 9,
+   "actions": 5,
+   "events": 3,
+   "class_hist": {
+    "15": 5
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "QuestIconEmailquest.graphml",
+   "bytes": 1501,
+   "header": [
+    16,
+    1,
+    0,
+    0
+   ],
+   "nodes": 20,
+   "actions": 10,
+   "events": 9,
+   "class_hist": {
+    "429": 1,
+    "15": 9
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "QuestIconForKeySideQuest.graphml",
+   "bytes": 692,
+   "header": [
+    8,
+    1,
+    0,
+    0
+   ],
+   "nodes": 8,
+   "actions": 5,
+   "events": 2,
+   "class_hist": {
+    "429": 1,
+    "15": 4
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "QuestIconForKeySideQuestActiveAtOnce.graphml",
+   "bytes": 811,
+   "header": [
+    9,
+    1,
+    0,
+    0
+   ],
+   "nodes": 11,
+   "actions": 7,
+   "events": 3,
+   "class_hist": {
+    "429": 1,
+    "15": 5,
+    "404": 1
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "QuestIconForPseudorandomQuest.graphml",
+   "bytes": 704,
+   "header": [
+    8,
+    1,
+    0,
+    0
+   ],
+   "nodes": 8,
+   "actions": 5,
+   "events": 2,
+   "class_hist": {
+    "15": 5
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "QuestIconForRandomEmailQuest.graphml",
+   "bytes": 1580,
+   "header": [
+    15,
+    1,
+    0,
+    0
+   ],
+   "nodes": 3,
+   "actions": 1,
+   "events": 2,
+   "class_hist": {
+    "15": 1
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "QuestIconForRandomQuest.graphml",
+   "bytes": 609,
+   "header": [
+    7,
+    1,
+    0,
+    0
+   ],
+   "nodes": 7,
+   "actions": 4,
+   "events": 2,
+   "class_hist": {
+    "15": 4
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "QuestIconForRandomQuestAid.graphml",
+   "bytes": 609,
+   "header": [
+    7,
+    1,
+    0,
+    0
+   ],
+   "nodes": 7,
+   "actions": 4,
+   "events": 2,
+   "class_hist": {
+    "15": 4
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "QuestIconGangWarEmailQuest.graphml",
+   "bytes": 1471,
+   "header": [
+    15,
+    1,
+    0,
+    0
+   ],
+   "nodes": 22,
+   "actions": 13,
+   "events": 8,
+   "class_hist": {
+    "15": 13
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "QuestLighting.graphml",
+   "bytes": 2421,
+   "header": [
+    25,
+    1,
+    0,
+    0
+   ],
+   "nodes": 0,
+   "actions": 0,
+   "events": 0,
+   "class_hist": {},
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": false
+  },
+  {
+   "file": "QuestNearLight.graphml",
+   "bytes": 4753,
+   "header": [
+    48,
+    1,
+    0,
+    0
+   ],
+   "nodes": 54,
+   "actions": 28,
+   "events": 25,
+   "class_hist": {
+    "15": 26,
+    "200": 1,
+    "16": 1
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "QuestNearLight082.graphml",
+   "bytes": 5577,
+   "header": [
+    58,
+    1,
+    0,
+    0
+   ],
+   "nodes": 66,
+   "actions": 37,
+   "events": 28,
+   "class_hist": {
+    "15": 35,
+    "200": 1,
+    "16": 1
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "QuestPlace_Script.graphml",
+   "bytes": 332,
+   "header": [
+    4,
+    1,
+    0,
+    0
+   ],
+   "nodes": 4,
+   "actions": 3,
+   "events": 0,
+   "class_hist": {
+    "15": 2,
+    "435": 1
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "QuestPoint.graphml",
+   "bytes": 1092,
+   "header": [
+    11,
+    1,
+    0,
+    0
+   ],
+   "nodes": 14,
+   "actions": 7,
+   "events": 6,
+   "class_hist": {
+    "15": 7
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "QuestPullPointForRandom.graphml",
+   "bytes": 6158,
+   "header": [
+    65,
+    1,
+    0,
+    0
+   ],
+   "nodes": 71,
+   "actions": 41,
+   "events": 30,
+   "class_hist": {
+    "15": 40,
+    "200": 1
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "QuestSkillButton.graphml",
+   "bytes": 1013,
+   "header": [
+    10,
+    1,
+    0,
+    0
+   ],
+   "nodes": 11,
+   "actions": 6,
+   "events": 4,
+   "class_hist": {
+    "15": 6
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "QuestTelephonePos.graphml",
+   "bytes": 1697,
+   "header": [
+    19,
+    1,
+    0,
+    0
+   ],
+   "nodes": 18,
+   "actions": 12,
+   "events": 6,
+   "class_hist": {
+    "15": 12
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "QuestTelephonePos_Main.graphml",
+   "bytes": 1695,
+   "header": [
+    19,
+    1,
+    0,
+    0
+   ],
+   "nodes": 18,
+   "actions": 12,
+   "events": 6,
+   "class_hist": {
+    "15": 12
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "QuestTriggerZone.graphml",
+   "bytes": 828,
+   "header": [
+    9,
+    1,
+    0,
+    0
+   ],
+   "nodes": 11,
+   "actions": 7,
+   "events": 3,
+   "class_hist": {
+    "15": 7
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "QusetFlyEnemy_MoveTo_Target_Controller.graphml",
+   "bytes": 1062,
+   "header": [
+    11,
+    1,
+    0,
+    0
+   ],
+   "nodes": 17,
+   "actions": 9,
+   "events": 6,
+   "class_hist": {
+    "15": 7,
+    "413": 1,
+    "412": 1
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "QusetNPC_EddieBrock.graphml",
+   "bytes": 558,
+   "header": [
+    6,
+    1,
+    0,
+    0
+   ],
+   "nodes": 9,
+   "actions": 5,
+   "events": 3,
+   "class_hist": {
+    "15": 1,
+    "413": 1,
+    "412": 2,
+    "414": 1
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "QusetNPC_MenKen.graphml",
+   "bytes": 545,
+   "header": [
+    6,
+    1,
+    0,
+    0
+   ],
+   "nodes": 9,
+   "actions": 5,
+   "events": 3,
+   "class_hist": {
+    "15": 3,
+    "413": 1,
+    "412": 1
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "QusetNPC_MoveTo_Target_Controller.graphml",
+   "bytes": 822,
+   "header": [
+    9,
+    1,
+    0,
+    0
+   ],
+   "nodes": 12,
+   "actions": 7,
+   "events": 4,
+   "class_hist": {
+    "15": 4,
+    "412": 2,
+    "414": 1
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "QusetNpc.graphml",
+   "bytes": 444,
+   "header": [
+    5,
+    1,
+    0,
+    0
+   ],
+   "nodes": 7,
+   "actions": 4,
+   "events": 2,
+   "class_hist": {
+    "413": 1,
+    "15": 2,
+    "412": 1
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "QusetNpc_Aleksei.graphml",
+   "bytes": 742,
+   "header": [
+    8,
+    1,
+    0,
+    0
+   ],
+   "nodes": 12,
+   "actions": 7,
+   "events": 4,
+   "class_hist": {
+    "413": 2,
+    "15": 3,
+    "412": 2
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "QusetNpc_Eddiebrock3.graphml",
+   "bytes": 750,
+   "header": [
+    8,
+    1,
+    0,
+    0
+   ],
+   "nodes": 12,
+   "actions": 7,
+   "events": 4,
+   "class_hist": {
+    "413": 2,
+    "15": 3,
+    "412": 2
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "QusetNpc_blackCat.graphml",
+   "bytes": 622,
+   "header": [
+    7,
+    1,
+    0,
+    0
+   ],
+   "nodes": 9,
+   "actions": 5,
+   "events": 3,
+   "class_hist": {
+    "413": 1,
+    "15": 2,
+    "412": 1,
+    "415": 1
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "QusetNpc_forCollectionElecBox.graphml",
+   "bytes": 1128,
+   "header": [
+    12,
+    1,
+    0,
+    0
+   ],
+   "nodes": 6,
+   "actions": 5,
+   "events": 0,
+   "class_hist": {
+    "15": 5
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "RandomQuest_Aid.graphml",
+   "bytes": 5508,
+   "header": [
+    57,
+    1,
+    0,
+    0
+   ],
+   "nodes": 78,
+   "actions": 43,
+   "events": 34,
+   "class_hist": {
+    "15": 43
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "RandomQuest_AutoGraph.graphml",
+   "bytes": 3740,
+   "header": [
+    40,
+    1,
+    0,
+    0
+   ],
+   "nodes": 45,
+   "actions": 27,
+   "events": 17,
+   "class_hist": {
+    "15": 22,
+    "370": 1,
+    "395": 2,
+    "247": 1,
+    "371": 1
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "RandomQuest_AutoGraph2.graphml",
+   "bytes": 6081,
+   "header": [
+    60,
+    1,
+    0,
+    0
+   ],
+   "nodes": 86,
+   "actions": 48,
+   "events": 37,
+   "class_hist": {
+    "15": 42,
+    "370": 2,
+    "395": 3,
+    "247": 1
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "RandomQuest_CarryToHospital2.graphml",
+   "bytes": 7471,
+   "header": [
+    72,
+    1,
+    0,
+    0
+   ],
+   "nodes": 97,
+   "actions": 49,
+   "events": 46,
+   "class_hist": {
+    "15": 49
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "RandomQuest_CarryToHospital3.graphml",
+   "bytes": 7970,
+   "header": [
+    79,
+    1,
+    0,
+    0
+   ],
+   "nodes": 107,
+   "actions": 60,
+   "events": 44,
+   "class_hist": {
+    "15": 59,
+    "370": 1
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "RandomQuest_ChaseVehicle.graphml",
+   "bytes": 3650,
+   "header": [
+    36,
+    1,
+    0,
+    0
+   ],
+   "nodes": 52,
+   "actions": 30,
+   "events": 21,
+   "class_hist": {
+    "15": 30
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "RandomQuest_ChaseVehicleAndDefeatEnemy.graphml",
+   "bytes": 3631,
+   "header": [
+    35,
+    1,
+    0,
+    0
+   ],
+   "nodes": 46,
+   "actions": 26,
+   "events": 18,
+   "class_hist": {
+    "15": 24,
+    "193": 2
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "RandomQuest_CityFire.graphml",
+   "bytes": 7532,
+   "header": [
+    76,
+    1,
+    0,
+    0
+   ],
+   "nodes": 105,
+   "actions": 59,
+   "events": 44,
+   "class_hist": {
+    "15": 59
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "RandomQuest_DefeatCampEnemy.graphml",
+   "bytes": 1465,
+   "header": [
+    13,
+    1,
+    0,
+    0
+   ],
+   "nodes": 9,
+   "actions": 4,
+   "events": 5,
+   "class_hist": {
+    "15": 4
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "RandomQuest_DefeatCampEnemyTalk.graphml",
+   "bytes": 672,
+   "header": [
+    7,
+    1,
+    0,
+    0
+   ],
+   "nodes": 7,
+   "actions": 3,
+   "events": 3,
+   "class_hist": {
+    "15": 3
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "RandomQuest_DefeatEnemy.graphml",
+   "bytes": 1759,
+   "header": [
+    19,
+    1,
+    0,
+    0
+   ],
+   "nodes": 25,
+   "actions": 12,
+   "events": 11,
+   "class_hist": {
+    "15": 10,
+    "395": 2
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "RandomQuest_DefeatGroupCampEnemy.graphml",
+   "bytes": 467,
+   "header": [
+    5,
+    1,
+    0,
+    0
+   ],
+   "nodes": 0,
+   "actions": 0,
+   "events": 0,
+   "class_hist": {},
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": false
+  },
+  {
+   "file": "RandomQuest_DisarmBomb.graphml",
+   "bytes": 5378,
+   "header": [
+    57,
+    1,
+    0,
+    0
+   ],
+   "nodes": 68,
+   "actions": 47,
+   "events": 20,
+   "class_hist": {
+    "15": 45,
+    "247": 2
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "RandomQuest_DisarmBombPassive.graphml",
+   "bytes": 1996,
+   "header": [
+    22,
+    1,
+    0,
+    0
+   ],
+   "nodes": 0,
+   "actions": 0,
+   "events": 0,
+   "class_hist": {},
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": false
+  },
+  {
+   "file": "RandomQuest_GangWar.graphml",
+   "bytes": 2841,
+   "header": [
+    32,
+    1,
+    0,
+    0
+   ],
+   "nodes": 29,
+   "actions": 21,
+   "events": 6,
+   "class_hist": {
+    "15": 21
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "RandomQuest_HelpHelicopter.graphml",
+   "bytes": 1404,
+   "header": [
+    15,
+    1,
+    0,
+    0
+   ],
+   "nodes": 3,
+   "actions": 2,
+   "events": 1,
+   "class_hist": {
+    "15": 2
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "RandomQuest_Lighting.graphml",
+   "bytes": 2099,
+   "header": [
+    23,
+    1,
+    0,
+    0
+   ],
+   "nodes": 0,
+   "actions": 0,
+   "events": 0,
+   "class_hist": {},
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": false
+  },
+  {
+   "file": "RandomQuest_LimitAid.graphml",
+   "bytes": 4257,
+   "header": [
+    45,
+    1,
+    0,
+    0
+   ],
+   "nodes": 52,
+   "actions": 31,
+   "events": 19,
+   "class_hist": {
+    "15": 31
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "RandomQuest_Photo.graphml",
+   "bytes": 74,
+   "header": [
+    1,
+    1,
+    0,
+    0
+   ],
+   "nodes": 0,
+   "actions": 0,
+   "events": 0,
+   "class_hist": {},
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": false
+  },
+  {
+   "file": "RandomQuest_Robbery.graphml",
+   "bytes": 633,
+   "header": [
+    7,
+    1,
+    0,
+    0
+   ],
+   "nodes": 9,
+   "actions": 4,
+   "events": 4,
+   "class_hist": {
+    "15": 4
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "RandomQuest_SniperAttack2.graphml",
+   "bytes": 1125,
+   "header": [
+    11,
+    1,
+    0,
+    0
+   ],
+   "nodes": 4,
+   "actions": 1,
+   "events": 3,
+   "class_hist": {
+    "15": 1
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "RandomQuest_SpotThief.graphml",
+   "bytes": 5866,
+   "header": [
+    57,
+    1,
+    0,
+    0
+   ],
+   "nodes": 76,
+   "actions": 42,
+   "events": 32,
+   "class_hist": {
+    "15": 41,
+    "370": 1
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "RandomQuest_StealCar.graphml",
+   "bytes": 810,
+   "header": [
+    9,
+    1,
+    0,
+    0
+   ],
+   "nodes": 11,
+   "actions": 5,
+   "events": 4,
+   "class_hist": {
+    "15": 5
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "RespawnPoint.graphml",
+   "bytes": 1389,
+   "header": [
+    15,
+    1,
+    0,
+    0
+   ],
+   "nodes": 15,
+   "actions": 9,
+   "events": 5,
+   "class_hist": {
+    "15": 6,
+    "424": 1,
+    "422": 1,
+    "420": 1
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "Rock.graphml",
+   "bytes": 440,
+   "header": [
+    4,
+    1,
+    0,
+    0
+   ],
+   "nodes": 4,
+   "actions": 1,
+   "events": 2,
+   "class_hist": {
+    "15": 1
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "SideMission002DamageElectricity.graphml",
+   "bytes": 5360,
+   "header": [
+    51,
+    1,
+    0,
+    0
+   ],
+   "nodes": 53,
+   "actions": 29,
+   "events": 18,
+   "class_hist": {
+    "15": 27,
+    "193": 1,
+    "190": 1
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "SideMission003MysteryPerson.graphml",
+   "bytes": 9873,
+   "header": [
+    93,
+    1,
+    0,
+    0
+   ],
+   "nodes": 127,
+   "actions": 70,
+   "events": 56,
+   "class_hist": {
+    "15": 69,
+    "370": 1
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "SideMission004AttemptedRobbery.graphml",
+   "bytes": 10790,
+   "header": [
+    107,
+    1,
+    0,
+    0
+   ],
+   "nodes": 140,
+   "actions": 76,
+   "events": 63,
+   "class_hist": {
+    "15": 69,
+    "193": 4,
+    "190": 2,
+    "370": 1
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "SideMission006Accident.graphml",
+   "bytes": 3807,
+   "header": [
+    37,
+    1,
+    0,
+    0
+   ],
+   "nodes": 45,
+   "actions": 25,
+   "events": 19,
+   "class_hist": {
+    "15": 24,
+    "370": 1
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "SideMission007ElectricBox.graphml",
+   "bytes": 6310,
+   "header": [
+    64,
+    1,
+    0,
+    0
+   ],
+   "nodes": 86,
+   "actions": 51,
+   "events": 34,
+   "class_hist": {
+    "15": 44,
+    "370": 3,
+    "395": 2,
+    "193": 2
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "SideMission008ElectricBox.graphml",
+   "bytes": 3028,
+   "header": [
+    30,
+    1,
+    0,
+    0
+   ],
+   "nodes": 37,
+   "actions": 19,
+   "events": 17,
+   "class_hist": {
+    "15": 16,
+    "193": 2,
+    "370": 1
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "SideMission009ElectricBox.graphml",
+   "bytes": 2349,
+   "header": [
+    23,
+    1,
+    0,
+    0
+   ],
+   "nodes": 33,
+   "actions": 19,
+   "events": 13,
+   "class_hist": {
+    "15": 18,
+    "370": 1
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "SideMission010ElectricBox.graphml",
+   "bytes": 8101,
+   "header": [
+    79,
+    1,
+    0,
+    0
+   ],
+   "nodes": 108,
+   "actions": 62,
+   "events": 45,
+   "class_hist": {
+    "15": 60,
+    "371": 1,
+    "370": 1
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "SideMission011ElectricBox.graphml",
+   "bytes": 4331,
+   "header": [
+    44,
+    1,
+    0,
+    0
+   ],
+   "nodes": 57,
+   "actions": 33,
+   "events": 23,
+   "class_hist": {
+    "15": 30,
+    "395": 2,
+    "370": 1
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "SideMission012ElectricBox.graphml",
+   "bytes": 1070,
+   "header": [
+    10,
+    1,
+    0,
+    0
+   ],
+   "nodes": 6,
+   "actions": 3,
+   "events": 3,
+   "class_hist": {
+    "15": 3
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "SideMission012LimitAidNpc.graphml",
+   "bytes": 9386,
+   "header": [
+    93,
+    1,
+    0,
+    0
+   ],
+   "nodes": 127,
+   "actions": 70,
+   "events": 55,
+   "class_hist": {
+    "15": 69,
+    "370": 1
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "SideMission013ElectricBox.graphml",
+   "bytes": 1070,
+   "header": [
+    10,
+    1,
+    0,
+    0
+   ],
+   "nodes": 6,
+   "actions": 3,
+   "events": 3,
+   "class_hist": {
+    "15": 3
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "SideMission013LimitAidCop.graphml",
+   "bytes": 9087,
+   "header": [
+    90,
+    1,
+    0,
+    0
+   ],
+   "nodes": 121,
+   "actions": 68,
+   "events": 51,
+   "class_hist": {
+    "15": 67,
+    "370": 1
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "SideMission014DefBomb.graphml",
+   "bytes": 1787,
+   "header": [
+    15,
+    1,
+    0,
+    0
+   ],
+   "nodes": 20,
+   "actions": 6,
+   "events": 12,
+   "class_hist": {
+    "15": 6
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "SideMission015EddieBrock2.graphml",
+   "bytes": 7992,
+   "header": [
+    75,
+    1,
+    0,
+    0
+   ],
+   "nodes": 112,
+   "actions": 65,
+   "events": 46,
+   "class_hist": {
+    "15": 62,
+    "370": 2,
+    "395": 1
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "SideMission016Racing.graphml",
+   "bytes": 7641,
+   "header": [
+    78,
+    1,
+    0,
+    0
+   ],
+   "nodes": 107,
+   "actions": 67,
+   "events": 38,
+   "class_hist": {
+    "15": 60,
+    "193": 3,
+    "201": 1,
+    "237": 1,
+    "370": 2
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "SideMission017Aleksei_Robbery.graphml",
+   "bytes": 18821,
+   "header": [
+    188,
+    1,
+    0,
+    0
+   ],
+   "nodes": 227,
+   "actions": 131,
+   "events": 91,
+   "class_hist": {
+    "15": 125,
+    "247": 1,
+    "190": 1,
+    "193": 2,
+    "370": 1,
+    "395": 1
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "SideMission019EddieBrock.graphml",
+   "bytes": 10391,
+   "header": [
+    99,
+    1,
+    0,
+    0
+   ],
+   "nodes": 137,
+   "actions": 80,
+   "events": 56,
+   "class_hist": {
+    "15": 79,
+    "370": 1
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "SideMission020OscorpAttackedTalk.graphml",
+   "bytes": 3870,
+   "header": [
+    35,
+    1,
+    0,
+    0
+   ],
+   "nodes": 49,
+   "actions": 28,
+   "events": 20,
+   "class_hist": {
+    "15": 27,
+    "370": 1
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "SideMission021OscorpAttackedSkillRequired.graphml",
+   "bytes": 5472,
+   "header": [
+    47,
+    1,
+    0,
+    0
+   ],
+   "nodes": 61,
+   "actions": 36,
+   "events": 24,
+   "class_hist": {
+    "15": 33,
+    "193": 2,
+    "370": 1
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "SideMission023BankRobbery.graphml",
+   "bytes": 6386,
+   "header": [
+    65,
+    1,
+    0,
+    0
+   ],
+   "nodes": 87,
+   "actions": 54,
+   "events": 32,
+   "class_hist": {
+    "15": 47,
+    "193": 5,
+    "370": 2
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "SideMission024BankRobbery.graphml",
+   "bytes": 5053,
+   "header": [
+    51,
+    1,
+    0,
+    0
+   ],
+   "nodes": 70,
+   "actions": 44,
+   "events": 25,
+   "class_hist": {
+    "15": 40,
+    "371": 1,
+    "192": 1,
+    "370": 2
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "SideMission025BankRobbery.graphml",
+   "bytes": 7938,
+   "header": [
+    76,
+    1,
+    0,
+    0
+   ],
+   "nodes": 111,
+   "actions": 57,
+   "events": 52,
+   "class_hist": {
+    "15": 57
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "SideMission026BankRobbery.graphml",
+   "bytes": 6274,
+   "header": [
+    62,
+    1,
+    0,
+    0
+   ],
+   "nodes": 86,
+   "actions": 50,
+   "events": 35,
+   "class_hist": {
+    "15": 46,
+    "193": 2,
+    "370": 2
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "SideMission027AnswerPhone.graphml",
+   "bytes": 5447,
+   "header": [
+    51,
+    1,
+    0,
+    0
+   ],
+   "nodes": 74,
+   "actions": 41,
+   "events": 31,
+   "class_hist": {
+    "15": 39,
+    "370": 2
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "SideMission028OscorpAttackedFight.graphml",
+   "bytes": 11425,
+   "header": [
+    109,
+    1,
+    0,
+    0
+   ],
+   "nodes": 153,
+   "actions": 85,
+   "events": 67,
+   "class_hist": {
+    "15": 81,
+    "370": 2,
+    "395": 1,
+    "371": 1
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "SideMission029OscorpAttackedRescue.graphml",
+   "bytes": 12011,
+   "header": [
+    119,
+    1,
+    0,
+    0
+   ],
+   "nodes": 159,
+   "actions": 95,
+   "events": 61,
+   "class_hist": {
+    "15": 89,
+    "193": 4,
+    "370": 2
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "SideMission030GangDeal.graphml",
+   "bytes": 7773,
+   "header": [
+    75,
+    1,
+    0,
+    0
+   ],
+   "nodes": 106,
+   "actions": 58,
+   "events": 46,
+   "class_hist": {
+    "15": 53,
+    "193": 2,
+    "370": 2,
+    "192": 1
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "SideMission030OscorpAttackedChaseFight.graphml",
+   "bytes": 3404,
+   "header": [
+    30,
+    1,
+    0,
+    0
+   ],
+   "nodes": 39,
+   "actions": 22,
+   "events": 16,
+   "class_hist": {
+    "15": 22
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "SideMission031ConvoyMotorcade.graphml",
+   "bytes": 16514,
+   "header": [
+    141,
+    1,
+    0,
+    0
+   ],
+   "nodes": 196,
+   "actions": 92,
+   "events": 104,
+   "class_hist": {
+    "15": 88,
+    "193": 2,
+    "190": 1,
+    "370": 1
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "SideMission031ConvoyMotorcadePassive.graphml",
+   "bytes": 4297,
+   "header": [
+    30,
+    1,
+    0,
+    0
+   ],
+   "nodes": 38,
+   "actions": 15,
+   "events": 21,
+   "class_hist": {
+    "15": 15
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "SideMission032Ambush.graphml",
+   "bytes": 5281,
+   "header": [
+    48,
+    1,
+    0,
+    0
+   ],
+   "nodes": 65,
+   "actions": 35,
+   "events": 29,
+   "class_hist": {
+    "15": 34,
+    "370": 1
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "SideMission033MenkenDead.graphml",
+   "bytes": 8650,
+   "header": [
+    87,
+    1,
+    0,
+    0
+   ],
+   "nodes": 106,
+   "actions": 63,
+   "events": 40,
+   "class_hist": {
+    "15": 61,
+    "190": 2
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "SideMission034SearchBlackCat.graphml",
+   "bytes": 12220,
+   "header": [
+    113,
+    1,
+    0,
+    0
+   ],
+   "nodes": 166,
+   "actions": 85,
+   "events": 80,
+   "class_hist": {
+    "15": 78,
+    "370": 2,
+    "395": 3,
+    "193": 1,
+    "190": 1
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "SideMission035VenomWave.graphml",
+   "bytes": 6000,
+   "header": [
+    57,
+    1,
+    0,
+    0
+   ],
+   "nodes": 78,
+   "actions": 46,
+   "events": 31,
+   "class_hist": {
+    "15": 42,
+    "193": 2,
+    "192": 1,
+    "190": 1
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "SideMission036UndercoverTutorial.graphml",
+   "bytes": 5080,
+   "header": [
+    46,
+    1,
+    0,
+    0
+   ],
+   "nodes": 70,
+   "actions": 39,
+   "events": 30,
+   "class_hist": {
+    "15": 36,
+    "206": 1,
+    "370": 2
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "SideMission037AmbushUpgrade.graphml",
+   "bytes": 7082,
+   "header": [
+    66,
+    1,
+    0,
+    0
+   ],
+   "nodes": 90,
+   "actions": 53,
+   "events": 36,
+   "class_hist": {
+    "15": 52,
+    "370": 1
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "SideMission038AmbushAdvance.graphml",
+   "bytes": 7277,
+   "header": [
+    72,
+    1,
+    0,
+    0
+   ],
+   "nodes": 98,
+   "actions": 62,
+   "events": 35,
+   "class_hist": {
+    "15": 52,
+    "370": 1,
+    "395": 3,
+    "193": 1,
+    "192": 1,
+    "371": 4
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "SideMission039AmbushLast.graphml",
+   "bytes": 5220,
+   "header": [
+    49,
+    1,
+    0,
+    0
+   ],
+   "nodes": 69,
+   "actions": 42,
+   "events": 26,
+   "class_hist": {
+    "15": 40,
+    "370": 2
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "SideMission040EddieBrock3.graphml",
+   "bytes": 13089,
+   "header": [
+    127,
+    1,
+    0,
+    0
+   ],
+   "nodes": 175,
+   "actions": 101,
+   "events": 72,
+   "class_hist": {
+    "15": 97,
+    "370": 2,
+    "193": 2
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "SideMission041BlackcatHelp.graphml",
+   "bytes": 5681,
+   "header": [
+    55,
+    1,
+    0,
+    0
+   ],
+   "nodes": 72,
+   "actions": 43,
+   "events": 28,
+   "class_hist": {
+    "15": 40,
+    "370": 1,
+    "193": 2
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "SideMission042Struggle.graphml",
+   "bytes": 6141,
+   "header": [
+    59,
+    1,
+    0,
+    0
+   ],
+   "nodes": 73,
+   "actions": 44,
+   "events": 28,
+   "class_hist": {
+    "15": 42,
+    "193": 2
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "SideMission043BlackCat001.graphml",
+   "bytes": 18396,
+   "header": [
+    176,
+    1,
+    0,
+    0
+   ],
+   "nodes": 240,
+   "actions": 135,
+   "events": 100,
+   "class_hist": {
+    "15": 125,
+    "371": 4,
+    "370": 2,
+    "193": 4
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "SideMission044BlackCatMail001.graphml",
+   "bytes": 1842,
+   "header": [
+    15,
+    1,
+    0,
+    0
+   ],
+   "nodes": 21,
+   "actions": 9,
+   "events": 10,
+   "class_hist": {
+    "15": 9
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "SideMission045BlackCatSlime.graphml",
+   "bytes": 8661,
+   "header": [
+    84,
+    1,
+    0,
+    0
+   ],
+   "nodes": 115,
+   "actions": 60,
+   "events": 54,
+   "class_hist": {
+    "15": 59,
+    "370": 1
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "SideMission046BlackCatDefeatWave002.graphml",
+   "bytes": 7600,
+   "header": [
+    64,
+    1,
+    0,
+    0
+   ],
+   "nodes": 93,
+   "actions": 51,
+   "events": 40,
+   "class_hist": {
+    "15": 49,
+    "370": 2
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "SideMission047DefeatWave.graphml",
+   "bytes": 3006,
+   "header": [
+    29,
+    1,
+    0,
+    0
+   ],
+   "nodes": 38,
+   "actions": 24,
+   "events": 12,
+   "class_hist": {
+    "15": 20,
+    "193": 2,
+    "190": 1,
+    "371": 1
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "SideMission048BlackCatAppear.graphml",
+   "bytes": 6840,
+   "header": [
+    65,
+    1,
+    0,
+    0
+   ],
+   "nodes": 86,
+   "actions": 49,
+   "events": 35,
+   "class_hist": {
+    "15": 45,
+    "193": 1,
+    "190": 2,
+    "370": 1
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "SideMission049SaveHostage.graphml",
+   "bytes": 10021,
+   "header": [
+    98,
+    1,
+    0,
+    0
+   ],
+   "nodes": 132,
+   "actions": 75,
+   "events": 53,
+   "class_hist": {
+    "15": 68,
+    "370": 1,
+    "193": 3,
+    "371": 2,
+    "190": 1
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "SideMission050FlyingMachineAttack.graphml",
+   "bytes": 9724,
+   "header": [
+    94,
+    1,
+    0,
+    0
+   ],
+   "nodes": 129,
+   "actions": 79,
+   "events": 47,
+   "class_hist": {
+    "15": 75,
+    "193": 2,
+    "370": 2
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "SideMission051Iso8investigation.graphml",
+   "bytes": 2964,
+   "header": [
+    29,
+    1,
+    0,
+    0
+   ],
+   "nodes": 38,
+   "actions": 24,
+   "events": 13,
+   "class_hist": {
+    "15": 22,
+    "370": 1,
+    "206": 1
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "SideMission052CollectIso8Clues.graphml",
+   "bytes": 4024,
+   "header": [
+    38,
+    1,
+    0,
+    0
+   ],
+   "nodes": 50,
+   "actions": 28,
+   "events": 21,
+   "class_hist": {
+    "15": 27,
+    "370": 1
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "SideMission053CollectIso8Clues2.graphml",
+   "bytes": 4034,
+   "header": [
+    38,
+    1,
+    0,
+    0
+   ],
+   "nodes": 49,
+   "actions": 28,
+   "events": 20,
+   "class_hist": {
+    "15": 27,
+    "370": 1
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "SideMission054CollectIso8Clues3.graphml",
+   "bytes": 4486,
+   "header": [
+    43,
+    1,
+    0,
+    0
+   ],
+   "nodes": 55,
+   "actions": 33,
+   "events": 21,
+   "class_hist": {
+    "15": 32,
+    "370": 1
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "SideMission055CollectIso8Clues4.graphml",
+   "bytes": 4158,
+   "header": [
+    40,
+    1,
+    0,
+    0
+   ],
+   "nodes": 50,
+   "actions": 29,
+   "events": 20,
+   "class_hist": {
+    "15": 28,
+    "370": 1
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "SideMission056CluesofEddie1.graphml",
+   "bytes": 1901,
+   "header": [
+    18,
+    1,
+    0,
+    0
+   ],
+   "nodes": 24,
+   "actions": 14,
+   "events": 9,
+   "class_hist": {
+    "15": 13,
+    "370": 1
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "SideMission057CluesofEddie2.graphml",
+   "bytes": 2157,
+   "header": [
+    20,
+    1,
+    0,
+    0
+   ],
+   "nodes": 28,
+   "actions": 14,
+   "events": 13,
+   "class_hist": {
+    "15": 13,
+    "370": 1
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "SideMission058CluesofEddie3.graphml",
+   "bytes": 2260,
+   "header": [
+    21,
+    1,
+    0,
+    0
+   ],
+   "nodes": 30,
+   "actions": 15,
+   "events": 14,
+   "class_hist": {
+    "15": 14,
+    "370": 1
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "SideMission059CluesofEddie4.graphml",
+   "bytes": 2072,
+   "header": [
+    19,
+    1,
+    0,
+    0
+   ],
+   "nodes": 26,
+   "actions": 13,
+   "events": 12,
+   "class_hist": {
+    "15": 12,
+    "370": 1
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "SideMission060CluesofEddie5.graphml",
+   "bytes": 1931,
+   "header": [
+    18,
+    1,
+    0,
+    0
+   ],
+   "nodes": 24,
+   "actions": 12,
+   "events": 11,
+   "class_hist": {
+    "15": 11,
+    "370": 1
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "SideMission061CluesofEddie6.graphml",
+   "bytes": 2103,
+   "header": [
+    20,
+    1,
+    0,
+    0
+   ],
+   "nodes": 28,
+   "actions": 16,
+   "events": 11,
+   "class_hist": {
+    "15": 15,
+    "370": 1
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "SideMission062CluesofEddie7.graphml",
+   "bytes": 2053,
+   "header": [
+    19,
+    1,
+    0,
+    0
+   ],
+   "nodes": 26,
+   "actions": 13,
+   "events": 12,
+   "class_hist": {
+    "15": 12,
+    "370": 1
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "SideMission063CluesofEddie8.graphml",
+   "bytes": 2338,
+   "header": [
+    22,
+    1,
+    0,
+    0
+   ],
+   "nodes": 30,
+   "actions": 14,
+   "events": 15,
+   "class_hist": {
+    "15": 13,
+    "370": 1
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "SideMission064CluesofEddie9.graphml",
+   "bytes": 1958,
+   "header": [
+    18,
+    1,
+    0,
+    0
+   ],
+   "nodes": 24,
+   "actions": 12,
+   "events": 11,
+   "class_hist": {
+    "15": 11,
+    "370": 1
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "SideMission065CluesofEddie10.graphml",
+   "bytes": 2051,
+   "header": [
+    19,
+    1,
+    0,
+    0
+   ],
+   "nodes": 27,
+   "actions": 13,
+   "events": 13,
+   "class_hist": {
+    "15": 12,
+    "370": 1
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "SideMission066InfectedGangsters.graphml",
+   "bytes": 3841,
+   "header": [
+    34,
+    1,
+    0,
+    0
+   ],
+   "nodes": 53,
+   "actions": 28,
+   "events": 24,
+   "class_hist": {
+    "15": 27,
+    "370": 1
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "SideMission067InfectedGangsters2.graphml",
+   "bytes": 4076,
+   "header": [
+    36,
+    1,
+    0,
+    0
+   ],
+   "nodes": 56,
+   "actions": 29,
+   "events": 26,
+   "class_hist": {
+    "15": 28,
+    "370": 1
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "SideMission068InfectedGangsters3.graphml",
+   "bytes": 5109,
+   "header": [
+    46,
+    1,
+    0,
+    0
+   ],
+   "nodes": 68,
+   "actions": 33,
+   "events": 34,
+   "class_hist": {
+    "15": 31,
+    "371": 2
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "SideMission069InfectedGangsters4.graphml",
+   "bytes": 4471,
+   "header": [
+    40,
+    1,
+    0,
+    0
+   ],
+   "nodes": 60,
+   "actions": 30,
+   "events": 28,
+   "class_hist": {
+    "15": 29,
+    "370": 1
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "SideMission070InfectedGangsters5.graphml",
+   "bytes": 4261,
+   "header": [
+    38,
+    1,
+    0,
+    0
+   ],
+   "nodes": 58,
+   "actions": 30,
+   "events": 27,
+   "class_hist": {
+    "15": 29,
+    "370": 1
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "SideMission071MenkenCrime.graphml",
+   "bytes": 7634,
+   "header": [
+    68,
+    1,
+    0,
+    0
+   ],
+   "nodes": 103,
+   "actions": 58,
+   "events": 44,
+   "class_hist": {
+    "15": 51,
+    "371": 2,
+    "370": 2,
+    "202": 1,
+    "190": 1,
+    "192": 1
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "SideMission072Terminal.graphml",
+   "bytes": 4391,
+   "header": [
+    39,
+    1,
+    0,
+    0
+   ],
+   "nodes": 50,
+   "actions": 28,
+   "events": 21,
+   "class_hist": {
+    "15": 27,
+    "370": 1
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "SideMission073Terminal2.graphml",
+   "bytes": 2463,
+   "header": [
+    23,
+    1,
+    0,
+    0
+   ],
+   "nodes": 28,
+   "actions": 16,
+   "events": 12,
+   "class_hist": {
+    "15": 14,
+    "370": 1,
+    "371": 1
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "SideMission074Terminal3.graphml",
+   "bytes": 5122,
+   "header": [
+    49,
+    1,
+    0,
+    0
+   ],
+   "nodes": 68,
+   "actions": 38,
+   "events": 29,
+   "class_hist": {
+    "15": 36,
+    "370": 2
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "SideMission075Code1Collect.graphml",
+   "bytes": 1722,
+   "header": [
+    12,
+    1,
+    0,
+    0
+   ],
+   "nodes": 21,
+   "actions": 7,
+   "events": 13,
+   "class_hist": {
+    "15": 6,
+    "371": 1
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "SideMission076Code2oscorpVSpolice.graphml",
+   "bytes": 4601,
+   "header": [
+    42,
+    1,
+    0,
+    0
+   ],
+   "nodes": 54,
+   "actions": 30,
+   "events": 23,
+   "class_hist": {
+    "15": 29,
+    "370": 1
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "SideMission077Code3SaveScientist.graphml",
+   "bytes": 8268,
+   "header": [
+    78,
+    1,
+    0,
+    0
+   ],
+   "nodes": 112,
+   "actions": 62,
+   "events": 48,
+   "class_hist": {
+    "15": 61,
+    "370": 1
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "SideMission078Code4Suitman.graphml",
+   "bytes": 3004,
+   "header": [
+    27,
+    1,
+    0,
+    0
+   ],
+   "nodes": 38,
+   "actions": 21,
+   "events": 17,
+   "class_hist": {
+    "15": 20,
+    "370": 1
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "SideMission079FakeCode1OscorpVSPolice.graphml",
+   "bytes": 3218,
+   "header": [
+    27,
+    1,
+    0,
+    0
+   ],
+   "nodes": 33,
+   "actions": 16,
+   "events": 16,
+   "class_hist": {
+    "15": 15,
+    "370": 1
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "SideMission080FakeCode2Collect.graphml",
+   "bytes": 1743,
+   "header": [
+    12,
+    1,
+    0,
+    0
+   ],
+   "nodes": 21,
+   "actions": 8,
+   "events": 12,
+   "class_hist": {
+    "15": 7,
+    "371": 1
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "SideMission081FakeCode3SaveScientist2.graphml",
+   "bytes": 4231,
+   "header": [
+    37,
+    1,
+    0,
+    0
+   ],
+   "nodes": 57,
+   "actions": 30,
+   "events": 26,
+   "class_hist": {
+    "15": 29,
+    "370": 1
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "SideMission082SaveNPCfromCar.graphml",
+   "bytes": 8275,
+   "header": [
+    77,
+    1,
+    0,
+    0
+   ],
+   "nodes": 110,
+   "actions": 55,
+   "events": 53,
+   "class_hist": {
+    "15": 54,
+    "371": 1
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "SideMission083SaveNPCfromElectricity1.graphml",
+   "bytes": 11149,
+   "header": [
+    107,
+    1,
+    0,
+    0
+   ],
+   "nodes": 151,
+   "actions": 87,
+   "events": 63,
+   "class_hist": {
+    "15": 81,
+    "371": 2,
+    "370": 2,
+    "193": 2
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "SideMission084SaveNPCfromElectricity2.graphml",
+   "bytes": 6193,
+   "header": [
+    56,
+    1,
+    0,
+    0
+   ],
+   "nodes": 82,
+   "actions": 40,
+   "events": 41,
+   "class_hist": {
+    "15": 39,
+    "371": 1
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "SideMission085EnemyAndBomb.graphml",
+   "bytes": 11028,
+   "header": [
+    111,
+    1,
+    0,
+    0
+   ],
+   "nodes": 144,
+   "actions": 89,
+   "events": 47,
+   "class_hist": {
+    "15": 82,
+    "247": 4,
+    "193": 2,
+    "370": 1
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "SideMission086TakePhotoForEvidence.graphml",
+   "bytes": 12671,
+   "header": [
+    124,
+    1,
+    0,
+    0
+   ],
+   "nodes": 167,
+   "actions": 103,
+   "events": 60,
+   "class_hist": {
+    "15": 101,
+    "370": 2
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "SideMission087ShopTutorial.graphml",
+   "bytes": 4231,
+   "header": [
+    35,
+    1,
+    0,
+    0
+   ],
+   "nodes": 54,
+   "actions": 27,
+   "events": 26,
+   "class_hist": {
+    "15": 23,
+    "370": 2,
+    "395": 1,
+    "203": 1
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "SideMission090AnswerPhoneSecond.graphml",
+   "bytes": 5103,
+   "header": [
+    47,
+    1,
+    0,
+    0
+   ],
+   "nodes": 61,
+   "actions": 34,
+   "events": 26,
+   "class_hist": {
+    "15": 32,
+    "370": 2
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "SideMission091AnswerPhoneThird.graphml",
+   "bytes": 5206,
+   "header": [
+    48,
+    1,
+    0,
+    0
+   ],
+   "nodes": 63,
+   "actions": 35,
+   "events": 27,
+   "class_hist": {
+    "15": 33,
+    "370": 2
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "SideMission092AnswerPhoneFouth.graphml",
+   "bytes": 5424,
+   "header": [
+    50,
+    1,
+    0,
+    0
+   ],
+   "nodes": 67,
+   "actions": 37,
+   "events": 29,
+   "class_hist": {
+    "15": 35,
+    "370": 2
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "SideMission093AnswerPhoneFifth.graphml",
+   "bytes": 5416,
+   "header": [
+    50,
+    1,
+    0,
+    0
+   ],
+   "nodes": 66,
+   "actions": 35,
+   "events": 30,
+   "class_hist": {
+    "15": 33,
+    "370": 2
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "SideMission094BlackCatSlime02.graphml",
+   "bytes": 8373,
+   "header": [
+    81,
+    1,
+    0,
+    0
+   ],
+   "nodes": 111,
+   "actions": 58,
+   "events": 52,
+   "class_hist": {
+    "15": 56,
+    "371": 1,
+    "370": 1
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "SideMission095BlackCatSlime03.graphml",
+   "bytes": 8564,
+   "header": [
+    82,
+    1,
+    0,
+    0
+   ],
+   "nodes": 116,
+   "actions": 60,
+   "events": 55,
+   "class_hist": {
+    "15": 58,
+    "371": 1,
+    "370": 1
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "SideMission096BlackCatSlime04.graphml",
+   "bytes": 8186,
+   "header": [
+    79,
+    1,
+    0,
+    0
+   ],
+   "nodes": 108,
+   "actions": 56,
+   "events": 51,
+   "class_hist": {
+    "15": 54,
+    "371": 1,
+    "370": 1
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "SideMission097BlackCatSlime05.graphml",
+   "bytes": 8386,
+   "header": [
+    81,
+    1,
+    0,
+    0
+   ],
+   "nodes": 111,
+   "actions": 57,
+   "events": 53,
+   "class_hist": {
+    "15": 56,
+    "370": 1
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "SideMission098TakePhoto.graphml",
+   "bytes": 6064,
+   "header": [
+    57,
+    1,
+    0,
+    0
+   ],
+   "nodes": 80,
+   "actions": 48,
+   "events": 31,
+   "class_hist": {
+    "15": 46,
+    "370": 2
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "SideMission100BlackCatFinalTalk.graphml",
+   "bytes": 3314,
+   "header": [
+    29,
+    1,
+    0,
+    0
+   ],
+   "nodes": 42,
+   "actions": 23,
+   "events": 18,
+   "class_hist": {
+    "15": 22,
+    "370": 1
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "SideQuest001_Collection.graphml",
+   "bytes": 7287,
+   "header": [
+    66,
+    1,
+    0,
+    0
+   ],
+   "nodes": 93,
+   "actions": 52,
+   "events": 39,
+   "class_hist": {
+    "15": 50,
+    "370": 2
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "SideQuest003_FirstAid.graphml",
+   "bytes": 5201,
+   "header": [
+    50,
+    1,
+    0,
+    0
+   ],
+   "nodes": 72,
+   "actions": 41,
+   "events": 30,
+   "class_hist": {
+    "15": 40,
+    "370": 1
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "SideQuest004PosePhoto.graphml",
+   "bytes": 9353,
+   "header": [
+    91,
+    1,
+    0,
+    0
+   ],
+   "nodes": 130,
+   "actions": 75,
+   "events": 54,
+   "class_hist": {
+    "15": 72,
+    "370": 1,
+    "192": 1,
+    "193": 1
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "SideQuest005_ChaseFight.graphml",
+   "bytes": 2766,
+   "header": [
+    25,
+    1,
+    0,
+    0
+   ],
+   "nodes": 34,
+   "actions": 19,
+   "events": 14,
+   "class_hist": {
+    "15": 19
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "SideQuest018_MadFlyEnemies.graphml",
+   "bytes": 6702,
+   "header": [
+    68,
+    1,
+    0,
+    0
+   ],
+   "nodes": 80,
+   "actions": 56,
+   "events": 23,
+   "class_hist": {
+    "15": 51,
+    "192": 1,
+    "193": 1,
+    "371": 2,
+    "190": 1
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "SideQuest022_GangWar.graphml",
+   "bytes": 5903,
+   "header": [
+    57,
+    1,
+    0,
+    0
+   ],
+   "nodes": 80,
+   "actions": 49,
+   "events": 30,
+   "class_hist": {
+    "15": 43,
+    "270": 2,
+    "192": 1,
+    "193": 1,
+    "370": 2
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "SmallItem.graphml",
+   "bytes": 687,
+   "header": [
+    7,
+    1,
+    0,
+    0
+   ],
+   "nodes": 6,
+   "actions": 3,
+   "events": 3,
+   "class_hist": {
+    "15": 3
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "SpotThiefCop_Script.graphml",
+   "bytes": 428,
+   "header": [
+    5,
+    1,
+    0,
+    0
+   ],
+   "nodes": 5,
+   "actions": 3,
+   "events": 1,
+   "class_hist": {
+    "15": 2,
+    "364": 1
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "TestFollowMove.graphml",
+   "bytes": 384,
+   "header": [
+    4,
+    7,
+    0,
+    0
+   ],
+   "nodes": 4,
+   "actions": 4,
+   "events": 0,
+   "class_hist": {
+    "37": 4
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "TestPushPopAutomat.graphml",
+   "bytes": 894,
+   "header": [
+    10,
+    1,
+    0,
+    0
+   ],
+   "nodes": 20,
+   "actions": 0,
+   "events": 10,
+   "class_hist": {},
+   "edges": [],
+   "n_edges": 0,
+   "includes": [
+    "TestPushPopAutomat.graphml"
+   ],
+   "coverage_ok": true
+  },
+  {
+   "file": "TestTrigger.graphml",
+   "bytes": 176,
+   "header": [
+    2,
+    1,
+    0,
+    0
+   ],
+   "nodes": 2,
+   "actions": 0,
+   "events": 1,
+   "class_hist": {},
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "TracePoint_Script.graphml",
+   "bytes": 428,
+   "header": [
+    5,
+    1,
+    0,
+    0
+   ],
+   "nodes": 5,
+   "actions": 3,
+   "events": 1,
+   "class_hist": {
+    "15": 3
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "Train.graphml",
+   "bytes": 164,
+   "header": [
+    2,
+    1,
+    0,
+    0
+   ],
+   "nodes": 2,
+   "actions": 1,
+   "events": 0,
+   "class_hist": {
+    "15": 1
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "TreasureBox.graphml",
+   "bytes": 1077,
+   "header": [
+    11,
+    1,
+    0,
+    0
+   ],
+   "nodes": 12,
+   "actions": 4,
+   "events": 8,
+   "class_hist": {
+    "15": 4
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "TriggerZone_CamaraFocus.graphml",
+   "bytes": 264,
+   "header": [
+    3,
+    1,
+    0,
+    0
+   ],
+   "nodes": 3,
+   "actions": 1,
+   "events": 1,
+   "class_hist": {
+    "15": 1
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "TriggerZone_DistanceToTrigger.graphml",
+   "bytes": 192,
+   "header": [
+    2,
+    1,
+    0,
+    0
+   ],
+   "nodes": 2,
+   "actions": 0,
+   "events": 1,
+   "class_hist": {},
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "TriggerZone_EnvChange.graphml",
+   "bytes": 528,
+   "header": [
+    6,
+    1,
+    0,
+    0
+   ],
+   "nodes": 6,
+   "actions": 3,
+   "events": 2,
+   "class_hist": {
+    "15": 3
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "TriggerZone_ScriptLst.graphml",
+   "bytes": 465,
+   "header": [
+    5,
+    1,
+    0,
+    0
+   ],
+   "nodes": 5,
+   "actions": 1,
+   "events": 4,
+   "class_hist": {
+    "134": 1
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "Trigger_Rhino_Car.graphml",
+   "bytes": 200,
+   "header": [
+    2,
+    1,
+    0,
+    0
+   ],
+   "nodes": 4,
+   "actions": 0,
+   "events": 2,
+   "class_hist": {},
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "Tutorial.graphml",
+   "bytes": 247,
+   "header": [
+    3,
+    1,
+    0,
+    0
+   ],
+   "nodes": 3,
+   "actions": 2,
+   "events": 0,
+   "class_hist": {
+    "15": 2
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "Tutorial_Fly.graphml",
+   "bytes": 930,
+   "header": [
+    9,
+    1,
+    0,
+    0
+   ],
+   "nodes": 9,
+   "actions": 5,
+   "events": 3,
+   "class_hist": {
+    "15": 5
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "Tutorial_Map.graphml",
+   "bytes": 814,
+   "header": [
+    9,
+    1,
+    0,
+    0
+   ],
+   "nodes": 11,
+   "actions": 6,
+   "events": 4,
+   "class_hist": {
+    "15": 5,
+    "263": 1
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "Tutorial_Move.graphml",
+   "bytes": 1047,
+   "header": [
+    9,
+    1,
+    0,
+    0
+   ],
+   "nodes": 9,
+   "actions": 3,
+   "events": 5,
+   "class_hist": {
+    "15": 3
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "Tutorial_Photo.graphml",
+   "bytes": 378,
+   "header": [
+    4,
+    1,
+    0,
+    0
+   ],
+   "nodes": 4,
+   "actions": 2,
+   "events": 2,
+   "class_hist": {
+    "15": 2
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "Tutorial_Pull.graphml",
+   "bytes": 160,
+   "header": [
+    2,
+    1,
+    0,
+    0
+   ],
+   "nodes": 2,
+   "actions": 1,
+   "events": 0,
+   "class_hist": {
+    "15": 1
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "Tutorial_Sky_Fight.graphml",
+   "bytes": 536,
+   "header": [
+    5,
+    1,
+    0,
+    0
+   ],
+   "nodes": 5,
+   "actions": 1,
+   "events": 3,
+   "class_hist": {
+    "15": 1
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "WebCatapultTrigger.graphml",
+   "bytes": 1046,
+   "header": [
+    10,
+    1,
+    0,
+    0
+   ],
+   "nodes": 15,
+   "actions": 5,
+   "events": 10,
+   "class_hist": {
+    "118": 1,
+    "15": 4
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "WorldCollection_ElcBox.graphml",
+   "bytes": 573,
+   "header": [
+    6,
+    1,
+    0,
+    0
+   ],
+   "nodes": 3,
+   "actions": 2,
+   "events": 1,
+   "class_hist": {
+    "15": 2
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "WorldCollection_Script.graphml",
+   "bytes": 837,
+   "header": [
+    9,
+    1,
+    0,
+    0
+   ],
+   "nodes": 4,
+   "actions": 3,
+   "events": 1,
+   "class_hist": {
+    "15": 3
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "bird_scatter.graphml",
+   "bytes": 312,
+   "header": [
+    3,
+    1,
+    0,
+    0
+   ],
+   "nodes": 5,
+   "actions": 0,
+   "events": 2,
+   "class_hist": {},
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "cop.graphml",
+   "bytes": 1089,
+   "header": [
+    9,
+    1,
+    0,
+    0
+   ],
+   "nodes": 17,
+   "actions": 0,
+   "events": 9,
+   "class_hist": {},
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "damageBox.graphml",
+   "bytes": 7600,
+   "header": [
+    81,
+    1,
+    0,
+    0
+   ],
+   "nodes": 104,
+   "actions": 63,
+   "events": 40,
+   "class_hist": {
+    "15": 56,
+    "467": 1,
+    "193": 2,
+    "370": 2,
+    "247": 2
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "dragCar.graphml",
+   "bytes": 3929,
+   "header": [
+    41,
+    1,
+    0,
+    0
+   ],
+   "nodes": 49,
+   "actions": 30,
+   "events": 18,
+   "class_hist": {
+    "15": 27,
+    "247": 2,
+    "16": 1
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "pedestrian_Enemy.graphml",
+   "bytes": 99,
+   "header": [
+    1,
+    1,
+    0,
+    0
+   ],
+   "nodes": 2,
+   "actions": 0,
+   "events": 1,
+   "class_hist": {},
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "pedestrian_Enemy_nomove.graphml",
+   "bytes": 85,
+   "header": [
+    1,
+    1,
+    0,
+    0
+   ],
+   "nodes": 2,
+   "actions": 0,
+   "events": 1,
+   "class_hist": {},
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "pedestrian_MC.graphml",
+   "bytes": 311,
+   "header": [
+    3,
+    1,
+    0,
+    0
+   ],
+   "nodes": 2,
+   "actions": 1,
+   "events": 1,
+   "class_hist": {
+    "15": 1
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "pedestrian_MC_cop.graphml",
+   "bytes": 385,
+   "header": [
+    4,
+    1,
+    0,
+    0
+   ],
+   "nodes": 2,
+   "actions": 1,
+   "events": 1,
+   "class_hist": {
+    "15": 1
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "pedestrian_MC_hotdog.graphml",
+   "bytes": 307,
+   "header": [
+    3,
+    1,
+    0,
+    0
+   ],
+   "nodes": 2,
+   "actions": 1,
+   "events": 1,
+   "class_hist": {
+    "15": 1
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "pedestrian_MC_news.graphml",
+   "bytes": 372,
+   "header": [
+    4,
+    1,
+    0,
+    0
+   ],
+   "nodes": 2,
+   "actions": 1,
+   "events": 1,
+   "class_hist": {
+    "15": 1
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "pedestrian_MC_sit.graphml",
+   "bytes": 407,
+   "header": [
+    4,
+    1,
+    0,
+    0
+   ],
+   "nodes": 4,
+   "actions": 1,
+   "events": 2,
+   "class_hist": {
+    "15": 1
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "pedestrian_MC_sit_phone.graphml",
+   "bytes": 406,
+   "header": [
+    4,
+    1,
+    0,
+    0
+   ],
+   "nodes": 4,
+   "actions": 1,
+   "events": 2,
+   "class_hist": {
+    "15": 1
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "pedestrian_MC_sit_playphone.graphml",
+   "bytes": 528,
+   "header": [
+    5,
+    1,
+    0,
+    0
+   ],
+   "nodes": 4,
+   "actions": 1,
+   "events": 2,
+   "class_hist": {
+    "15": 1
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "pedestrian_MC_sitread.graphml",
+   "bytes": 402,
+   "header": [
+    4,
+    1,
+    0,
+    0
+   ],
+   "nodes": 4,
+   "actions": 1,
+   "events": 2,
+   "class_hist": {
+    "15": 1
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "pedestrian_MC_standphone.graphml",
+   "bytes": 305,
+   "header": [
+    3,
+    1,
+    0,
+    0
+   ],
+   "nodes": 2,
+   "actions": 1,
+   "events": 1,
+   "class_hist": {
+    "15": 1
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "pedestrian_MC_takephone.graphml",
+   "bytes": 303,
+   "header": [
+    3,
+    1,
+    0,
+    0
+   ],
+   "nodes": 2,
+   "actions": 1,
+   "events": 1,
+   "class_hist": {
+    "15": 1
+   },
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "pedestrian_enemy_cop.graphml",
+   "bytes": 198,
+   "header": [
+    2,
+    1,
+    0,
+    0
+   ],
+   "nodes": 4,
+   "actions": 0,
+   "events": 2,
+   "class_hist": {},
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "pedestrian_hotdog.graphml",
+   "bytes": 485,
+   "header": [
+    3,
+    1,
+    0,
+    0
+   ],
+   "nodes": 2,
+   "actions": 0,
+   "events": 1,
+   "class_hist": {},
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "pedestrian_newsvendor.graphml",
+   "bytes": 461,
+   "header": [
+    3,
+    1,
+    0,
+    0
+   ],
+   "nodes": 3,
+   "actions": 0,
+   "events": 2,
+   "class_hist": {},
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "pedestrian_park.graphml",
+   "bytes": 499,
+   "header": [
+    4,
+    1,
+    0,
+    0
+   ],
+   "nodes": 3,
+   "actions": 0,
+   "events": 2,
+   "class_hist": {},
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "pedestrian_run.graphml",
+   "bytes": 629,
+   "header": [
+    4,
+    1,
+    0,
+    0
+   ],
+   "nodes": 6,
+   "actions": 0,
+   "events": 3,
+   "class_hist": {},
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "pedestrian_sit.graphml",
+   "bytes": 717,
+   "header": [
+    5,
+    1,
+    0,
+    0
+   ],
+   "nodes": 5,
+   "actions": 0,
+   "events": 3,
+   "class_hist": {},
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "pedestrian_sit_phone.graphml",
+   "bytes": 738,
+   "header": [
+    5,
+    1,
+    0,
+    0
+   ],
+   "nodes": 2,
+   "actions": 0,
+   "events": 1,
+   "class_hist": {},
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "pedestrian_sit_playphone.graphml",
+   "bytes": 745,
+   "header": [
+    5,
+    1,
+    0,
+    0
+   ],
+   "nodes": 5,
+   "actions": 0,
+   "events": 3,
+   "class_hist": {},
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "pedestrian_sit_read.graphml",
+   "bytes": 733,
+   "header": [
+    5,
+    1,
+    0,
+    0
+   ],
+   "nodes": 5,
+   "actions": 0,
+   "events": 3,
+   "class_hist": {},
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "pedestrian_sport.graphml",
+   "bytes": 782,
+   "header": [
+    5,
+    1,
+    0,
+    0
+   ],
+   "nodes": 3,
+   "actions": 0,
+   "events": 2,
+   "class_hist": {},
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "pedestrian_stand.graphml",
+   "bytes": 507,
+   "header": [
+    3,
+    1,
+    0,
+    0
+   ],
+   "nodes": 2,
+   "actions": 0,
+   "events": 1,
+   "class_hist": {},
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "pedestrian_standphone.graphml",
+   "bytes": 529,
+   "header": [
+    3,
+    1,
+    0,
+    0
+   ],
+   "nodes": 2,
+   "actions": 0,
+   "events": 1,
+   "class_hist": {},
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "pedestrian_takephone.graphml",
+   "bytes": 487,
+   "header": [
+    3,
+    1,
+    0,
+    0
+   ],
+   "nodes": 2,
+   "actions": 0,
+   "events": 1,
+   "class_hist": {},
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "pedestrian_walk.graphml",
+   "bytes": 631,
+   "header": [
+    4,
+    1,
+    0,
+    0
+   ],
+   "nodes": 6,
+   "actions": 0,
+   "events": 3,
+   "class_hist": {},
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "pedestrian_walk_cop.graphml",
+   "bytes": 995,
+   "header": [
+    7,
+    1,
+    0,
+    0
+   ],
+   "nodes": 7,
+   "actions": 0,
+   "events": 4,
+   "class_hist": {},
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  },
+  {
+   "file": "pedestrian_walk_phone.graphml",
+   "bytes": 648,
+   "header": [
+    4,
+    1,
+    0,
+    0
+   ],
+   "nodes": 7,
+   "actions": 0,
+   "events": 4,
+   "class_hist": {},
+   "edges": [],
+   "n_edges": 0,
+   "includes": [],
+   "coverage_ok": true
+  }
+ ]
+}

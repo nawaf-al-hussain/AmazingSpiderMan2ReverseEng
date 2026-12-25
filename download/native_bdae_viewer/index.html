@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TASM2 — native BDAE viewer (P1-1 validation)</title>
+<style>
+  body { margin:0; background:#101418; color:#dfe6ee; font: 14px/1.5 system-ui, sans-serif; }
+  #bar { display:flex; flex-wrap:wrap; gap:8px; padding:10px; background:#0b0f13; }
+  #bar button { background:#1d2833; color:#dfe6ee; border:1px solid #2f3f4f; padding:6px 12px; border-radius:6px; cursor:pointer; }
+  #bar button.active { background:#2b6cb0; border-color:#3b82c4; }
+  #stage { position:fixed; inset:44px 0 0 0; }
+  #info { position:absolute; left:10px; bottom:10px; background:#0b0f13cc; padding:8px 12px; border-radius:6px; font-size:12px; }
+  @media (max-width:640px){ #bar button { padding:5px 8px; font-size:12px; } }
+</style>
+</head>
+<body>
+<div id="bar"></div>
+<div id="stage"></div>
+<div id="info">Decoded natively from .bdae (56B vertex records, u16 indices) — no community bytes used in exports.</div>
+<script type="importmap">{"imports":{"three":"https://unpkg.com/three@0.160.0/build/three.module.js","three/addons/":"https://unpkg.com/three@0.160.0/examples/jsm/"}}</script>
+<script type="module">
+import * as THREE from 'three';
+import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js';
+import { OrbitControls } from 'three/addons/controls/OrbitControls.js';
+const FILES = ["spiderman_mesh","boss_venom_mesh","boss_rhino_mesh","boss_electro_mesh","boss_goblin_mesh","boss_hammerhead_mesh"];
+const bar = document.getElementById('bar'), stage = document.getElementById('stage');
+const renderer = new THREE.WebGLRenderer({antialias:true});
+renderer.setSize(innerWidth, innerHeight); stage.appendChild(renderer.domElement);
+const scene = new THREE.Scene(); scene.background = new THREE.Color(0x101418);
+const cam = new THREE.PerspectiveCamera(50, innerWidth/innerHeight, 0.01, 100); cam.position.set(0,1.2,3);
+const ctl = new OrbitControls(cam, renderer.domElement);
+scene.add(new THREE.HemisphereLight(0xbfd4e5, 0x202830, 1.2));
+const dl = new THREE.DirectionalLight(0xffffff, 1.4); dl.position.set(2,3,4); scene.add(dl);
+const grid = new THREE.GridHelper(4, 20, 0x2b3a48, 0x1c2630); scene.add(grid);
+let cur;
+function show(name, btn){
+  FILES.forEach(f=>{});
+  bar.querySelectorAll('button').forEach(b=>b.classList.toggle('active', b===btn));
+  if (cur) { scene.remove(cur); cur = null; }
+  new GLTFLoader().load(`meshes/${name}.glb`, (gltf)=>{
+    cur = gltf.scene;
+    const box = new THREE.Box3().setFromObject(cur);
+    const c = box.getCenter(new THREE.Vector3()), s = box.getSize(new THREE.Vector3());
+    cur.position.sub(c);
+    const scale = 1.6/Math.max(s.x,s.y,s.z); cur.scale.setScalar(scale);
+    scene.add(cur);
+    document.getElementById('info').textContent = `${name}: ${(gltf.parser.json.meshes?.[0].primitives||[]).length} primitives (native decode)`;
+  }, undefined, (e)=>{ document.getElementById('info').textContent = `load failed: ${e}`; });
+}
+FILES.forEach(name=>{
+  const b = document.createElement('button'); b.textContent = name.replace('_mesh','');
+  b.onclick = ()=>show(name, b); bar.appendChild(b);
+});
+addEventListener('resize', ()=>{ cam.aspect = innerWidth/innerHeight; cam.updateProjectionMatrix(); renderer.setSize(innerWidth, innerHeight); });
+(function loop(){ requestAnimationFrame(loop); ctl.update(); renderer.render(scene, cam); })();
+show(FILES[0], bar.firstChild);
+</script>
+</body></html>

@@ -1,0 +1,177 @@
+{
+ "$schema_note": "All values [D] = read from committed artifacts (dump.cs / metadata blob). Source: dump.cs lines cited per section.",
+ "hero": {
+  "class": "PeakState",
+  "dump_cs_line": 374242,
+  "MaxHealth": 100,
+  "Health": {
+   "range": [
+    0,
+    100
+   ]
+  },
+  "Energy": {
+   "range": [
+    0,
+    100
+   ]
+  },
+  "ENERGY_RECOVERY_SPEED": 10,
+  "ENERGY_FULL_DRAIN_WAIT_TIME": 5,
+  "WALL_HIT_LOCK_DURATION": 0.25,
+  "FRONT_SURFACE_BUILDING_HOLE_ANGLE_THRESHOLD": 45,
+  "state_enum": {
+   "Locomotion": 0,
+   "Hover": 1,
+   "Flight": 2
+  },
+  "LaserType_enum": [
+   "Normal",
+   "Air",
+   "Fire",
+   "Freeze",
+   "Posion"
+  ],
+  "LiftObject_enum": [
+   "None",
+   "Pedestrain",
+   "Vehicle"
+  ],
+  "EnergyConsumption": {
+   "CHARGE_PUNCH": 40,
+   "skill_ids": [
+    "_flight",
+    "_charge_punch"
+   ],
+   "note": "FLIGHT_BOOST_LEVEL / CHARGE_PUNCH_LEVEL are static readonly float[] (dump.cs 374210-374211); ladder candidates in skill_ladders.json"
+  }
+ },
+ "world": {
+  "class": "PeakConstants",
+  "dump_cs_line": 373725,
+  "SWAT_CALL_TIME": 8,
+  "SWAT_CALL_RESET_DISTANCE": 250,
+  "CRIME_RESET_DISTANCE": 400,
+  "OUTOFBOUND_Y_LOW": -100,
+  "AUTO_DESTROY_OFFSCREEN_TIME": 10,
+  "GRAVITY": 20,
+  "RANDOM_INTERACTION": -1,
+  "NO_INTERACTION": -2,
+  "save_prefixes": [
+   "[UNLOCKED]",
+   "[SKILL]",
+   "[SELECTED]"
+  ]
+ },
+ "physics_note": "GRAVITY = 20 (game units/s^2, positive-down in Unity script terms; Unity default is 9.81 \u2014 the port must use the game's 20 for faithful jump/fall arcs)",
+ "serialized_combat_economy": {
+  "source": "MonoBehaviour typetree dumps (98.1% resolution over 16,102 MonoBehaviours, scripts/extract_monobehaviours.py); full data in damage_constants.json / damage_summary.txt",
+  "prop_destruction_5118_instances": {
+   "Health": [
+    1.0,
+    5.0,
+    10.0
+   ],
+   "HitDamage": [
+    1.0
+   ],
+   "HitCooldown": [
+    0.10000000149011612
+   ]
+  },
+  "combat_target_hp_tiers_36_instances": {
+   "Health": [
+    100.0,
+    10.0,
+    20.0,
+    600.0,
+    500.0,
+    1500.0
+   ]
+  },
+  "laser_energy_ladder_PeakProjectile": {
+   "EnergyConsumption": [
+    30.0
+   ]
+  },
+  "nullem_boss_ai": {
+   "footstepDamageRadius": [
+    5.0
+   ],
+   "globalAttackCooldown": [
+    5.0
+   ],
+   "groundSlamForce": [
+    35.0
+   ],
+   "nearAttackCooldown": [
+    2.0
+   ],
+   "nearAttackForce": [
+    22.0
+   ],
+   "nearAttackRange": [
+    3.25
+   ],
+   "protectedDamageMultiplier": [
+    0.10000000149011612
+   ],
+   "rockHitForce": [
+    25.0
+   ],
+   "rockHitRadius": [
+    2.0
+   ]
+  },
+  "infant_boss": {
+   "DamageRadius": [
+    35.0
+   ],
+   "DamageFlashDuration": [
+    0.15000000596046448
+   ]
+  },
+  "health_restore_point": {
+   "Cost": [
+    250
+   ],
+   "RestoreHealth": [
+    100.0
+   ]
+  },
+  "daily_login_coins": {
+   "BigCoinThreshold": [
+    500
+   ],
+   "GenericCoins": [
+    1000
+   ]
+  },
+  "daily_reward_preset_coins": [
+   150,
+   200,
+   250,
+   300,
+   350,
+   400,
+   1000,
+   250
+  ],
+  "skill_costs_18_skills": {
+   "Cost": [
+    900,
+    600,
+    1300,
+    1700,
+    1200,
+    1400,
+    2200,
+    2800,
+    2600,
+    2000,
+    3400,
+    0
+   ]
+  }
+ }
+}

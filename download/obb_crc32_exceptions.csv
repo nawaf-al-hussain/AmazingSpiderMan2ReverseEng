@@ -1,0 +1,35 @@
+obb,idx,name,stored_len,claimed_usize,class,note
+main,5,automat.pak,0,54732362,zero-byte-pak-stub,original archive member absent from repack; loose-record equivalence tested by the dependency audit
+main,445,effects.pak,0,56108903,zero-byte-pak-stub,original archive member absent from repack; loose-record equivalence tested by the dependency audit
+main,675,VB_optimized_gauss_5x5_faked_vp.glsl,28401,54874585,nonempty-stale-header,content present+decoded; header size restamped by repacker (~55 MB staging artifact)
+main,681,gamedata.pak,0,54834086,zero-byte-pak-stub,original archive member absent from repack; loose-record equivalence tested by the dependency audit
+main,828,gfxIphone5.pak,0,122549985,zero-byte-pak-stub,original archive member absent from repack; loose-record equivalence tested by the dependency audit
+main,902,Iphone5_Trophy_atlas0.and,663262,55525767,nonempty-stale-header,content present+decoded; header size restamped by repacker (~55 MB staging artifact)
+main,930,levels.pak,0,33919369,zero-byte-pak-stub,original archive member absent from repack; loose-record equivalence tested by the dependency audit
+main,1376,level_01.pak,0,221643806,zero-byte-pak-stub,original archive member absent from repack; loose-record equivalence tested by the dependency audit
+main,1385,version.txt,569,54870036,nonempty-stale-header,content present+decoded; header size restamped by repacker (~55 MB staging artifact)
+main,1387,meshes.pak,0,410266809,zero-byte-pak-stub,original archive member absent from repack; loose-record equivalence tested by the dependency audit
+main,2442,vfx_waypoint.bdae,122792,54874047,nonempty-stale-header,content present+decoded; header size restamped by repacker (~55 MB staging artifact)
+main,2445,NAPng.pak,0,35106973,zero-byte-pak-stub,original archive member absent from repack; loose-record equivalence tested by the dependency audit
+main,2749,NA_You_Icon.and,31704,54871687,nonempty-stale-header,content present+decoded; header size restamped by repacker (~55 MB staging artifact)
+main,2759,subtext.pak,0,56086092,zero-byte-pak-stub,original archive member absent from repack; loose-record equivalence tested by the dependency audit
+main,4201,text.pak,0,56020691,zero-byte-pak-stub,original archive member absent from repack; loose-record equivalence tested by the dependency audit
+main,4217,textures.pak,0,79598299,zero-byte-pak-stub,original archive member absent from repack; loose-record equivalence tested by the dependency audit
+main,4718,zzw_b002.and,105799,54892311,nonempty-stale-header,content present+decoded; header size restamped by repacker (~55 MB staging artifact)
+main,4719,textures_level_atlas.pak,0,55580557,zero-byte-pak-stub,original archive member absent from repack; loose-record equivalence tested by the dependency audit
+main,4720,atlas0.and,1398642,55580439,nonempty-stale-header,content present+decoded; header size restamped by repacker (~55 MB staging artifact)
+main,4721,textures_level_far_lm.pak,0,55044997,zero-byte-pak-stub,original archive member absent from repack; loose-record equivalence tested by the dependency audit
+main,4722,g0000_far_lm.and,174948,55044859,nonempty-stale-header,content present+decoded; header size restamped by repacker (~55 MB staging artifact)
+main,4723,textures_level_lm.pak,0,38097633,zero-byte-pak-stub,original archive member absent from repack; loose-record equivalence tested by the dependency audit
+main,4747,g0023_lm.and,701394,55569147,nonempty-stale-header,content present+decoded; header size restamped by repacker (~55 MB staging artifact)
+main,4750,ZEKTON_RG.TTF,73469,54804543,nonempty-stale-header,content present+decoded; header size restamped by repacker (~55 MB staging artifact)
+patch,0,automat.pak,0,54732529,zero-byte-pak-stub,original archive member absent from repack; loose-record equivalence tested by the dependency audit
+patch,430,effects.pak,0,56108903,zero-byte-pak-stub,original archive member absent from repack; loose-record equivalence tested by the dependency audit
+patch,660,VB_optimized_gauss_5x5_faked_vp.glsl,28401,54874585,nonempty-stale-header,content present+decoded; header size restamped by repacker (~55 MB staging artifact)
+patch,661,gamedata.pak,0,54834759,zero-byte-pak-stub,original archive member absent from repack; loose-record equivalence tested by the dependency audit
+patch,807,gfxIphone5.pak,0,122549985,zero-byte-pak-stub,original archive member absent from repack; loose-record equivalence tested by the dependency audit
+patch,881,Iphone5_Trophy_atlas0.and,663262,55525767,nonempty-stale-header,content present+decoded; header size restamped by repacker (~55 MB staging artifact)
+patch,889,NAPng.pak,0,35106973,zero-byte-pak-stub,original archive member absent from repack; loose-record equivalence tested by the dependency audit
+patch,1193,NA_You_Icon.and,31704,54871687,nonempty-stale-header,content present+decoded; header size restamped by repacker (~55 MB staging artifact)
+patch,1195,subtext.pak,0,56086092,zero-byte-pak-stub,original archive member absent from repack; loose-record equivalence tested by the dependency audit
+patch,2636,text.pak,0,56028749,zero-byte-pak-stub,original archive member absent from repack; loose-record equivalence tested by the dependency audit

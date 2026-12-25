@@ -1,0 +1,21 @@
+{
+ "FLIGHT_BOOST_LEVEL": [
+  50.0,
+  45.0,
+  40.0,
+  35.0,
+  30.0,
+  25.0
+ ],
+ "CHARGE_PUNCH_LEVEL": [
+  0.12,
+  0.135,
+  0.145,
+  0.16,
+  0.18,
+  0.2
+ ],
+ "grade": "[D]",
+ "attribution": "EnergyConsumption$$.cctor (asm/EnergyConsumption__cctor.asm): array#1 (usage stub 0x21) -> static offset 0x0 = FLIGHT_BOOST_LEVEL (dump.cs 374210); array#2 (stub 0x3d) -> 0x8 = CHARGE_PUNCH_LEVEL (374211). Stub encoding stub = 29 + 2*(fieldRow-17732) calibrated on the three known TextureBundleCipher rows; predicted rows 17734/17748 -> data in the metadata RVA blob. FLIGHT independently confirmed by content scan (scripts/op_ladder_attribute.py).",
+ "interpretation": "FLIGHT: flight-boost energy cost, decreasing per skill level (6 levels). CHARGE: sub-second timing ladder (charge-time/force factor per level) \u2014 semantic check against the consumer method pending."
+}

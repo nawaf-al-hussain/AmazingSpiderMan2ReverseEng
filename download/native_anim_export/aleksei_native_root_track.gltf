@@ -1,0 +1,116 @@
+{
+ "scene": 0,
+ "scenes": [
+  {
+   "nodes": [
+    0
+   ]
+  }
+ ],
+ "asset": {
+  "version": "2.0",
+  "generator": "bres_keys_decode P5.4 \u2014 native root translation track (aleksei_anim.bdae @0x1E16C, frames 1..43 @30fps; track-name association inferred)"
+ },
+ "nodes": [
+  {
+   "name": "Bip001",
+   "translation": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "children": [
+    1
+   ]
+  },
+  {
+   "name": "Bip001_Pelvis",
+   "translation": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "children": []
+  }
+ ],
+ "accessors": [
+  {
+   "bufferView": 0,
+   "componentType": 5126,
+   "count": 43,
+   "type": "SCALAR",
+   "min": [
+    0.03333333333333333
+   ],
+   "max": [
+    1.4333333333333333
+   ]
+  },
+  {
+   "bufferView": 1,
+   "componentType": 5126,
+   "count": 43,
+   "type": "VEC3",
+   "min": [
+    -77.2391,
+    30.973,
+    -2.8731
+   ],
+   "max": [
+    -48.7984,
+    92.2128,
+    19.9888
+   ]
+  }
+ ],
+ "bufferViews": [
+  {
+   "buffer": 0,
+   "byteOffset": 0,
+   "byteLength": 172
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 172,
+   "byteLength": 516
+  }
+ ],
+ "buffers": [
+  {
+   "byteLength": 688
+  }
+ ],
+ "animations": [
+  {
+   "name": "native_root_track",
+   "channels": [
+    {
+     "sampler": 0,
+     "target": {
+      "node": 1,
+      "path": "translation"
+     }
+    }
+   ],
+   "samplers": [
+    {
+     "input": 0,
+     "output": 1,
+     "interpolation": "LINEAR"
+    }
+   ]
+  }
+ ]
+}

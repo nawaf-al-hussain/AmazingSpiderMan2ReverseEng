@@ -1,0 +1,1075 @@
+{
+ "scene": 0,
+ "scenes": [
+  {
+   "nodes": [
+    0,
+    1
+   ]
+  }
+ ],
+ "asset": {
+  "version": "2.0",
+  "generator": "bres_anim_export P4-C3 (reconstructed biped skeleton from native track names)"
+ },
+ "nodes": [
+  {
+   "name": "Bip001",
+   "translation": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "children": [
+    2,
+    21,
+    22,
+    28,
+    29,
+    48,
+    49,
+    56,
+    57,
+    58,
+    59,
+    60
+   ]
+  },
+  {
+   "name": "Bip001_Footsteps",
+   "translation": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "name": "Bip001_Head",
+   "translation": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "children": []
+  },
+  {
+   "name": "Bip001_L_Calf",
+   "translation": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "children": [
+    20
+   ]
+  },
+  {
+   "name": "Bip001_L_Clavicle",
+   "translation": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "children": [
+    27
+   ]
+  },
+  {
+   "name": "Bip001_L_Finger0",
+   "translation": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "children": []
+  },
+  {
+   "name": "Bip001_L_Finger01",
+   "translation": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "children": []
+  },
+  {
+   "name": "Bip001_L_Finger02",
+   "translation": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "children": []
+  },
+  {
+   "name": "Bip001_L_Finger1",
+   "translation": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "children": []
+  },
+  {
+   "name": "Bip001_L_Finger11",
+   "translation": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "children": []
+  },
+  {
+   "name": "Bip001_L_Finger12",
+   "translation": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "children": []
+  },
+  {
+   "name": "Bip001_L_Finger2",
+   "translation": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "children": []
+  },
+  {
+   "name": "Bip001_L_Finger21",
+   "translation": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "children": []
+  },
+  {
+   "name": "Bip001_L_Finger22",
+   "translation": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "children": []
+  },
+  {
+   "name": "Bip001_L_Finger3",
+   "translation": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "children": []
+  },
+  {
+   "name": "Bip001_L_Finger31",
+   "translation": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "children": []
+  },
+  {
+   "name": "Bip001_L_Finger32",
+   "translation": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "children": []
+  },
+  {
+   "name": "Bip001_L_Finger4",
+   "translation": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "children": []
+  },
+  {
+   "name": "Bip001_L_Finger41",
+   "translation": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "children": []
+  },
+  {
+   "name": "Bip001_L_Finger42",
+   "translation": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "children": []
+  },
+  {
+   "name": "Bip001_L_Foot",
+   "translation": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "children": [
+    26
+   ]
+  },
+  {
+   "name": "Bip001_L_ForeTwist",
+   "translation": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "children": []
+  },
+  {
+   "name": "Bip001_L_ForeTwist1",
+   "translation": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "children": []
+  },
+  {
+   "name": "Bip001_L_Forearm",
+   "translation": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "children": [
+    24
+   ]
+  },
+  {
+   "name": "Bip001_L_Hand",
+   "translation": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "children": [
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19
+   ]
+  },
+  {
+   "name": "Bip001_L_Thigh",
+   "translation": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "children": [
+    3
+   ]
+  },
+  {
+   "name": "Bip001_L_Toe0",
+   "translation": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "children": []
+  },
+  {
+   "name": "Bip001_L_UpperArm",
+   "translation": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "children": [
+    23
+   ]
+  },
+  {
+   "name": "Bip001_Neck",
+   "translation": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "children": []
+  },
+  {
+   "name": "Bip001_Pelvis",
+   "translation": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "children": [
+    25,
+    52,
+    55
+   ]
+  },
+  {
+   "name": "Bip001_R_Calf",
+   "translation": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "children": [
+    47
+   ]
+  },
+  {
+   "name": "Bip001_R_Clavicle",
+   "translation": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "children": [
+    54
+   ]
+  },
+  {
+   "name": "Bip001_R_Finger0",
+   "translation": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "children": []
+  },
+  {
+   "name": "Bip001_R_Finger01",
+   "translation": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "children": []
+  },
+  {
+   "name": "Bip001_R_Finger02",
+   "translation": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "children": []
+  },
+  {
+   "name": "Bip001_R_Finger1",
+   "translation": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "children": []
+  },
+  {
+   "name": "Bip001_R_Finger11",
+   "translation": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "children": []
+  },
+  {
+   "name": "Bip001_R_Finger12",
+   "translation": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "children": []
+  },
+  {
+   "name": "Bip001_R_Finger2",
+   "translation": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "children": []
+  },
+  {
+   "name": "Bip001_R_Finger21",
+   "translation": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "children": []
+  },
+  {
+   "name": "Bip001_R_Finger22",
+   "translation": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "children": []
+  },
+  {
+   "name": "Bip001_R_Finger3",
+   "translation": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "children": []
+  },
+  {
+   "name": "Bip001_R_Finger31",
+   "translation": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "children": []
+  },
+  {
+   "name": "Bip001_R_Finger32",
+   "translation": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "children": []
+  },
+  {
+   "name": "Bip001_R_Finger4",
+   "translation": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "children": []
+  },
+  {
+   "name": "Bip001_R_Finger41",
+   "translation": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "children": []
+  },
+  {
+   "name": "Bip001_R_Finger42",
+   "translation": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "children": []
+  },
+  {
+   "name": "Bip001_R_Foot",
+   "translation": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "children": [
+    53
+   ]
+  },
+  {
+   "name": "Bip001_R_ForeTwist",
+   "translation": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "children": []
+  },
+  {
+   "name": "Bip001_R_ForeTwist1",
+   "translation": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "children": []
+  },
+  {
+   "name": "Bip001_R_Forearm",
+   "translation": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "children": [
+    51
+   ]
+  },
+  {
+   "name": "Bip001_R_Hand",
+   "translation": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "children": [
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46
+   ]
+  },
+  {
+   "name": "Bip001_R_Thigh",
+   "translation": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "children": [
+    30
+   ]
+  },
+  {
+   "name": "Bip001_R_Toe0",
+   "translation": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "children": []
+  },
+  {
+   "name": "Bip001_R_UpperArm",
+   "translation": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "children": [
+    50
+   ]
+  },
+  {
+   "name": "Bip001_Spine",
+   "translation": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "children": []
+  },
+  {
+   "name": "Bip001_Spine1",
+   "translation": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "children": []
+  },
+  {
+   "name": "Bip001_Spine2",
+   "translation": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "children": [
+    4,
+    31
+   ]
+  },
+  {
+   "name": "Point_GroundFight_f6",
+   "translation": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "children": []
+  },
+  {
+   "name": "camerapoint",
+   "translation": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "children": []
+  },
+  {
+   "name": "enemy_point01",
+   "translation": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "children": []
+  }
+ ],
+ "accessors": [
+  {
+   "bufferView": 0,
+   "componentType": 5126,
+   "count": 31,
+   "type": "SCALAR",
+   "min": [
+    0.0
+   ],
+   "max": [
+    1.0
+   ]
+  },
+  {
+   "bufferView": 1,
+   "componentType": 5126,
+   "count": 31,
+   "type": "VEC3",
+   "min": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "max": [
+    0.0,
+    0.03,
+    0.0
+   ]
+  }
+ ],
+ "bufferViews": [
+  {
+   "buffer": 0,
+   "byteOffset": 0,
+   "byteLength": 124
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 124,
+   "byteLength": 372
+  }
+ ],
+ "buffers": [
+  {
+   "byteLength": 496
+  }
+ ],
+ "animations": [
+  {
+   "name": "bob",
+   "channels": [
+    {
+     "sampler": 0,
+     "target": {
+      "node": 29,
+      "path": "translation"
+     }
+    }
+   ],
+   "samplers": [
+    {
+     "input": 0,
+     "output": 1,
+     "interpolation": "LINEAR"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,2003 @@
+{
+ "_provenance": "scripts/audit_resource_dependencies.py @ 2026-12-24; evidence-tiered (structural = parsed container/XML/ZIP/include-map; string = byte-level string occurrence \u2014 NOT proven runtime dependency).",
+ "inventory": {
+  "obb_records": 7403,
+  "unique_logical_names": 4750,
+  "dup_name_records": 2650,
+  "patch_only_names": [
+   "RenderTarget_android.xml"
+  ],
+  "main_only_names": 2100,
+  "content_forms": {
+   "file": 4748,
+   "unpacked-archive": 1,
+   "split-parts": 1
+  },
+  "decoded_names": 2837,
+  "disk_only_artifacts": [
+   "lod_data.bin.part-00",
+   "lod_data.bin.part-01",
+   "lod_data.bin.part-02",
+   "rejoin_lod_data.sh"
+  ]
+ },
+ "references": {
+  "total_unique_from_to": 9333,
+  "by_status": {
+   "decoded": 2706,
+   "package-member": 1704,
+   "present-raw": 1746,
+   "present-derived": 3117,
+   "missing": 60
+  },
+  "by_type": {
+   "behavior-graph": 1084,
+   "name-reference": 568,
+   "texture-pvr": 1136,
+   "shader-source": 996,
+   "model/anim/material-bank": 1311,
+   "texture-raw": 4233,
+   "misc-data": 5
+  },
+  "resolvable_share": 0.9936,
+  "by_type_status": {
+   "behavior-graph": {
+    "decoded": 1084
+   },
+   "misc-data": {
+    "decoded": 5
+   },
+   "model/anim/material-bank": {
+    "present-raw": 1288,
+    "decoded": 17,
+    "missing": 6
+   },
+   "name-reference": {
+    "package-member": 568
+   },
+   "shader-source": {
+    "decoded": 532,
+    "present-raw": 458,
+    "missing": 6
+   },
+   "texture-pvr": {
+    "package-member": 1136
+   },
+   "texture-raw": {
+    "present-derived": 3117,
+    "missing": 48,
+    "decoded": 1068
+   }
+  }
+ },
+ "crc32_exceptions": {
+  "count": 34,
+  "zero_byte_pak_stubs": 21,
+  "nonempty_stale_header": 13,
+  "detail": "analysis/obb_crc32_exceptions.csv",
+  "usize_metadata": {
+   "bands_per_obb": {
+    "main": {
+     "~55MB-band": 4715,
+     ">57.5MB": 32,
+     "1-40MB": 4
+    },
+    "patch": {
+     "~55MB-band": 2650,
+     ">57.5MB": 1,
+     "1-40MB": 1
+    }
+   },
+   "finding": "the usize header field is restamped container-wide (99%+ of records claim the ~55 MB staging band) \u2014 ALL claimed sizes incl. the pak stubs' 33-410 MB figures are repacker artifacts, not original member sizes. Content absence is proven ONLY by the 21 zero-byte records; the 13 nonempty NONE are re-flattened content with restamped headers."
+  },
+  "missing_refs_by_type": {
+   "shader-source": 6,
+   "texture-raw": 48,
+   "model/anim/material-bank": 6
+  },
+  "missing_classes": {
+   "bdae-referenced-texture (atlas binding unproven)": 47,
+   "editor-tool (gol.bin)": 13
+  },
+  "missing_texture_analysis": {
+   "unique_stems": 25,
+   "in_any_package_member_or_xml": false,
+   "note": "falsification test 2026-12-24: none of the referenced texture stems appear in any committed .and member name or inner atlas XML; family variants exist for boss_rhino (d/n) \u2014 exact variants depend on the unparsed BDAE->atlas binding.",
+   "per_stem": {
+    "666": {
+     "family_records": [],
+     "class": "no-record-match (BDAE-internal or binding unproven)"
+    },
+    "_66": {
+     "family_records": [],
+     "class": "no-record-match (BDAE-internal or binding unproven)"
+    },
+    "_775": {
+     "family_records": [],
+     "class": "no-record-match (BDAE-internal or binding unproven)"
+    },
+    "a0001_testmodel_cm": {
+     "family_records": [],
+     "class": "no-record-match (BDAE-internal or binding unproven)"
+    },
+    "a1014_prop_cm": {
+     "family_records": [],
+     "class": "no-record-match (BDAE-internal or binding unproven)"
+    },
+    "a6010": {
+     "family_records": [],
+     "class": "no-record-match (BDAE-internal or binding unproven)"
+    },
+    "a6061": {
+     "family_records": [],
+     "class": "no-record-match (BDAE-internal or binding unproven)"
+    },
+    "a6104": {
+     "family_records": [],
+     "class": "no-record-match (BDAE-internal or binding unproven)"
+    },
+    "a6124": {
+     "family_records": [],
+     "class": "no-record-match (BDAE-internal or binding unproven)"
+    },
+    "a6175": {
+     "family_records": [],
+     "class": "no-record-match (BDAE-internal or binding unproven)"
+    },
+    "a6208": {
+     "family_records": [],
+     "class": "no-record-match (BDAE-internal or binding unproven)"
+    },
+    "a6412": {
+     "family_records": [],
+     "class": "no-record-match (BDAE-internal or binding unproven)"
+    },
+    "a6420": {
+     "family_records": [],
+     "class": "no-record-match (BDAE-internal or binding unproven)"
+    },
+    "a6422": {
+     "family_records": [],
+     "class": "no-record-match (BDAE-internal or binding unproven)"
+    },
+    "a6511": {
+     "family_records": [],
+     "class": "no-record-match (BDAE-internal or binding unproven)"
+    },
+    "a6553": {
+     "family_records": [],
+     "class": "no-record-match (BDAE-internal or binding unproven)"
+    },
+    "a6554": {
+     "family_records": [],
+     "class": "no-record-match (BDAE-internal or binding unproven)"
+    },
+    "boss_rhino_fx": {
+     "family_records": [
+      "boss_rhino_d.and",
+      "boss_rhino_n.and",
+      "boss_rhino_s.and"
+     ],
+     "class": "family-present-variant-missing"
+    },
+    "boss_rhino_fx_detail": {
+     "family_records": [
+      "boss_rhino_d.and",
+      "boss_rhino_n.and",
+      "boss_rhino_s.and"
+     ],
+     "class": "family-present-variant-missing"
+    },
+    "c0003_honda_dm": {
+     "family_records": [],
+     "class": "no-record-match (BDAE-internal or binding unproven)"
+    },
+    "c0004_honda_mm": {
+     "family_records": [],
+     "class": "no-record-match (BDAE-internal or binding unproven)"
+    },
+    "k020_building_bridge_001": {
+     "family_records": [],
+     "class": "no-record-match (BDAE-internal or binding unproven)"
+    },
+    "k021_building_bridge_001": {
+     "family_records": [],
+     "class": "no-record-match (BDAE-internal or binding unproven)"
+    },
+    "k034_prop_advertising_001": {
+     "family_records": [],
+     "class": "no-record-match (BDAE-internal or binding unproven)"
+    },
+    "x0001_skybox_cm": {
+     "family_records": [],
+     "class": "no-record-match (BDAE-internal or binding unproven)"
+    }
+   }
+  },
+  "missing_samples_first60": [
+   "666.tga",
+   "PinkBadShaderFS.glsl",
+   "PinkBadShaderVS.glsl",
+   "ShaderGenTeDcT050RGB16003010A10022212T150RGB10200010A10022212T2XT3X-fs.glsl",
+   "ShaderGenTeDcT050RGB16003010A10022212T150RGB10200010A10022212T2XT3X-vs.glsl",
+   "UnlitTextureAddDepth_FP.glsl",
+   "UnlitTextureAddDepth_VP.glsl",
+   "_66.tga",
+   "_775.tga",
+   "a0001_testmodel_cm.tga",
+   "a1014_prop_cm.tga",
+   "a6010.tga",
+   "a6061.tga",
+   "a6104.tga",
+   "a6124.tga",
+   "a6175.tga",
+   "a6208.tga",
+   "a6412.tga",
+   "a6420.tga",
+   "a6422.tga",
+   "a6511.tga",
+   "a6553.tga",
+   "a6554.tga",
+   "boss_rhino_fx.tga",
+   "boss_rhino_fx_detail.tga",
+   "c0003_honda_dm.tga",
+   "c0004_honda_mm.tga",
+   "editor_light_spot.bdae",
+   "editor_unit_sphere.bdae",
+   "k020_building_bridge_001.tga",
+   "k021_building_bridge_001.tga",
+   "k034_prop_advertising_001.tga",
+   "missionpointall.bdae",
+   "object_colloct_coin.bdae",
+   "spiderman.bdae",
+   "spiderman_anim_tt.bdae",
+   "x0001_skybox_cm.tga",
+   "z0005_editor_light_ambient.tga",
+   "z0006_editor_light_area.tga",
+   "z0007_editor_light_directional.tga",
+   "z0008_editor_light_window.tga",
+   "z0009_editor_light_sky.tga",
+   "z0010_editor_light_spot.tga",
+   "z0011_editor_light_point.tga"
+  ],
+  "and_bare_pvr_records": 337
+ },
+ "flattening_hypothesis": {
+  "automat.pak": {
+   "family": "*.graphml",
+   "loose_candidates": 427,
+   "hypothesis": "supported"
+  },
+  "meshes.pak": {
+   "family": "*.bdae (mesh banks)",
+   "loose_candidates": 1163,
+   "hypothesis": "supported"
+  },
+  "levels.pak": {
+   "family": "*.lvc + *.bullet + *.nav (level/sector data)",
+   "loose_candidates": 354,
+   "hypothesis": "supported"
+  },
+  "level_01.pak": {
+   "family": "level_01_*/c0xx sector records",
+   "loose_candidates": 471,
+   "hypothesis": "supported"
+  },
+  "textures.pak": {
+   "family": "*.and atlases",
+   "loose_candidates": 905,
+   "hypothesis": "supported"
+  },
+  "gfxIphone5.pak": {
+   "family": "Iphone5_*/atlas* .and/.xxx",
+   "loose_candidates": 58,
+   "hypothesis": "supported"
+  },
+  "text.pak": {
+   "family": "*.lang",
+   "loose_candidates": 15,
+   "hypothesis": "supported"
+  },
+  "subtext.pak": {
+   "family": "*.sub",
+   "loose_candidates": 1440,
+   "hypothesis": "supported"
+  },
+  "effects.pak": {
+   "family": "*.glsl + effects.bin + vfx_*.bdae",
+   "loose_candidates": 459,
+   "hypothesis": "supported"
+  },
+  "gamedata.pak": {
+   "family": "*.json/*.csv/*.xml configs",
+   "loose_candidates": 107,
+   "hypothesis": "supported"
+  },
+  "NAPng.pak": {
+   "family": "NA_* png/atlas records",
+   "loose_candidates": 304,
+   "hypothesis": "supported"
+  },
+  "textures_level_*.pak": {
+   "family": "g0*_lm/far_lm .and lightmaps",
+   "loose_candidates": 25,
+   "hypothesis": "supported"
+  }
+ },
+ "level_coverage": {
+  "lvc_files_with_refs": 152,
+  "fully_resolved_lvc": 152,
+  "lvc_with_missing": [],
+  "per_file": {
+   "level_01.lvc": {
+    "refs": 67,
+    "resolved": 67,
+    "missing": 0,
+    "ambiguous": 0,
+    "stub_pak": 0,
+    "statuses": {
+     "present-raw": 59,
+     "decoded": 8
+    }
+   },
+   "level_01_CityFire_250671.lvc": {
+    "refs": 1,
+    "resolved": 1,
+    "missing": 0,
+    "ambiguous": 0,
+    "stub_pak": 0,
+    "statuses": {
+     "decoded": 1
+    }
+   },
+   "level_01_CityFire_250674.lvc": {
+    "refs": 1,
+    "resolved": 1,
+    "missing": 0,
+    "ambiguous": 0,
+    "stub_pak": 0,
+    "statuses": {
+     "decoded": 1
+    }
+   },
+   "level_01_CityFire_702688.lvc": {
+    "refs": 1,
+    "resolved": 1,
+    "missing": 0,
+    "ambiguous": 0,
+    "stub_pak": 0,
+    "statuses": {
+     "decoded": 1
+    }
+   },
+   "level_01_CollectionMission001MysteryItem.lvc": {
+    "refs": 3,
+    "resolved": 3,
+    "missing": 0,
+    "ambiguous": 0,
+    "stub_pak": 0,
+    "statuses": {
+     "decoded": 2,
+     "present-raw": 1
+    }
+   },
+   "level_01_CollectionMission002DestoyBox.lvc": {
+    "refs": 6,
+    "resolved": 6,
+    "missing": 0,
+    "ambiguous": 0,
+    "stub_pak": 0,
+    "statuses": {
+     "decoded": 2,
+     "present-raw": 4
+    }
+   },
+   "level_01_CollectionMission003CollectDailyBugle.lvc": {
+    "refs": 3,
+    "resolved": 3,
+    "missing": 0,
+    "ambiguous": 0,
+    "stub_pak": 0,
+    "statuses": {
+     "decoded": 2,
+     "present-raw": 1
+    }
+   },
+   "level_01_CollectionMission004CollectionRihino.lvc": {
+    "refs": 13,
+    "resolved": 13,
+    "missing": 0,
+    "ambiguous": 0,
+    "stub_pak": 0,
+    "statuses": {
+     "present-raw": 11,
+     "decoded": 2
+    }
+   },
+   "level_01_CollectionMission005CollectionPumpkin.lvc": {
+    "refs": 6,
+    "resolved": 6,
+    "missing": 0,
+    "ambiguous": 0,
+    "stub_pak": 0,
+    "statuses": {
+     "decoded": 2,
+     "present-raw": 4
+    }
+   },
+   "level_01_CollectionMission006DamageElecBox.lvc": {
+    "refs": 6,
+    "resolved": 6,
+    "missing": 0,
+    "ambiguous": 0,
+    "stub_pak": 0,
+    "statuses": {
+     "decoded": 2,
+     "present-raw": 4
+    }
+   },
+   "level_01_CollectionMission007BlackCatPhoto.lvc": {
+    "refs": 4,
+    "resolved": 4,
+    "missing": 0,
+    "ambiguous": 0,
+    "stub_pak": 0,
+    "statuses": {
+     "present-raw": 2,
+     "decoded": 2
+    }
+   },
+   "level_01_CollectionMission008Venom.lvc": {
+    "refs": 5,
+    "resolved": 5,
+    "missing": 0,
+    "ambiguous": 0,
+    "stub_pak": 0,
+    "statuses": {
+     "decoded": 2,
+     "present-raw": 3
+    }
+   },
+   "level_01_CollectionMission009Screwball.lvc": {
+    "refs": 3,
+    "resolved": 3,
+    "missing": 0,
+    "ambiguous": 0,
+    "stub_pak": 0,
+    "statuses": {
+     "decoded": 1,
+     "present-raw": 2
+    }
+   },
+   "level_01_FirstAid_400316.lvc": {
+    "refs": 2,
+    "resolved": 2,
+    "missing": 0,
+    "ambiguous": 0,
+    "stub_pak": 0,
+    "statuses": {
+     "present-raw": 2
+    }
+   },
+   "level_01_KeyCollectionMission001MechanicalPart.lvc": {
+    "refs": 4,
+    "resolved": 4,
+    "missing": 0,
+    "ambiguous": 0,
+    "stub_pak": 0,
+    "statuses": {
+     "decoded": 2,
+     "present-raw": 2
+    }
+   },
+   "level_01_MainMission001.lvc": {
+    "refs": 50,
+    "resolved": 50,
+    "missing": 0,
+    "ambiguous": 0,
+    "stub_pak": 0,
+    "statuses": {
+     "present-raw": 32,
+     "decoded": 18
+    }
+   },
+   "level_01_MainMission002.lvc": {
+    "refs": 15,
+    "resolved": 15,
+    "missing": 0,
+    "ambiguous": 0,
+    "stub_pak": 0,
+    "statuses": {
+     "present-raw": 7,
+     "decoded": 8
+    }
+   },
+   "level_01_MainMission003.lvc": {
+    "refs": 9,
+    "resolved": 9,
+    "missing": 0,
+    "ambiguous": 0,
+    "stub_pak": 0,
+    "statuses": {
+     "decoded": 7,
+     "present-raw": 2
+    }
+   },
+   "level_01_MainMission004.lvc": {
+    "refs": 9,
+    "resolved": 9,
+    "missing": 0,
+    "ambiguous": 0,
+    "stub_pak": 0,
+    "statuses": {
+     "decoded": 5,
+     "present-raw": 4
+    }
+   },
+   "level_01_MainMission005.lvc": {
+    "refs": 19,
+    "resolved": 19,
+    "missing": 0,
+    "ambiguous": 0,
+    "stub_pak": 0,
+    "statuses": {
+     "decoded": 6,
+     "present-raw": 13
+    }
+   },
+   "level_01_MainMission006.lvc": {
+    "refs": 37,
+    "resolved": 37,
+    "missing": 0,
+    "ambiguous": 0,
+    "stub_pak": 0,
+    "statuses": {
+     "present-raw": 25,
+     "decoded": 12
+    }
+   },
+   "level_01_MainMission007.lvc": {
+    "refs": 12,
+    "resolved": 12,
+    "missing": 0,
+    "ambiguous": 0,
+    "stub_pak": 0,
+    "statuses": {
+     "decoded": 6,
+     "present-raw": 6
+    }
+   },
+   "level_01_MainMission008.lvc": {
+    "refs": 19,
+    "resolved": 19,
+    "missing": 0,
+    "ambiguous": 0,
+    "stub_pak": 0,
+    "statuses": {
+     "present-raw": 10,
+     "decoded": 9
+    }
+   },
+   "level_01_MainMission009.lvc": {
+    "refs": 28,
+    "resolved": 28,
+    "missing": 0,
+    "ambiguous": 0,
+    "stub_pak": 0,
+    "statuses": {
+     "present-raw": 13,
+     "decoded": 15
+    }
+   },
+   "level_01_MysterioArena.lvc": {
+    "refs": 2,
+    "resolved": 2,
+    "missing": 0,
+    "ambiguous": 0,
+    "stub_pak": 0,
+    "statuses": {
+     "present-raw": 1,
+     "decoded": 1
+    }
+   },
+   "level_01_QuestConfig.lvc": {
+    "refs": 25,
+    "resolved": 25,
+    "missing": 0,
+    "ambiguous": 0,
+    "stub_pak": 0,
+    "statuses": {
+     "decoded": 25
+    }
+   },
+   "level_01_RandomQuest15_CarryToHospital2_120031.lvc": {
+    "refs": 12,
+    "resolved": 12,
+    "missing": 0,
+    "ambiguous": 0,
+    "stub_pak": 0,
+    "statuses": {
+     "present-raw": 11,
+     "decoded": 1
+    }
+   },
+   "level_01_RandomQuest15_CarryToHospital2_250733.lvc": {
+    "refs": 12,
+    "resolved": 12,
+    "missing": 0,
+    "ambiguous": 0,
+    "stub_pak": 0,
+    "statuses": {
+     "present-raw": 11,
+     "decoded": 1
+    }
+   },
+   "level_01_RandomQuest15_CarryToHospital2_250734.lvc": {
+    "refs": 12,
+    "resolved": 12,
+    "missing": 0,
+    "ambiguous": 0,
+    "stub_pak": 0,
+    "statuses": {
+     "present-raw": 11,
+     "decoded": 1
+    }
+   },
+   "level_01_RandomQuest15_CarryToHospital2_250735.lvc": {
+    "refs": 13,
+    "resolved": 13,
+    "missing": 0,
+    "ambiguous": 0,
+    "stub_pak": 0,
+    "statuses": {
+     "present-raw": 12,
+     "decoded": 1
+    }
+   },
+   "level_01_RandomQuest15_CarryToHospital2_250737.lvc": {
+    "refs": 9,
+    "resolved": 9,
+    "missing": 0,
+    "ambiguous": 0,
+    "stub_pak": 0,
+    "statuses": {
+     "present-raw": 8,
+     "decoded": 1
+    }
+   },
+   "level_01_RandomQuest15_CarryToHospital2_250738.lvc": {
+    "refs": 9,
+    "resolved": 9,
+    "missing": 0,
+    "ambiguous": 0,
+    "stub_pak": 0,
+    "statuses": {
+     "present-raw": 8,
+     "decoded": 1
+    }
+   },
+   "level_01_RandomQuest2_Aid_400315.lvc": {
+    "refs": 1,
+    "resolved": 1,
+    "missing": 0,
+    "ambiguous": 0,
+    "stub_pak": 0,
+    "statuses": {
+     "present-raw": 1
+    }
+   },
+   "level_01_RandomQuest2_Aid_400317.lvc": {
+    "refs": 4,
+    "resolved": 4,
+    "missing": 0,
+    "ambiguous": 0,
+    "stub_pak": 0,
+    "statuses": {
+     "present-raw": 4
+    }
+   },
+   "level_01_RandomQuest2_Aid_400318.lvc": {
+    "refs": 2,
+    "resolved": 2,
+    "missing": 0,
+    "ambiguous": 0,
+    "stub_pak": 0,
+    "statuses": {
+     "present-raw": 2
+    }
+   },
+   "level_01_RandomQuest2_Aid_400327.lvc": {
+    "refs": 2,
+    "resolved": 2,
+    "missing": 0,
+    "ambiguous": 0,
+    "stub_pak": 0,
+    "statuses": {
+     "present-raw": 2
+    }
+   },
+   "level_01_RandomQuest2_Aid_400328.lvc": {
+    "refs": 3,
+    "resolved": 3,
+    "missing": 0,
+    "ambiguous": 0,
+    "stub_pak": 0,
+    "statuses": {
+     "present-raw": 3
+    }
+   },
+   "level_01_RandomQuest2_Aid_400342.lvc": {
+    "refs": 3,
+    "resolved": 3,
+    "missing": 0,
+    "ambiguous": 0,
+    "stub_pak": 0,
+    "statuses": {
+     "present-raw": 3
+    }
+   },
+   "level_01_RandomQuest2_Aid_400343.lvc": {
+    "refs": 2,
+    "resolved": 2,
+    "missing": 0,
+    "ambiguous": 0,
+    "stub_pak": 0,
+    "statuses": {
+     "present-raw": 2
+    }
+   },
+   "level_01_RandomQuest2_Aid_400345.lvc": {
+    "refs": 3,
+    "resolved": 3,
+    "missing": 0,
+    "ambiguous": 0,
+    "stub_pak": 0,
+    "statuses": {
+     "present-raw": 3
+    }
+   },
+   "level_01_RandomQuest3_StealCar_250176.lvc": {
+    "refs": 11,
+    "resolved": 11,
+    "missing": 0,
+    "ambiguous": 0,
+    "stub_pak": 0,
+    "statuses": {
+     "present-raw": 6,
+     "decoded": 5
+    }
+   },
+   "level_01_RandomQuest3_StealCar_250195.lvc": {
+    "refs": 11,
+    "resolved": 11,
+    "missing": 0,
+    "ambiguous": 0,
+    "stub_pak": 0,
+    "statuses": {
+     "present-raw": 6,
+     "decoded": 5
+    }
+   },
+   "level_01_RandomQuest3_StealCar_250211.lvc": {
+    "refs": 12,
+    "resolved": 12,
+    "missing": 0,
+    "ambiguous": 0,
+    "stub_pak": 0,
+    "statuses": {
+     "present-raw": 7,
+     "decoded": 5
+    }
+   },
+   "level_01_RandomQuest3_StealCar_250224.lvc": {
+    "refs": 13,
+    "resolved": 13,
+    "missing": 0,
+    "ambiguous": 0,
+    "stub_pak": 0,
+    "statuses": {
+     "present-raw": 8,
+     "decoded": 5
+    }
+   },
+   "level_01_RandomQuest3_StealCar_250225.lvc": {
+    "refs": 11,
+    "resolved": 11,
+    "missing": 0,
+    "ambiguous": 0,
+    "stub_pak": 0,
+    "statuses": {
+     "present-raw": 6,
+     "decoded": 5
+    }
+   },
+   "level_01_RandomQuest3_StealCar_250238.lvc": {
+    "refs": 11,
+    "resolved": 11,
+    "missing": 0,
+    "ambiguous": 0,
+    "stub_pak": 0,
+    "statuses": {
+     "present-raw": 6,
+     "decoded": 5
+    }
+   },
+   "level_01_RandomQuest3_StealCar_250623.lvc": {
+    "refs": 17,
+    "resolved": 17,
+    "missing": 0,
+    "ambiguous": 0,
+    "stub_pak": 0,
+    "statuses": {
+     "present-raw": 8,
+     "decoded": 9
+    }
+   },
+   "level_01_RandomQuest3_StealCar_250624.lvc": {
+    "refs": 18,
+    "resolved": 18,
+    "missing": 0,
+    "ambiguous": 0,
+    "stub_pak": 0,
+    "statuses": {
+     "present-raw": 14,
+     "decoded": 4
+    }
+   },
+   "level_01_RandomQuest3_StealCar_250625.lvc": {
+    "refs": 17,
+    "resolved": 17,
+    "missing": 0,
+    "ambiguous": 0,
+    "stub_pak": 0,
+    "statuses": {
+     "present-raw": 9,
+     "decoded": 8
+    }
+   },
+   "level_01_RandomQuest3_StealCar_250626.lvc": {
+    "refs": 10,
+    "resolved": 10,
+    "missing": 0,
+    "ambiguous": 0,
+    "stub_pak": 0,
+    "statuses": {
+     "present-raw": 5,
+     "decoded": 5
+    }
+   },
+   "level_01_RandomQuest5_HelpHelicopter_130049.lvc": {
+    "refs": 8,
+    "resolved": 8,
+    "missing": 0,
+    "ambiguous": 0,
+    "stub_pak": 0,
+    "statuses": {
+     "present-raw": 4,
+     "decoded": 4
+    }
+   },
+   "level_01_RandomQuest5_HelpHelicopter_400398.lvc": {
+    "refs": 8,
+    "resolved": 8,
+    "missing": 0,
+    "ambiguous": 0,
+    "stub_pak": 0,
+    "statuses": {
+     "present-raw": 4,
+     "decoded": 4
+    }
+   },
+   "level_01_RandomQuest5_HelpHelicopter_400405.lvc": {
+    "refs": 8,
+    "resolved": 8,
+    "missing": 0,
+    "ambiguous": 0,
+    "stub_pak": 0,
+    "statuses": {
+     "present-raw": 4,
+     "decoded": 4
+    }
+   },
+   "level_01_RandomQuest5_HelpHelicopter_400415.lvc": {
+    "refs": 8,
+    "resolved": 8,
+    "missing": 0,
+    "ambiguous": 0,
+    "stub_pak": 0,
+    "statuses": {
+     "present-raw": 4,
+     "decoded": 4
+    }
+   },
+   "level_01_SideMission001Collection.lvc": {
+    "refs": 13,
+    "resolved": 13,
+    "missing": 0,
+    "ambiguous": 0,
+    "stub_pak": 0,
+    "statuses": {
+     "present-raw": 11,
+     "decoded": 2
+    }
+   },
+   "level_01_SideMission002DamageElectricity.lvc": {
+    "refs": 14,
+    "resolved": 14,
+    "missing": 0,
+    "ambiguous": 0,
+    "stub_pak": 0,
+    "statuses": {
+     "decoded": 8,
+     "present-raw": 6
+    }
+   },
+   "level_01_SideMission003MysteryPerson.lvc": {
+    "refs": 12,
+    "resolved": 12,
+    "missing": 0,
+    "ambiguous": 0,
+    "stub_pak": 0,
+    "statuses": {
+     "present-raw": 6,
+     "decoded": 6
+    }
+   },
+   "level_01_SideMission004AttemptedRobbery.lvc": {
+    "refs": 16,
+    "resolved": 16,
+    "missing": 0,
+    "ambiguous": 0,
+    "stub_pak": 0,
+    "statuses": {
+     "decoded": 8,
+     "present-raw": 8
+    }
+   },
+   "level_01_SideMission005ChaseFight.lvc": {
+    "refs": 9,
+    "resolved": 9,
+    "missing": 0,
+    "ambiguous": 0,
+    "stub_pak": 0,
+    "statuses": {
+     "present-raw": 4,
+     "decoded": 5
+    }
+   },
+   "level_01_SideMission006Accident.lvc": {
+    "refs": 14,
+    "resolved": 14,
+    "missing": 0,
+    "ambiguous": 0,
+    "stub_pak": 0,
+    "statuses": {
+     "decoded": 3,
+     "present-raw": 11
+    }
+   },
+   "level_01_SideMission007ElectricBox.lvc": {
+    "refs": 9,
+    "resolved": 9,
+    "missing": 0,
+    "ambiguous": 0,
+    "stub_pak": 0,
+    "statuses": {
+     "present-raw": 4,
+     "decoded": 5
+    }
+   },
+   "level_01_SideMission008ElectricBox.lvc": {
+    "refs": 14,
+    "resolved": 14,
+    "missing": 0,
+    "ambiguous": 0,
+    "stub_pak": 0,
+    "statuses": {
+     "present-raw": 6,
+     "decoded": 8
+    }
+   },
+   "level_01_SideMission009ElectricBox.lvc": {
+    "refs": 10,
+    "resolved": 10,
+    "missing": 0,
+    "ambiguous": 0,
+    "stub_pak": 0,
+    "statuses": {
+     "present-raw": 9,
+     "decoded": 1
+    }
+   },
+   "level_01_SideMission010ElectricBox.lvc": {
+    "refs": 7,
+    "resolved": 7,
+    "missing": 0,
+    "ambiguous": 0,
+    "stub_pak": 0,
+    "statuses": {
+     "present-raw": 4,
+     "decoded": 3
+    }
+   },
+   "level_01_SideMission011ElectricBox.lvc": {
+    "refs": 14,
+    "resolved": 14,
+    "missing": 0,
+    "ambiguous": 0,
+    "stub_pak": 0,
+    "statuses": {
+     "present-raw": 8,
+     "decoded": 6
+    }
+   },
+   "level_01_SideMission012LimitAidNpc.lvc": {
+    "refs": 6,
+    "resolved": 6,
+    "missing": 0,
+    "ambiguous": 0,
+    "stub_pak": 0,
+    "statuses": {
+     "decoded": 3,
+     "present-raw": 3
+    }
+   },
+   "level_01_SideMission013LimitAidCop.lvc": {
+    "refs": 8,
+    "resolved": 8,
+    "missing": 0,
+    "ambiguous": 0,
+    "stub_pak": 0,
+    "statuses": {
+     "decoded": 3,
+     "present-raw": 5
+    }
+   },
+   "level_01_SideMission014DefBomb.lvc": {
+    "refs": 2,
+    "resolved": 2,
+    "missing": 0,
+    "ambiguous": 0,
+    "stub_pak": 0,
+    "statuses": {
+     "decoded": 1,
+     "present-raw": 1
+    }
+   },
+   "level_01_SideMission015EddieBrock2.lvc": {
+    "refs": 16,
+    "resolved": 16,
+    "missing": 0,
+    "ambiguous": 0,
+    "stub_pak": 0,
+    "statuses": {
+     "decoded": 8,
+     "present-raw": 8
+    }
+   },
+   "level_01_SideMission016Racing.lvc": {
+    "refs": 13,
+    "resolved": 13,
+    "missing": 0,
+    "ambiguous": 0,
+    "stub_pak": 0,
+    "statuses": {
+     "decoded": 3,
+     "present-raw": 10
+    }
+   },
+   "level_01_SideMission017Aleksei_Robbery.lvc": {
+    "refs": 30,
+    "resolved": 30,
+    "missing": 0,
+    "ambiguous": 0,
+    "stub_pak": 0,
+    "statuses": {
+     "decoded": 9,
+     "present-raw": 21
+    }
+   },
+   "level_01_SideMission018MadFlyEnemies.lvc": {
+    "refs": 12,
+    "resolved": 12,
+    "missing": 0,
+    "ambiguous": 0,
+    "stub_pak": 0,
+    "statuses": {
+     "decoded": 7,
+     "present-raw": 5
+    }
+   },
+   "level_01_SideMission019EddieBrock.lvc": {
+    "refs": 9,
+    "resolved": 9,
+    "missing": 0,
+    "ambiguous": 0,
+    "stub_pak": 0,
+    "statuses": {
+     "present-raw": 4,
+     "decoded": 5
+    }
+   },
+   "level_01_SideMission020OscorpAttackedTalk.lvc": {
+    "refs": 11,
+    "resolved": 11,
+    "missing": 0,
+    "ambiguous": 0,
+    "stub_pak": 0,
+    "statuses": {
+     "decoded": 2,
+     "present-raw": 9
+    }
+   },
+   "level_01_SideMission021OscorpAttackedSkillRequired.lvc": {
+    "refs": 11,
+    "resolved": 11,
+    "missing": 0,
+    "ambiguous": 0,
+    "stub_pak": 0,
+    "statuses": {
+     "decoded": 6,
+     "present-raw": 5
+    }
+   },
+   "level_01_SideMission022GangWar.lvc": {
+    "refs": 14,
+    "resolved": 14,
+    "missing": 0,
+    "ambiguous": 0,
+    "stub_pak": 0,
+    "statuses": {
+     "decoded": 9,
+     "present-raw": 5
+    }
+   },
+   "level_01_SideMission023BankRobbery.lvc": {
+    "refs": 26,
+    "resolved": 26,
+    "missing": 0,
+    "ambiguous": 0,
+    "stub_pak": 0,
+    "statuses": {
+     "decoded": 6,
+     "present-raw": 20
+    }
+   },
+   "level_01_SideMission024BankRobbery.lvc": {
+    "refs": 16,
+    "resolved": 16,
+    "missing": 0,
+    "ambiguous": 0,
+    "stub_pak": 0,
+    "statuses": {
+     "present-raw": 10,
+     "decoded": 6
+    }
+   },
+   "level_01_SideMission025BankRobbery.lvc": {
+    "refs": 18,
+    "resolved": 18,
+    "missing": 0,
+    "ambiguous": 0,
+    "stub_pak": 0,
+    "statuses": {
+     "decoded": 4,
+     "present-raw": 14
+    }
+   },
+   "level_01_SideMission026GangFight.lvc": {
+    "refs": 14,
+    "resolved": 14,
+    "missing": 0,
+    "ambiguous": 0,
+    "stub_pak": 0,
+    "statuses": {
+     "decoded": 7,
+     "present-raw": 7
+    }
+   },
+   "level_01_SideMission027AnswerPhone.lvc": {
+    "refs": 2,
+    "resolved": 2,
+    "missing": 0,
+    "ambiguous": 0,
+    "stub_pak": 0,
+    "statuses": {
+     "present-raw": 1,
+     "decoded": 1
+    }
+   },
+   "level_01_SideMission028OscorpAttackedFight.lvc": {
+    "refs": 15,
+    "resolved": 15,
+    "missing": 0,
+    "ambiguous": 0,
+    "stub_pak": 0,
+    "statuses": {
+     "decoded": 7,
+     "present-raw": 8
+    }
+   },
+   "level_01_SideMission029OscorpAttackedRescue.lvc": {
+    "refs": 9,
+    "resolved": 9,
+    "missing": 0,
+    "ambiguous": 0,
+    "stub_pak": 0,
+    "statuses": {
+     "present-raw": 7,
+     "decoded": 2
+    }
+   },
+   "level_01_SideMission030GangDeal.lvc": {
+    "refs": 19,
+    "resolved": 19,
+    "missing": 0,
+    "ambiguous": 0,
+    "stub_pak": 0,
+    "statuses": {
+     "decoded": 6,
+     "present-raw": 13
+    }
+   },
+   "level_01_SideMission031ConvoyMotorcade.lvc": {
+    "refs": 29,
+    "resolved": 29,
+    "missing": 0,
+    "ambiguous": 0,
+    "stub_pak": 0,
+    "statuses": {
+     "present-raw": 21,
+     "decoded": 8
+    }
+   },
+   "level_01_SideMission032Ambush.lvc": {
+    "refs": 14,
+    "resolved": 14,
+    "missing": 0,
+    "ambiguous": 0,
+    "stub_pak": 0,
+    "statuses": {
+     "decoded": 7,
+     "present-raw": 7
+    }
+   },
+   "level_01_SideMission033MenkenDead.lvc": {
+    "refs": 3,
+    "resolved": 3,
+    "missing": 0,
+    "ambiguous": 0,
+    "stub_pak": 0,
+    "statuses": {
+     "present-raw": 1,
+     "decoded": 2
+    }
+   },
+   "level_01_SideMission034SearchBlackCat.lvc": {
+    "refs": 16,
+    "resolved": 16,
+    "missing": 0,
+    "ambiguous": 0,
+    "stub_pak": 0,
+    "statuses": {
+     "decoded": 7,
+     "present-raw": 9
+    }
+   },
+   "level_01_SideMission035VenomWave.lvc": {
+    "refs": 18,
+    "resolved": 18,
+    "missing": 0,
+    "ambiguous": 0,
+    "stub_pak": 0,
+    "statuses": {
+     "present-raw": 11,
+     "decoded": 7
+    }
+   },
+   "level_01_SideMission036UndercoverTutorial.lvc": {
+    "refs": 13,
+    "resolved": 13,
+    "missing": 0,
+    "ambiguous": 0,
+    "stub_pak": 0,
+    "statuses": {
+     "decoded": 7,
+     "present-raw": 6
+    }
+   },
+   "level_01_SideMission037AmbushUpgrade.lvc": {
+    "refs": 12,
+    "resolved": 12,
+    "missing": 0,
+    "ambiguous": 0,
+    "stub_pak": 0,
+    "statuses": {
+     "present-raw": 6,
+     "decoded": 6
+    }
+   },
+   "level_01_SideMission038AmbushAdvance.lvc": {
+    "refs": 25,
+    "resolved": 25,
+    "missing": 0,
+    "ambiguous": 0,
+    "stub_pak": 0,
+    "statuses": {
+     "present-raw": 15,
+     "decoded": 10
+    }
+   },
+   "level_01_SideMission039AmbushLast.lvc": {
+    "refs": 8,
+    "resolved": 8,
+    "missing": 0,
+    "ambiguous": 0,
+    "stub_pak": 0,
+    "statuses": {
+     "present-raw": 3,
+     "decoded": 5
+    }
+   },
+   "level_01_SideMission040EddieBrock3.lvc": {
+    "refs": 14,
+    "resolved": 14,
+    "missing": 0,
+    "ambiguous": 0,
+    "stub_pak": 0,
+    "statuses": {
+     "present-raw": 7,
+     "decoded": 7
+    }
+   },
+   "level_01_SideMission041BlackcatHelp.lvc": {
+    "refs": 15,
+    "resolved": 15,
+    "missing": 0,
+    "ambiguous": 0,
+    "stub_pak": 0,
+    "statuses": {
+     "decoded": 6,
+     "present-raw": 9
+    }
+   },
+   "level_01_SideMission042Struggle.lvc": {
+    "refs": 4,
+    "resolved": 4,
+    "missing": 0,
+    "ambiguous": 0,
+    "stub_pak": 0,
+    "statuses": {
+     "present-raw": 1,
+     "decoded": 3
+    }
+   },
+   "level_01_SideMission043BlackCat001.lvc": {
+    "refs": 26,
+    "resolved": 26,
+    "missing": 0,
+    "ambiguous": 0,
+    "stub_pak": 0,
+    "statuses": {
+     "present-raw": 17,
+     "decoded": 9
+    }
+   },
+   "level_01_SideMission044BlackCatMail001.lvc": {
+    "refs": 24,
+    "resolved": 24,
+    "missing": 0,
+    "ambiguous": 0,
+    "stub_pak": 0,
+    "statuses": {
+     "present-raw": 15,
+     "decoded": 9
+    }
+   },
+   "level_01_SideMission045BlackCatSlime.lvc": {
+    "refs": 14,
+    "resolved": 14,
+    "missing": 0,
+    "ambiguous": 0,
+    "stub_pak": 0,
+    "statuses": {
+     "decoded": 7,
+     "present-raw": 7
+    }
+   },
+   "level_01_SideMission046BlackCatDefeatWave002.lvc": {
+    "refs": 13,
+    "resolved": 13,
+    "missing": 0,
+    "ambiguous": 0,
+    "stub_pak": 0,
+    "statuses": {
+     "present-raw": 7,
+     "decoded": 6
+    }
+   },
+   "level_01_SideMission047DefeatWave.lvc": {
+    "refs": 15,
+    "resolved": 15,
+    "missing": 0,
+    "ambiguous": 0,
+    "stub_pak": 0,
+    "statuses": {
+     "decoded": 9,
+     "present-raw": 6
+    }
+   },
+   "level_01_SideMission048BlackCatAppear.lvc": {
+    "refs": 21,
+    "resolved": 21,
+    "missing": 0,
+    "ambiguous": 0,
+    "stub_pak": 0,
+    "statuses": {
+     "present-raw": 19,
+     "decoded": 2
+    }
+   },
+   "level_01_SideMission049SaveHostage.lvc": {
+    "refs": 22,
+    "resolved": 22,
+    "missing": 0,
+    "ambiguous": 0,
+    "stub_pak": 0,
+    "statuses": {
+     "decoded": 8,
+     "present-raw": 14
+    }
+   },
+   "level_01_SideMission050FlyingmachinesAttack.lvc": {
+    "refs": 18,
+    "resolved": 18,
+    "missing": 0,
+    "ambiguous": 0,
+    "stub_pak": 0,
+    "statuses": {
+     "decoded": 7,
+     "present-raw": 11
+    }
+   },
+   "level_01_SideMission051Iso8investigation.lvc": {
+    "refs": 20,
+    "resolved": 20,
+    "missing": 0,
+    "ambiguous": 0,
+    "stub_pak": 0,
+    "statuses": {
+     "decoded": 1,
+     "present-raw": 19
+    }
+   },
+   "level_01_SideMission052CollectIso8Clues.lvc": {
+    "refs": 15,
+    "resolved": 15,
+    "missing": 0,
+    "ambiguous": 0,
+    "stub_pak": 0,
+    "statuses": {
+     "decoded": 6,
+     "present-raw": 9
+    }
+   },
+   "level_01_SideMission053CollectIso8Clues2.lvc": {
+    "refs": 16,
+    "resolved": 16,
+    "missing": 0,
+    "ambiguous": 0,
+    "stub_pak": 0,
+    "statuses": {
+     "decoded": 7,
+     "present-raw": 9
+    }
+   },
+   "level_01_SideMission054CollectIso8Clues3.lvc": {
+    "refs": 12,
+    "resolved": 12,
+    "missing": 0,
+    "ambiguous": 0,
+    "stub_pak": 0,
+    "statuses": {
+     "decoded": 7,
+     "present-raw": 5
+    }
+   },
+   "level_01_SideMission055CollectIso8Clues4.lvc": {
+    "refs": 12,
+    "resolved": 12,
+    "missing": 0,
+    "ambiguous": 0,
+    "stub_pak": 0,
+    "statuses": {
+     "decoded": 5,
+     "present-raw": 7
+    }
+   },
+   "level_01_SideMission056CluesofEddie1.lvc": {
+    "refs": 5,
+    "resolved": 5,
+    "missing": 0,
+    "ambiguous": 0,
+    "stub_pak": 0,
+    "statuses": {
+     "decoded": 1,
+     "present-raw": 4
+    }
+   },
+   "level_01_SideMission057CluesofEddie2.lvc": {
+    "refs": 3,
+    "resolved": 3,
+    "missing": 0,
+    "ambiguous": 0,
+    "stub_pak": 0,
+    "statuses": {
+     "decoded": 1,
+     "present-raw": 2
+    }
+   },
+   "level_01_SideMission058CluesofEddie3.lvc": {
+    "refs": 5,
+    "resolved": 5,
+    "missing": 0,
+    "ambiguous": 0,
+    "stub_pak": 0,
+    "statuses": {
+     "decoded": 1,
+     "present-raw": 4
+    }
+   },
+   "level_01_SideMission059CluesofEddie4.lvc": {
+    "refs": 6,
+    "resolved": 6,
+    "missing": 0,
+    "ambiguous": 0,
+    "stub_pak": 0,
+    "statuses": {
+     "decoded": 1,
+     "present-raw": 5
+    }
+   },
+   "level_01_SideMission060CluesofEddie5.lvc": {
+    "refs": 5,
+    "resolved": 5,
+    "missing": 0,
+    "ambiguous": 0,
+    "stub_pak": 0,
+    "statuses": {
+     "decoded": 1,
+     "present-raw": 4
+    }
+   },
+   "level_01_SideMission061CluesofEddie6.lvc": {
+    "refs": 6,
+    "resolved": 6,
+    "missing": 0,
+    "ambiguous": 0,
+    "stub_pak": 0,
+    "statuses": {
+     "decoded": 1,
+     "present-raw": 5
+    }
+   },
+   "level_01_SideMission062CluesofEddie7.lvc": {
+    "refs": 4,
+    "resolved": 4,
+    "missing": 0,
+    "ambiguous": 0,
+    "stub_pak": 0,
+    "statuses": {
+     "decoded": 1,
+     "present-raw": 3
+    }
+   },
+   "level_01_SideMission063CluesofEddie8.lvc": {
+    "refs": 5,
+    "resolved": 5,
+    "missing": 0,
+    "ambiguous": 0,
+    "stub_pak": 0,
+    "statuses": {
+     "decoded": 1,
+     "present-raw": 4
+    }
+   },
+   "level_01_SideMission064CluesofEddie9.lvc": {
+    "refs": 3,
+    "resolved": 3,
+    "missing": 0,
+    "ambiguous": 0,
+    "stub_pak": 0,
+    "statuses": {
+     "decoded": 1,
+     "present-raw": 2
+    }
+   },
+   "level_01_SideMission065CluesofEddie10.lvc": {
+    "refs": 14,
+    "resolved": 14,
+    "missing": 0,
+    "ambiguous": 0,
+    "stub_pak": 0,
+    "statuses": {
+     "decoded": 1,
+     "present-raw": 13
+    }
+   },
+   "level_01_SideMission066InfectedGangsters.lvc": {
+    "refs": 16,
+    "resolved": 16,
+    "missing": 0,
+    "ambiguous": 0,
+    "stub_pak": 0,
+    "statuses": {
+     "decoded": 5,
+     "present-raw": 11
+    }
+   },
+   "level_01_SideMission067InfectedGangsters2.lvc": {
+    "refs": 20,
+    "resolved": 20,
+    "missing": 0,
+    "ambiguous": 0,
+    "stub_pak": 0,
+    "statuses": {
+     "decoded": 7,
+     "present-raw": 13
+    }
+   },
+   "level_01_SideMission068InfectedGangsters3.lvc": {
+    "refs": 15,
+    "resolved": 15,
+    "missing": 0,
+    "ambiguous": 0,
+    "stub_pak": 0,
+    "statuses": {
+     "decoded": 6,
+     "present-raw": 9
+    }
+   },
+   "level_01_SideMission069InfectedGangsters4.lvc": {
+    "refs": 15,
+    "resolved": 15,
+    "missing": 0,
+    "ambiguous": 0,
+    "stub_pak": 0,
+    "statuses": {
+     "decoded": 6,
+     "present-raw": 9
+    }
+   },
+   "level_01_SideMission070InfectedGangsters5.lvc": {
+    "refs": 21,
+    "resolved": 21,
+    "missing": 0,
+    "ambiguous": 0,
+    "stub_pak": 0,
+    "statuses": {
+     "decoded": 7,
+     "present-raw": 14
+    }
+   },
+   "level_01_SideMission071MenkenCrime.lvc": {
+    "refs": 27,
+    "resolved": 27,
+    "missing": 0,
+    "ambiguous": 0,
+    "stub_pak": 0,
+    "statuses": {
+     "present-raw": 26,
+     "decoded": 1
+    }
+   },
+   "level_01_SideMission072Terminal1.lvc": {
+    "refs": 5,
+    "resolved": 5,
+    "missing": 0,
+    "ambiguous": 0,
+    "stub_pak": 0,
+    "statuses": {
+     "present-raw": 4,
+     "decoded": 1
+    }
+   },
+   "level_01_SideMission073Terminal2.lvc": {
+    "refs": 3,
+    "resolved": 3,
+    "missing": 0,
+    "ambiguous": 0,
+    "stub_pak": 0,
+    "statuses": {
+     "present-raw": 2,
+     "decoded": 1
+    }
+   },
+   "level_01_SideMission074Terminal3.lvc": {
+    "refs": 6,
+    "resolved": 6,
+    "missing": 0,
+    "ambiguous": 0,
+    "stub_pak": 0,
+    "statuses": {
+     "present-raw": 4,
+     "decoded": 2
+    }
+   },
+   "level_01_SideMission075Code1Collect.lvc": {
+    "refs": 4,
+    "resolved": 4,
+    "missing": 0,
+    "ambiguous": 0,
+    "stub_pak": 0,
+    "statuses": {
+     "decoded": 2,
+     "present-raw": 2
+    }
+   },
+   "level_01_SideMission076Code2oscorpVSpolice.lvc": {
+    "refs": 23,
+    "resolved": 23,
+    "missing": 0,
+    "ambiguous": 0,
+    "stub_pak": 0,
+    "statuses": {
+     "decoded": 5,
+     "present-raw": 18
+    }
+   },
+   "level_01_SideMission077Code3SaveScientist.lvc": {
+    "refs": 9,
+    "resolved": 9,
+    "missing": 0,
+    "ambiguous": 0,
+    "stub_pak": 0,
+    "statuses": {
+     "decoded": 2,
+     "present-raw": 7
+    }
+   },
+   "level_01_SideMission078Code4Suitman.lvc": {
+    "refs": 3,
+    "resolved": 3,
+    "missing": 0,
+    "ambiguous": 0,
+    "stub_pak": 0,
+    "statuses": {
+     "decoded": 1,
+     "present-raw": 2
+    }
+   },
+   "level_01_SideMission079FakeCode1OscorpVSPolice.lvc": {
+    "refs": 12,
+    "resolved": 12,
+    "missing": 0,
+    "ambiguous": 0,
+    "stub_pak": 0,
+    "statuses": {
+     "decoded": 7,
+     "present-raw": 5
+    }
+   },
+   "level_01_SideMission080FakeCode2Collect.lvc": {
+    "refs": 4,
+    "resolved": 4,
+    "missing": 0,
+    "ambiguous": 0,
+    "stub_pak": 0,
+    "statuses": {
+     "decoded": 2,
+     "present-raw": 2
+    }
+   },
+   "level_01_SideMission081FakeCode3SaveScientist2.lvc": {
+    "refs": 16,
+    "resolved": 16,
+    "missing": 0,
+    "ambiguous": 0,
+    "stub_pak": 0,
+    "statuses": {
+     "decoded": 5,
+     "present-raw": 11
+    }
+   },
+   "level_01_SideMission082SaveNPCfromCar.lvc": {
+    "refs": 20,
+    "resolved": 20,
+    "missing": 0,
+    "ambiguous": 0,
+    "stub_pak": 0,
+    "statuses": {
+     "decoded": 9,
+     "present-raw": 11
+    }
+   },
+   "level_01_SideMission083SaveNPCfromElectricity1.lvc": {
+    "refs": 14,
+    "resolved": 14,
+    "missing": 0,
+    "ambiguous": 0,
+    "stub_pak": 0,
+    "statuses": {
+     "present-raw": 10,
+     "decoded": 4
+    }
+   },
+   "level_01_SideMission084SaveNPCfromElectricity2.lvc": {
+    "refs": 7,
+    "resolved": 7,
+    "missing": 0,
+    "ambiguous": 0,
+    "stub_pak": 0,
+    "statuses": {
+     "present-raw": 6,
+     "decoded": 1
+    }
+   },
+   "level_01_SideMission085EnemyAndBomb.lvc": {
+    "refs": 26,
+    "resolved": 26,
+    "missing": 0,
+    "ambiguous": 0,
+    "stub_pak": 0,
+    "statuses": {
+     "decoded": 5,
+     "present-raw": 21
+    }
+   },
+   "level_01_SideMission086TakePhotoForEvidence.lvc": {
+    "refs": 14,
+    "resolved": 14,
+    "missing": 0,
+    "ambiguous": 0,
+    "stub_pak": 0,
+    "statuses": {
+     "present-raw": 8,
+     "decoded": 6
+    }
+   },
+   "level_01_SideMission087ShopTutorial.lvc": {
+    "refs": 6,
+    "resolved": 6,
+    "missing": 0,
+    "ambiguous": 0,
+    "stub_pak": 0,
+    "statuses": {
+     "present-raw": 5,
+     "decoded": 1
+    }
+   },
+   "level_01_SideMission090AnswerPhoneSecond.lvc": {
+    "refs": 2,
+    "resolved": 2,
+    "missing": 0,
+    "ambiguous": 0,
+    "stub_pak": 0,
+    "statuses": {
+     "present-raw": 1,
+     "decoded": 1
+    }
+   },
+   "level_01_SideMission091AnswerPhoneThird.lvc": {
+    "refs": 2,
+    "resolved": 2,
+    "missing": 0,
+    "ambiguous": 0,
+    "stub_pak": 0,
+    "statuses": {
+     "present-raw": 1,
+     "decoded": 1
+    }
+   },
+   "level_01_SideMission092AnswerPhoneFouth.lvc": {
+    "refs": 2,
+    "resolved": 2,
+    "missing": 0,
+    "ambiguous": 0,
+    "stub_pak": 0,
+    "statuses": {
+     "present-raw": 1,
+     "decoded": 1
+    }
+   },
+   "level_01_SideMission093AnswerPhoneFifth.lvc": {
+    "refs": 2,
+    "resolved": 2,
+    "missing": 0,
+    "ambiguous": 0,
+    "stub_pak": 0,
+    "statuses": {
+     "present-raw": 1,
+     "decoded": 1
+    }
+   },
+   "level_01_SideMission094BlackCatSlime02.lvc": {
+    "refs": 9,
+    "resolved": 9,
+    "missing": 0,
+    "ambiguous": 0,
+    "stub_pak": 0,
+    "statuses": {
+     "decoded": 6,
+     "present-raw": 3
+    }
+   },
+   "level_01_SideMission095BlackCatSlime03.lvc": {
+    "refs": 10,
+    "resolved": 10,
+    "missing": 0,
+    "ambiguous": 0,
+    "stub_pak": 0,
+    "statuses": {
+     "present-raw": 3,
+     "decoded": 7
+    }
+   },
+   "level_01_SideMission096BlackCatSlime04.lvc": {
+    "refs": 10,
+    "resolved": 10,
+    "missing": 0,
+    "ambiguous": 0,
+    "stub_pak": 0,
+    "statuses": {
+     "present-raw": 3,
+     "decoded": 7
+    }
+   },
+   "level_01_SideMission097BlackCatSlime05.lvc": {
+    "refs": 9,
+    "resolved": 9,
+    "missing": 0,
+    "ambiguous": 0,
+    "stub_pak": 0,
+    "statuses": {
+     "present-raw": 3,
+     "decoded": 6
+    }
+   },
+   "level_01_SideMission098TakePhoto.lvc": {
+    "refs": 2,
+    "resolved": 2,
+    "missing": 0,
+    "ambiguous": 0,
+    "stub_pak": 0,
+    "statuses": {
+     "decoded": 1,
+     "present-raw": 1
+    }
+   },
+   "level_01_SideMission100BlackCatFinalTalk.lvc": {
+    "refs": 3,
+    "resolved": 3,
+    "missing": 0,
+    "ambiguous": 0,
+    "stub_pak": 0,
+    "statuses": {
+     "present-raw": 2,
+     "decoded": 1
+    }
+   },
+   "level_01_limitAid_01.lvc": {
+    "refs": 2,
+    "resolved": 2,
+    "missing": 0,
+    "ambiguous": 0,
+    "stub_pak": 0,
+    "statuses": {
+     "present-raw": 2
+    }
+   }
+  }
+ },
+ "limitations": {
+  "unparsed_dependency_bearing_formats": [
+   "BDAE inner records (mesh/anim/material bindings not parsed \u2014 outer census only)",
+   "NAV internals (VAND binary tables unparsed)",
+   "BIN payloads (49/53 decoded; opaque contents)",
+   "XXX/SWF UI screens (binary; internal asset refs not extracted)",
+   ".sub/.lang excluded from reference scan (text banks, noise-dominated)"
+  ],
+  "patch_wins_semantics": "inferred (decoded_manifest source column), native loader unverified",
+  "string_tier_caveat": "string-scan references may include non-dependency name mentions"
+ }
+}

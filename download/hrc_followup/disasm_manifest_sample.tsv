@@ -1,0 +1,6 @@
+va	class	method	file	instructions
+0x13280ac	CombatEvents	.ctor	CombatEvents/ctor.asm	187
+0x135a218	HeroesWorldBoundary	get_Active	HeroesWorldBoundary/get_Active.asm	22
+0x135a270	HeroesWorldBoundary	set_Active	HeroesWorldBoundary/set_Active.asm	28
+0x135a2d8	HeroesWorldBoundary	get_DevCeilingBypass	HeroesWorldBoundary/get_DevCeilingBypass.asm	2
+0x135a2e0	HeroesWorldBoundary	get_DevHorizontalBypass	HeroesWorldBoundary/get_DevHorizontalBypass.asm	2

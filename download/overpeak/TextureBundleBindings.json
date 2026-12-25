@@ -1,0 +1,5380 @@
+{
+ "blob_file": "7nMInqmA6YzXrqkatyLJ5Q",
+ "masked_key_hex": "bfe81c6ac327afc71be0596c99ef525671baf69b40170bf739027abd5fa54a0c",
+ "texture_paths": [
+  "assets/cubemaps/liquidref.hdr",
+  "assets/cubemaps/menu/night.png",
+  "assets/cubemaps/metailicreflection.png",
+  "assets/cubemaps/metalic.png",
+  "assets/cubemaps/ref_low.png",
+  "assets/hovl studio/hsfiles/textures/flare4.png",
+  "assets/hovl studio/hsfiles/textures/point5.png",
+  "assets/materials/shore.png",
+  "assets/materials/waterbump_1.png",
+  "assets/materials/waterbump_2.jpg",
+  "assets/materials/water_low_q.jpg",
+  "assets/models/building/textures/buildingatlas.png",
+  "assets/models/building/textures/buildingatlas_emission.jpg",
+  "assets/models/building/textures/buildingfacade.png",
+  "assets/models/building/textures/buildingfacade_emission.jpg",
+  "assets/models/building/textures/buildingsurface.png",
+  "assets/models/building/textures/buildingslod2.png",
+  "assets/models/building/textures/facade+decal.png",
+  "assets/models/building/textures/ground_misc_map.png",
+  "assets/models/building/textures/interiormapping.png",
+  "assets/models/building/textures/rooftop.png",
+  "assets/models/building/textures/rooftop_low.png",
+  "assets/models/building/textures/storefront.png",
+  "assets/models/building/textures/storefront_emission.jpg",
+  "assets/models/buildinginterior/destroyedwall/holecover/cutout_mask.jpg",
+  "assets/models/buildinginterior/destroyedwall/holecover/diffuse.png",
+  "assets/models/buildinginterior/new/interiorlightmap.png",
+  "assets/models/buildinginterior/new/room1.png",
+  "assets/models/buildinginterior/new/room2.png",
+  "assets/models/buildinginterior/new/room3.png",
+  "assets/models/bush/bush.png",
+  "assets/models/citybase/terrain/terrain_grass.png",
+  "assets/models/citybase/terrain/terrain_mud.png",
+  "assets/models/citybase/texture/baseatlas3.png",
+  "assets/models/citybase/texture/distanttraffic.png",
+  "assets/models/citybase/texture/distanttrafficmap.jpg",
+  "assets/models/citybase/texture/sand.png",
+  "assets/models/crystal/nullitecrystal.jpg",
+  "assets/models/crystal/nulltierock_d.png",
+  "assets/models/crystal/rocknullite_emission.jpg",
+  "assets/models/crystal/crystals_albedo.png",
+  "assets/models/debris/debrie_base.png",
+  "assets/models/debris/debries.png",
+  "assets/models/mc/hair_d.png",
+  "assets/models/mc/hair_n.jpg",
+  "assets/models/mc/op_suit2.png",
+  "assets/models/mc/op_suit_nm.jpg",
+  "assets/models/mc/skin/mchand_cutout.jpg",
+  "assets/models/mc/skin/mc_skin1.png",
+  "assets/models/mc/skin/mc_skin_lasermask.psd",
+  "assets/models/mc/skin/skinramp.jpg",
+  "assets/models/mc/skin/thicknessmap.png",
+  "assets/models/mc/skin/eye_irisnormal.png",
+  "assets/models/mc/skin/eye_lens_normal.png",
+  "assets/models/npc/companion/mira/editedc.png",
+  "assets/models/npc/companion/mira/jet_pack_cov_metal_basecolor.png",
+  "assets/models/npc/companion/peaky/casual/peaky_casual.png",
+  "assets/models/npc/enemies/alienlarva/alienlarva_d.png",
+  "assets/models/npc/enemies/alienlarva/alienlarva_e.png",
+  "assets/models/npc/enemies/alienmothership/alienmothership_d.png",
+  "assets/models/npc/enemies/alienmothership/alienmothership_e.png",
+  "assets/models/npc/enemies/infantskel/infantskel.png",
+  "assets/models/npc/enemies/nullem/nullem_d.png",
+  "assets/models/npc/enemies/nullem/nullite_e.jpg",
+  "assets/models/npc/peds/textures/npc lod/color map/doctor_c_map.png",
+  "assets/models/npc/peds/textures/npc lod/color map/doctorb_c_map.png",
+  "assets/models/npc/peds/textures/npc lod/color map/female_01_c_map.jpg",
+  "assets/models/npc/peds/textures/npc lod/color map/female_02_c_map.jpg",
+  "assets/models/npc/peds/textures/npc lod/color map/female_03_c_map.jpg",
+  "assets/models/npc/peds/textures/npc lod/color map/female_04_c_map.jpg",
+  "assets/models/npc/peds/textures/npc lod/color map/female_05_c_map.jpg",
+  "assets/models/npc/peds/textures/npc lod/color map/female_06_c_map.png",
+  "assets/models/npc/peds/textures/npc lod/color map/female_07_c_map.png",
+  "assets/models/npc/peds/textures/npc lod/color map/female_08_c_map.png",
+  "assets/models/npc/peds/textures/npc lod/color map/male_01_c_map.jpg",
+  "assets/models/npc/peds/textures/npc lod/color map/male_02_c_map.jpg",
+  "assets/models/npc/peds/textures/npc lod/color map/male_03_c_map.jpg",
+  "assets/models/npc/peds/textures/npc lod/color map/male_04_c_map.jpg",
+  "assets/models/npc/peds/textures/npc lod/color map/male_05_c_map.jpg",
+  "assets/models/npc/peds/textures/npc lod/color map/male_06_c_map.png",
+  "assets/models/npc/peds/textures/npc lod/color map/male_07_c_map.png",
+  "assets/models/npc/peds/textures/npc lod/color map/male_08_c_map.png",
+  "assets/models/npc/peds/textures/npc lod/color map/thug_01_c_map.png",
+  "assets/models/npc/peds/textures/npc lod/diffuse/doctor.png",
+  "assets/models/npc/peds/textures/npc lod/diffuse/doctorb.png",
+  "assets/models/npc/peds/textures/npc lod/diffuse/female_06.png",
+  "assets/models/npc/peds/textures/npc lod/diffuse/female_07.png",
+  "assets/models/npc/peds/textures/npc lod/diffuse/female_08.png",
+  "assets/models/npc/peds/textures/npc lod/diffuse/male_08.png",
+  "assets/models/npc/peds/textures/npc lod/diffuse/swat.png",
+  "assets/models/npc/peds/textures/npc lod/diffuse/thug_01.png",
+  "assets/models/npc/peds/textures/npc/colormap/doctorb_c_map.png",
+  "assets/models/npc/peds/textures/npc/colormap/doctor_c_map.png",
+  "assets/models/npc/peds/textures/npc/colormap/female_01_c_map.png",
+  "assets/models/npc/peds/textures/npc/colormap/female_02_c_map.png",
+  "assets/models/npc/peds/textures/npc/colormap/female_03_c_map.png",
+  "assets/models/npc/peds/textures/npc/colormap/female_04_c_map.png",
+  "assets/models/npc/peds/textures/npc/colormap/female_05_c_map.png",
+  "assets/models/npc/peds/textures/npc/colormap/female_06_c_map.png",
+  "assets/models/npc/peds/textures/npc/colormap/female_07_c_map.png",
+  "assets/models/npc/peds/textures/npc/colormap/female_08_c_map.png",
+  "assets/models/npc/peds/textures/npc/colormap/male_01_c_map.png",
+  "assets/models/npc/peds/textures/npc/colormap/male_02_c_map.png",
+  "assets/models/npc/peds/textures/npc/colormap/male_03_c_map.png",
+  "assets/models/npc/peds/textures/npc/colormap/male_04_c_map.png",
+  "assets/models/npc/peds/textures/npc/colormap/male_05_c_map.png",
+  "assets/models/npc/peds/textures/npc/colormap/male_06_c_map.png",
+  "assets/models/npc/peds/textures/npc/colormap/male_07_c_map.png",
+  "assets/models/npc/peds/textures/npc/colormap/male_08_c_map.png",
+  "assets/models/npc/peds/textures/npc/colormap/thug_01_c_map.png",
+  "assets/models/npc/peds/textures/npc/colormap/thug_02_c_map.png",
+  "assets/models/npc/peds/textures/npc/diffuse/child1.png",
+  "assets/models/npc/peds/textures/npc/diffuse/docterb_d.png",
+  "assets/models/npc/peds/textures/npc/diffuse/doctor.png",
+  "assets/models/npc/peds/textures/npc/diffuse/doctor2.png",
+  "assets/models/npc/peds/textures/npc/diffuse/doctor3.png",
+  "assets/models/npc/peds/textures/npc/diffuse/female_01.png",
+  "assets/models/npc/peds/textures/npc/diffuse/female_02.png",
+  "assets/models/npc/peds/textures/npc/diffuse/female_03.png",
+  "assets/models/npc/peds/textures/npc/diffuse/female_04.png",
+  "assets/models/npc/peds/textures/npc/diffuse/female_05.png",
+  "assets/models/npc/peds/textures/npc/diffuse/female_06.png",
+  "assets/models/npc/peds/textures/npc/diffuse/female_07.png",
+  "assets/models/npc/peds/textures/npc/diffuse/female_08.png",
+  "assets/models/npc/peds/textures/npc/diffuse/male_01.png",
+  "assets/models/npc/peds/textures/npc/diffuse/male_02.png",
+  "assets/models/npc/peds/textures/npc/diffuse/male_03.png",
+  "assets/models/npc/peds/textures/npc/diffuse/male_04.png",
+  "assets/models/npc/peds/textures/npc/diffuse/male_05.png",
+  "assets/models/npc/peds/textures/npc/diffuse/male_06.png",
+  "assets/models/npc/peds/textures/npc/diffuse/male_07.png",
+  "assets/models/npc/peds/textures/npc/diffuse/male_08.png",
+  "assets/models/npc/peds/textures/npc/diffuse/oldman_d.png",
+  "assets/models/npc/peds/textures/npc/diffuse/swat.png",
+  "assets/models/npc/peds/textures/npc/diffuse/thug1_d.png",
+  "assets/models/npc/peds/textures/npc/diffuse/thug2_d.png",
+  "assets/models/npc/peds/textures/noisemapnpc.psd",
+  "assets/models/npc/peds/textures/noisetile02.png",
+  "assets/models/npc/props/apple/apple.png",
+  "assets/models/npc/props/brick/brick.png",
+  "assets/models/npc/props/briefcase/breifcase.png",
+  "assets/models/npc/props/coffeecup/coffeecup.png",
+  "assets/models/npc/props/m4/m4.png",
+  "assets/models/npc/props/m4/mr_n.png",
+  "assets/models/npc/props/phone/phone.jpg",
+  "assets/models/npc/props/pistol/pistol.png",
+  "assets/models/props/newprops/angelstatue/angelstatuecutscene_d.png",
+  "assets/models/props/newprops/asteroid/asteroid_d.png",
+  "assets/models/props/newprops/bench/bench_d.png",
+  "assets/models/props/newprops/billboard/static/billboard_d.png",
+  "assets/models/props/newprops/bunker/bunker_d.png",
+  "assets/models/props/newprops/bunker/bunker_n.png",
+  "assets/models/props/newprops/container/container.png",
+  "assets/models/props/newprops/deckchair/deckchair_colormask.psd",
+  "assets/models/props/newprops/deckchair/deckchair_d.png",
+  "assets/models/props/newprops/dumpster/dumpster_d.png",
+  "assets/models/props/newprops/fence/fence.png",
+  "assets/models/props/newprops/ferriswheel/ferriswheel_d.png",
+  "assets/models/props/newprops/ferriswheel/lights/rainbow_colorramp.png",
+  "assets/models/props/newprops/ferriswheel/lights/window_03.png",
+  "assets/models/props/newprops/fountain/fountain_d.png",
+  "assets/models/props/newprops/gasstation/gaspump_d.png",
+  "assets/models/props/newprops/gasstation/gasstation_d.png",
+  "assets/models/props/newprops/graveyard/tombstoneset.png",
+  "assets/models/props/newprops/hvac/hvac.png",
+  "assets/models/props/newprops/hedge/hedge_a.jpg",
+  "assets/models/props/newprops/hedge/hedge_n.jpg",
+  "assets/models/props/newprops/hedge/hedge_tex.png",
+  "assets/models/props/newprops/helipad/helipad_d.png",
+  "assets/models/props/newprops/highwayroadsign/highwaysign.png",
+  "assets/models/props/newprops/hydrant/hydrant_d.png",
+  "assets/models/props/newprops/lod/lodre_1k.png",
+  "assets/models/props/newprops/lod/propslod_colormap.jpg",
+  "assets/models/props/newprops/lifeguardbooth/lifeguardbooth.png",
+  "assets/models/props/newprops/lighthouse/lighthouse.png",
+  "assets/models/props/newprops/lighthouse/lighthouse_alphamap.jpg",
+  "assets/models/props/newprops/lightpole/lightpole_dspec.png",
+  "assets/models/props/newprops/mailbox/mailbox_d.png",
+  "assets/models/props/newprops/moai/moai_d.png",
+  "assets/models/props/newprops/peir/peirwood.png",
+  "assets/models/props/newprops/roofentry/rooftopentry_diffusespec.png",
+  "assets/models/props/newprops/satelite/satelite_d.png",
+  "assets/models/props/newprops/satelite/satelite_n.png",
+  "assets/models/props/newprops/skylight/skylight_d.png",
+  "assets/models/props/newprops/train/traintrack_d.png",
+  "assets/models/props/newprops/train/traintrack_lowd.png",
+  "assets/models/props/newprops/train/train_d.png",
+  "assets/models/props/newprops/train/train_map.jpg",
+  "assets/models/props/newprops/trash/trash_dspec.png",
+  "assets/models/props/newprops/umbrella/umbrella2_d.png",
+  "assets/models/props/newprops/umbrella/umbrella_colormask.psd",
+  "assets/models/props/newprops/watertower/watertower.png",
+  "assets/models/quest/meteor/meteor.png",
+  "assets/models/signboards/bigbite/burger_d.png",
+  "assets/models/signboards/chicksy/chicksy_d.png",
+  "assets/models/signboards/paradiseclub/paradiseclub_d.jpg",
+  "assets/models/signboards/paradiseclub/paradiseclub_d.png",
+  "assets/models/signboards/signs_atlas.png",
+  "assets/models/signboards/signs_emit.png",
+  "assets/models/signboards/texts/lod/signatlas_lod.png",
+  "assets/models/signboards/texts/lod/signlod_alphamap.jpg",
+  "assets/models/signboards/texts/materials/font1.png",
+  "assets/models/signboards/texts/materials/font2.png",
+  "assets/models/signboards/texts/materials/font_emission.jpg",
+  "assets/models/signboards/texts/materials/prismhills_d.png",
+  "assets/models/signboards/zapit/zapit_d.png",
+  "assets/models/specials/statue/skeletonstatued.png",
+  "assets/models/specials/statue/skeletonstatuen.png",
+  "assets/models/specials/textures/specials_lod.png",
+  "assets/models/specials/textures/specials_lod_emission.jpg",
+  "assets/models/suits/capes/herocape/herocape_d.png",
+  "assets/models/suits/capes/herocape/herocape_d1.png",
+  "assets/models/suits/capes/herocape/herocape_n.png",
+  "assets/models/suits/capes/herocape/holocape_02.jpg",
+  "assets/models/suits/capes/highneckcape/highneckcape.png",
+  "assets/models/suits/capes/highneckcape/highneckcape_n.png",
+  "assets/models/suits/capes/hoodcape/hood_cape.png",
+  "assets/models/suits/capes/hoodcape/hood_capen.png",
+  "assets/models/suits/capes/warriorcape/warriorcape_d.png",
+  "assets/models/suits/capes/warriorcape/warriorcape_n.png",
+  "assets/models/suits/doomed/doom_lower.png",
+  "assets/models/suits/doomed/doom_lowern.png",
+  "assets/models/suits/doomed/doom_upper.png",
+  "assets/models/suits/doomed/doom_uppern.png",
+  "assets/models/suits/doomed/doomedmc_skin.png",
+  "assets/models/suits/galaxy/galaxycube.png",
+  "assets/models/suits/jfieldway/formalsuit_df.png",
+  "assets/models/suits/jfieldway/formalsuit_n.png",
+  "assets/models/suits/mightypeak/mightypeak_d.png",
+  "assets/models/suits/mightypeak/mightypeak_n.png",
+  "assets/models/suits/peakburn/casualfit_d.png",
+  "assets/models/suits/peakburn/casualfit_n.png",
+  "assets/models/suits/peakburn/peakburn.png",
+  "assets/models/suits/peakburn/peakburncape2.png",
+  "assets/models/suits/peakburn/peakburnmc_skin.png",
+  "assets/models/suits/scifi1/scifi1_df.png",
+  "assets/models/suits/scifi1/scifi1_r.jpg",
+  "assets/models/suits/scifi1/scifi1_n.png",
+  "assets/models/suits/scifi2/scifi2_d.png",
+  "assets/models/suits/scifi2/scifi2_n.png",
+  "assets/models/suits/scifi2/scifi2_r.jpg",
+  "assets/models/suits/starbridgeop/outlander_d.png",
+  "assets/models/suits/starbridgeop/outlander_n.png",
+  "assets/models/suits/warrior/glorymc_skin.png",
+  "assets/models/suits/warrior/warrior_d.png",
+  "assets/models/suits/warrior/warrior_n.png",
+  "assets/models/suits/warrior/warrior_r.jpg",
+  "assets/models/tree/final/tree.png",
+  "assets/models/tree/final/tree_billboard.png",
+  "assets/models/tree/leaf.png",
+  "assets/models/tree/palm/palmtree.png",
+  "assets/models/tree/palm/palmtreelod.png",
+  "assets/models/tree/tree_noise.jpg",
+  "assets/models/vehicle/aeroplane/aeroplane map.jpg",
+  "assets/models/vehicle/aeroplane/aeroplane_d.png",
+  "assets/models/vehicle/aeroplane/aeroplane_d_lod.png",
+  "assets/models/vehicle/biplane/biplane map.jpg",
+  "assets/models/vehicle/biplane/biplane.png",
+  "assets/models/vehicle/flakes.png",
+  "assets/models/vehicle/fluxline gt/fluxline gt map.psd",
+  "assets/models/vehicle/fluxline gt/fluxline gt.png",
+  "assets/models/vehicle/helicopter/helicopter map.jpg",
+  "assets/models/vehicle/helicopter/militaryhelicopter.png",
+  "assets/models/vehicle/helicopter/rope.jpg",
+  "assets/models/vehicle/helicopter/rotor.png",
+  "assets/models/vehicle/hotairballoon/hotairballoon1_d.png",
+  "assets/models/vehicle/hotairballoon/hotairballoon2_d.png",
+  "assets/models/vehicle/hotairballoon/hotairballoon3_d.png",
+  "assets/models/vehicle/hotairballoon/hotairballoon4_d.png",
+  "assets/models/vehicle/hotairballoon/hotairballoon_n.jpg",
+  "assets/models/vehicle/jeep/jeep.png",
+  "assets/models/vehicle/jeep/jeepmap.psd",
+  "assets/models/vehicle/jetski/jetski map.jpg",
+  "assets/models/vehicle/jetski/jetski.jpg",
+  "assets/models/vehicle/kooper/kooper map.psd",
+  "assets/models/vehicle/kooper/kooper.png",
+  "assets/models/vehicle/krish 300c/krish 300c map.psd",
+  "assets/models/vehicle/krish 300c/krish 300c.png",
+  "assets/models/vehicle/panda/panda map.psd",
+  "assets/models/vehicle/panda/panda.png",
+  "assets/models/vehicle/police/police.png",
+  "assets/models/vehicle/police/policemap.psd",
+  "assets/models/vehicle/ponziac/ponziac map.psd",
+  "assets/models/vehicle/ponziac/ponziac.png",
+  "assets/models/vehicle/speedboat/speedboat.jpg",
+  "assets/models/vehicle/speedboat/speedboatmap.jpg",
+  "assets/models/vehicle/sportboat/sportboat_albedo.png",
+  "assets/models/vehicle/sportboat/sportboat_map.jpg",
+  "assets/models/vehicle/taxi/taxi map.psd",
+  "assets/models/vehicle/taxi/taxi.png",
+  "assets/models/vehicle/trailer/container/texture trailer.1.png",
+  "assets/models/vehicle/trailer/container/texture trailer.2.png",
+  "assets/models/vehicle/truck/truck map.psd",
+  "assets/models/vehicle/truck/truck.png",
+  "assets/models/vehicle/truck2/truck2 map.psd",
+  "assets/models/vehicle/truck2/truck2.png",
+  "assets/models/vehicle/tyre/1.png",
+  "assets/models/vehicle/tyre/2.png",
+  "assets/models/vehicle/tyre/3.png",
+  "assets/models/vehicle/tyre/4.png",
+  "assets/models/vehicle/tyre/5.png",
+  "assets/models/vehicle/tyre/6.png",
+  "assets/models/vehicle/tyre/7.png",
+  "assets/models/vehicle/tyre/8.png",
+  "assets/models/vehicle/van/van map.psd",
+  "assets/models/vehicle/van/van.png",
+  "assets/models/vehicle/vehicleslod.png",
+  "assets/models/vehicle/vehicleslodmap.png",
+  "assets/models/vehicle/watervehicleslod.png",
+  "assets/models/vehicle/watervehicleslodmap.png",
+  "assets/models/vehicles_old/romaro/romaro.png",
+  "assets/models/vehicles_old/romaro/romaro_sg.jpg",
+  "assets/models/vehicles_old/vehicle_colorpallet.jpg",
+  "assets/models/villain/skinlessmutant/textures/skinlessmutant_n.png",
+  "assets/particles/blood/effects/alien/alienblood.png",
+  "assets/particles/blood/effects/drop/blood particle 2 normal.png",
+  "assets/particles/blood/effects/drop/blood particle 2.png",
+  "assets/particles/blood/effects/errosion/blood_albedo.png",
+  "assets/particles/blood/effects/errosion/blood_normal blurred.png",
+  "assets/particles/blood/effects/gore/gore.png",
+  "assets/particles/blood/effects/gore/mask.jpg",
+  "assets/particles/blood/effects/gore_headdis/head_explode_d.png",
+  "assets/particles/blood/effects/gore_headdis/head_explode_n.png",
+  "assets/particles/blood/effects/gore_headdis/limb_d.png",
+  "assets/particles/blood/effects/gore_headdis/limb_n.png",
+  "assets/particles/blood/effects/hit/blood_02.png",
+  "assets/particles/blood/effects/hit/blood_02_normal.png",
+  "assets/particles/blood/effects/hit/blood_06.png",
+  "assets/particles/blood/effects/hit/blood_06_normal.png",
+  "assets/particles/blood/effects/leak/blood leak 1 n.png",
+  "assets/particles/blood/effects/leak/blood leak 1.png",
+  "assets/particles/blood/effects/leak/blood leak 2 n.png",
+  "assets/particles/blood/effects/leak/blood leak 2.png",
+  "assets/particles/blood/effects/leak/blood leak 3 n.png",
+  "assets/particles/blood/effects/leak/blood leak 3.png",
+  "assets/particles/blood/effects/leak/decal_meash_decal_albedotransparency (1).tga",
+  "assets/particles/blood/effects/leak/decal_meash_decal_normal.tga",
+  "assets/particles/blood/effects/puddle/1.png",
+  "assets/particles/blood/effects/puddle/1_n.jpg",
+  "assets/particles/blood/effects/puddle/2.png",
+  "assets/particles/blood/effects/puddle/2_n.jpg",
+  "assets/particles/blood/effects/puddlesprite/blooddecal_01.png",
+  "assets/particles/blood/effects/puddlesprite/blooddecal_01_normal.png",
+  "assets/particles/blood/effects/puddlesprite/blooddecal_02.png",
+  "assets/particles/blood/effects/puddlesprite/blooddecal_02_normal.png",
+  "assets/particles/blood/effects/puddlesprite/blooddecal_03.png",
+  "assets/particles/blood/effects/puddlesprite/blooddecal_03_normal.png",
+  "assets/particles/blood/effects/puddlesprite/blooddecal_04.png",
+  "assets/particles/blood/effects/puddlesprite/blooddecal_04_normal.png",
+  "assets/particles/blood/effects/shared/particlecloudwhite.png",
+  "assets/particles/common/debrischunks4x1.png",
+  "assets/particles/common/debris_8x1.png",
+  "assets/particles/common/flare2.png",
+  "assets/particles/common/garbagedebrie.png",
+  "assets/particles/common/glass_2x2.png",
+  "assets/particles/common/glass_5x5.png",
+  "assets/particles/common/glow.png",
+  "assets/particles/common/glowball.png",
+  "assets/particles/common/grass_4x1.png",
+  "assets/particles/common/liquid01.png",
+  "assets/particles/common/paper_6x3.png",
+  "assets/particles/common/rippedpaper_4x2.png",
+  "assets/particles/common/shimmers01.png",
+  "assets/particles/common/trace.png",
+  "assets/particles/common/gfx_debris_plastic_01_6x1_da_med.png",
+  "assets/particles/common/snow01.png",
+  "assets/particles/explosion/2/explosion.png",
+  "assets/particles/explosion/2/explosionspike.png",
+  "assets/particles/feathers/feathersequence.png",
+  "assets/particles/fire/1/clown_fire.png",
+  "assets/particles/fire/missilefire/firetrail.png",
+  "assets/particles/glass break/1.png",
+  "assets/particles/glass break/2.png",
+  "assets/particles/glass break/3.png",
+  "assets/particles/glass break/4.png",
+  "assets/particles/groundimpact/grounccrack_n.png",
+  "assets/particles/groundimpact/groundcrack_rha.png",
+  "assets/particles/impact/groundimpactplanetex.png",
+  "assets/particles/impact/smokeimpact.png",
+  "assets/particles/laser/lasernoise.png",
+  "assets/particles/laser/line3 1.png",
+  "assets/particles/laser/scorch/laserscorchtrails.psd",
+  "assets/particles/laser/t-beamsmall.png",
+  "assets/particles/laser/flare.png",
+  "assets/particles/mesh/rockparticle.png",
+  "assets/particles/mesh/rock_d.tga",
+  "assets/particles/muzzleflash/muzzleflash.png",
+  "assets/particles/muzzleflash/muzzlesmoke.png",
+  "assets/particles/projectile/bullet/bullettrail.png",
+  "assets/particles/projectile/missile/textures/sbm65peakhawk_d.png",
+  "assets/particles/smoke/bigsmoke_8x4.png",
+  "assets/particles/smoke/fire1_smoket.png",
+  "assets/particles/smoke/smoke5.png",
+  "assets/particles/smoke/smoke5x5.png",
+  "assets/particles/smoke/smoke_oil.png",
+  "assets/particles/spark/electric_charge.png",
+  "assets/particles/spark/electric_splat.png",
+  "assets/particles/spark/electric_splat_red.png",
+  "assets/particles/water/wake/water_foam.png",
+  "assets/particles/water/wake/water_wake.png",
+  "assets/particles/water/waterjet.png",
+  "assets/particles/water/water_splashup_4x2.png",
+  "assets/particles/water/water_splash_4x2.png",
+  "assets/particles/wind/blast/windblastmask.png",
+  "assets/particles/wind/fleks_shiny.png",
+  "assets/particles/wind/gradient_maker_simple_round_radial.png",
+  "assets/particles/wind/old/wind.png",
+  "assets/particles/wind/tx_noise_21.png",
+  "assets/particles/wind/tx_noise_35.png",
+  "assets/prefab/vehicle/rusty.png",
+  "assets/scripts/renderer/halorenderer/fl_reflect_31.png",
+  "assets/scripts/userclouds/normals1.png",
+  "assets/scripts/userclouds/normals2.png",
+  "assets/scripts/userclouds/clouds.png",
+  "assets/scripts/userclouds/noise.png",
+  "assets/scripts/usersky/earth2.png",
+  "assets/scripts/usersky/earth_n2.png",
+  "assets/sequence/graveyard/gravemud/gravemud.png",
+  "assets/sequence/graveyard/gravemud/gravemud_n.jpg",
+  "assets/sequence/graveyard/gravestone/gravestone.png",
+  "assets/sequence/graveyard/locket/locket_d.png",
+  "assets/sequence/helicopterchase/assets/prismnewsglobe/globe_d.png",
+  "assets/sequence/helicopterchase/assets/prismnewsglobe/globe_n.png",
+  "assets/sequence/helicopterchase/assets/rocket/rocket.png",
+  "assets/sequence/helicopterchase/assets/tent/01_normal.png",
+  "assets/sequence/monsterfight/seq3c/overpeak_white.tif",
+  "assets/sequence/prologue_lab_seq/assets/filesd.png",
+  "assets/sequence/prologue_lab_seq/assets/scientist1/scientist_body.png",
+  "assets/sequence/prologue_lab_seq/assets/scientist1/scientist_body_n.jpg",
+  "assets/sequence/prologue_lab_seq/assets/walkietalkie.png",
+  "assets/sequence/prologue_lab_seq/opalive.png",
+  "assets/sequence/prologue_lab_seq/peakydeath/assets/deadbody/deadbody.png",
+  "assets/sequence/prologue_lab_seq/peakydeath/assets/deadbody/t_hair1.png",
+  "assets/sequence/prologue_lab_seq/peakydeath/assets/room/texture/floor_d.png",
+  "assets/sequence/prologue_lab_seq/peakydeath/assets/room/texture/largeprops_d.png",
+  "assets/sequence/prologue_lab_seq/peakydeath/assets/room/texture/lockerdoors_d.png",
+  "assets/sequence/prologue_lab_seq/peakydeath/assets/room/texture/locker_d.png",
+  "assets/sequence/prologue_lab_seq/peakydeath/assets/room/texture/smallprops_d.png",
+  "assets/sequence/prologue_lab_seq/peakydeath/assets/room/texture/wallautopsytable_d.png",
+  "assets/sequence/prologue_lab_seq/peakydeath/redlensflare.png",
+  "assets/sequence/quest/crime1/props/nullitecrate.png",
+  "assets/sequence/shared resources/broken concrete pillar/concrete_pillar_c.png",
+  "assets/sequence/shared resources/lab/corridor/corridor_atlas.png",
+  "assets/sequence/shared resources/lab/textures/alertlight.png",
+  "assets/sequence/shared resources/lab/textures/computer1.png",
+  "assets/sequence/shared resources/lab/textures/computer2.png",
+  "assets/sequence/shared resources/lab/textures/floor.png",
+  "assets/sequence/shared resources/lab/textures/lab_wall.png",
+  "assets/sequence/shared resources/lab/textures/lab_wall_n.jpg",
+  "assets/sequence/shared resources/lab/textures/lightcookie.jpg",
+  "assets/sequence/shared resources/lab/textures/roof.png",
+  "assets/sequence/skelly/redbutton/redbutton.png",
+  "assets/shaders/particle/windline/wind.psd",
+  "assets/shaders/rainparticles/rain.png",
+  "assets/shaders/testcloud2/quad/optimized_sprite_sheet (1).png",
+  "assets/shaders/testcloud2/smoke_mask.png",
+  "assets/shaders/ui/screeneffect/noisetile_lizzy.png",
+  "assets/shaders/world/hologram/flicker_hard.png",
+  "assets/shaders/world/miscs/bullettracernoise.png",
+  "assets/shaders/world/miscs/sheildnoise.png",
+  "assets/shaders/world/miscs/exclamation-mark-icon-seamless-pattern-background-danger-alarm-illustration-caution-risk-symbol-pattern-vector.jpg",
+  "assets/textures/billboard/animated_atlas1.png",
+  "assets/textures/billboard/animated_atlas2.png",
+  "assets/textures/billboard/billboard_atlas.png",
+  "assets/textures/billboard/billboardmap.psd",
+  "assets/textures/billboard/corner_atlas_1.png",
+  "assets/textures/billboard/corner_atlas_2.png",
+  "assets/textures/billboard/crackmap.psd",
+  "assets/textures/billboard/glitch.jpg",
+  "assets/textures/billboard/led.jpg",
+  "assets/textures/billboard/rooftops_clolth_normal.png",
+  "assets/textures/maps/metalcrackmap.psd",
+  "assets/textures/noise/noise_soft.png",
+  "assets/textures/noise/tvnoise.tga",
+  "assets/textures/world/floor.png"
+ ],
+ "texture_names": [
+  "LiquidRef",
+  "Night",
+  "MetailicReflection",
+  "Metalic",
+  "Ref_Low",
+  "Flare4",
+  "Point5",
+  "Shore",
+  "WaterBump_1",
+  "WaterBump_2",
+  "Water_LOW_Q",
+  "BuildingAtlas",
+  "BuildingAtlas_Emission",
+  "BuildingFacade",
+  "BuildingFacade_Emission",
+  "BuildingSurface",
+  "BuildingsLOD2",
+  "Facade+Decal",
+  "Ground_Misc_Map",
+  "InteriorMapping",
+  "Rooftop",
+  "Rooftop_Low",
+  "StoreFront",
+  "StoreFront_Emission",
+  "Cutout_Mask",
+  "Diffuse",
+  "InteriorLightmap",
+  "Room1",
+  "Room2",
+  "Room3",
+  "Bush",
+  "Terrain_Grass",
+  "Terrain_Mud",
+  "BaseAtlas3",
+  "DistantTraffic",
+  "DistantTrafficMap",
+  "Sand",
+  "NulliteCrystal",
+  "NulltieRock_D",
+  "RockNullite_Emission",
+  "crystals_albedo",
+  "Debrie_Base",
+  "Debries",
+  "Hair_D",
+  "Hair_N",
+  "OP_Suit2",
+  "OP_Suit_NM",
+  "McHand_Cutout",
+  "Mc_Skin1",
+  "Mc_Skin_LaserMask",
+  "SkinRamp",
+  "ThicknessMap",
+  "eye_IrisNormal",
+  "eye_lens_Normal",
+  "editedc",
+  "jet_pack_cov_metal_baseColor",
+  "Peaky_Casual",
+  "AlienLarva_D",
+  "AlienLarva_E",
+  "AlienMotherShip_D",
+  "AlienMotherShip_E",
+  "InfantSkel",
+  "Nullem_D",
+  "Nullite_E",
+  "Doctor_C_Map",
+  "Doctorb_C_Map",
+  "Female_01_C_Map",
+  "Female_02_C_Map",
+  "Female_03_C_Map",
+  "Female_04_C_Map",
+  "Female_05_C_Map",
+  "Female_06_C_Map",
+  "Female_07_C_Map",
+  "Female_08_C_Map",
+  "Male_01_C_Map",
+  "Male_02_C_Map",
+  "Male_03_C_Map",
+  "Male_04_C_Map",
+  "Male_05_C_Map",
+  "Male_06_C_Map",
+  "Male_07_C_Map",
+  "Male_08_C_Map",
+  "Thug_01_C_Map",
+  "Doctor",
+  "DoctorB",
+  "Female_06",
+  "Female_07",
+  "Female_08",
+  "Male_08",
+  "SWAT",
+  "Thug_01",
+  "DoctorB_C_Map",
+  "Doctor_C_Map",
+  "Female_01_C_Map",
+  "Female_02_C_Map",
+  "Female_03_C_Map",
+  "Female_04_C_Map",
+  "Female_05_C_Map",
+  "Female_06_C_Map",
+  "Female_07_C_Map",
+  "Female_08_C_Map",
+  "Male_01_C_Map",
+  "Male_02_C_Map",
+  "Male_03_C_Map",
+  "Male_04_C_Map",
+  "Male_05_C_Map",
+  "Male_06_C_Map",
+  "Male_07_C_Map",
+  "Male_08_C_Map",
+  "Thug_01_C_Map",
+  "Thug_02_C_Map",
+  "Child1",
+  "DocterB_D",
+  "Doctor",
+  "Doctor2",
+  "Doctor3",
+  "Female_01",
+  "Female_02",
+  "Female_03",
+  "Female_04",
+  "Female_05",
+  "Female_06",
+  "Female_07",
+  "Female_08",
+  "Male_01",
+  "Male_02",
+  "Male_03",
+  "Male_04",
+  "Male_05",
+  "Male_06",
+  "Male_07",
+  "Male_08",
+  "OldMan_D",
+  "Swat",
+  "Thug1_D",
+  "Thug2_D",
+  "NoiseMapNPC",
+  "Noisetile02",
+  "Apple",
+  "Brick",
+  "Breifcase",
+  "CoffeeCup",
+  "M4",
+  "MR_N",
+  "Phone",
+  "Pistol",
+  "AngelStatueCutscene_D",
+  "Asteroid_D",
+  "Bench_D",
+  "Billboard_D",
+  "Bunker_D",
+  "Bunker_N",
+  "Container",
+  "DeckChair_ColorMask",
+  "DeckChair_D",
+  "Dumpster_D",
+  "Fence",
+  "FerrisWheel_D",
+  "Rainbow_ColorRamp",
+  "window_03",
+  "Fountain_D",
+  "GasPump_D",
+  "GasStation_D",
+  "TombstoneSet",
+  "HVAC",
+  "Hedge_A",
+  "Hedge_N",
+  "Hedge_Tex",
+  "Helipad_D",
+  "HighwaySign",
+  "Hydrant_D",
+  "LODRe_1k",
+  "PropsLOD_ColorMap",
+  "LifeguardBooth",
+  "LightHouse",
+  "LightHouse_AlphaMap",
+  "LightPole_DSpec",
+  "Mailbox_D",
+  "Moai_D",
+  "PeirWood",
+  "RooftopEntry_DiffuseSpec",
+  "Satelite_D",
+  "Satelite_N",
+  "Skylight_D",
+  "TrainTrack_D",
+  "TrainTrack_LowD",
+  "Train_D",
+  "Train_Map",
+  "Trash_DSpec",
+  "Umbrella2_D",
+  "Umbrella_ColorMask",
+  "WaterTower",
+  "Meteor",
+  "Burger_D",
+  "Chicksy_D",
+  "ParadiseClub_D",
+  "ParadiseClub_D",
+  "Signs_Atlas",
+  "Signs_Emit",
+  "SignAtlas_LOD",
+  "SignLOD_AlphaMap",
+  "Font1",
+  "Font2",
+  "Font_Emission",
+  "PrismHills_D",
+  "Zapit_D",
+  "SkeletonStatueD",
+  "SkeletonStatueN",
+  "Specials_LOD",
+  "Specials_LOD_Emission",
+  "HeroCape_D",
+  "HeroCape_D1",
+  "HeroCape_N",
+  "HoloCape_02",
+  "HighNeckCape",
+  "HighNeckCape_N",
+  "Hood_Cape",
+  "Hood_CapeN",
+  "WarriorCape_D",
+  "WarriorCape_N",
+  "Doom_Lower",
+  "Doom_LowerN",
+  "Doom_Upper",
+  "Doom_UpperN",
+  "DoomedMc_Skin",
+  "GalaxyCube",
+  "FormalSuit_Df",
+  "FormalSuit_N",
+  "MightyPeak_D",
+  "MightyPeak_N",
+  "CasualFit_D",
+  "CasualFit_N",
+  "PeakBurn",
+  "PeakBurnCape2",
+  "PeakburnMC_Skin",
+  "Scifi1_DF",
+  "Scifi1_R",
+  "Scifi1_n",
+  "Scifi2_D",
+  "Scifi2_N",
+  "Scifi2_R",
+  "Outlander_D",
+  "Outlander_N",
+  "GloryMc_Skin",
+  "Warrior_D",
+  "Warrior_N",
+  "Warrior_R",
+  "Tree",
+  "Tree_Billboard",
+  "Leaf",
+  "PalmTree",
+  "PalmTreeLOD",
+  "Tree_Noise",
+  "Aeroplane Map",
+  "Aeroplane_D",
+  "Aeroplane_D_LOD",
+  "Biplane Map",
+  "Biplane",
+  "Flakes",
+  "FluxLine GT Map",
+  "FluxLine GT",
+  "Helicopter Map",
+  "MilitaryHelicopter",
+  "Rope",
+  "rotor",
+  "HotAirBalloon1_D",
+  "HotAirBalloon2_D",
+  "HotAirBalloon3_D",
+  "HotAirBalloon4_D",
+  "HotAirBalloon_N",
+  "Jeep",
+  "JeepMap",
+  "JetSki Map",
+  "JetSki",
+  "Kooper Map",
+  "Kooper",
+  "Krish 300c Map",
+  "Krish 300c",
+  "Panda Map",
+  "Panda",
+  "Police",
+  "PoliceMap",
+  "Ponziac Map",
+  "Ponziac",
+  "SpeedBoat",
+  "SpeedBoatMap",
+  "SportBoat_Albedo",
+  "SportBoat_Map",
+  "Taxi Map",
+  "Taxi",
+  "Texture Trailer.1",
+  "Texture Trailer.2",
+  "Truck Map",
+  "Truck",
+  "Truck2 Map",
+  "Truck2",
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7",
+  "8",
+  "Van Map",
+  "Van",
+  "VehiclesLOD",
+  "VehiclesLODMap",
+  "WaterVehiclesLOD",
+  "WaterVehiclesLODMap",
+  "Romaro",
+  "Romaro_SG",
+  "Vehicle_ColorPallet",
+  "SkinlessMutant_N",
+  "AlienBlood",
+  "blood particle 2 normal",
+  "blood particle 2",
+  "Blood_Albedo",
+  "Blood_Normal blurred",
+  "Gore",
+  "Mask",
+  "Head_Explode_D",
+  "Head_Explode_N",
+  "Limb_D",
+  "Limb_N",
+  "Blood_02",
+  "Blood_02_Normal",
+  "Blood_06",
+  "Blood_06_Normal",
+  "Blood Leak 1 N",
+  "Blood Leak 1",
+  "Blood Leak 2 N",
+  "Blood Leak 2",
+  "Blood Leak 3 N",
+  "Blood Leak 3",
+  "decal_meash_decal_AlbedoTransparency (1)",
+  "decal_meash_decal_Normal",
+  "1",
+  "1_N",
+  "2",
+  "2_N",
+  "BloodDecal_01",
+  "BloodDecal_01_Normal",
+  "BloodDecal_02",
+  "BloodDecal_02_Normal",
+  "BloodDecal_03",
+  "BloodDecal_03_Normal",
+  "BloodDecal_04",
+  "BloodDecal_04_Normal",
+  "ParticleCloudWhite",
+  "DebrisChunks4x1",
+  "Debris_8x1",
+  "Flare2",
+  "GarbageDebrie",
+  "Glass_2X2",
+  "Glass_5x5",
+  "Glow",
+  "Glowball",
+  "Grass_4x1",
+  "Liquid01",
+  "Paper_6x3",
+  "RippedPaper_4X2",
+  "Shimmers01",
+  "Trace",
+  "gfx_debris_plastic_01_6x1_da_med",
+  "snow01",
+  "Explosion",
+  "ExplosionSpike",
+  "FeatherSequence",
+  "Clown_Fire",
+  "FireTrail",
+  "1",
+  "2",
+  "3",
+  "4",
+  "GrouncCrack_N",
+  "GroundCrack_RHA",
+  "groundImpactPlaneTex",
+  "smokeImpact",
+  "LaserNoise",
+  "Line3 1",
+  "LaserScorchTrails",
+  "T-BeamSmall",
+  "flare",
+  "RockParticle",
+  "Rock_D",
+  "MuzzleFlash",
+  "MuzzleSmoke",
+  "BulletTrail",
+  "SBM65Peakhawk_D",
+  "BigSmoke_8x4",
+  "Fire1_SmokeT",
+  "Smoke5",
+  "Smoke5x5",
+  "Smoke_Oil",
+  "Electric_Charge",
+  "Electric_Splat",
+  "Electric_Splat_Red",
+  "Water_Foam",
+  "Water_Wake",
+  "WaterJet",
+  "Water_SplashUp_4x2",
+  "Water_Splash_4x2",
+  "WindBlastMask",
+  "Fleks_Shiny",
+  "Gradient_maker_simple_round_radial",
+  "Wind",
+  "TX_Noise_21",
+  "Tx_Noise_35",
+  "Rusty",
+  "FL_reflect_31",
+  "Normals1",
+  "Normals2",
+  "clouds",
+  "noise",
+  "Earth2",
+  "Earth_N2",
+  "GraveMud",
+  "GraveMud_N",
+  "Gravestone",
+  "Locket_D",
+  "Globe_D",
+  "Globe_N",
+  "Rocket",
+  "01_Normal",
+  "OverPeak_White",
+  "FilesD",
+  "Scientist_Body",
+  "Scientist_Body_N",
+  "Walkietalkie",
+  "OPAlive",
+  "DeadBody",
+  "T_Hair1",
+  "Floor_D",
+  "LargeProps_D",
+  "LockerDoors_D",
+  "Locker_D",
+  "SmallProps_D",
+  "WallAutopsyTable_D",
+  "RedLensFlare",
+  "NulliteCrate",
+  "Concrete_Pillar_C",
+  "Corridor_Atlas",
+  "AlertLight",
+  "Computer1",
+  "Computer2",
+  "Floor",
+  "Lab_Wall",
+  "Lab_Wall_N",
+  "LightCookie",
+  "Roof",
+  "RedButton",
+  "Wind",
+  "rain",
+  "optimized_sprite_sheet (1)",
+  "smoke_mask",
+  "NoiseTile_Lizzy",
+  "flicker_hard",
+  "BulletTracerNoise",
+  "SheildNoise",
+  "exclamation-mark-icon-seamless-pattern-background-danger-alarm-illustration-caution-risk-symbol-pattern-vector",
+  "Animated_Atlas1",
+  "Animated_Atlas2",
+  "BillBoard_Atlas",
+  "BillboardMap",
+  "Corner_Atlas_1",
+  "Corner_Atlas_2",
+  "CrackMap",
+  "Glitch",
+  "LED",
+  "Rooftops_Clolth_Normal",
+  "MetalCrackMap",
+  "Noise_Soft",
+  "TVNoise",
+  "Floor"
+ ],
+ "bindings": [
+  {
+   "material": "0:7",
+   "properties": [
+    "_Tex"
+   ],
+   "texture_ids": [
+    1
+   ]
+  },
+  {
+   "material": "0:8",
+   "properties": [
+    "_BumpMap",
+    "_BumpMap2",
+    "_MainTex",
+    "_NoiseTex"
+   ],
+   "texture_ids": [
+    411,
+    412,
+    413,
+    414
+   ]
+  },
+  {
+   "material": "0:11",
+   "properties": [
+    "_MainTex"
+   ],
+   "texture_ids": [
+    6
+   ]
+  },
+  {
+   "material": "0:13",
+   "properties": [
+    "_PatternTex"
+   ],
+   "texture_ids": [
+    459
+   ]
+  },
+  {
+   "material": "0:14",
+   "properties": [
+    "_PatternTex"
+   ],
+   "texture_ids": [
+    459
+   ]
+  },
+  {
+   "material": "0:15",
+   "properties": [
+    "_PatternTex"
+   ],
+   "texture_ids": [
+    460
+   ]
+  },
+  {
+   "material": "0:19",
+   "properties": [
+    "_MainTex"
+   ],
+   "texture_ids": [
+    7
+   ]
+  },
+  {
+   "material": "0:20",
+   "properties": [
+    "_MainTex"
+   ],
+   "texture_ids": [
+    10
+   ]
+  },
+  {
+   "material": "0:21",
+   "properties": [
+    "_BumpMap",
+    "_BumpMap2",
+    "_Cube"
+   ],
+   "texture_ids": [
+    8,
+    9,
+    4
+   ]
+  },
+  {
+   "material": "0:22",
+   "properties": [
+    "_Cube",
+    "_FloorTex",
+    "_MainTex",
+    "_WindowTex"
+   ],
+   "texture_ids": [
+    4,
+    20,
+    11,
+    12
+   ]
+  },
+  {
+   "material": "0:23",
+   "properties": [
+    "_BuildingTex",
+    "_Cube",
+    "_MainTex",
+    "_NightTex",
+    "_SecTex",
+    "_WindowTex"
+   ],
+   "texture_ids": [
+    11,
+    4,
+    21,
+    17,
+    18,
+    12
+   ]
+  },
+  {
+   "material": "0:24",
+   "properties": [
+    "_MainTex",
+    "_NightTex",
+    "_RoofTex"
+   ],
+   "texture_ids": [
+    16,
+    17,
+    21
+   ]
+  },
+  {
+   "material": "0:25",
+   "properties": [
+    "_Cube",
+    "_MainTex",
+    "_NightTex",
+    "_RoomTex",
+    "_WindowTex"
+   ],
+   "texture_ids": [
+    4,
+    13,
+    17,
+    19,
+    14
+   ]
+  },
+  {
+   "material": "0:26",
+   "properties": [
+    "_MainTex",
+    "_SecTex"
+   ],
+   "texture_ids": [
+    20,
+    18
+   ]
+  },
+  {
+   "material": "0:27",
+   "properties": [
+    "_BuildingTex",
+    "_Cube",
+    "_MainTex",
+    "_NightTex",
+    "_SecTex",
+    "_WindowTex"
+   ],
+   "texture_ids": [
+    208,
+    4,
+    21,
+    17,
+    18,
+    209
+   ]
+  },
+  {
+   "material": "0:28",
+   "properties": [
+    "_Cube",
+    "_MainTex",
+    "_NightTex",
+    "_RoomTex",
+    "_WindowTex"
+   ],
+   "texture_ids": [
+    4,
+    22,
+    17,
+    19,
+    23
+   ]
+  },
+  {
+   "material": "0:29",
+   "properties": [
+    "_MainTex",
+    "_NightTex"
+   ],
+   "texture_ids": [
+    15,
+    17
+   ]
+  },
+  {
+   "material": "0:30",
+   "properties": [
+    "_MainTex"
+   ],
+   "texture_ids": [
+    25
+   ]
+  },
+  {
+   "material": "0:31",
+   "properties": [
+    "_MainTex"
+   ],
+   "texture_ids": [
+    25
+   ]
+  },
+  {
+   "material": "0:32",
+   "properties": [
+    "_CutoutMask",
+    "_MainTex"
+   ],
+   "texture_ids": [
+    24,
+    25
+   ]
+  },
+  {
+   "material": "0:33",
+   "properties": [
+    "_BakedDiffuseMap",
+    "_MainTex"
+   ],
+   "texture_ids": [
+    26,
+    27
+   ]
+  },
+  {
+   "material": "0:34",
+   "properties": [
+    "_BakedDiffuseMap",
+    "_MainTex"
+   ],
+   "texture_ids": [
+    26,
+    28
+   ]
+  },
+  {
+   "material": "0:35",
+   "properties": [
+    "_BakedDiffuseMap",
+    "_MainTex"
+   ],
+   "texture_ids": [
+    26,
+    29
+   ]
+  },
+  {
+   "material": "0:36",
+   "properties": [
+    "_BakedDiffuseMap"
+   ],
+   "texture_ids": [
+    26
+   ]
+  },
+  {
+   "material": "0:37",
+   "properties": [
+    "_MainTex",
+    "_WindNoise"
+   ],
+   "texture_ids": [
+    30,
+    252
+   ]
+  },
+  {
+   "material": "0:38",
+   "properties": [
+    "_MainTex",
+    "_WindNoise"
+   ],
+   "texture_ids": [
+    30,
+    252
+   ]
+  },
+  {
+   "material": "0:39",
+   "properties": [
+    "_WindNoise"
+   ],
+   "texture_ids": [
+    252
+   ]
+  },
+  {
+   "material": "0:40",
+   "properties": [
+    "_DisatantTraffic",
+    "_DisatantTrafficMap",
+    "_MainTex"
+   ],
+   "texture_ids": [
+    34,
+    35,
+    33
+   ]
+  },
+  {
+   "material": "0:41",
+   "properties": [
+    "_MainTex"
+   ],
+   "texture_ids": [
+    33
+   ]
+  },
+  {
+   "material": "0:42",
+   "properties": [
+    "_MainTex",
+    "_SecTex"
+   ],
+   "texture_ids": [
+    474,
+    18
+   ]
+  },
+  {
+   "material": "0:43",
+   "properties": [
+    "_MainTex"
+   ],
+   "texture_ids": [
+    36
+   ]
+  },
+  {
+   "material": "0:44",
+   "properties": [
+    "_GrassTex",
+    "_MudTex",
+    "_SecTex"
+   ],
+   "texture_ids": [
+    31,
+    32,
+    18
+   ]
+  },
+  {
+   "material": "0:45",
+   "properties": [
+    "_GrassTex",
+    "_MudTex",
+    "_SecTex"
+   ],
+   "texture_ids": [
+    31,
+    32,
+    18
+   ]
+  },
+  {
+   "material": "0:46",
+   "properties": [
+    "_GrassTex",
+    "_MudTex",
+    "_SecTex"
+   ],
+   "texture_ids": [
+    31,
+    32,
+    18
+   ]
+  },
+  {
+   "material": "0:47",
+   "properties": [
+    "_GrassTex",
+    "_MudTex",
+    "_SecTex"
+   ],
+   "texture_ids": [
+    31,
+    32,
+    18
+   ]
+  },
+  {
+   "material": "0:48",
+   "properties": [
+    "_GrassTex",
+    "_MudTex",
+    "_SecTex"
+   ],
+   "texture_ids": [
+    31,
+    32,
+    18
+   ]
+  },
+  {
+   "material": "0:49",
+   "properties": [
+    "_GrassTex",
+    "_MudTex",
+    "_SecTex"
+   ],
+   "texture_ids": [
+    31,
+    32,
+    18
+   ]
+  },
+  {
+   "material": "0:50",
+   "properties": [
+    "_EmissionTex",
+    "_MainTex"
+   ],
+   "texture_ids": [
+    37,
+    40
+   ]
+  },
+  {
+   "material": "0:51",
+   "properties": [
+    "_EmissionTex",
+    "_MainTex"
+   ],
+   "texture_ids": [
+    39,
+    38
+   ]
+  },
+  {
+   "material": "0:52",
+   "properties": [
+    "_EmissionTex",
+    "_MainTex"
+   ],
+   "texture_ids": [
+    39,
+    38
+   ]
+  },
+  {
+   "material": "0:53",
+   "properties": [
+    "_EmissionTex",
+    "_MainTex"
+   ],
+   "texture_ids": [
+    37,
+    40
+   ]
+  },
+  {
+   "material": "0:54",
+   "properties": [
+    "_MainTex"
+   ],
+   "texture_ids": [
+    42
+   ]
+  },
+  {
+   "material": "0:55",
+   "properties": [
+    "_MainTex"
+   ],
+   "texture_ids": [
+    41
+   ]
+  },
+  {
+   "material": "0:58",
+   "properties": [
+    "_BumpMap",
+    "_MainTex"
+   ],
+   "texture_ids": [
+    44,
+    43
+   ]
+  },
+  {
+   "material": "0:59",
+   "properties": [
+    "_BumpMap",
+    "_MainTex"
+   ],
+   "texture_ids": [
+    44,
+    43
+   ]
+  },
+  {
+   "material": "0:60",
+   "properties": [
+    "_LensNormalMap",
+    "_NormalMap"
+   ],
+   "texture_ids": [
+    53,
+    52
+   ]
+  },
+  {
+   "material": "0:61",
+   "properties": [
+    "_CutoutMask",
+    "_LUT",
+    "_LaserMask",
+    "_MainTex",
+    "_ThicknessMap"
+   ],
+   "texture_ids": [
+    47,
+    50,
+    49,
+    48,
+    51
+   ]
+  },
+  {
+   "material": "0:62",
+   "properties": [
+    "_LUT",
+    "_LaserMask",
+    "_MainTex",
+    "_ThicknessMap"
+   ],
+   "texture_ids": [
+    50,
+    49,
+    48,
+    51
+   ]
+  },
+  {
+   "material": "0:63",
+   "properties": [
+    "_BumpMap",
+    "_MainTex"
+   ],
+   "texture_ids": [
+    46,
+    45
+   ]
+  },
+  {
+   "material": "0:64",
+   "properties": [
+    "_BumpMap"
+   ],
+   "texture_ids": [
+    46
+   ]
+  },
+  {
+   "material": "0:77",
+   "properties": [
+    "_MainTex"
+   ],
+   "texture_ids": [
+    54
+   ]
+  },
+  {
+   "material": "0:78",
+   "properties": [
+    "_MainTex"
+   ],
+   "texture_ids": [
+    55
+   ]
+  },
+  {
+   "material": "0:79",
+   "properties": [
+    "_MainTex"
+   ],
+   "texture_ids": [
+    56
+   ]
+  },
+  {
+   "material": "0:80",
+   "properties": [
+    "_EmissionTex",
+    "_MainTex"
+   ],
+   "texture_ids": [
+    58,
+    57
+   ]
+  },
+  {
+   "material": "0:81",
+   "properties": [
+    "_EmissionTex",
+    "_MainTex"
+   ],
+   "texture_ids": [
+    58,
+    57
+   ]
+  },
+  {
+   "material": "0:82",
+   "properties": [
+    "_EmissionTex",
+    "_MainTex"
+   ],
+   "texture_ids": [
+    58,
+    57
+   ]
+  },
+  {
+   "material": "0:83",
+   "properties": [
+    "_MainTex"
+   ],
+   "texture_ids": [
+    59
+   ]
+  },
+  {
+   "material": "0:84",
+   "properties": [
+    "_EmissionTex",
+    "_MainTex"
+   ],
+   "texture_ids": [
+    60,
+    59
+   ]
+  },
+  {
+   "material": "0:85",
+   "properties": [
+    "_MainTex"
+   ],
+   "texture_ids": [
+    61
+   ]
+  },
+  {
+   "material": "0:86",
+   "properties": [
+    "_MainTex"
+   ],
+   "texture_ids": [
+    61
+   ]
+  },
+  {
+   "material": "0:87",
+   "properties": [
+    "_EmissionTex",
+    "_MainTex"
+   ],
+   "texture_ids": [
+    63,
+    62
+   ]
+  },
+  {
+   "material": "0:88",
+   "properties": [
+    "_EmissionTex",
+    "_MainTex"
+   ],
+   "texture_ids": [
+    63,
+    62
+   ]
+  },
+  {
+   "material": "0:90",
+   "properties": [
+    "_ColorMask",
+    "_MainTex"
+   ],
+   "texture_ids": [
+    64,
+    83
+   ]
+  },
+  {
+   "material": "0:91",
+   "properties": [
+    "_ColorMask",
+    "_MainTex"
+   ],
+   "texture_ids": [
+    65,
+    84
+   ]
+  },
+  {
+   "material": "0:92",
+   "properties": [
+    "_ColorMask"
+   ],
+   "texture_ids": [
+    66
+   ]
+  },
+  {
+   "material": "0:93",
+   "properties": [
+    "_ColorMask"
+   ],
+   "texture_ids": [
+    67
+   ]
+  },
+  {
+   "material": "0:94",
+   "properties": [
+    "_ColorMask"
+   ],
+   "texture_ids": [
+    68
+   ]
+  },
+  {
+   "material": "0:95",
+   "properties": [
+    "_ColorMask"
+   ],
+   "texture_ids": [
+    69
+   ]
+  },
+  {
+   "material": "0:96",
+   "properties": [
+    "_ColorMask"
+   ],
+   "texture_ids": [
+    70
+   ]
+  },
+  {
+   "material": "0:97",
+   "properties": [
+    "_ColorMask",
+    "_MainTex"
+   ],
+   "texture_ids": [
+    71,
+    85
+   ]
+  },
+  {
+   "material": "0:98",
+   "properties": [
+    "_ColorMask",
+    "_MainTex"
+   ],
+   "texture_ids": [
+    72,
+    86
+   ]
+  },
+  {
+   "material": "0:99",
+   "properties": [
+    "_ColorMask",
+    "_MainTex"
+   ],
+   "texture_ids": [
+    73,
+    87
+   ]
+  },
+  {
+   "material": "0:100",
+   "properties": [
+    "_ColorMask",
+    "_MainTex",
+    "_NoiseMask"
+   ],
+   "texture_ids": [
+    92,
+    113,
+    136
+   ]
+  },
+  {
+   "material": "0:101",
+   "properties": [
+    "_ColorMask",
+    "_MainTex",
+    "_NoiseMask"
+   ],
+   "texture_ids": [
+    94,
+    114,
+    136
+   ]
+  },
+  {
+   "material": "0:102",
+   "properties": [
+    "_ColorMask",
+    "_MainTex",
+    "_NoiseMask"
+   ],
+   "texture_ids": [
+    94,
+    115,
+    136
+   ]
+  },
+  {
+   "material": "0:103",
+   "properties": [
+    "_ColorMask",
+    "_MainTex",
+    "_NoiseMask"
+   ],
+   "texture_ids": [
+    91,
+    112,
+    136
+   ]
+  },
+  {
+   "material": "0:104",
+   "properties": [
+    "_ColorMask",
+    "_MainTex",
+    "_NoiseMask"
+   ],
+   "texture_ids": [
+    93,
+    116,
+    136
+   ]
+  },
+  {
+   "material": "0:105",
+   "properties": [
+    "_ColorMask",
+    "_MainTex",
+    "_NoiseMask"
+   ],
+   "texture_ids": [
+    94,
+    117,
+    136
+   ]
+  },
+  {
+   "material": "0:106",
+   "properties": [
+    "_ColorMask",
+    "_MainTex",
+    "_NoiseMask"
+   ],
+   "texture_ids": [
+    95,
+    118,
+    136
+   ]
+  },
+  {
+   "material": "0:107",
+   "properties": [
+    "_ColorMask",
+    "_MainTex",
+    "_NoiseMask"
+   ],
+   "texture_ids": [
+    96,
+    119,
+    136
+   ]
+  },
+  {
+   "material": "0:108",
+   "properties": [
+    "_ColorMask",
+    "_MainTex",
+    "_NoiseMask"
+   ],
+   "texture_ids": [
+    97,
+    120,
+    136
+   ]
+  },
+  {
+   "material": "0:109",
+   "properties": [
+    "_ColorMask",
+    "_MainTex",
+    "_NoiseMask"
+   ],
+   "texture_ids": [
+    98,
+    121,
+    136
+   ]
+  },
+  {
+   "material": "0:110",
+   "properties": [
+    "_ColorMask",
+    "_MainTex",
+    "_NoiseMask"
+   ],
+   "texture_ids": [
+    99,
+    122,
+    136
+   ]
+  },
+  {
+   "material": "0:111",
+   "properties": [
+    "_ColorMask",
+    "_MainTex",
+    "_NoiseMask"
+   ],
+   "texture_ids": [
+    100,
+    123,
+    136
+   ]
+  },
+  {
+   "material": "0:112",
+   "properties": [
+    "_MainTex",
+    "_NoiseMask"
+   ],
+   "texture_ids": [
+    111,
+    136
+   ]
+  },
+  {
+   "material": "0:113",
+   "properties": [
+    "_ColorMask",
+    "_MainTex",
+    "_NoiseMask"
+   ],
+   "texture_ids": [
+    101,
+    124,
+    136
+   ]
+  },
+  {
+   "material": "0:114",
+   "properties": [
+    "_ColorMask",
+    "_MainTex",
+    "_NoiseMask"
+   ],
+   "texture_ids": [
+    102,
+    125,
+    136
+   ]
+  },
+  {
+   "material": "0:115",
+   "properties": [
+    "_ColorMask",
+    "_MainTex",
+    "_NoiseMask"
+   ],
+   "texture_ids": [
+    103,
+    126,
+    136
+   ]
+  },
+  {
+   "material": "0:116",
+   "properties": [
+    "_ColorMask",
+    "_MainTex",
+    "_NoiseMask"
+   ],
+   "texture_ids": [
+    104,
+    127,
+    136
+   ]
+  },
+  {
+   "material": "0:117",
+   "properties": [
+    "_ColorMask",
+    "_MainTex",
+    "_NoiseMask"
+   ],
+   "texture_ids": [
+    105,
+    128,
+    136
+   ]
+  },
+  {
+   "material": "0:118",
+   "properties": [
+    "_ColorMask",
+    "_MainTex",
+    "_NoiseMask"
+   ],
+   "texture_ids": [
+    106,
+    129,
+    136
+   ]
+  },
+  {
+   "material": "0:119",
+   "properties": [
+    "_ColorMask",
+    "_MainTex",
+    "_NoiseMask"
+   ],
+   "texture_ids": [
+    107,
+    130,
+    136
+   ]
+  },
+  {
+   "material": "0:120",
+   "properties": [
+    "_ColorMask",
+    "_MainTex",
+    "_NoiseMask"
+   ],
+   "texture_ids": [
+    108,
+    131,
+    136
+   ]
+  },
+  {
+   "material": "0:121",
+   "properties": [
+    "_MainTex",
+    "_NoiseMask"
+   ],
+   "texture_ids": [
+    132,
+    136
+   ]
+  },
+  {
+   "material": "0:122",
+   "properties": [
+    "_MainTex",
+    "_NoiseMask"
+   ],
+   "texture_ids": [
+    133,
+    136
+   ]
+  },
+  {
+   "material": "0:123",
+   "properties": [
+    "_ColorMask",
+    "_MainTex",
+    "_NoiseMask"
+   ],
+   "texture_ids": [
+    109,
+    134,
+    136
+   ]
+  },
+  {
+   "material": "0:124",
+   "properties": [
+    "_ColorMask",
+    "_MainTex",
+    "_NoiseMask"
+   ],
+   "texture_ids": [
+    110,
+    135,
+    136
+   ]
+  },
+  {
+   "material": "0:125",
+   "properties": [
+    "_ColorMask"
+   ],
+   "texture_ids": [
+    74
+   ]
+  },
+  {
+   "material": "0:126",
+   "properties": [
+    "_ColorMask"
+   ],
+   "texture_ids": [
+    75
+   ]
+  },
+  {
+   "material": "0:127",
+   "properties": [
+    "_ColorMask"
+   ],
+   "texture_ids": [
+    76
+   ]
+  },
+  {
+   "material": "0:128",
+   "properties": [
+    "_ColorMask"
+   ],
+   "texture_ids": [
+    77
+   ]
+  },
+  {
+   "material": "0:129",
+   "properties": [
+    "_ColorMask"
+   ],
+   "texture_ids": [
+    78
+   ]
+  },
+  {
+   "material": "0:130",
+   "properties": [
+    "_ColorMask"
+   ],
+   "texture_ids": [
+    79
+   ]
+  },
+  {
+   "material": "0:131",
+   "properties": [
+    "_ColorMask"
+   ],
+   "texture_ids": [
+    80
+   ]
+  },
+  {
+   "material": "0:132",
+   "properties": [
+    "_ColorMask",
+    "_MainTex"
+   ],
+   "texture_ids": [
+    81,
+    88
+   ]
+  },
+  {
+   "material": "0:133",
+   "properties": [
+    "_NoiseMask"
+   ],
+   "texture_ids": [
+    136
+   ]
+  },
+  {
+   "material": "0:135",
+   "properties": [
+    "_MainTex"
+   ],
+   "texture_ids": [
+    89
+   ]
+  },
+  {
+   "material": "0:136",
+   "properties": [
+    "_ColorMask",
+    "_MainTex"
+   ],
+   "texture_ids": [
+    82,
+    90
+   ]
+  },
+  {
+   "material": "0:137",
+   "properties": [
+    "_MainTex"
+   ],
+   "texture_ids": [
+    138
+   ]
+  },
+  {
+   "material": "0:138",
+   "properties": [
+    "_MainTex"
+   ],
+   "texture_ids": [
+    139
+   ]
+  },
+  {
+   "material": "0:139",
+   "properties": [
+    "_MainTex"
+   ],
+   "texture_ids": [
+    140
+   ]
+  },
+  {
+   "material": "0:140",
+   "properties": [
+    "_MainTex"
+   ],
+   "texture_ids": [
+    141
+   ]
+  },
+  {
+   "material": "0:141",
+   "properties": [
+    "_BumpMap",
+    "_MainTex"
+   ],
+   "texture_ids": [
+    143,
+    142
+   ]
+  },
+  {
+   "material": "0:142",
+   "properties": [
+    "_MainTex"
+   ],
+   "texture_ids": [
+    144
+   ]
+  },
+  {
+   "material": "0:143",
+   "properties": [
+    "_MainTex"
+   ],
+   "texture_ids": [
+    145
+   ]
+  },
+  {
+   "material": "0:144",
+   "properties": [
+    "_BumpMap",
+    "_EmissionTex",
+    "_MainTex"
+   ],
+   "texture_ids": [
+    470,
+    464,
+    463
+   ]
+  },
+  {
+   "material": "0:145",
+   "properties": [
+    "_BumpMap",
+    "_MainTex"
+   ],
+   "texture_ids": [
+    470,
+    463
+   ]
+  },
+  {
+   "material": "0:148",
+   "properties": [
+    "_MainTex"
+   ],
+   "texture_ids": [
+    146
+   ]
+  },
+  {
+   "material": "0:149",
+   "properties": [
+    "_MainTex"
+   ],
+   "texture_ids": [
+    146
+   ]
+  },
+  {
+   "material": "0:150",
+   "properties": [
+    "_MainTex"
+   ],
+   "texture_ids": [
+    147
+   ]
+  },
+  {
+   "material": "0:151",
+   "properties": [
+    "_MainTex"
+   ],
+   "texture_ids": [
+    147
+   ]
+  },
+  {
+   "material": "0:152",
+   "properties": [
+    "_MainTex"
+   ],
+   "texture_ids": [
+    148
+   ]
+  },
+  {
+   "material": "0:153",
+   "properties": [
+    "_MainTex"
+   ],
+   "texture_ids": [
+    148
+   ]
+  },
+  {
+   "material": "0:154",
+   "properties": [
+    "_CrackTex",
+    "_LCDTex",
+    "_MainTex",
+    "_MainTex2",
+    "_NoiseTex"
+   ],
+   "texture_ids": [
+    467,
+    469,
+    461,
+    462,
+    468
+   ]
+  },
+  {
+   "material": "0:156",
+   "properties": [
+    "_CrackTex",
+    "_MainTex",
+    "_MainTex2",
+    "_NoiseTex"
+   ],
+   "texture_ids": [
+    467,
+    461,
+    462,
+    468
+   ]
+  },
+  {
+   "material": "0:157",
+   "properties": [
+    "_CrackTex"
+   ],
+   "texture_ids": [
+    471
+   ]
+  },
+  {
+   "material": "0:158",
+   "properties": [
+    "_CrackTex",
+    "_LCDTex",
+    "_MainTex",
+    "_MainTex2",
+    "_NoiseTex"
+   ],
+   "texture_ids": [
+    467,
+    469,
+    465,
+    466,
+    468
+   ]
+  },
+  {
+   "material": "0:159",
+   "properties": [
+    "_CrackTex",
+    "_MainTex",
+    "_MainTex2",
+    "_NoiseTex"
+   ],
+   "texture_ids": [
+    467,
+    465,
+    466,
+    468
+   ]
+  },
+  {
+   "material": "0:160",
+   "properties": [
+    "_MainTex"
+   ],
+   "texture_ids": [
+    149
+   ]
+  },
+  {
+   "material": "0:161",
+   "properties": [
+    "_MainTex"
+   ],
+   "texture_ids": [
+    149
+   ]
+  },
+  {
+   "material": "0:162",
+   "properties": [
+    "_BumpMap",
+    "_MainTex"
+   ],
+   "texture_ids": [
+    151,
+    150
+   ]
+  },
+  {
+   "material": "0:163",
+   "properties": [
+    "_MainTex"
+   ],
+   "texture_ids": [
+    152
+   ]
+  },
+  {
+   "material": "0:164",
+   "properties": [
+    "_MainTex"
+   ],
+   "texture_ids": [
+    152
+   ]
+  },
+  {
+   "material": "0:165",
+   "properties": [
+    "_ColorPaletteMask",
+    "_MainTex"
+   ],
+   "texture_ids": [
+    153,
+    154
+   ]
+  },
+  {
+   "material": "0:166",
+   "properties": [
+    "_ColorPaletteMask",
+    "_MainTex"
+   ],
+   "texture_ids": [
+    153,
+    154
+   ]
+  },
+  {
+   "material": "0:167",
+   "properties": [
+    "_MainTex"
+   ],
+   "texture_ids": [
+    155
+   ]
+  },
+  {
+   "material": "0:168",
+   "properties": [
+    "_MainTex"
+   ],
+   "texture_ids": [
+    156
+   ]
+  },
+  {
+   "material": "0:169",
+   "properties": [
+    "_MainTex"
+   ],
+   "texture_ids": [
+    156
+   ]
+  },
+  {
+   "material": "0:170",
+   "properties": [
+    "_MainTex"
+   ],
+   "texture_ids": [
+    157
+   ]
+  },
+  {
+   "material": "0:171",
+   "properties": [
+    "_MainTex"
+   ],
+   "texture_ids": [
+    157
+   ]
+  },
+  {
+   "material": "0:172",
+   "properties": [
+    "_MainTex"
+   ],
+   "texture_ids": [
+    157
+   ]
+  },
+  {
+   "material": "0:173",
+   "properties": [
+    "_AlphaMask",
+    "_MainTex"
+   ],
+   "texture_ids": [
+    159,
+    158
+   ]
+  },
+  {
+   "material": "0:174",
+   "properties": [
+    "_MainTex"
+   ],
+   "texture_ids": [
+    160
+   ]
+  },
+  {
+   "material": "0:175",
+   "properties": [
+    "_MainTex"
+   ],
+   "texture_ids": [
+    161
+   ]
+  },
+  {
+   "material": "0:176",
+   "properties": [
+    "_MainTex"
+   ],
+   "texture_ids": [
+    161
+   ]
+  },
+  {
+   "material": "0:177",
+   "properties": [
+    "_MainTex"
+   ],
+   "texture_ids": [
+    162
+   ]
+  },
+  {
+   "material": "0:178",
+   "properties": [
+    "_MainTex"
+   ],
+   "texture_ids": [
+    163
+   ]
+  },
+  {
+   "material": "0:179",
+   "properties": [
+    "_MainTex"
+   ],
+   "texture_ids": [
+    164
+   ]
+  },
+  {
+   "material": "0:180",
+   "properties": [
+    "_MainTex"
+   ],
+   "texture_ids": [
+    164
+   ]
+  },
+  {
+   "material": "0:181",
+   "properties": [
+    "_BumpMap",
+    "_CutoutMask",
+    "_MainTex"
+   ],
+   "texture_ids": [
+    166,
+    165,
+    167
+   ]
+  },
+  {
+   "material": "0:182",
+   "properties": [
+    "_MainTex"
+   ],
+   "texture_ids": [
+    168
+   ]
+  },
+  {
+   "material": "0:183",
+   "properties": [
+    "_MainTex"
+   ],
+   "texture_ids": [
+    169
+   ]
+  },
+  {
+   "material": "0:184",
+   "properties": [
+    "_MainTex"
+   ],
+   "texture_ids": [
+    169
+   ]
+  },
+  {
+   "material": "0:185",
+   "properties": [
+    "_MainTex"
+   ],
+   "texture_ids": [
+    170
+   ]
+  },
+  {
+   "material": "0:186",
+   "properties": [
+    "_ColorPaletteMask",
+    "_MainTex"
+   ],
+   "texture_ids": [
+    172,
+    171
+   ]
+  },
+  {
+   "material": "0:187",
+   "properties": [
+    "_MainTex"
+   ],
+   "texture_ids": [
+    173
+   ]
+  },
+  {
+   "material": "0:188",
+   "properties": [
+    "_MainTex"
+   ],
+   "texture_ids": [
+    173
+   ]
+  },
+  {
+   "material": "0:189",
+   "properties": [
+    "_CutoutMask",
+    "_MainTex"
+   ],
+   "texture_ids": [
+    175,
+    174
+   ]
+  },
+  {
+   "material": "0:190",
+   "properties": [
+    "_MainTex"
+   ],
+   "texture_ids": [
+    176
+   ]
+  },
+  {
+   "material": "0:191",
+   "properties": [
+    "_MainTex"
+   ],
+   "texture_ids": [
+    177
+   ]
+  },
+  {
+   "material": "0:192",
+   "properties": [
+    "_MainTex"
+   ],
+   "texture_ids": [
+    178
+   ]
+  },
+  {
+   "material": "0:193",
+   "properties": [
+    "_MainTex"
+   ],
+   "texture_ids": [
+    178
+   ]
+  },
+  {
+   "material": "0:194",
+   "properties": [
+    "_MainTex"
+   ],
+   "texture_ids": [
+    179
+   ]
+  },
+  {
+   "material": "0:195",
+   "properties": [
+    "_MainTex"
+   ],
+   "texture_ids": [
+    180
+   ]
+  },
+  {
+   "material": "0:196",
+   "properties": [
+    "_MainTex"
+   ],
+   "texture_ids": [
+    180
+   ]
+  },
+  {
+   "material": "0:197",
+   "properties": [
+    "_BumpMap",
+    "_MainTex"
+   ],
+   "texture_ids": [
+    182,
+    181
+   ]
+  },
+  {
+   "material": "0:198",
+   "properties": [
+    "_BumpMap",
+    "_MainTex"
+   ],
+   "texture_ids": [
+    182,
+    181
+   ]
+  },
+  {
+   "material": "0:199",
+   "properties": [
+    "_MainTex"
+   ],
+   "texture_ids": [
+    183
+   ]
+  },
+  {
+   "material": "0:200",
+   "properties": [
+    "_MainTex"
+   ],
+   "texture_ids": [
+    183
+   ]
+  },
+  {
+   "material": "0:201",
+   "properties": [
+    "_Cube",
+    "_FlakeTex",
+    "_MainTex",
+    "_NoiseMask",
+    "_SBL"
+   ],
+   "texture_ids": [
+    2,
+    258,
+    186,
+    136,
+    187
+   ]
+  },
+  {
+   "material": "0:202",
+   "properties": [
+    "_MainTex"
+   ],
+   "texture_ids": [
+    184
+   ]
+  },
+  {
+   "material": "0:203",
+   "properties": [
+    "_MainTex"
+   ],
+   "texture_ids": [
+    184
+   ]
+  },
+  {
+   "material": "0:204",
+   "properties": [
+    "_MainTex"
+   ],
+   "texture_ids": [
+    185
+   ]
+  },
+  {
+   "material": "0:205",
+   "properties": [
+    "_MainTex"
+   ],
+   "texture_ids": [
+    188
+   ]
+  },
+  {
+   "material": "0:206",
+   "properties": [
+    "_ColorPaletteMask",
+    "_MainTex"
+   ],
+   "texture_ids": [
+    190,
+    189
+   ]
+  },
+  {
+   "material": "0:207",
+   "properties": [
+    "_ColorPaletteMask",
+    "_MainTex"
+   ],
+   "texture_ids": [
+    190,
+    189
+   ]
+  },
+  {
+   "material": "0:208",
+   "properties": [
+    "_MainTex"
+   ],
+   "texture_ids": [
+    191
+   ]
+  },
+  {
+   "material": "0:209",
+   "properties": [
+    "_MainTex"
+   ],
+   "texture_ids": [
+    191
+   ]
+  },
+  {
+   "material": "0:210",
+   "properties": [
+    "_MainTex"
+   ],
+   "texture_ids": [
+    192
+   ]
+  },
+  {
+   "material": "0:211",
+   "properties": [
+    "_MainTex"
+   ],
+   "texture_ids": [
+    193
+   ]
+  },
+  {
+   "material": "0:212",
+   "properties": [
+    "_MainTex"
+   ],
+   "texture_ids": [
+    193
+   ]
+  },
+  {
+   "material": "0:213",
+   "properties": [
+    "_MainTex"
+   ],
+   "texture_ids": [
+    193
+   ]
+  },
+  {
+   "material": "0:214",
+   "properties": [
+    "_MainTex"
+   ],
+   "texture_ids": [
+    194
+   ]
+  },
+  {
+   "material": "0:215",
+   "properties": [
+    "_MainTex"
+   ],
+   "texture_ids": [
+    194
+   ]
+  },
+  {
+   "material": "0:216",
+   "properties": [
+    "_MainTex"
+   ],
+   "texture_ids": [
+    194
+   ]
+  },
+  {
+   "material": "0:217",
+   "properties": [
+    "_EmissionTex",
+    "_MainTex"
+   ],
+   "texture_ids": [
+    195,
+    196
+   ]
+  },
+  {
+   "material": "0:218",
+   "properties": [
+    "_EmissionTex",
+    "_MainTex"
+   ],
+   "texture_ids": [
+    195,
+    196
+   ]
+  },
+  {
+   "material": "0:219",
+   "properties": [
+    "_EmissionTex",
+    "_MainTex"
+   ],
+   "texture_ids": [
+    195,
+    196
+   ]
+  },
+  {
+   "material": "0:220",
+   "properties": [
+    "_EmissionMap",
+    "_MainTex"
+   ],
+   "texture_ids": [
+    198,
+    197
+   ]
+  },
+  {
+   "material": "0:221",
+   "properties": [
+    "_EmissionTex",
+    "_MainTex"
+   ],
+   "texture_ids": [
+    203,
+    201
+   ]
+  },
+  {
+   "material": "0:222",
+   "properties": [
+    "_EmissionTex",
+    "_MainTex"
+   ],
+   "texture_ids": [
+    203,
+    201
+   ]
+  },
+  {
+   "material": "0:223",
+   "properties": [
+    "_EmissionTex",
+    "_MainTex"
+   ],
+   "texture_ids": [
+    203,
+    201
+   ]
+  },
+  {
+   "material": "0:224",
+   "properties": [
+    "_CutoutMask",
+    "_MainTex"
+   ],
+   "texture_ids": [
+    200,
+    199
+   ]
+  },
+  {
+   "material": "0:225",
+   "properties": [
+    "_EmissionTex",
+    "_MainTex"
+   ],
+   "texture_ids": [
+    203,
+    201
+   ]
+  },
+  {
+   "material": "0:226",
+   "properties": [
+    "_MainTex"
+   ],
+   "texture_ids": [
+    202
+   ]
+  },
+  {
+   "material": "0:227",
+   "properties": [
+    "_MainTex"
+   ],
+   "texture_ids": [
+    204
+   ]
+  },
+  {
+   "material": "0:228",
+   "properties": [
+    "_EmissionTex",
+    "_MainTex"
+   ],
+   "texture_ids": [
+    203,
+    201
+   ]
+  },
+  {
+   "material": "0:229",
+   "properties": [
+    "_EmissionTex",
+    "_MainTex"
+   ],
+   "texture_ids": [
+    203,
+    201
+   ]
+  },
+  {
+   "material": "0:230",
+   "properties": [
+    "_EmissionTex",
+    "_MainTex"
+   ],
+   "texture_ids": [
+    203,
+    201
+   ]
+  },
+  {
+   "material": "0:231",
+   "properties": [
+    "_MainTex"
+   ],
+   "texture_ids": [
+    205
+   ]
+  },
+  {
+   "material": "0:232",
+   "properties": [
+    "_MainTex"
+   ],
+   "texture_ids": [
+    205
+   ]
+  },
+  {
+   "material": "0:233",
+   "properties": [
+    "_MainTex"
+   ],
+   "texture_ids": [
+    205
+   ]
+  },
+  {
+   "material": "0:234",
+   "properties": [
+    "_BumpMap",
+    "_MainTex"
+   ],
+   "texture_ids": [
+    207,
+    206
+   ]
+  },
+  {
+   "material": "0:235",
+   "properties": [
+    "_BumpMap",
+    "_MainTex"
+   ],
+   "texture_ids": [
+    212,
+    210
+   ]
+  },
+  {
+   "material": "0:236",
+   "properties": [
+    "_BumpMap",
+    "_MainTex"
+   ],
+   "texture_ids": [
+    212,
+    211
+   ]
+  },
+  {
+   "material": "0:237",
+   "properties": [
+    "_BumpMap",
+    "_FlickerTex",
+    "_MainTex"
+   ],
+   "texture_ids": [
+    212,
+    457,
+    213
+   ]
+  },
+  {
+   "material": "0:238",
+   "properties": [
+    "_BumpMap",
+    "_FlickerTex",
+    "_MainTex"
+   ],
+   "texture_ids": [
+    212,
+    457,
+    213
+   ]
+  },
+  {
+   "material": "0:239",
+   "properties": [
+    "_BumpMap",
+    "_MainTex"
+   ],
+   "texture_ids": [
+    215,
+    214
+   ]
+  },
+  {
+   "material": "0:240",
+   "properties": [
+    "_BumpMap",
+    "_MainTex"
+   ],
+   "texture_ids": [
+    217,
+    216
+   ]
+  },
+  {
+   "material": "0:241",
+   "properties": [
+    "_BumpMap",
+    "_MainTex"
+   ],
+   "texture_ids": [
+    219,
+    218
+   ]
+  },
+  {
+   "material": "0:242",
+   "properties": [
+    "_BumpMap",
+    "_MainTex"
+   ],
+   "texture_ids": [
+    221,
+    220
+   ]
+  },
+  {
+   "material": "0:243",
+   "properties": [
+    "_BumpMap",
+    "_MainTex"
+   ],
+   "texture_ids": [
+    223,
+    222
+   ]
+  },
+  {
+   "material": "0:244",
+   "properties": [
+    "_LUT",
+    "_LaserMask",
+    "_MainTex",
+    "_ThicknessMap"
+   ],
+   "texture_ids": [
+    50,
+    49,
+    224,
+    51
+   ]
+  },
+  {
+   "material": "0:245",
+   "properties": [
+    "_Cube"
+   ],
+   "texture_ids": [
+    225
+   ]
+  },
+  {
+   "material": "0:246",
+   "properties": [
+    "_Cube"
+   ],
+   "texture_ids": [
+    225
+   ]
+  },
+  {
+   "material": "0:247",
+   "properties": [
+    "_BumpMap",
+    "_MainTex"
+   ],
+   "texture_ids": [
+    227,
+    226
+   ]
+  },
+  {
+   "material": "0:248",
+   "properties": [
+    "_BumpMap",
+    "_MainTex"
+   ],
+   "texture_ids": [
+    229,
+    228
+   ]
+  },
+  {
+   "material": "0:249",
+   "properties": [
+    "_BumpMap",
+    "_MainTex"
+   ],
+   "texture_ids": [
+    231,
+    230
+   ]
+  },
+  {
+   "material": "0:250",
+   "properties": [
+    "_MainTex"
+   ],
+   "texture_ids": [
+    232
+   ]
+  },
+  {
+   "material": "0:251",
+   "properties": [
+    "_MainTex"
+   ],
+   "texture_ids": [
+    233
+   ]
+  },
+  {
+   "material": "0:252",
+   "properties": [
+    "_LUT",
+    "_LaserMask",
+    "_MainTex",
+    "_ThicknessMap"
+   ],
+   "texture_ids": [
+    50,
+    49,
+    234,
+    51
+   ]
+  },
+  {
+   "material": "0:253",
+   "properties": [
+    "_BumpMap",
+    "_Cube",
+    "_MainTex",
+    "_ReflectionMask"
+   ],
+   "texture_ids": [
+    237,
+    3,
+    235,
+    236
+   ]
+  },
+  {
+   "material": "0:254",
+   "properties": [
+    "_BumpMap",
+    "_Cube",
+    "_MainTex",
+    "_ReflectionMask"
+   ],
+   "texture_ids": [
+    239,
+    3,
+    238,
+    240
+   ]
+  },
+  {
+   "material": "0:255",
+   "properties": [
+    "_BumpMap",
+    "_MainTex"
+   ],
+   "texture_ids": [
+    242,
+    241
+   ]
+  },
+  {
+   "material": "0:256",
+   "properties": [
+    "_LUT",
+    "_LaserMask",
+    "_MainTex",
+    "_ThicknessMap"
+   ],
+   "texture_ids": [
+    50,
+    49,
+    243,
+    51
+   ]
+  },
+  {
+   "material": "0:257",
+   "properties": [
+    "_BumpMap",
+    "_Cube",
+    "_MainTex",
+    "_ReflectionMask"
+   ],
+   "texture_ids": [
+    245,
+    3,
+    244,
+    246
+   ]
+  },
+  {
+   "material": "0:260",
+   "properties": [
+    "_MainTex"
+   ],
+   "texture_ids": [
+    210
+   ]
+  },
+  {
+   "material": "0:261",
+   "properties": [
+    "_MainTex",
+    "_WindNoise"
+   ],
+   "texture_ids": [
+    247,
+    252
+   ]
+  },
+  {
+   "material": "0:262",
+   "properties": [
+    "_MainTex",
+    "_WindNoise"
+   ],
+   "texture_ids": [
+    248,
+    252
+   ]
+  },
+  {
+   "material": "0:263",
+   "properties": [
+    "_MainTex",
+    "_WindNoise"
+   ],
+   "texture_ids": [
+    247,
+    252
+   ]
+  },
+  {
+   "material": "0:264",
+   "properties": [
+    "_MainTex"
+   ],
+   "texture_ids": [
+    249
+   ]
+  },
+  {
+   "material": "0:265",
+   "properties": [
+    "_MainTex",
+    "_WindNoise"
+   ],
+   "texture_ids": [
+    250,
+    252
+   ]
+  },
+  {
+   "material": "0:266",
+   "properties": [
+    "_MainTex",
+    "_WindNoise"
+   ],
+   "texture_ids": [
+    251,
+    252
+   ]
+  },
+  {
+   "material": "0:267",
+   "properties": [
+    "_MainTex"
+   ],
+   "texture_ids": [
+    250
+   ]
+  },
+  {
+   "material": "0:268",
+   "properties": [
+    "_Cube",
+    "_FlakeTex",
+    "_MainTex",
+    "_NoiseMask",
+    "_SBL"
+   ],
+   "texture_ids": [
+    2,
+    258,
+    254,
+    136,
+    253
+   ]
+  },
+  {
+   "material": "0:269",
+   "properties": [
+    "_Cube",
+    "_FlakeTex",
+    "_MainTex",
+    "_NoiseMask",
+    "_SBL"
+   ],
+   "texture_ids": [
+    2,
+    258,
+    255,
+    136,
+    253
+   ]
+  },
+  {
+   "material": "0:270",
+   "properties": [
+    "_Cube",
+    "_FlakeTex",
+    "_MainTex",
+    "_NoiseMask",
+    "_SBL"
+   ],
+   "texture_ids": [
+    2,
+    258,
+    257,
+    136,
+    256
+   ]
+  },
+  {
+   "material": "0:271",
+   "properties": [
+    "_Cube",
+    "_FlakeTex",
+    "_MainTex",
+    "_NoiseMask",
+    "_SBL"
+   ],
+   "texture_ids": [
+    2,
+    258,
+    260,
+    136,
+    259
+   ]
+  },
+  {
+   "material": "0:272",
+   "properties": [
+    "_Cube",
+    "_FlakeTex",
+    "_NoiseMask",
+    "_SBL"
+   ],
+   "texture_ids": [
+    2,
+    258,
+    136,
+    261
+   ]
+  },
+  {
+   "material": "0:273",
+   "properties": [
+    "_MainTex"
+   ],
+   "texture_ids": [
+    264
+   ]
+  },
+  {
+   "material": "0:274",
+   "properties": [
+    "_Cube",
+    "_FlakeTex",
+    "_MainTex",
+    "_NoiseMask",
+    "_SBL"
+   ],
+   "texture_ids": [
+    2,
+    258,
+    262,
+    136,
+    261
+   ]
+  },
+  {
+   "material": "0:275",
+   "properties": [
+    "_MainTex"
+   ],
+   "texture_ids": [
+    263
+   ]
+  },
+  {
+   "material": "0:276",
+   "properties": [
+    "_BumpMap",
+    "_MainTex"
+   ],
+   "texture_ids": [
+    269,
+    265
+   ]
+  },
+  {
+   "material": "0:277",
+   "properties": [
+    "_BumpMap",
+    "_MainTex"
+   ],
+   "texture_ids": [
+    269,
+    266
+   ]
+  },
+  {
+   "material": "0:278",
+   "properties": [
+    "_BumpMap",
+    "_MainTex"
+   ],
+   "texture_ids": [
+    269,
+    267
+   ]
+  },
+  {
+   "material": "0:279",
+   "properties": [
+    "_BumpMap",
+    "_MainTex"
+   ],
+   "texture_ids": [
+    269,
+    268
+   ]
+  },
+  {
+   "material": "0:280",
+   "properties": [
+    "_Cube",
+    "_FlakeTex",
+    "_MainTex",
+    "_NoiseMask",
+    "_SBL"
+   ],
+   "texture_ids": [
+    2,
+    258,
+    270,
+    136,
+    271
+   ]
+  },
+  {
+   "material": "0:281",
+   "properties": [
+    "_Cube",
+    "_FlakeTex",
+    "_MainTex",
+    "_NoiseMask",
+    "_SBL"
+   ],
+   "texture_ids": [
+    2,
+    258,
+    273,
+    136,
+    272
+   ]
+  },
+  {
+   "material": "0:282",
+   "properties": [
+    "_Cube",
+    "_FlakeTex",
+    "_MainTex",
+    "_NoiseMask",
+    "_SBL"
+   ],
+   "texture_ids": [
+    2,
+    258,
+    275,
+    136,
+    274
+   ]
+  },
+  {
+   "material": "0:283",
+   "properties": [
+    "_Cube",
+    "_FlakeTex",
+    "_MainTex",
+    "_NoiseMask",
+    "_SBL"
+   ],
+   "texture_ids": [
+    2,
+    258,
+    277,
+    136,
+    276
+   ]
+  },
+  {
+   "material": "0:284",
+   "properties": [
+    "_Cube",
+    "_FlakeTex",
+    "_MainTex",
+    "_NoiseMask",
+    "_SBL"
+   ],
+   "texture_ids": [
+    2,
+    258,
+    279,
+    136,
+    278
+   ]
+  },
+  {
+   "material": "0:285",
+   "properties": [
+    "_Cube",
+    "_FlakeTex",
+    "_MainTex",
+    "_NoiseMask",
+    "_SBL"
+   ],
+   "texture_ids": [
+    2,
+    258,
+    280,
+    136,
+    281
+   ]
+  },
+  {
+   "material": "0:286",
+   "properties": [
+    "_Cube",
+    "_FlakeTex",
+    "_MainTex",
+    "_NoiseMask",
+    "_SBL"
+   ],
+   "texture_ids": [
+    2,
+    258,
+    283,
+    136,
+    282
+   ]
+  },
+  {
+   "material": "0:287",
+   "properties": [
+    "_Cube",
+    "_FlakeTex",
+    "_MainTex",
+    "_NoiseMask",
+    "_SBL"
+   ],
+   "texture_ids": [
+    2,
+    258,
+    284,
+    136,
+    285
+   ]
+  },
+  {
+   "material": "0:288",
+   "properties": [
+    "_Cube",
+    "_FlakeTex",
+    "_MainTex",
+    "_NoiseMask",
+    "_SBL"
+   ],
+   "texture_ids": [
+    2,
+    258,
+    286,
+    136,
+    287
+   ]
+  },
+  {
+   "material": "0:289",
+   "properties": [
+    "_Cube",
+    "_FlakeTex",
+    "_MainTex",
+    "_NoiseMask",
+    "_SBL"
+   ],
+   "texture_ids": [
+    2,
+    258,
+    289,
+    136,
+    288
+   ]
+  },
+  {
+   "material": "0:290",
+   "properties": [
+    "_MainTex"
+   ],
+   "texture_ids": [
+    291
+   ]
+  },
+  {
+   "material": "0:291",
+   "properties": [
+    "_MainTex"
+   ],
+   "texture_ids": [
+    290
+   ]
+  },
+  {
+   "material": "0:293",
+   "properties": [
+    "_Cube",
+    "_FlakeTex",
+    "_MainTex",
+    "_NoiseMask",
+    "_SBL"
+   ],
+   "texture_ids": [
+    2,
+    258,
+    293,
+    136,
+    292
+   ]
+  },
+  {
+   "material": "0:294",
+   "properties": [
+    "_Cube",
+    "_FlakeTex",
+    "_MainTex",
+    "_NoiseMask",
+    "_SBL"
+   ],
+   "texture_ids": [
+    2,
+    258,
+    295,
+    136,
+    294
+   ]
+  },
+  {
+   "material": "0:295",
+   "properties": [
+    "_MainTex",
+    "_NoiseMask"
+   ],
+   "texture_ids": [
+    296,
+    136
+   ]
+  },
+  {
+   "material": "0:296",
+   "properties": [
+    "_MainTex",
+    "_NoiseMask"
+   ],
+   "texture_ids": [
+    297,
+    136
+   ]
+  },
+  {
+   "material": "0:297",
+   "properties": [
+    "_MainTex",
+    "_NoiseMask"
+   ],
+   "texture_ids": [
+    298,
+    136
+   ]
+  },
+  {
+   "material": "0:298",
+   "properties": [
+    "_MainTex",
+    "_NoiseMask"
+   ],
+   "texture_ids": [
+    299,
+    136
+   ]
+  },
+  {
+   "material": "0:299",
+   "properties": [
+    "_MainTex",
+    "_NoiseMask"
+   ],
+   "texture_ids": [
+    300,
+    136
+   ]
+  },
+  {
+   "material": "0:300",
+   "properties": [
+    "_MainTex",
+    "_NoiseMask"
+   ],
+   "texture_ids": [
+    301,
+    136
+   ]
+  },
+  {
+   "material": "0:301",
+   "properties": [
+    "_MainTex",
+    "_NoiseMask"
+   ],
+   "texture_ids": [
+    302,
+    136
+   ]
+  },
+  {
+   "material": "0:302",
+   "properties": [
+    "_MainTex",
+    "_NoiseMask"
+   ],
+   "texture_ids": [
+    303,
+    136
+   ]
+  },
+  {
+   "material": "0:303",
+   "properties": [
+    "_MainTex"
+   ],
+   "texture_ids": [
+    296
+   ]
+  },
+  {
+   "material": "0:304",
+   "properties": [
+    "_MainTex"
+   ],
+   "texture_ids": [
+    297
+   ]
+  },
+  {
+   "material": "0:305",
+   "properties": [
+    "_MainTex"
+   ],
+   "texture_ids": [
+    301
+   ]
+  },
+  {
+   "material": "0:306",
+   "properties": [
+    "_MainTex"
+   ],
+   "texture_ids": [
+    303
+   ]
+  },
+  {
+   "material": "0:307",
+   "properties": [
+    "_NoiseMask"
+   ],
+   "texture_ids": [
+    136
+   ]
+  },
+  {
+   "material": "0:308",
+   "properties": [
+    "_Cube",
+    "_FlakeTex",
+    "_MainTex",
+    "_NoiseMask",
+    "_SBL"
+   ],
+   "texture_ids": [
+    2,
+    258,
+    305,
+    136,
+    304
+   ]
+  },
+  {
+   "material": "0:309",
+   "properties": [
+    "_Cube",
+    "_FlakeTex",
+    "_MainTex",
+    "_NoiseMask",
+    "_SBL"
+   ],
+   "texture_ids": [
+    2,
+    258,
+    306,
+    136,
+    307
+   ]
+  },
+  {
+   "material": "0:310",
+   "properties": [
+    "_Cube",
+    "_FlakeTex",
+    "_NoiseMask"
+   ],
+   "texture_ids": [
+    2,
+    258,
+    136
+   ]
+  },
+  {
+   "material": "0:311",
+   "properties": [
+    "_Cube",
+    "_FlakeTex",
+    "_MainTex",
+    "_NoiseMask",
+    "_SBL"
+   ],
+   "texture_ids": [
+    2,
+    258,
+    308,
+    136,
+    309
+   ]
+  },
+  {
+   "material": "0:312",
+   "properties": [
+    "_ColorPalette",
+    "_MainTex",
+    "_SBL"
+   ],
+   "texture_ids": [
+    312,
+    310,
+    311
+   ]
+  },
+  {
+   "material": "0:314",
+   "properties": [
+    "_BumpMap"
+   ],
+   "texture_ids": [
+    313
+   ]
+  },
+  {
+   "material": "0:315",
+   "properties": [
+    "_MainTex"
+   ],
+   "texture_ids": [
+    314
+   ]
+  },
+  {
+   "material": "0:316",
+   "properties": [
+    "_MainTex",
+    "_NormalMap"
+   ],
+   "texture_ids": [
+    316,
+    315
+   ]
+  },
+  {
+   "material": "0:317",
+   "properties": [
+    "_DisplacementNoise",
+    "_MainTex",
+    "_Normal",
+    "_ReflectionMap"
+   ],
+   "texture_ids": [
+    472,
+    317,
+    318,
+    0
+   ]
+  },
+  {
+   "material": "0:318",
+   "properties": [
+    "_ColorMask",
+    "_MainTex"
+   ],
+   "texture_ids": [
+    320,
+    319
+   ]
+  },
+  {
+   "material": "0:319",
+   "properties": [
+    "_MainTex"
+   ],
+   "texture_ids": [
+    319
+   ]
+  },
+  {
+   "material": "0:320",
+   "properties": [
+    "_BumpMap",
+    "_MainTex"
+   ],
+   "texture_ids": [
+    322,
+    321
+   ]
+  },
+  {
+   "material": "0:321",
+   "properties": [
+    "_BumpMap",
+    "_MainTex"
+   ],
+   "texture_ids": [
+    324,
+    323
+   ]
+  },
+  {
+   "material": "0:322",
+   "properties": [
+    "_MainTex",
+    "_NormalMap"
+   ],
+   "texture_ids": [
+    325,
+    326
+   ]
+  },
+  {
+   "material": "0:323",
+   "properties": [
+    "_MainTex",
+    "_NormalMap"
+   ],
+   "texture_ids": [
+    327,
+    328
+   ]
+  },
+  {
+   "material": "0:324",
+   "properties": [
+    "_MainTex",
+    "_Normal",
+    "_ReflectionMap"
+   ],
+   "texture_ids": [
+    330,
+    329,
+    0
+   ]
+  },
+  {
+   "material": "0:325",
+   "properties": [
+    "_MainTex",
+    "_Normal",
+    "_ReflectionMap"
+   ],
+   "texture_ids": [
+    332,
+    331,
+    0
+   ]
+  },
+  {
+   "material": "0:326",
+   "properties": [
+    "_MainTex",
+    "_Normal",
+    "_ReflectionMap"
+   ],
+   "texture_ids": [
+    334,
+    333,
+    0
+   ]
+  },
+  {
+   "material": "0:327",
+   "properties": [
+    "_MainTex",
+    "_Normal",
+    "_ReflectionMap"
+   ],
+   "texture_ids": [
+    335,
+    336,
+    0
+   ]
+  },
+  {
+   "material": "0:328",
+   "properties": [
+    "_MainTex",
+    "_NormalMap"
+   ],
+   "texture_ids": [
+    337,
+    338
+   ]
+  },
+  {
+   "material": "0:329",
+   "properties": [
+    "_MainTex",
+    "_NormalMap"
+   ],
+   "texture_ids": [
+    339,
+    340
+   ]
+  },
+  {
+   "material": "0:330",
+   "properties": [
+    "_MainTex",
+    "_NormalMap"
+   ],
+   "texture_ids": [
+    341,
+    342
+   ]
+  },
+  {
+   "material": "0:331",
+   "properties": [
+    "_MainTex",
+    "_NormalMap"
+   ],
+   "texture_ids": [
+    343,
+    344
+   ]
+  },
+  {
+   "material": "0:332",
+   "properties": [
+    "_MainTex",
+    "_NormalMap"
+   ],
+   "texture_ids": [
+    345,
+    346
+   ]
+  },
+  {
+   "material": "0:333",
+   "properties": [
+    "_MainTex",
+    "_NormalMap"
+   ],
+   "texture_ids": [
+    347,
+    348
+   ]
+  },
+  {
+   "material": "0:334",
+   "properties": [
+    "_MainTex"
+   ],
+   "texture_ids": [
+    349
+   ]
+  },
+  {
+   "material": "0:337",
+   "properties": [
+    "_MainTex"
+   ],
+   "texture_ids": [
+    351
+   ]
+  },
+  {
+   "material": "0:338",
+   "properties": [
+    "_MainTex"
+   ],
+   "texture_ids": [
+    350
+   ]
+  },
+  {
+   "material": "0:339",
+   "properties": [
+    "_MainTex"
+   ],
+   "texture_ids": [
+    364
+   ]
+  },
+  {
+   "material": "0:340",
+   "properties": [
+    "_MainTex"
+   ],
+   "texture_ids": [
+    5
+   ]
+  },
+  {
+   "material": "0:341",
+   "properties": [
+    "_MainTex"
+   ],
+   "texture_ids": [
+    352
+   ]
+  },
+  {
+   "material": "0:342",
+   "properties": [
+    "_MainTex"
+   ],
+   "texture_ids": [
+    353
+   ]
+  },
+  {
+   "material": "0:343",
+   "properties": [
+    "_MainTex"
+   ],
+   "texture_ids": [
+    354
+   ]
+  },
+  {
+   "material": "0:344",
+   "properties": [
+    "_MainTex"
+   ],
+   "texture_ids": [
+    355
+   ]
+  },
+  {
+   "material": "0:345",
+   "properties": [
+    "_MainTex"
+   ],
+   "texture_ids": [
+    356
+   ]
+  },
+  {
+   "material": "0:346",
+   "properties": [
+    "_MainTex"
+   ],
+   "texture_ids": [
+    357
+   ]
+  },
+  {
+   "material": "0:347",
+   "properties": [
+    "_MainTex"
+   ],
+   "texture_ids": [
+    358
+   ]
+  },
+  {
+   "material": "0:348",
+   "properties": [
+    "_MainTex"
+   ],
+   "texture_ids": [
+    360
+   ]
+  },
+  {
+   "material": "0:349",
+   "properties": [
+    "_MainTex"
+   ],
+   "texture_ids": [
+    361
+   ]
+  },
+  {
+   "material": "0:350",
+   "properties": [
+    "_MainTex"
+   ],
+   "texture_ids": [
+    365
+   ]
+  },
+  {
+   "material": "0:351",
+   "properties": [
+    "_MainTex"
+   ],
+   "texture_ids": [
+    363
+   ]
+  },
+  {
+   "material": "0:353",
+   "properties": [
+    "_MainTex"
+   ],
+   "texture_ids": [
+    366
+   ]
+  },
+  {
+   "material": "0:354",
+   "properties": [
+    "_MainTex"
+   ],
+   "texture_ids": [
+    367
+   ]
+  },
+  {
+   "material": "0:355",
+   "properties": [
+    "_MainTex"
+   ],
+   "texture_ids": [
+    368
+   ]
+  },
+  {
+   "material": "0:356",
+   "properties": [
+    "_MainTex"
+   ],
+   "texture_ids": [
+    369
+   ]
+  },
+  {
+   "material": "0:357",
+   "properties": [
+    "_MainTex"
+   ],
+   "texture_ids": [
+    369
+   ]
+  },
+  {
+   "material": "0:358",
+   "properties": [
+    "_MainTex"
+   ],
+   "texture_ids": [
+    370
+   ]
+  },
+  {
+   "material": "0:359",
+   "properties": [
+    "_MainTex"
+   ],
+   "texture_ids": [
+    371
+   ]
+  },
+  {
+   "material": "0:360",
+   "properties": [
+    "_MainTex"
+   ],
+   "texture_ids": [
+    372
+   ]
+  },
+  {
+   "material": "0:361",
+   "properties": [
+    "_MainTex"
+   ],
+   "texture_ids": [
+    373
+   ]
+  },
+  {
+   "material": "0:362",
+   "properties": [
+    "_MainTex"
+   ],
+   "texture_ids": [
+    374
+   ]
+  },
+  {
+   "material": "0:363",
+   "properties": [
+    "_BumpMap",
+    "_MainTex"
+   ],
+   "texture_ids": [
+    375,
+    376
+   ]
+  },
+  {
+   "material": "0:364",
+   "properties": [
+    "_MainTex"
+   ],
+   "texture_ids": [
+    378
+   ]
+  },
+  {
+   "material": "0:365",
+   "properties": [
+    "_MainTex"
+   ],
+   "texture_ids": [
+    377
+   ]
+  },
+  {
+   "material": "0:366",
+   "properties": [
+    "_MainTex"
+   ],
+   "texture_ids": [
+    383
+   ]
+  },
+  {
+   "material": "0:367",
+   "properties": [
+    "_CoreTex",
+    "_GlowTex",
+    "_NoiseTex"
+   ],
+   "texture_ids": [
+    382,
+    380,
+    379
+   ]
+  },
+  {
+   "material": "0:368",
+   "properties": [
+    "_CoreTex",
+    "_GlowTex",
+    "_NoiseTex"
+   ],
+   "texture_ids": [
+    382,
+    380,
+    379
+   ]
+  },
+  {
+   "material": "0:369",
+   "properties": [
+    "_MainTex",
+    "_NoiseTex"
+   ],
+   "texture_ids": [
+    381,
+    379
+   ]
+  },
+  {
+   "material": "0:370",
+   "properties": [
+    "_MainTex",
+    "_NoiseTex"
+   ],
+   "texture_ids": [
+    381,
+    379
+   ]
+  },
+  {
+   "material": "0:371",
+   "properties": [
+    "_MainTex"
+   ],
+   "texture_ids": [
+    385
+   ]
+  },
+  {
+   "material": "0:372",
+   "properties": [
+    "_MainTex"
+   ],
+   "texture_ids": [
+    384
+   ]
+  },
+  {
+   "material": "0:373",
+   "properties": [
+    "_MainTex"
+   ],
+   "texture_ids": [
+    386
+   ]
+  },
+  {
+   "material": "0:374",
+   "properties": [
+    "_MainTex"
+   ],
+   "texture_ids": [
+    387
+   ]
+  },
+  {
+   "material": "0:375",
+   "properties": [
+    "_MainTex"
+   ],
+   "texture_ids": [
+    388
+   ]
+  },
+  {
+   "material": "0:376",
+   "properties": [
+    "_MainTex"
+   ],
+   "texture_ids": [
+    389
+   ]
+  },
+  {
+   "material": "0:377",
+   "properties": [
+    "_MainTex"
+   ],
+   "texture_ids": [
+    390
+   ]
+  },
+  {
+   "material": "0:378",
+   "properties": [
+    "_MainTex"
+   ],
+   "texture_ids": [
+    390
+   ]
+  },
+  {
+   "material": "0:379",
+   "properties": [
+    "_MainTex"
+   ],
+   "texture_ids": [
+    390
+   ]
+  },
+  {
+   "material": "0:380",
+   "properties": [
+    "_MainTex"
+   ],
+   "texture_ids": [
+    391
+   ]
+  },
+  {
+   "material": "0:381",
+   "properties": [
+    "_MainTex"
+   ],
+   "texture_ids": [
+    392
+   ]
+  },
+  {
+   "material": "0:382",
+   "properties": [
+    "_MainTex"
+   ],
+   "texture_ids": [
+    392
+   ]
+  },
+  {
+   "material": "0:383",
+   "properties": [
+    "_MainTex"
+   ],
+   "texture_ids": [
+    393
+   ]
+  },
+  {
+   "material": "0:384",
+   "properties": [
+    "_MainTex"
+   ],
+   "texture_ids": [
+    394
+   ]
+  },
+  {
+   "material": "0:385",
+   "properties": [
+    "_MainTex"
+   ],
+   "texture_ids": [
+    395
+   ]
+  },
+  {
+   "material": "0:386",
+   "properties": [
+    "_MainTex"
+   ],
+   "texture_ids": [
+    396
+   ]
+  },
+  {
+   "material": "0:387",
+   "properties": [
+    "_MainTex"
+   ],
+   "texture_ids": [
+    397
+   ]
+  },
+  {
+   "material": "0:388",
+   "properties": [
+    "_MainTex"
+   ],
+   "texture_ids": [
+    359
+   ]
+  },
+  {
+   "material": "0:389",
+   "properties": [
+    "_MainTex"
+   ],
+   "texture_ids": [
+    362
+   ]
+  },
+  {
+   "material": "0:390",
+   "properties": [
+    "_MainTex",
+    "_MaskTex"
+   ],
+   "texture_ids": [
+    398,
+    399
+   ]
+  },
+  {
+   "material": "0:391",
+   "properties": [
+    "_MainTex"
+   ],
+   "texture_ids": [
+    400
+   ]
+  },
+  {
+   "material": "0:392",
+   "properties": [
+    "_MainTex"
+   ],
+   "texture_ids": [
+    401
+   ]
+  },
+  {
+   "material": "0:393",
+   "properties": [
+    "_MainTex"
+   ],
+   "texture_ids": [
+    402
+   ]
+  },
+  {
+   "material": "0:394",
+   "properties": [
+    "_AlphaMask",
+    "_MainTex"
+   ],
+   "texture_ids": [
+    403,
+    407
+   ]
+  },
+  {
+   "material": "0:395",
+   "properties": [
+    "_AlphaMask",
+    "_MainTex"
+   ],
+   "texture_ids": [
+    405,
+    407
+   ]
+  },
+  {
+   "material": "0:396",
+   "properties": [
+    "_AlphaMask",
+    "_MainTex"
+   ],
+   "texture_ids": [
+    405,
+    408
+   ]
+  },
+  {
+   "material": "0:397",
+   "properties": [
+    "_MainTex"
+   ],
+   "texture_ids": [
+    404
+   ]
+  },
+  {
+   "material": "0:398",
+   "properties": [
+    "_MainTex"
+   ],
+   "texture_ids": [
+    406
+   ]
+  },
+  {
+   "material": "0:399",
+   "properties": [
+    "_MainTex"
+   ],
+   "texture_ids": [
+    409
+   ]
+  },
+  {
+   "material": "0:402",
+   "properties": [
+    "_MainTex"
+   ],
+   "texture_ids": [
+    410
+   ]
+  },
+  {
+   "material": "0:403",
+   "properties": [
+    "_BumpMap",
+    "_BumpMap2",
+    "_MainTex",
+    "_NoiseTex"
+   ],
+   "texture_ids": [
+    411,
+    412,
+    413,
+    414
+   ]
+  },
+  {
+   "material": "0:404",
+   "properties": [
+    "_BumpMap",
+    "_BumpMap2",
+    "_MainTex",
+    "_NoiseTex"
+   ],
+   "texture_ids": [
+    411,
+    412,
+    413,
+    414
+   ]
+  },
+  {
+   "material": "0:405",
+   "properties": [
+    "_EarthNightTex",
+    "_EarthTex"
+   ],
+   "texture_ids": [
+    416,
+    415
+   ]
+  },
+  {
+   "material": "0:406",
+   "properties": [
+    "_BumpMap",
+    "_MainTex"
+   ],
+   "texture_ids": [
+    418,
+    417
+   ]
+  },
+  {
+   "material": "0:407",
+   "properties": [
+    "_MainTex"
+   ],
+   "texture_ids": [
+    419
+   ]
+  },
+  {
+   "material": "0:408",
+   "properties": [
+    "_MainTex"
+   ],
+   "texture_ids": [
+    420
+   ]
+  },
+  {
+   "material": "0:409",
+   "properties": [
+    "_BumpMap",
+    "_MainTex"
+   ],
+   "texture_ids": [
+    422,
+    421
+   ]
+  },
+  {
+   "material": "0:410",
+   "properties": [
+    "_BumpMap"
+   ],
+   "texture_ids": [
+    422
+   ]
+  },
+  {
+   "material": "0:411",
+   "properties": [
+    "_MainTex"
+   ],
+   "texture_ids": [
+    423
+   ]
+  },
+  {
+   "material": "0:412",
+   "properties": [
+    "_BumpMap"
+   ],
+   "texture_ids": [
+    424
+   ]
+  },
+  {
+   "material": "0:413",
+   "properties": [
+    "_MainTex"
+   ],
+   "texture_ids": [
+    425
+   ]
+  },
+  {
+   "material": "0:414",
+   "properties": [
+    "_MainTex"
+   ],
+   "texture_ids": [
+    426
+   ]
+  },
+  {
+   "material": "0:415",
+   "properties": [
+    "_BumpMap",
+    "_MainTex"
+   ],
+   "texture_ids": [
+    428,
+    427
+   ]
+  },
+  {
+   "material": "0:416",
+   "properties": [
+    "_MainTex"
+   ],
+   "texture_ids": [
+    429
+   ]
+  },
+  {
+   "material": "0:417",
+   "properties": [
+    "_MainTex"
+   ],
+   "texture_ids": [
+    430
+   ]
+  },
+  {
+   "material": "0:419",
+   "properties": [
+    "_MainTex"
+   ],
+   "texture_ids": [
+    431
+   ]
+  },
+  {
+   "material": "0:420",
+   "properties": [
+    "_MainTex"
+   ],
+   "texture_ids": [
+    432
+   ]
+  },
+  {
+   "material": "0:422",
+   "properties": [
+    "_MainTex"
+   ],
+   "texture_ids": [
+    433
+   ]
+  },
+  {
+   "material": "0:423",
+   "properties": [
+    "_MainTex"
+   ],
+   "texture_ids": [
+    434
+   ]
+  },
+  {
+   "material": "0:424",
+   "properties": [
+    "_MainTex"
+   ],
+   "texture_ids": [
+    436
+   ]
+  },
+  {
+   "material": "0:425",
+   "properties": [
+    "_MainTex"
+   ],
+   "texture_ids": [
+    435
+   ]
+  },
+  {
+   "material": "0:426",
+   "properties": [
+    "_MainTex"
+   ],
+   "texture_ids": [
+    437
+   ]
+  },
+  {
+   "material": "0:427",
+   "properties": [
+    "_MainTex"
+   ],
+   "texture_ids": [
+    438
+   ]
+  },
+  {
+   "material": "0:428",
+   "properties": [
+    "_MainTex"
+   ],
+   "texture_ids": [
+    439
+   ]
+  },
+  {
+   "material": "0:429",
+   "properties": [
+    "_MainTex"
+   ],
+   "texture_ids": [
+    440
+   ]
+  },
+  {
+   "material": "0:430",
+   "properties": [
+    "_MainTex"
+   ],
+   "texture_ids": [
+    441
+   ]
+  },
+  {
+   "material": "0:432",
+   "properties": [
+    "_MainTex"
+   ],
+   "texture_ids": [
+    442
+   ]
+  },
+  {
+   "material": "0:433",
+   "properties": [
+    "_MainTex"
+   ],
+   "texture_ids": [
+    443
+   ]
+  },
+  {
+   "material": "0:434",
+   "properties": [
+    "_MainTex"
+   ],
+   "texture_ids": [
+    444
+   ]
+  },
+  {
+   "material": "0:435",
+   "properties": [
+    "_MainTex"
+   ],
+   "texture_ids": [
+    444
+   ]
+  },
+  {
+   "material": "0:436",
+   "properties": [
+    "_MainTex"
+   ],
+   "texture_ids": [
+    445
+   ]
+  },
+  {
+   "material": "0:437",
+   "properties": [
+    "_MainTex"
+   ],
+   "texture_ids": [
+    445
+   ]
+  },
+  {
+   "material": "0:438",
+   "properties": [
+    "_MainTex"
+   ],
+   "texture_ids": [
+    446
+   ]
+  },
+  {
+   "material": "0:439",
+   "properties": [
+    "_MainTex"
+   ],
+   "texture_ids": [
+    450
+   ]
+  },
+  {
+   "material": "0:440",
+   "properties": [
+    "_BumpMap",
+    "_MainTex"
+   ],
+   "texture_ids": [
+    448,
+    447
+   ]
+  },
+  {
+   "material": "0:443",
+   "properties": [
+    "_MainTex"
+   ],
+   "texture_ids": [
+    449
+   ]
+  },
+  {
+   "material": "0:445",
+   "properties": [
+    "_MainTex"
+   ],
+   "texture_ids": [
+    451
+   ]
+  },
+  {
+   "material": "0:446",
+   "properties": [
+    "_MainTex"
+   ],
+   "texture_ids": [
+    452
+   ]
+  },
+  {
+   "material": "0:447",
+   "properties": [
+    "_MainTex"
+   ],
+   "texture_ids": [
+    453
+   ]
+  },
+  {
+   "material": "0:449",
+   "properties": [
+    "_MaskTex"
+   ],
+   "texture_ids": [
+    455
+   ]
+  },
+  {
+   "material": "0:450",
+   "properties": [
+    "_MaskTex"
+   ],
+   "texture_ids": [
+    455
+   ]
+  },
+  {
+   "material": "0:451",
+   "properties": [
+    "_MaskTex"
+   ],
+   "texture_ids": [
+    455
+   ]
+  },
+  {
+   "material": "0:452",
+   "properties": [
+    "_MainTex"
+   ],
+   "texture_ids": [
+    454
+   ]
+  },
+  {
+   "material": "0:463",
+   "properties": [
+    "_DissolveTex"
+   ],
+   "texture_ids": [
+    137
+   ]
+  },
+  {
+   "material": "0:466",
+   "properties": [
+    "_NoiseTex"
+   ],
+   "texture_ids": [
+    456
+   ]
+  },
+  {
+   "material": "0:468",
+   "properties": [
+    "_NoiseTex"
+   ],
+   "texture_ids": [
+    473
+   ]
+  },
+  {
+   "material": "0:469",
+   "properties": [
+    "_NoiseTex"
+   ],
+   "texture_ids": [
+    473
+   ]
+  },
+  {
+   "material": "0:471",
+   "properties": [
+    "_FlickerTex"
+   ],
+   "texture_ids": [
+    457
+   ]
+  },
+  {
+   "material": "0:475",
+   "properties": [
+    "_MainTex"
+   ],
+   "texture_ids": [
+    458
+   ]
+  },
+  {
+   "material": "0:477",
+   "properties": [
+    "_PatternTex"
+   ],
+   "texture_ids": [
+    459
+   ]
+  }
+ ],
+ "parsed_bytes": 55664,
+ "total_bytes": 55664
+}

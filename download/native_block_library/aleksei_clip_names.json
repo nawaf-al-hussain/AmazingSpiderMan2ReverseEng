@@ -1,0 +1,639 @@
+{
+ "_provenance": "scripts/bres_clip_names.py 2026-12-25 \u2014 master clip-name table (stride-24, \u00a77.4); [range] semantics open (encoded sub-ranges)",
+ "file": "aleksei_anim.bdae",
+ "table_off": 2119760,
+ "records": [
+  {
+   "name": "alert",
+   "range": [
+    0,
+    1400
+   ],
+   "rec_off": 2119760
+  },
+  {
+   "name": "astounded",
+   "range": [
+    105533,
+    108867
+   ],
+   "rec_off": 2119784
+  },
+  {
+   "name": "combat_attack01",
+   "range": [
+    1567,
+    3600
+   ],
+   "rec_off": 2119808
+  },
+  {
+   "name": "combat_attack02",
+   "range": [
+    3767,
+    5700
+   ],
+   "rec_off": 2119832
+  },
+  {
+   "name": "combat_finishmove01_a1",
+   "range": [
+    5867,
+    8233
+   ],
+   "rec_off": 2119856
+  },
+  {
+   "name": "combat_finishmove01_a2",
+   "range": [
+    8400,
+    12067
+   ],
+   "rec_off": 2119880
+  },
+  {
+   "name": "combat_hurt_bind01_loop",
+   "range": [
+    128533,
+    129933
+   ],
+   "rec_off": 2119904
+  },
+  {
+   "name": "combat_hurt_bind01_off",
+   "range": [
+    130100,
+    132067
+   ],
+   "rec_off": 2119928
+  },
+  {
+   "name": "combat_hurt_bind02_loop",
+   "range": [
+    132233,
+    133233
+   ],
+   "rec_off": 2119952
+  },
+  {
+   "name": "combat_hurt_bind02_off",
+   "range": [
+    133400,
+    134867
+   ],
+   "rec_off": 2119976
+  },
+  {
+   "name": "combat_hurt_bind03_loop",
+   "range": [
+    135033,
+    137033
+   ],
+   "rec_off": 2120000
+  },
+  {
+   "name": "combat_hurt_bind03_off",
+   "range": [
+    137200,
+    138800
+   ],
+   "rec_off": 2120024
+  },
+  {
+   "name": "combat_hurt_bind_loop",
+   "range": [
+    12233,
+    14800
+   ],
+   "rec_off": 2120048
+  },
+  {
+   "name": "combat_hurt_bind_off",
+   "range": [
+    14967,
+    15900
+   ],
+   "rec_off": 2120072
+  },
+  {
+   "name": "combat_hurt_break",
+   "range": [
+    16067,
+    17333
+   ],
+   "rec_off": 2120096
+  },
+  {
+   "name": "combat_hurt_counter_back",
+   "range": [
+    17500,
+    18233
+   ],
+   "rec_off": 2120120
+  },
+  {
+   "name": "combat_hurt_counter_front",
+   "range": [
+    18400,
+    19333
+   ],
+   "rec_off": 2120144
+  },
+  {
+   "name": "combat_hurt_crawldown",
+   "range": [
+    19500,
+    21500
+   ],
+   "rec_off": 2120168
+  },
+  {
+   "name": "combat_hurt_crawldown_loop",
+   "range": [
+    21667,
+    21700
+   ],
+   "rec_off": 2120192
+  },
+  {
+   "name": "combat_hurt_crawldown_up",
+   "range": [
+    21867,
+    23067
+   ],
+   "rec_off": 2120216
+  },
+  {
+   "name": "combat_hurt_guard",
+   "range": [
+    23233,
+    23667
+   ],
+   "rec_off": 2120240
+  },
+  {
+   "name": "combat_hurt_guardbreak",
+   "range": [
+    23833,
+    25100
+   ],
+   "rec_off": 2120264
+  },
+  {
+   "name": "combat_hurt_leanback",
+   "range": [
+    25267,
+    26433
+   ],
+   "rec_off": 2120288
+  },
+  {
+   "name": "combat_hurt_liedown",
+   "range": [
+    26600,
+    27633
+   ],
+   "rec_off": 2120312
+  },
+  {
+   "name": "combat_hurt_liedown_loop",
+   "range": [
+    27800,
+    27833
+   ],
+   "rec_off": 2120336
+  },
+  {
+   "name": "combat_hurt_liedown_up",
+   "range": [
+    28000,
+    29267
+   ],
+   "rec_off": 2120360
+  },
+  {
+   "name": "combat_hurt_new_01",
+   "range": [
+    29433,
+    30167
+   ],
+   "rec_off": 2120384
+  },
+  {
+   "name": "combat_hurt_new_02",
+   "range": [
+    30333,
+    31067
+   ],
+   "rec_off": 2120408
+  },
+  {
+   "name": "combat_hurt_new_03",
+   "range": [
+    31233,
+    32000
+   ],
+   "rec_off": 2120432
+  },
+  {
+   "name": "combat_hurt_new_04",
+   "range": [
+    32167,
+    34533
+   ],
+   "rec_off": 2120456
+  },
+  {
+   "name": "combat_hurt_new_05",
+   "range": [
+    34700,
+    35500
+   ],
+   "rec_off": 2120480
+  },
+  {
+   "name": "combat_hurt_new_06",
+   "range": [
+    35667,
+    36400
+   ],
+   "rec_off": 2120504
+  },
+  {
+   "name": "combat_hurt_new_07",
+   "range": [
+    36567,
+    38233
+   ],
+   "rec_off": 2120528
+  },
+  {
+   "name": "combat_hurt_new_d6",
+   "range": [
+    99500,
+    102000
+   ],
+   "rec_off": 2120552
+  },
+  {
+   "name": "combat_hurt_new_d7",
+   "range": [
+    98300,
+    99333
+   ],
+   "rec_off": 2120576
+  },
+  {
+   "name": "combat_hurt_new_down",
+   "range": [
+    74433,
+    75200
+   ],
+   "rec_off": 2120600
+  },
+  {
+   "name": "combat_hurt_new_e5",
+   "range": [
+    89967,
+    91933
+   ],
+   "rec_off": 2120624
+  },
+  {
+   "name": "combat_hurt_new_e6",
+   "range": [
+    96567,
+    98133
+   ],
+   "rec_off": 2120648
+  },
+  {
+   "name": "combat_hurt_new_e7",
+   "range": [
+    94100,
+    96400
+   ],
+   "rec_off": 2120672
+  },
+  {
+   "name": "combat_hurt_new_f6",
+   "range": [
+    92100,
+    93933
+   ],
+   "rec_off": 2120696
+  },
+  {
+   "name": "combat_hurt_new_f7",
+   "range": [
+    82167,
+    83333
+   ],
+   "rec_off": 2120720
+  },
+  {
+   "name": "combat_hurt_new_g7_1",
+   "range": [
+    83500,
+    85633
+   ],
+   "rec_off": 2120744
+  },
+  {
+   "name": "combat_hurt_new_g7_2",
+   "range": [
+    87967,
+    89800
+   ],
+   "rec_off": 2120768
+  },
+  {
+   "name": "combat_hurt_new_g7_3",
+   "range": [
+    85800,
+    87800
+   ],
+   "rec_off": 2120792
+  },
+  {
+   "name": "combat_hurt_new_g7_a",
+   "range": [
+    79000,
+    82000
+   ],
+   "rec_off": 2120816
+  },
+  {
+   "name": "combat_hurt_new_g7_b",
+   "range": [
+    103367,
+    105367
+   ],
+   "rec_off": 2120840
+  },
+  {
+   "name": "combat_hurt_new_left",
+   "range": [
+    75367,
+    76100
+   ],
+   "rec_off": 2120864
+  },
+  {
+   "name": "combat_hurt_new_n",
+   "range": [
+    68900,
+    71633
+   ],
+   "rec_off": 2120888
+  },
+  {
+   "name": "combat_hurt_new_right",
+   "range": [
+    76267,
+    77000
+   ],
+   "rec_off": 2120912
+  },
+  {
+   "name": "combat_hurt_new_roll",
+   "range": [
+    102167,
+    103200
+   ],
+   "rec_off": 2120936
+  },
+  {
+   "name": "combat_hurt_new_twice",
+   "range": [
+    71800,
+    73000
+   ],
+   "rec_off": 2120960
+  },
+  {
+   "name": "combat_hurt_new_up",
+   "range": [
+    73167,
+    74267
+   ],
+   "rec_off": 2120984
+  },
+  {
+   "name": "combat_idle_loop",
+   "range": [
+    38400,
+    39400
+   ],
+   "rec_off": 2121008
+  },
+  {
+   "name": "combat_provoke_01",
+   "range": [
+    39567,
+    42900
+   ],
+   "rec_off": 2121032
+  },
+  {
+   "name": "combat_run_loop",
+   "range": [
+    68000,
+    68733
+   ],
+   "rec_off": 2121056
+  },
+  {
+   "name": "combat_walk_backward_loop",
+   "range": [
+    43833,
+    44900
+   ],
+   "rec_off": 2121080
+  },
+  {
+   "name": "combat_walk_forward_loop",
+   "range": [
+    45067,
+    46133
+   ],
+   "rec_off": 2121104
+  },
+  {
+   "name": "combat_walk_left_backward_loop",
+   "range": [
+    46300,
+    47367
+   ],
+   "rec_off": 2121128
+  },
+  {
+   "name": "combat_walk_left_forward_loop",
+   "range": [
+    47533,
+    48600
+   ],
+   "rec_off": 2121152
+  },
+  {
+   "name": "combat_walk_left_loop",
+   "range": [
+    48767,
+    49533
+   ],
+   "rec_off": 2121176
+  },
+  {
+   "name": "combat_walk_right_backward_loop",
+   "range": [
+    49700,
+    50767
+   ],
+   "rec_off": 2121200
+  },
+  {
+   "name": "combat_walk_right_forward_loop",
+   "range": [
+    50933,
+    52000
+   ],
+   "rec_off": 2121224
+  },
+  {
+   "name": "combat_walk_right_loop",
+   "range": [
+    52167,
+    52933
+   ],
+   "rec_off": 2121248
+  },
+  {
+   "name": "fall_loop",
+   "range": [
+    109033,
+    109567
+   ],
+   "rec_off": 2121272
+  },
+  {
+   "name": "grasp_whirlybird_relinquish_bag",
+   "range": [
+    109733,
+    111067
+   ],
+   "rec_off": 2121296
+  },
+  {
+   "name": "idle_loop",
+   "range": [
+    53100,
+    55100
+   ],
+   "rec_off": 2121320
+  },
+  {
+   "name": "idle_tote_bag",
+   "range": [
+    111233,
+    112567
+   ],
+   "rec_off": 2121344
+  },
+  {
+   "name": "jump",
+   "range": [
+    112733,
+    113533
+   ],
+   "rec_off": 2121368
+  },
+  {
+   "name": "jump_tote_bag",
+   "range": [
+    113700,
+    114500
+   ],
+   "rec_off": 2121392
+  },
+  {
+   "name": "keep_watch_loop",
+   "range": [
+    55267,
+    60600
+   ],
+   "rec_off": 2121416
+  },
+  {
+   "name": "quest_intimidate_01",
+   "range": [
+    60767,
+    63400
+   ],
+   "rec_off": 2121440
+  },
+  {
+   "name": "quest_intimidate_idle",
+   "range": [
+    63567,
+    65567
+   ],
+   "rec_off": 2121464
+  },
+  {
+   "name": "run_loop",
+   "range": [
+    65733,
+    66533
+   ],
+   "rec_off": 2121488
+  },
+  {
+   "name": "run_tote_bag",
+   "range": [
+    120167,
+    121233
+   ],
+   "rec_off": 2121512
+  },
+  {
+   "name": "touchdown",
+   "range": [
+    121400,
+    122733
+   ],
+   "rec_off": 2121536
+  },
+  {
+   "name": "turn_back",
+   "range": [
+    122900,
+    123967
+   ],
+   "rec_off": 2121560
+  },
+  {
+   "name": "walk_loop",
+   "range": [
+    66700,
+    67833
+   ],
+   "rec_off": 2121584
+  },
+  {
+   "name": "with_idle_loop",
+   "range": [
+    124133,
+    127133
+   ],
+   "rec_off": 2121608
+  },
+  {
+   "name": "with_shake_loop",
+   "range": [
+    127300,
+    128367
+   ],
+   "rec_off": 2121632
+  }
+ ]
+}

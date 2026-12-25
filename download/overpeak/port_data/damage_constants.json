@@ -1,0 +1,1440 @@
+{
+ "AIAirController": {
+  "instances": 6,
+  "files": 6,
+  "fields": {
+   "forwardForce": {
+    "values": [
+     50.0,
+     15.0
+    ],
+    "unique": 2,
+    "instances": 6,
+    "dump_cs_type": "float",
+    "dump_cs_offset": "0x50"
+   },
+   "uprightForce": {
+    "values": [
+     2.0
+    ],
+    "unique": 1,
+    "instances": 6,
+    "dump_cs_type": "float",
+    "dump_cs_offset": "0x74"
+   }
+  }
+ },
+ "AIBoatController": {
+  "instances": 3,
+  "files": 3,
+  "fields": {
+   "forwardForce": {
+    "values": [
+     15.0
+    ],
+    "unique": 1,
+    "instances": 3,
+    "dump_cs_type": "float",
+    "dump_cs_offset": "0x50"
+   },
+   "uprightForce": {
+    "values": [
+     15.0
+    ],
+    "unique": 1,
+    "instances": 3,
+    "dump_cs_type": "float",
+    "dump_cs_offset": "0xC4"
+   }
+  }
+ },
+ "AIPedestrianController": {
+  "instances": 1,
+  "files": 1,
+  "fields": {
+   "Attacker": {
+    "values": [
+     0
+    ],
+    "unique": 1,
+    "instances": 1,
+    "dump_cs_type": "bool",
+    "dump_cs_offset": "0xFD"
+   }
+  }
+ },
+ "AIVehicleController": {
+  "instances": 11,
+  "files": 11,
+  "fields": {
+   "engineForce": {
+    "values": [
+     25.0,
+     30.0,
+     50.0,
+     20.0
+    ],
+    "unique": 4,
+    "instances": 11,
+    "dump_cs_type": "float",
+    "dump_cs_offset": "0x78"
+   }
+  }
+ },
+ "AirWheeler": {
+  "instances": 10,
+  "files": 10,
+  "fields": {
+   "EngineExplodeSpeed": {
+    "values": [
+     1.0
+    ],
+    "unique": 1,
+    "instances": 10,
+    "dump_cs_type": "?",
+    "dump_cs_offset": "?"
+   },
+   "Health": {
+    "values": [
+     100.0,
+     500.0
+    ],
+    "unique": 2,
+    "instances": 10,
+    "dump_cs_type": "?",
+    "dump_cs_offset": "?"
+   }
+  }
+ },
+ "AutoMobileColorGrading": {
+  "instances": 33,
+  "files": 33,
+  "fields": {
+   "OveralExposure": {
+    "values": [
+     0.24699999392032623
+    ],
+    "unique": 1,
+    "instances": 33,
+    "dump_cs_type": "float",
+    "dump_cs_offset": "0x60"
+   },
+   "useAutoExposureMode": {
+    "values": [
+     1
+    ],
+    "unique": 1,
+    "instances": 33,
+    "dump_cs_type": "bool",
+    "dump_cs_offset": "0x30"
+   },
+   "white": {
+    "values": [
+     1.0
+    ],
+    "unique": 1,
+    "instances": 33,
+    "dump_cs_type": "float",
+    "dump_cs_offset": "0x3C"
+   }
+  }
+ },
+ "BuidlingFireInstance": {
+  "instances": 1,
+  "files": 1,
+  "fields": {
+   "Health": {
+    "values": [
+     100.0
+    ],
+    "unique": 1,
+    "instances": 1,
+    "dump_cs_type": "float",
+    "dump_cs_offset": "0x20"
+   }
+  }
+ },
+ "ChaseQuest": {
+  "instances": 3,
+  "files": 3,
+  "fields": {
+   "giveRewards": {
+    "values": [
+     0
+    ],
+    "unique": 1,
+    "instances": 3,
+    "dump_cs_type": "bool",
+    "dump_cs_offset": "0xD8"
+   }
+  }
+ },
+ "CityAmbience": {
+  "instances": 1,
+  "files": 1,
+  "fields": {
+   "ForceMuteActionMusic": {
+    "values": [
+     0
+    ],
+    "unique": 1,
+    "instances": 1,
+    "dump_cs_type": "bool",
+    "dump_cs_offset": "0xDC"
+   },
+   "ForcePlayActionMusic": {
+    "values": [
+     0
+    ],
+    "unique": 1,
+    "instances": 1,
+    "dump_cs_type": "bool",
+    "dump_cs_offset": "0xDD"
+   }
+  }
+ },
+ "DailyLoginReward": {
+  "instances": 1,
+  "files": 1,
+  "fields": {
+   "BigCoinThreshold": {
+    "values": [
+     500
+    ],
+    "unique": 1,
+    "instances": 1,
+    "dump_cs_type": "int",
+    "dump_cs_offset": "0x68"
+   },
+   "GenericCoins[0]": {
+    "values": [
+     100
+    ],
+    "unique": 1,
+    "instances": 1,
+    "dump_cs_type": "int[]",
+    "dump_cs_offset": "0x30"
+   },
+   "GenericCoins[1]": {
+    "values": [
+     150
+    ],
+    "unique": 1,
+    "instances": 1,
+    "dump_cs_type": "int[]",
+    "dump_cs_offset": "0x30"
+   },
+   "GenericCoins[2]": {
+    "values": [
+     200
+    ],
+    "unique": 1,
+    "instances": 1,
+    "dump_cs_type": "int[]",
+    "dump_cs_offset": "0x30"
+   },
+   "GenericCoins[3]": {
+    "values": [
+     250
+    ],
+    "unique": 1,
+    "instances": 1,
+    "dump_cs_type": "int[]",
+    "dump_cs_offset": "0x30"
+   },
+   "GenericCoins[4]": {
+    "values": [
+     300
+    ],
+    "unique": 1,
+    "instances": 1,
+    "dump_cs_type": "int[]",
+    "dump_cs_offset": "0x30"
+   },
+   "GenericCoins[5]": {
+    "values": [
+     500
+    ],
+    "unique": 1,
+    "instances": 1,
+    "dump_cs_type": "int[]",
+    "dump_cs_offset": "0x30"
+   },
+   "GenericCoins[6]": {
+    "values": [
+     1000
+    ],
+    "unique": 1,
+    "instances": 1,
+    "dump_cs_type": "int[]",
+    "dump_cs_offset": "0x30"
+   }
+  }
+ },
+ "DailyRewardPreset": {
+  "instances": 1,
+  "files": 1,
+  "fields": {
+   "Rewards[0].Coins": {
+    "values": [
+     150
+    ],
+    "unique": 1,
+    "instances": 1,
+    "dump_cs_type": "?",
+    "dump_cs_offset": "?"
+   },
+   "Rewards[0].DuplicateCoins": {
+    "values": [
+     0
+    ],
+    "unique": 1,
+    "instances": 1,
+    "dump_cs_type": "?",
+    "dump_cs_offset": "?"
+   },
+   "Rewards[1].Coins": {
+    "values": [
+     200
+    ],
+    "unique": 1,
+    "instances": 1,
+    "dump_cs_type": "?",
+    "dump_cs_offset": "?"
+   },
+   "Rewards[1].DuplicateCoins": {
+    "values": [
+     0
+    ],
+    "unique": 1,
+    "instances": 1,
+    "dump_cs_type": "?",
+    "dump_cs_offset": "?"
+   },
+   "Rewards[2].Coins": {
+    "values": [
+     250
+    ],
+    "unique": 1,
+    "instances": 1,
+    "dump_cs_type": "?",
+    "dump_cs_offset": "?"
+   },
+   "Rewards[2].DuplicateCoins": {
+    "values": [
+     0
+    ],
+    "unique": 1,
+    "instances": 1,
+    "dump_cs_type": "?",
+    "dump_cs_offset": "?"
+   },
+   "Rewards[3].Coins": {
+    "values": [
+     300
+    ],
+    "unique": 1,
+    "instances": 1,
+    "dump_cs_type": "?",
+    "dump_cs_offset": "?"
+   },
+   "Rewards[3].DuplicateCoins": {
+    "values": [
+     0
+    ],
+    "unique": 1,
+    "instances": 1,
+    "dump_cs_type": "?",
+    "dump_cs_offset": "?"
+   },
+   "Rewards[4].Coins": {
+    "values": [
+     350
+    ],
+    "unique": 1,
+    "instances": 1,
+    "dump_cs_type": "?",
+    "dump_cs_offset": "?"
+   },
+   "Rewards[4].DuplicateCoins": {
+    "values": [
+     0
+    ],
+    "unique": 1,
+    "instances": 1,
+    "dump_cs_type": "?",
+    "dump_cs_offset": "?"
+   },
+   "Rewards[5].Coins": {
+    "values": [
+     400
+    ],
+    "unique": 1,
+    "instances": 1,
+    "dump_cs_type": "?",
+    "dump_cs_offset": "?"
+   },
+   "Rewards[5].DuplicateCoins": {
+    "values": [
+     0
+    ],
+    "unique": 1,
+    "instances": 1,
+    "dump_cs_type": "?",
+    "dump_cs_offset": "?"
+   },
+   "Rewards[6].Coins": {
+    "values": [
+     1000
+    ],
+    "unique": 1,
+    "instances": 1,
+    "dump_cs_type": "?",
+    "dump_cs_offset": "?"
+   },
+   "Rewards[6].DuplicateCoins": {
+    "values": [
+     0
+    ],
+    "unique": 1,
+    "instances": 1,
+    "dump_cs_type": "?",
+    "dump_cs_offset": "?"
+   },
+   "Rewards[7].Coins": {
+    "values": [
+     250
+    ],
+    "unique": 1,
+    "instances": 1,
+    "dump_cs_type": "?",
+    "dump_cs_offset": "?"
+   },
+   "Rewards[7].DuplicateCoins": {
+    "values": [
+     0
+    ],
+    "unique": 1,
+    "instances": 1,
+    "dump_cs_type": "?",
+    "dump_cs_offset": "?"
+   }
+  }
+ },
+ "ExplosionForceArray": {
+  "instances": 33,
+  "files": 33,
+  "fields": {
+   "explodeOnStart": {
+    "values": [
+     1
+    ],
+    "unique": 1,
+    "instances": 33,
+    "dump_cs_type": "bool",
+    "dump_cs_offset": "0x58"
+   },
+   "force": {
+    "values": [
+     15.0,
+     8.0,
+     5.0,
+     6.0,
+     13.0,
+     10.0,
+     25.0
+    ],
+    "unique": 7,
+    "instances": 33,
+    "dump_cs_type": "float",
+    "dump_cs_offset": "0x34"
+   },
+   "forceMode": {
+    "values": [
+     2,
+     1
+    ],
+    "unique": 2,
+    "instances": 33,
+    "dump_cs_type": "ForceMode",
+    "dump_cs_offset": "0x40"
+   },
+   "randomizeForceDirection": {
+    "values": [
+     1
+    ],
+    "unique": 1,
+    "instances": 33,
+    "dump_cs_type": "bool",
+    "dump_cs_offset": "0x44"
+   }
+  }
+ },
+ "FourWheeler": {
+  "instances": 11,
+  "files": 11,
+  "fields": {
+   "EngineExplodeSpeed": {
+    "values": [
+     1.0
+    ],
+    "unique": 1,
+    "instances": 11,
+    "dump_cs_type": "?",
+    "dump_cs_offset": "?"
+   },
+   "Health": {
+    "values": [
+     100.0,
+     110.0
+    ],
+    "unique": 2,
+    "instances": 11,
+    "dump_cs_type": "?",
+    "dump_cs_offset": "?"
+   },
+   "frictionForce": {
+    "values": [
+     50.0
+    ],
+    "unique": 1,
+    "instances": 11,
+    "dump_cs_type": "float",
+    "dump_cs_offset": "0x158"
+   },
+   "hoverForce": {
+    "values": [
+     20.0
+    ],
+    "unique": 1,
+    "instances": 11,
+    "dump_cs_type": "float",
+    "dump_cs_offset": "0x150"
+   }
+  }
+ },
+ "GPURendererManager": {
+  "instances": 1,
+  "files": 1,
+  "fields": {
+   "FORCE_RENDER_NOW": {
+    "values": [
+     0
+    ],
+    "unique": 1,
+    "instances": 1,
+    "dump_cs_type": "bool",
+    "dump_cs_offset": "0x30"
+   },
+   "ForceNotCullNearRadius": {
+    "values": [
+     1
+    ],
+    "unique": 1,
+    "instances": 1,
+    "dump_cs_type": "bool",
+    "dump_cs_offset": "0x40"
+   }
+  }
+ },
+ "GraphicsEnhancerProfile": {
+  "instances": 1,
+  "files": 1,
+  "fields": {
+   "settings.OveralExposure": {
+    "values": [
+     0.31299999356269836
+    ],
+    "unique": 1,
+    "instances": 1,
+    "dump_cs_type": "?",
+    "dump_cs_offset": "?"
+   },
+   "settings.blackAndWhiteFilter": {
+    "values": [
+     0
+    ],
+    "unique": 1,
+    "instances": 1,
+    "dump_cs_type": "?",
+    "dump_cs_offset": "?"
+   },
+   "settings.useAutoExposureMode": {
+    "values": [
+     1
+    ],
+    "unique": 1,
+    "instances": 1,
+    "dump_cs_type": "?",
+    "dump_cs_offset": "?"
+   },
+   "settings.white": {
+    "values": [
+     1.0
+    ],
+    "unique": 1,
+    "instances": 1,
+    "dump_cs_type": "?",
+    "dump_cs_offset": "?"
+   }
+  }
+ },
+ "HealthRestorePoint": {
+  "instances": 1,
+  "files": 1,
+  "fields": {
+   "Cost": {
+    "values": [
+     250
+    ],
+    "unique": 1,
+    "instances": 1,
+    "dump_cs_type": "int",
+    "dump_cs_offset": "0x28"
+   },
+   "RestoreHealth": {
+    "values": [
+     100.0
+    ],
+    "unique": 1,
+    "instances": 1,
+    "dump_cs_type": "float",
+    "dump_cs_offset": "0x2C"
+   }
+  }
+ },
+ "HorizontalLayoutGroup": {
+  "instances": 57,
+  "files": 57,
+  "fields": {
+   "m_ChildForceExpandHeight": {
+    "values": [
+     1,
+     0
+    ],
+    "unique": 2,
+    "instances": 57,
+    "dump_cs_type": "?",
+    "dump_cs_offset": "?"
+   },
+   "m_ChildForceExpandWidth": {
+    "values": [
+     0,
+     1
+    ],
+    "unique": 2,
+    "instances": 57,
+    "dump_cs_type": "?",
+    "dump_cs_offset": "?"
+   },
+   "m_ReverseArrangement": {
+    "values": [
+     0
+    ],
+    "unique": 1,
+    "instances": 57,
+    "dump_cs_type": "?",
+    "dump_cs_offset": "?"
+   }
+  }
+ },
+ "InfantBoss": {
+  "instances": 1,
+  "files": 1,
+  "fields": {
+   "DamageFlashDuration": {
+    "values": [
+     0.15000000596046448
+    ],
+    "unique": 1,
+    "instances": 1,
+    "dump_cs_type": "float",
+    "dump_cs_offset": "0x94"
+   },
+   "DamageRadius": {
+    "values": [
+     35.0
+    ],
+    "unique": 1,
+    "instances": 1,
+    "dump_cs_type": "float",
+    "dump_cs_offset": "0x70"
+   },
+   "OverallHealth": {
+    "values": [
+     0.0
+    ],
+    "unique": 1,
+    "instances": 1,
+    "dump_cs_type": "float",
+    "dump_cs_offset": "0x88"
+   }
+  }
+ },
+ "InitialSetupManager": {
+  "instances": 1,
+  "files": 1,
+  "fields": {
+   "ForceShowOnStart": {
+    "values": [
+     0
+    ],
+    "unique": 1,
+    "instances": 1,
+    "dump_cs_type": "bool",
+    "dump_cs_offset": "0x90"
+   }
+  }
+ },
+ "LarvaBunch": {
+  "instances": 1,
+  "files": 1,
+  "fields": {
+   "ForceKinematicProxies": {
+    "values": [
+     1
+    ],
+    "unique": 1,
+    "instances": 1,
+    "dump_cs_type": "bool",
+    "dump_cs_offset": "0x7C"
+   },
+   "KilledCount": {
+    "values": [
+     0
+    ],
+    "unique": 1,
+    "instances": 1,
+    "dump_cs_type": "int",
+    "dump_cs_offset": "0x12C"
+   }
+  }
+ },
+ "MagicaCloth": {
+  "instances": 16,
+  "files": 16,
+  "fields": {
+   "serializeData.springConstraint.springPower": {
+    "values": [
+     0.03999999910593033
+    ],
+    "unique": 1,
+    "instances": 16,
+    "dump_cs_type": "?",
+    "dump_cs_offset": "?"
+   }
+  }
+ },
+ "MapMarker": {
+  "instances": 44,
+  "files": 44,
+  "fields": {
+   "BlinkerExpansion": {
+    "values": [
+     10.0,
+     125.0
+    ],
+    "unique": 2,
+    "instances": 44,
+    "dump_cs_type": "float",
+    "dump_cs_offset": "0xA0"
+   }
+  }
+ },
+ "MobileNotificationManager": {
+  "instances": 1,
+  "files": 1,
+  "fields": {
+   "RewardReminderDays": {
+    "values": [
+     3
+    ],
+    "unique": 1,
+    "instances": 1,
+    "dump_cs_type": "int",
+    "dump_cs_offset": "0x30"
+   }
+  }
+ },
+ "Nullem": {
+  "instances": 1,
+  "files": 1,
+  "fields": {
+   "footstepDamageRadius": {
+    "values": [
+     5.0
+    ],
+    "unique": 1,
+    "instances": 1,
+    "dump_cs_type": "float",
+    "dump_cs_offset": "0x70"
+   },
+   "globalAttackCooldown": {
+    "values": [
+     5.0
+    ],
+    "unique": 1,
+    "instances": 1,
+    "dump_cs_type": "float",
+    "dump_cs_offset": "0x58"
+   },
+   "groundSlamForce": {
+    "values": [
+     35.0
+    ],
+    "unique": 1,
+    "instances": 1,
+    "dump_cs_type": "float",
+    "dump_cs_offset": "0xB8"
+   },
+   "nearAttackCooldown": {
+    "values": [
+     2.0
+    ],
+    "unique": 1,
+    "instances": 1,
+    "dump_cs_type": "float",
+    "dump_cs_offset": "0xD4"
+   },
+   "nearAttackForce": {
+    "values": [
+     22.0
+    ],
+    "unique": 1,
+    "instances": 1,
+    "dump_cs_type": "float",
+    "dump_cs_offset": "0xD8"
+   },
+   "nearAttackRange": {
+    "values": [
+     3.25
+    ],
+    "unique": 1,
+    "instances": 1,
+    "dump_cs_type": "float",
+    "dump_cs_offset": "0xD0"
+   },
+   "protectedDamageMultiplier": {
+    "values": [
+     0.10000000149011612
+    ],
+    "unique": 1,
+    "instances": 1,
+    "dump_cs_type": "float",
+    "dump_cs_offset": "0x164"
+   },
+   "rockHitForce": {
+    "values": [
+     25.0
+    ],
+    "unique": 1,
+    "instances": 1,
+    "dump_cs_type": "float",
+    "dump_cs_offset": "0x118"
+   },
+   "rockHitRadius": {
+    "values": [
+     2.0
+    ],
+    "unique": 1,
+    "instances": 1,
+    "dump_cs_type": "float",
+    "dump_cs_offset": "0x114"
+   }
+  }
+ },
+ "PeakCombatTarget": {
+  "instances": 36,
+  "files": 36,
+  "fields": {
+   "Health": {
+    "values": [
+     100.0,
+     10.0,
+     20.0,
+     600.0,
+     500.0,
+     1500.0
+    ],
+    "unique": 6,
+    "instances": 36,
+    "dump_cs_type": "float",
+    "dump_cs_offset": "0x20"
+   },
+   "IncomingDamageMultiplier": {
+    "values": [
+     1.0
+    ],
+    "unique": 1,
+    "instances": 36,
+    "dump_cs_type": "float",
+    "dump_cs_offset": "0x24"
+   },
+   "InvokeOnHit_WhenDead": {
+    "values": [
+     1
+    ],
+    "unique": 1,
+    "instances": 36,
+    "dump_cs_type": "bool",
+    "dump_cs_offset": "0x2D"
+   }
+  }
+ },
+ "PeakLaserTarget": {
+  "instances": 30,
+  "files": 30,
+  "fields": {
+   "PeakCombatHitSFX": {
+    "values": [
+     1
+    ],
+    "unique": 1,
+    "instances": 30,
+    "dump_cs_type": "bool",
+    "dump_cs_offset": "0x22"
+   }
+  }
+ },
+ "PeakProjectile": {
+  "instances": 4,
+  "files": 4,
+  "fields": {
+   "EnergyConsumption[0]": {
+    "values": [
+     60.0
+    ],
+    "unique": 1,
+    "instances": 4,
+    "dump_cs_type": "float[]",
+    "dump_cs_offset": "0x70"
+   },
+   "EnergyConsumption[1]": {
+    "values": [
+     55.0
+    ],
+    "unique": 1,
+    "instances": 4,
+    "dump_cs_type": "float[]",
+    "dump_cs_offset": "0x70"
+   },
+   "EnergyConsumption[2]": {
+    "values": [
+     50.0
+    ],
+    "unique": 1,
+    "instances": 4,
+    "dump_cs_type": "float[]",
+    "dump_cs_offset": "0x70"
+   },
+   "EnergyConsumption[3]": {
+    "values": [
+     45.0
+    ],
+    "unique": 1,
+    "instances": 4,
+    "dump_cs_type": "float[]",
+    "dump_cs_offset": "0x70"
+   },
+   "EnergyConsumption[4]": {
+    "values": [
+     35.0
+    ],
+    "unique": 1,
+    "instances": 4,
+    "dump_cs_type": "float[]",
+    "dump_cs_offset": "0x70"
+   },
+   "EnergyConsumption[5]": {
+    "values": [
+     30.0
+    ],
+    "unique": 1,
+    "instances": 4,
+    "dump_cs_type": "float[]",
+    "dump_cs_offset": "0x70"
+   }
+  }
+ },
+ "PedestrianFace": {
+  "instances": 42,
+  "files": 42,
+  "fields": {
+   "CurrentExpression": {
+    "values": [
+     0,
+     3
+    ],
+    "unique": 2,
+    "instances": 42,
+    "dump_cs_type": "PedestrianFace.Expression",
+    "dump_cs_offset": "0x48"
+   },
+   "UseExpression": {
+    "values": [
+     1,
+     0
+    ],
+    "unique": 2,
+    "instances": 42,
+    "dump_cs_type": "bool",
+    "dump_cs_offset": "0x44"
+   }
+  }
+ },
+ "PostProcessLayer": {
+  "instances": 34,
+  "files": 34,
+  "fields": {
+   "debugLayer.vectorscope.exposure": {
+    "values": [
+     0.11999999731779099
+    ],
+    "unique": 1,
+    "instances": 34,
+    "dump_cs_type": "?",
+    "dump_cs_offset": "?"
+   },
+   "debugLayer.waveform.exposure": {
+    "values": [
+     0.11999999731779099
+    ],
+    "unique": 1,
+    "instances": 34,
+    "dump_cs_type": "?",
+    "dump_cs_offset": "?"
+   }
+  }
+ },
+ "PreBuildScriptableObject": {
+  "instances": 9,
+  "files": 9,
+  "fields": {
+   "sharePreBuildDataList[0].proxyMesh.vertexParentIndices[0]": {
+    "values": [
+     255,
+     116,
+     115,
+     1,
+     191
+    ],
+    "unique": 5,
+    "instances": 9,
+    "dump_cs_type": "?",
+    "dump_cs_offset": "?"
+   },
+   "sharePreBuildDataList[0].proxyMesh.vertexParentIndices[1]": {
+    "values": [
+     0,
+     255
+    ],
+    "unique": 2,
+    "instances": 9,
+    "dump_cs_type": "?",
+    "dump_cs_offset": "?"
+   },
+   "sharePreBuildDataList[0].proxyMesh.vertexParentIndices[2]": {
+    "values": [
+     0,
+     255
+    ],
+    "unique": 2,
+    "instances": 9,
+    "dump_cs_type": "?",
+    "dump_cs_offset": "?"
+   },
+   "sharePreBuildDataList[0].proxyMesh.vertexParentIndices[3]": {
+    "values": [
+     0,
+     255
+    ],
+    "unique": 2,
+    "instances": 9,
+    "dump_cs_type": "?",
+    "dump_cs_offset": "?"
+   },
+   "sharePreBuildDataList[0].proxyMesh.vertexParentIndices[4]": {
+    "values": [
+     255,
+     54,
+     56,
+     2
+    ],
+    "unique": 4,
+    "instances": 9,
+    "dump_cs_type": "?",
+    "dump_cs_offset": "?"
+   },
+   "sharePreBuildDataList[0].proxyMesh.vertexParentIndices[5]": {
+    "values": [
+     255,
+     0
+    ],
+    "unique": 2,
+    "instances": 9,
+    "dump_cs_type": "?",
+    "dump_cs_offset": "?"
+   },
+   "sharePreBuildDataList[0].proxyMesh.vertexParentIndices[6]": {
+    "values": [
+     255,
+     0
+    ],
+    "unique": 2,
+    "instances": 9,
+    "dump_cs_type": "?",
+    "dump_cs_offset": "?"
+   },
+   "sharePreBuildDataList[0].proxyMesh.vertexParentIndices[7]": {
+    "values": [
+     255,
+     0
+    ],
+    "unique": 2,
+    "instances": 9,
+    "dump_cs_type": "?",
+    "dump_cs_offset": "?"
+   }
+  }
+ },
+ "PropDestruction": {
+  "instances": 5118,
+  "files": 5118,
+  "fields": {
+   "Health": {
+    "values": [
+     1.0,
+     5.0,
+     10.0
+    ],
+    "unique": 3,
+    "instances": 5118,
+    "dump_cs_type": "float",
+    "dump_cs_offset": "0x5C"
+   },
+   "HitCooldown": {
+    "values": [
+     0.10000000149011612
+    ],
+    "unique": 1,
+    "instances": 5118,
+    "dump_cs_type": "float",
+    "dump_cs_offset": "0x68"
+   },
+   "HitDamage": {
+    "values": [
+     1.0
+    ],
+    "unique": 1,
+    "instances": 5118,
+    "dump_cs_type": "float",
+    "dump_cs_offset": "0x60"
+   },
+   "UseHitCooldown": {
+    "values": [
+     1
+    ],
+    "unique": 1,
+    "instances": 5118,
+    "dump_cs_type": "bool",
+    "dump_cs_offset": "0x64"
+   }
+  }
+ },
+ "RUSERGraphicsEnhancer": {
+  "instances": 34,
+  "files": 34,
+  "fields": {
+   "internalAdaptiveExposureWeight": {
+    "values": [
+     1.0,
+     0.0
+    ],
+    "unique": 2,
+    "instances": 34,
+    "dump_cs_type": "float",
+    "dump_cs_offset": "0x40"
+   },
+   "internalBlackAndWhite": {
+    "values": [
+     0
+    ],
+    "unique": 1,
+    "instances": 34,
+    "dump_cs_type": "bool",
+    "dump_cs_offset": "0x3C"
+   }
+  }
+ },
+ "RailWheeler": {
+  "instances": 1,
+  "files": 1,
+  "fields": {
+   "EngineExplodeSpeed": {
+    "values": [
+     15.0
+    ],
+    "unique": 1,
+    "instances": 1,
+    "dump_cs_type": "?",
+    "dump_cs_offset": "?"
+   },
+   "Health": {
+    "values": [
+     100.0
+    ],
+    "unique": 1,
+    "instances": 1,
+    "dump_cs_type": "?",
+    "dump_cs_offset": "?"
+   }
+  }
+ },
+ "SequenceInstance": {
+  "instances": 33,
+  "files": 33,
+  "fields": {
+   "AdaptiveExposureFadeTime": {
+    "values": [
+     2.0
+    ],
+    "unique": 1,
+    "instances": 33,
+    "dump_cs_type": "float",
+    "dump_cs_offset": "0xAC"
+   },
+   "DisableAdaptiveExposure": {
+    "values": [
+     0,
+     1
+    ],
+    "unique": 2,
+    "instances": 33,
+    "dump_cs_type": "bool",
+    "dump_cs_offset": "0xA9"
+   }
+  }
+ },
+ "SingleBuilding": {
+  "instances": 927,
+  "files": 927,
+  "fields": {
+   "Health": {
+    "values": [
+     75,
+     100,
+     50,
+     125
+    ],
+    "unique": 4,
+    "instances": 927,
+    "dump_cs_type": "int",
+    "dump_cs_offset": "0x78"
+   }
+  }
+ },
+ "SkillData": {
+  "instances": 18,
+  "files": 18,
+  "fields": {
+   "Levels[0].Cost": {
+    "values": [
+     900,
+     600,
+     1300,
+     1700,
+     1200,
+     1400,
+     2200,
+     2800,
+     2600,
+     2000,
+     3400,
+     0
+    ],
+    "unique": 12,
+    "instances": 18,
+    "dump_cs_type": "?",
+    "dump_cs_offset": "?"
+   },
+   "Levels[1].Cost": {
+    "values": [
+     1200,
+     2000,
+     1700,
+     2600,
+     1400,
+     1300,
+     1500
+    ],
+    "unique": 7,
+    "instances": 8,
+    "dump_cs_type": "?",
+    "dump_cs_offset": "?"
+   },
+   "Levels[2].Cost": {
+    "values": [
+     2200,
+     3200,
+     2900,
+     4200,
+     2100,
+     1900,
+     1800
+    ],
+    "unique": 7,
+    "instances": 8,
+    "dump_cs_type": "?",
+    "dump_cs_offset": "?"
+   },
+   "Levels[3].Cost": {
+    "values": [
+     4800,
+     4600,
+     3600,
+     6200,
+     3000,
+     2800,
+     3200,
+     2600
+    ],
+    "unique": 8,
+    "instances": 8,
+    "dump_cs_type": "?",
+    "dump_cs_offset": "?"
+   },
+   "Levels[4].Cost": {
+    "values": [
+     7000,
+     6900,
+     5400,
+     8600,
+     4200,
+     3900,
+     4500,
+     3600
+    ],
+    "unique": 8,
+    "instances": 8,
+    "dump_cs_type": "?",
+    "dump_cs_offset": "?"
+   },
+   "Levels[5].Cost": {
+    "values": [
+     5700,
+     5300,
+     6100,
+     4900
+    ],
+    "unique": 4,
+    "instances": 4,
+    "dump_cs_type": "?",
+    "dump_cs_offset": "?"
+   }
+  }
+ },
+ "StandaloneInputModule": {
+  "instances": 3,
+  "files": 3,
+  "fields": {
+   "m_ForceModuleActive": {
+    "values": [
+     0
+    ],
+    "unique": 1,
+    "instances": 3,
+    "dump_cs_type": "bool",
+    "dump_cs_offset": "0xC0"
+   }
+  }
+ },
+ "SuperMutant": {
+  "instances": 1,
+  "files": 1,
+  "fields": {
+   "AttackRange": {
+    "values": [
+     50.0
+    ],
+    "unique": 1,
+    "instances": 1,
+    "dump_cs_type": "float",
+    "dump_cs_offset": "0x118"
+   }
+  }
+ },
+ "USERSkyStaticPreset": {
+  "instances": 19,
+  "files": 19,
+  "fields": {
+   "CloudCoverageMultiplier": {
+    "values": [
+     1.0
+    ],
+    "unique": 1,
+    "instances": 19,
+    "dump_cs_type": "float",
+    "dump_cs_offset": "0x1C"
+   }
+  }
+ },
+ "VerticalLayoutGroup": {
+  "instances": 54,
+  "files": 54,
+  "fields": {
+   "m_ChildForceExpandHeight": {
+    "values": [
+     0,
+     1
+    ],
+    "unique": 2,
+    "instances": 54,
+    "dump_cs_type": "?",
+    "dump_cs_offset": "?"
+   },
+   "m_ChildForceExpandWidth": {
+    "values": [
+     1,
+     0
+    ],
+    "unique": 2,
+    "instances": 54,
+    "dump_cs_type": "?",
+    "dump_cs_offset": "?"
+   },
+   "m_ReverseArrangement": {
+    "values": [
+     0
+    ],
+    "unique": 1,
+    "instances": 54,
+    "dump_cs_type": "?",
+    "dump_cs_offset": "?"
+   }
+  }
+ },
+ "WaterWheeler": {
+  "instances": 3,
+  "files": 3,
+  "fields": {
+   "EngineExplodeSpeed": {
+    "values": [
+     1.0
+    ],
+    "unique": 1,
+    "instances": 3,
+    "dump_cs_type": "?",
+    "dump_cs_offset": "?"
+   },
+   "Health": {
+    "values": [
+     100.0
+    ],
+    "unique": 1,
+    "instances": 3,
+    "dump_cs_type": "?",
+    "dump_cs_offset": "?"
+   }
+  }
+ }
+}
