@@ -1,0 +1,4832 @@
+[
+ {
+  "file": "aleksei",
+  "name": "alert",
+  "start_ms": 0,
+  "end_ms": 1400,
+  "dur_ms": 1400,
+  "start_f": 0,
+  "end_f": 42,
+  "dur_f": 42
+ },
+ {
+  "file": "aleksei",
+  "name": "astounded",
+  "start_ms": 105533,
+  "end_ms": 108867,
+  "dur_ms": 3334,
+  "start_f": 3166,
+  "end_f": 3266,
+  "dur_f": 100
+ },
+ {
+  "file": "aleksei",
+  "name": "combat_attack01",
+  "start_ms": 1567,
+  "end_ms": 3600,
+  "dur_ms": 2033,
+  "start_f": 47,
+  "end_f": 108,
+  "dur_f": 61
+ },
+ {
+  "file": "aleksei",
+  "name": "combat_attack02",
+  "start_ms": 3767,
+  "end_ms": 5700,
+  "dur_ms": 1933,
+  "start_f": 113,
+  "end_f": 171,
+  "dur_f": 58
+ },
+ {
+  "file": "aleksei",
+  "name": "combat_finishmove01_a1",
+  "start_ms": 5867,
+  "end_ms": 8233,
+  "dur_ms": 2366,
+  "start_f": 176,
+  "end_f": 247,
+  "dur_f": 71
+ },
+ {
+  "file": "aleksei",
+  "name": "combat_finishmove01_a2",
+  "start_ms": 8400,
+  "end_ms": 12067,
+  "dur_ms": 3667,
+  "start_f": 252,
+  "end_f": 362,
+  "dur_f": 110
+ },
+ {
+  "file": "aleksei",
+  "name": "combat_hurt_bind01_loop",
+  "start_ms": 128533,
+  "end_ms": 129933,
+  "dur_ms": 1400,
+  "start_f": 3856,
+  "end_f": 3898,
+  "dur_f": 42
+ },
+ {
+  "file": "aleksei",
+  "name": "combat_hurt_bind01_off",
+  "start_ms": 130100,
+  "end_ms": 132067,
+  "dur_ms": 1967,
+  "start_f": 3903,
+  "end_f": 3962,
+  "dur_f": 59
+ },
+ {
+  "file": "aleksei",
+  "name": "combat_hurt_bind02_loop",
+  "start_ms": 132233,
+  "end_ms": 133233,
+  "dur_ms": 1000,
+  "start_f": 3967,
+  "end_f": 3997,
+  "dur_f": 30
+ },
+ {
+  "file": "aleksei",
+  "name": "combat_hurt_bind02_off",
+  "start_ms": 133400,
+  "end_ms": 134867,
+  "dur_ms": 1467,
+  "start_f": 4002,
+  "end_f": 4046,
+  "dur_f": 44
+ },
+ {
+  "file": "aleksei",
+  "name": "combat_hurt_bind03_loop",
+  "start_ms": 135033,
+  "end_ms": 137033,
+  "dur_ms": 2000,
+  "start_f": 4051,
+  "end_f": 4111,
+  "dur_f": 60
+ },
+ {
+  "file": "aleksei",
+  "name": "combat_hurt_bind03_off",
+  "start_ms": 137200,
+  "end_ms": 138800,
+  "dur_ms": 1600,
+  "start_f": 4116,
+  "end_f": 4164,
+  "dur_f": 48
+ },
+ {
+  "file": "aleksei",
+  "name": "combat_hurt_bind_loop",
+  "start_ms": 12233,
+  "end_ms": 14800,
+  "dur_ms": 2567,
+  "start_f": 367,
+  "end_f": 444,
+  "dur_f": 77
+ },
+ {
+  "file": "aleksei",
+  "name": "combat_hurt_bind_off",
+  "start_ms": 14967,
+  "end_ms": 15900,
+  "dur_ms": 933,
+  "start_f": 449,
+  "end_f": 477,
+  "dur_f": 28
+ },
+ {
+  "file": "aleksei",
+  "name": "combat_hurt_break",
+  "start_ms": 16067,
+  "end_ms": 17333,
+  "dur_ms": 1266,
+  "start_f": 482,
+  "end_f": 520,
+  "dur_f": 38
+ },
+ {
+  "file": "aleksei",
+  "name": "combat_hurt_counter_back",
+  "start_ms": 17500,
+  "end_ms": 18233,
+  "dur_ms": 733,
+  "start_f": 525,
+  "end_f": 547,
+  "dur_f": 22
+ },
+ {
+  "file": "aleksei",
+  "name": "combat_hurt_counter_front",
+  "start_ms": 18400,
+  "end_ms": 19333,
+  "dur_ms": 933,
+  "start_f": 552,
+  "end_f": 580,
+  "dur_f": 28
+ },
+ {
+  "file": "aleksei",
+  "name": "combat_hurt_crawldown",
+  "start_ms": 19500,
+  "end_ms": 21500,
+  "dur_ms": 2000,
+  "start_f": 585,
+  "end_f": 645,
+  "dur_f": 60
+ },
+ {
+  "file": "aleksei",
+  "name": "combat_hurt_crawldown_loop",
+  "start_ms": 21667,
+  "end_ms": 21700,
+  "dur_ms": 33,
+  "start_f": 650,
+  "end_f": 651,
+  "dur_f": 1
+ },
+ {
+  "file": "aleksei",
+  "name": "combat_hurt_crawldown_up",
+  "start_ms": 21867,
+  "end_ms": 23067,
+  "dur_ms": 1200,
+  "start_f": 656,
+  "end_f": 692,
+  "dur_f": 36
+ },
+ {
+  "file": "aleksei",
+  "name": "combat_hurt_guard",
+  "start_ms": 23233,
+  "end_ms": 23667,
+  "dur_ms": 434,
+  "start_f": 697,
+  "end_f": 710,
+  "dur_f": 13
+ },
+ {
+  "file": "aleksei",
+  "name": "combat_hurt_guardbreak",
+  "start_ms": 23833,
+  "end_ms": 25100,
+  "dur_ms": 1267,
+  "start_f": 715,
+  "end_f": 753,
+  "dur_f": 38
+ },
+ {
+  "file": "aleksei",
+  "name": "combat_hurt_leanback",
+  "start_ms": 25267,
+  "end_ms": 26433,
+  "dur_ms": 1166,
+  "start_f": 758,
+  "end_f": 793,
+  "dur_f": 35
+ },
+ {
+  "file": "aleksei",
+  "name": "combat_hurt_liedown",
+  "start_ms": 26600,
+  "end_ms": 27633,
+  "dur_ms": 1033,
+  "start_f": 798,
+  "end_f": 829,
+  "dur_f": 31
+ },
+ {
+  "file": "aleksei",
+  "name": "combat_hurt_liedown_loop",
+  "start_ms": 27800,
+  "end_ms": 27833,
+  "dur_ms": 33,
+  "start_f": 834,
+  "end_f": 835,
+  "dur_f": 1
+ },
+ {
+  "file": "aleksei",
+  "name": "combat_hurt_liedown_up",
+  "start_ms": 28000,
+  "end_ms": 29267,
+  "dur_ms": 1267,
+  "start_f": 840,
+  "end_f": 878,
+  "dur_f": 38
+ },
+ {
+  "file": "aleksei",
+  "name": "combat_hurt_new_01",
+  "start_ms": 29433,
+  "end_ms": 30167,
+  "dur_ms": 734,
+  "start_f": 883,
+  "end_f": 905,
+  "dur_f": 22
+ },
+ {
+  "file": "aleksei",
+  "name": "combat_hurt_new_02",
+  "start_ms": 30333,
+  "end_ms": 31067,
+  "dur_ms": 734,
+  "start_f": 910,
+  "end_f": 932,
+  "dur_f": 22
+ },
+ {
+  "file": "aleksei",
+  "name": "combat_hurt_new_03",
+  "start_ms": 31233,
+  "end_ms": 32000,
+  "dur_ms": 767,
+  "start_f": 937,
+  "end_f": 960,
+  "dur_f": 23
+ },
+ {
+  "file": "aleksei",
+  "name": "combat_hurt_new_04",
+  "start_ms": 32167,
+  "end_ms": 34533,
+  "dur_ms": 2366,
+  "start_f": 965,
+  "end_f": 1036,
+  "dur_f": 71
+ },
+ {
+  "file": "aleksei",
+  "name": "combat_hurt_new_05",
+  "start_ms": 34700,
+  "end_ms": 35500,
+  "dur_ms": 800,
+  "start_f": 1041,
+  "end_f": 1065,
+  "dur_f": 24
+ },
+ {
+  "file": "aleksei",
+  "name": "combat_hurt_new_06",
+  "start_ms": 35667,
+  "end_ms": 36400,
+  "dur_ms": 733,
+  "start_f": 1070,
+  "end_f": 1092,
+  "dur_f": 22
+ },
+ {
+  "file": "aleksei",
+  "name": "combat_hurt_new_07",
+  "start_ms": 36567,
+  "end_ms": 38233,
+  "dur_ms": 1666,
+  "start_f": 1097,
+  "end_f": 1147,
+  "dur_f": 50
+ },
+ {
+  "file": "aleksei",
+  "name": "combat_hurt_new_d6",
+  "start_ms": 99500,
+  "end_ms": 102000,
+  "dur_ms": 2500,
+  "start_f": 2985,
+  "end_f": 3060,
+  "dur_f": 75
+ },
+ {
+  "file": "aleksei",
+  "name": "combat_hurt_new_d7",
+  "start_ms": 98300,
+  "end_ms": 99333,
+  "dur_ms": 1033,
+  "start_f": 2949,
+  "end_f": 2980,
+  "dur_f": 31
+ },
+ {
+  "file": "aleksei",
+  "name": "combat_hurt_new_down",
+  "start_ms": 74433,
+  "end_ms": 75200,
+  "dur_ms": 767,
+  "start_f": 2233,
+  "end_f": 2256,
+  "dur_f": 23
+ },
+ {
+  "file": "aleksei",
+  "name": "combat_hurt_new_e5",
+  "start_ms": 89967,
+  "end_ms": 91933,
+  "dur_ms": 1966,
+  "start_f": 2699,
+  "end_f": 2758,
+  "dur_f": 59
+ },
+ {
+  "file": "aleksei",
+  "name": "combat_hurt_new_e6",
+  "start_ms": 96567,
+  "end_ms": 98133,
+  "dur_ms": 1566,
+  "start_f": 2897,
+  "end_f": 2944,
+  "dur_f": 47
+ },
+ {
+  "file": "aleksei",
+  "name": "combat_hurt_new_e7",
+  "start_ms": 94100,
+  "end_ms": 96400,
+  "dur_ms": 2300,
+  "start_f": 2823,
+  "end_f": 2892,
+  "dur_f": 69
+ },
+ {
+  "file": "aleksei",
+  "name": "combat_hurt_new_f6",
+  "start_ms": 92100,
+  "end_ms": 93933,
+  "dur_ms": 1833,
+  "start_f": 2763,
+  "end_f": 2818,
+  "dur_f": 55
+ },
+ {
+  "file": "aleksei",
+  "name": "combat_hurt_new_f7",
+  "start_ms": 82167,
+  "end_ms": 83333,
+  "dur_ms": 1166,
+  "start_f": 2465,
+  "end_f": 2500,
+  "dur_f": 35
+ },
+ {
+  "file": "aleksei",
+  "name": "combat_hurt_new_g7_1",
+  "start_ms": 83500,
+  "end_ms": 85633,
+  "dur_ms": 2133,
+  "start_f": 2505,
+  "end_f": 2569,
+  "dur_f": 64
+ },
+ {
+  "file": "aleksei",
+  "name": "combat_hurt_new_g7_2",
+  "start_ms": 87967,
+  "end_ms": 89800,
+  "dur_ms": 1833,
+  "start_f": 2639,
+  "end_f": 2694,
+  "dur_f": 55
+ },
+ {
+  "file": "aleksei",
+  "name": "combat_hurt_new_g7_3",
+  "start_ms": 85800,
+  "end_ms": 87800,
+  "dur_ms": 2000,
+  "start_f": 2574,
+  "end_f": 2634,
+  "dur_f": 60
+ },
+ {
+  "file": "aleksei",
+  "name": "combat_hurt_new_g7_a",
+  "start_ms": 79000,
+  "end_ms": 82000,
+  "dur_ms": 3000,
+  "start_f": 2370,
+  "end_f": 2460,
+  "dur_f": 90
+ },
+ {
+  "file": "aleksei",
+  "name": "combat_hurt_new_g7_b",
+  "start_ms": 103367,
+  "end_ms": 105367,
+  "dur_ms": 2000,
+  "start_f": 3101,
+  "end_f": 3161,
+  "dur_f": 60
+ },
+ {
+  "file": "aleksei",
+  "name": "combat_hurt_new_left",
+  "start_ms": 75367,
+  "end_ms": 76100,
+  "dur_ms": 733,
+  "start_f": 2261,
+  "end_f": 2283,
+  "dur_f": 22
+ },
+ {
+  "file": "aleksei",
+  "name": "combat_hurt_new_n",
+  "start_ms": 68900,
+  "end_ms": 71633,
+  "dur_ms": 2733,
+  "start_f": 2067,
+  "end_f": 2149,
+  "dur_f": 82
+ },
+ {
+  "file": "aleksei",
+  "name": "combat_hurt_new_right",
+  "start_ms": 76267,
+  "end_ms": 77000,
+  "dur_ms": 733,
+  "start_f": 2288,
+  "end_f": 2310,
+  "dur_f": 22
+ },
+ {
+  "file": "aleksei",
+  "name": "combat_hurt_new_roll",
+  "start_ms": 102167,
+  "end_ms": 103200,
+  "dur_ms": 1033,
+  "start_f": 3065,
+  "end_f": 3096,
+  "dur_f": 31
+ },
+ {
+  "file": "aleksei",
+  "name": "combat_hurt_new_twice",
+  "start_ms": 71800,
+  "end_ms": 73000,
+  "dur_ms": 1200,
+  "start_f": 2154,
+  "end_f": 2190,
+  "dur_f": 36
+ },
+ {
+  "file": "aleksei",
+  "name": "combat_hurt_new_up",
+  "start_ms": 73167,
+  "end_ms": 74267,
+  "dur_ms": 1100,
+  "start_f": 2195,
+  "end_f": 2228,
+  "dur_f": 33
+ },
+ {
+  "file": "aleksei",
+  "name": "combat_idle_loop",
+  "start_ms": 38400,
+  "end_ms": 39400,
+  "dur_ms": 1000,
+  "start_f": 1152,
+  "end_f": 1182,
+  "dur_f": 30
+ },
+ {
+  "file": "aleksei",
+  "name": "combat_provoke_01",
+  "start_ms": 39567,
+  "end_ms": 42900,
+  "dur_ms": 3333,
+  "start_f": 1187,
+  "end_f": 1287,
+  "dur_f": 100
+ },
+ {
+  "file": "aleksei",
+  "name": "combat_run_loop",
+  "start_ms": 68000,
+  "end_ms": 68733,
+  "dur_ms": 733,
+  "start_f": 2040,
+  "end_f": 2062,
+  "dur_f": 22
+ },
+ {
+  "file": "aleksei",
+  "name": "combat_walk_backward_loop",
+  "start_ms": 43833,
+  "end_ms": 44900,
+  "dur_ms": 1067,
+  "start_f": 1315,
+  "end_f": 1347,
+  "dur_f": 32
+ },
+ {
+  "file": "aleksei",
+  "name": "combat_walk_forward_loop",
+  "start_ms": 45067,
+  "end_ms": 46133,
+  "dur_ms": 1066,
+  "start_f": 1352,
+  "end_f": 1384,
+  "dur_f": 32
+ },
+ {
+  "file": "aleksei",
+  "name": "combat_walk_left_backward_loop",
+  "start_ms": 46300,
+  "end_ms": 47367,
+  "dur_ms": 1067,
+  "start_f": 1389,
+  "end_f": 1421,
+  "dur_f": 32
+ },
+ {
+  "file": "aleksei",
+  "name": "combat_walk_left_forward_loop",
+  "start_ms": 47533,
+  "end_ms": 48600,
+  "dur_ms": 1067,
+  "start_f": 1426,
+  "end_f": 1458,
+  "dur_f": 32
+ },
+ {
+  "file": "aleksei",
+  "name": "combat_walk_left_loop",
+  "start_ms": 48767,
+  "end_ms": 49533,
+  "dur_ms": 766,
+  "start_f": 1463,
+  "end_f": 1486,
+  "dur_f": 23
+ },
+ {
+  "file": "aleksei",
+  "name": "combat_walk_right_backward_loop",
+  "start_ms": 49700,
+  "end_ms": 50767,
+  "dur_ms": 1067,
+  "start_f": 1491,
+  "end_f": 1523,
+  "dur_f": 32
+ },
+ {
+  "file": "aleksei",
+  "name": "combat_walk_right_forward_loop",
+  "start_ms": 50933,
+  "end_ms": 52000,
+  "dur_ms": 1067,
+  "start_f": 1528,
+  "end_f": 1560,
+  "dur_f": 32
+ },
+ {
+  "file": "aleksei",
+  "name": "combat_walk_right_loop",
+  "start_ms": 52167,
+  "end_ms": 52933,
+  "dur_ms": 766,
+  "start_f": 1565,
+  "end_f": 1588,
+  "dur_f": 23
+ },
+ {
+  "file": "aleksei",
+  "name": "fall_loop",
+  "start_ms": 109033,
+  "end_ms": 109567,
+  "dur_ms": 534,
+  "start_f": 3271,
+  "end_f": 3287,
+  "dur_f": 16
+ },
+ {
+  "file": "aleksei",
+  "name": "grasp_whirlybird_relinquish_bag",
+  "start_ms": 109733,
+  "end_ms": 111067,
+  "dur_ms": 1334,
+  "start_f": 3292,
+  "end_f": 3332,
+  "dur_f": 40
+ },
+ {
+  "file": "aleksei",
+  "name": "idle_loop",
+  "start_ms": 53100,
+  "end_ms": 55100,
+  "dur_ms": 2000,
+  "start_f": 1593,
+  "end_f": 1653,
+  "dur_f": 60
+ },
+ {
+  "file": "aleksei",
+  "name": "idle_tote_bag",
+  "start_ms": 111233,
+  "end_ms": 112567,
+  "dur_ms": 1334,
+  "start_f": 3337,
+  "end_f": 3377,
+  "dur_f": 40
+ },
+ {
+  "file": "aleksei",
+  "name": "jump",
+  "start_ms": 112733,
+  "end_ms": 113533,
+  "dur_ms": 800,
+  "start_f": 3382,
+  "end_f": 3406,
+  "dur_f": 24
+ },
+ {
+  "file": "aleksei",
+  "name": "jump_tote_bag",
+  "start_ms": 113700,
+  "end_ms": 114500,
+  "dur_ms": 800,
+  "start_f": 3411,
+  "end_f": 3435,
+  "dur_f": 24
+ },
+ {
+  "file": "aleksei",
+  "name": "keep_watch_loop",
+  "start_ms": 55267,
+  "end_ms": 60600,
+  "dur_ms": 5333,
+  "start_f": 1658,
+  "end_f": 1818,
+  "dur_f": 160
+ },
+ {
+  "file": "aleksei",
+  "name": "quest_intimidate_01",
+  "start_ms": 60767,
+  "end_ms": 63400,
+  "dur_ms": 2633,
+  "start_f": 1823,
+  "end_f": 1902,
+  "dur_f": 79
+ },
+ {
+  "file": "aleksei",
+  "name": "quest_intimidate_idle",
+  "start_ms": 63567,
+  "end_ms": 65567,
+  "dur_ms": 2000,
+  "start_f": 1907,
+  "end_f": 1967,
+  "dur_f": 60
+ },
+ {
+  "file": "aleksei",
+  "name": "run_loop",
+  "start_ms": 65733,
+  "end_ms": 66533,
+  "dur_ms": 800,
+  "start_f": 1972,
+  "end_f": 1996,
+  "dur_f": 24
+ },
+ {
+  "file": "aleksei",
+  "name": "run_tote_bag",
+  "start_ms": 120167,
+  "end_ms": 121233,
+  "dur_ms": 1066,
+  "start_f": 3605,
+  "end_f": 3637,
+  "dur_f": 32
+ },
+ {
+  "file": "aleksei",
+  "name": "touchdown",
+  "start_ms": 121400,
+  "end_ms": 122733,
+  "dur_ms": 1333,
+  "start_f": 3642,
+  "end_f": 3682,
+  "dur_f": 40
+ },
+ {
+  "file": "aleksei",
+  "name": "turn_back",
+  "start_ms": 122900,
+  "end_ms": 123967,
+  "dur_ms": 1067,
+  "start_f": 3687,
+  "end_f": 3719,
+  "dur_f": 32
+ },
+ {
+  "file": "aleksei",
+  "name": "walk_loop",
+  "start_ms": 66700,
+  "end_ms": 67833,
+  "dur_ms": 1133,
+  "start_f": 2001,
+  "end_f": 2035,
+  "dur_f": 34
+ },
+ {
+  "file": "aleksei",
+  "name": "with_idle_loop",
+  "start_ms": 124133,
+  "end_ms": 127133,
+  "dur_ms": 3000,
+  "start_f": 3724,
+  "end_f": 3814,
+  "dur_f": 90
+ },
+ {
+  "file": "aleksei",
+  "name": "with_shake_loop",
+  "start_ms": 127300,
+  "end_ms": 128367,
+  "dur_ms": 1067,
+  "start_f": 3819,
+  "end_f": 3851,
+  "dur_f": 32
+ },
+ {
+  "file": "spiderman",
+  "name": "attack_box",
+  "start_ms": 476367,
+  "end_ms": 477233,
+  "dur_ms": 866,
+  "start_f": 14291,
+  "end_f": 14317,
+  "dur_f": 26
+ },
+ {
+  "file": "spiderman",
+  "name": "bosselectro_attack_ba1",
+  "start_ms": 292933,
+  "end_ms": 295533,
+  "dur_ms": 2600,
+  "start_f": 8788,
+  "end_f": 8866,
+  "dur_f": 78
+ },
+ {
+  "file": "spiderman",
+  "name": "bosselectro_attack_ba2",
+  "start_ms": 288600,
+  "end_ms": 292767,
+  "dur_ms": 4167,
+  "start_f": 8658,
+  "end_f": 8783,
+  "dur_f": 125
+ },
+ {
+  "file": "spiderman",
+  "name": "bosselectro_attack_ba3",
+  "start_ms": 304133,
+  "end_ms": 309667,
+  "dur_ms": 5534,
+  "start_f": 9124,
+  "end_f": 9290,
+  "dur_f": 166
+ },
+ {
+  "file": "spiderman",
+  "name": "bosselectro_attack_ba3_to_idle",
+  "start_ms": 282033,
+  "end_ms": 283000,
+  "dur_ms": 967,
+  "start_f": 8461,
+  "end_f": 8490,
+  "dur_f": 29
+ },
+ {
+  "file": "spiderman",
+  "name": "bosselectro_dash_to_attack_ba1",
+  "start_ms": 303600,
+  "end_ms": 303967,
+  "dur_ms": 367,
+  "start_f": 9108,
+  "end_f": 9119,
+  "dur_f": 11
+ },
+ {
+  "file": "spiderman",
+  "name": "bosselectro_dodge_lighting_bolt",
+  "start_ms": 296067,
+  "end_ms": 296967,
+  "dur_ms": 900,
+  "start_f": 8882,
+  "end_f": 8909,
+  "dur_f": 27
+ },
+ {
+  "file": "spiderman",
+  "name": "bosselectro_dodge_sweep_electric",
+  "start_ms": 297133,
+  "end_ms": 299533,
+  "dur_ms": 2400,
+  "start_f": 8914,
+  "end_f": 8986,
+  "dur_f": 72
+ },
+ {
+  "file": "spiderman",
+  "name": "bosselectro_hurt_electric_shock",
+  "start_ms": 372133,
+  "end_ms": 372533,
+  "dur_ms": 400,
+  "start_f": 11164,
+  "end_f": 11176,
+  "dur_f": 12
+ },
+ {
+  "file": "spiderman",
+  "name": "bosselectro_idle",
+  "start_ms": 335367,
+  "end_ms": 336700,
+  "dur_ms": 1333,
+  "start_f": 10061,
+  "end_f": 10101,
+  "dur_f": 40
+ },
+ {
+  "file": "spiderman",
+  "name": "bosselectro_knock_back",
+  "start_ms": 423000,
+  "end_ms": 424533,
+  "dur_ms": 1533,
+  "start_f": 12690,
+  "end_f": 12736,
+  "dur_f": 46
+ },
+ {
+  "file": "spiderman",
+  "name": "bosselectro_knock_back_flying",
+  "start_ms": 302500,
+  "end_ms": 302933,
+  "dur_ms": 433,
+  "start_f": 9075,
+  "end_f": 9088,
+  "dur_f": 13
+ },
+ {
+  "file": "spiderman",
+  "name": "bosselectro_knock_back_flying_loop",
+  "start_ms": 303100,
+  "end_ms": 303433,
+  "dur_ms": 333,
+  "start_f": 9093,
+  "end_f": 9103,
+  "dur_f": 10
+ },
+ {
+  "file": "spiderman",
+  "name": "bosselectro_knock_back_flying_loop_to_on_ground",
+  "start_ms": 280567,
+  "end_ms": 281867,
+  "dur_ms": 1300,
+  "start_f": 8417,
+  "end_f": 8456,
+  "dur_f": 39
+ },
+ {
+  "file": "spiderman",
+  "name": "bosselectro_p2_attack_defense",
+  "start_ms": 385333,
+  "end_ms": 386433,
+  "dur_ms": 1100,
+  "start_f": 11560,
+  "end_f": 11593,
+  "dur_f": 33
+ },
+ {
+  "file": "spiderman",
+  "name": "bosselectro_p2_attack_dodge_a1",
+  "start_ms": 384433,
+  "end_ms": 385167,
+  "dur_ms": 734,
+  "start_f": 11533,
+  "end_f": 11555,
+  "dur_f": 22
+ },
+ {
+  "file": "spiderman",
+  "name": "bosselectro_p2_attack_dodge_a1_to_idle",
+  "start_ms": 409467,
+  "end_ms": 410300,
+  "dur_ms": 833,
+  "start_f": 12284,
+  "end_f": 12309,
+  "dur_f": 25
+ },
+ {
+  "file": "spiderman",
+  "name": "bosselectro_p2_attack_dodge_a2",
+  "start_ms": 382200,
+  "end_ms": 383633,
+  "dur_ms": 1433,
+  "start_f": 11466,
+  "end_f": 11509,
+  "dur_f": 43
+ },
+ {
+  "file": "spiderman",
+  "name": "bosselectro_p2_attack_idle",
+  "start_ms": 387933,
+  "end_ms": 389267,
+  "dur_ms": 1334,
+  "start_f": 11638,
+  "end_f": 11678,
+  "dur_f": 40
+ },
+ {
+  "file": "spiderman",
+  "name": "bosselectro_p2_attack_lefthand",
+  "start_ms": 387267,
+  "end_ms": 387767,
+  "dur_ms": 500,
+  "start_f": 11618,
+  "end_f": 11633,
+  "dur_f": 15
+ },
+ {
+  "file": "spiderman",
+  "name": "bosselectro_p2_attack_righthand",
+  "start_ms": 386600,
+  "end_ms": 387100,
+  "dur_ms": 500,
+  "start_f": 11598,
+  "end_f": 11613,
+  "dur_f": 15
+ },
+ {
+  "file": "spiderman",
+  "name": "bosselectro_p2_attack_start",
+  "start_ms": 389433,
+  "end_ms": 392000,
+  "dur_ms": 2567,
+  "start_f": 11683,
+  "end_f": 11760,
+  "dur_f": 77
+ },
+ {
+  "file": "spiderman",
+  "name": "bosselectro_p2_fast_attack",
+  "start_ms": 404967,
+  "end_ms": 409300,
+  "dur_ms": 4333,
+  "start_f": 12149,
+  "end_f": 12279,
+  "dur_f": 130
+ },
+ {
+  "file": "spiderman",
+  "name": "bosselectro_p2_fast_attack01",
+  "start_ms": 404967,
+  "end_ms": 405733,
+  "dur_ms": 766,
+  "start_f": 12149,
+  "end_f": 12172,
+  "dur_f": 23
+ },
+ {
+  "file": "spiderman",
+  "name": "bosselectro_p2_fast_attack02",
+  "start_ms": 405733,
+  "end_ms": 406100,
+  "dur_ms": 367,
+  "start_f": 12172,
+  "end_f": 12183,
+  "dur_f": 11
+ },
+ {
+  "file": "spiderman",
+  "name": "bosselectro_p2_fast_attack03",
+  "start_ms": 406100,
+  "end_ms": 406467,
+  "dur_ms": 367,
+  "start_f": 12183,
+  "end_f": 12194,
+  "dur_f": 11
+ },
+ {
+  "file": "spiderman",
+  "name": "bosselectro_p2_fast_attack04",
+  "start_ms": 406467,
+  "end_ms": 406767,
+  "dur_ms": 300,
+  "start_f": 12194,
+  "end_f": 12203,
+  "dur_f": 9
+ },
+ {
+  "file": "spiderman",
+  "name": "bosselectro_p2_fast_attack05",
+  "start_ms": 406767,
+  "end_ms": 407167,
+  "dur_ms": 400,
+  "start_f": 12203,
+  "end_f": 12215,
+  "dur_f": 12
+ },
+ {
+  "file": "spiderman",
+  "name": "bosselectro_p2_fast_attack06",
+  "start_ms": 407167,
+  "end_ms": 407600,
+  "dur_ms": 433,
+  "start_f": 12215,
+  "end_f": 12228,
+  "dur_f": 13
+ },
+ {
+  "file": "spiderman",
+  "name": "bosselectro_p2_fast_attack07",
+  "start_ms": 407600,
+  "end_ms": 407900,
+  "dur_ms": 300,
+  "start_f": 12228,
+  "end_f": 12237,
+  "dur_f": 9
+ },
+ {
+  "file": "spiderman",
+  "name": "bosselectro_p2_fast_attack08",
+  "start_ms": 407900,
+  "end_ms": 408233,
+  "dur_ms": 333,
+  "start_f": 12237,
+  "end_f": 12247,
+  "dur_f": 10
+ },
+ {
+  "file": "spiderman",
+  "name": "bosselectro_p2_fast_attack09",
+  "start_ms": 408233,
+  "end_ms": 408600,
+  "dur_ms": 367,
+  "start_f": 12247,
+  "end_f": 12258,
+  "dur_f": 11
+ },
+ {
+  "file": "spiderman",
+  "name": "bosselectro_p2_fast_attack10",
+  "start_ms": 408600,
+  "end_ms": 409300,
+  "dur_ms": 700,
+  "start_f": 12258,
+  "end_f": 12279,
+  "dur_f": 21
+ },
+ {
+  "file": "spiderman",
+  "name": "bosselectro_p2_final",
+  "start_ms": 398933,
+  "end_ms": 400267,
+  "dur_ms": 1334,
+  "start_f": 11968,
+  "end_f": 12008,
+  "dur_f": 40
+ },
+ {
+  "file": "spiderman",
+  "name": "bosselectro_p2_final_b",
+  "start_ms": 400267,
+  "end_ms": 404800,
+  "dur_ms": 4533,
+  "start_f": 12008,
+  "end_f": 12144,
+  "dur_f": 136
+ },
+ {
+  "file": "spiderman",
+  "name": "bosselectro_run_left",
+  "start_ms": 315467,
+  "end_ms": 316200,
+  "dur_ms": 733,
+  "start_f": 9464,
+  "end_f": 9486,
+  "dur_f": 22
+ },
+ {
+  "file": "spiderman",
+  "name": "bosselectro_run_left_to_idle",
+  "start_ms": 356700,
+  "end_ms": 357033,
+  "dur_ms": 333,
+  "start_f": 10701,
+  "end_f": 10711,
+  "dur_f": 10
+ },
+ {
+  "file": "spiderman",
+  "name": "bosselectro_run_right",
+  "start_ms": 316367,
+  "end_ms": 317100,
+  "dur_ms": 733,
+  "start_f": 9491,
+  "end_f": 9513,
+  "dur_f": 22
+ },
+ {
+  "file": "spiderman",
+  "name": "bosselectro_run_right_to_idle",
+  "start_ms": 356200,
+  "end_ms": 356533,
+  "dur_ms": 333,
+  "start_f": 10686,
+  "end_f": 10696,
+  "dur_f": 10
+ },
+ {
+  "file": "spiderman",
+  "name": "bosselectro_run_shoot_left_loop",
+  "start_ms": 301600,
+  "end_ms": 302333,
+  "dur_ms": 733,
+  "start_f": 9048,
+  "end_f": 9070,
+  "dur_f": 22
+ },
+ {
+  "file": "spiderman",
+  "name": "bosselectro_run_shoot_left_to_idle",
+  "start_ms": 300200,
+  "end_ms": 300533,
+  "dur_ms": 333,
+  "start_f": 9006,
+  "end_f": 9016,
+  "dur_f": 10
+ },
+ {
+  "file": "spiderman",
+  "name": "bosselectro_run_shoot_right_loop",
+  "start_ms": 300700,
+  "end_ms": 301433,
+  "dur_ms": 733,
+  "start_f": 9021,
+  "end_f": 9043,
+  "dur_f": 22
+ },
+ {
+  "file": "spiderman",
+  "name": "bosselectro_run_shoot_right_to_idle",
+  "start_ms": 299700,
+  "end_ms": 300033,
+  "dur_ms": 333,
+  "start_f": 8991,
+  "end_f": 9001,
+  "dur_f": 10
+ },
+ {
+  "file": "spiderman",
+  "name": "bosselectro_shoot_ball_loop",
+  "start_ms": 334800,
+  "end_ms": 335200,
+  "dur_ms": 400,
+  "start_f": 10044,
+  "end_f": 10056,
+  "dur_f": 12
+ },
+ {
+  "file": "spiderman",
+  "name": "bosskraven_hurt_bio_fog",
+  "start_ms": 445300,
+  "end_ms": 447133,
+  "dur_ms": 1833,
+  "start_f": 13359,
+  "end_f": 13414,
+  "dur_f": 55
+ },
+ {
+  "file": "spiderman",
+  "name": "bossrhino_hang_rock",
+  "start_ms": 478100,
+  "end_ms": 479467,
+  "dur_ms": 1367,
+  "start_f": 14343,
+  "end_f": 14384,
+  "dur_f": 41
+ },
+ {
+  "file": "spiderman",
+  "name": "bossrhino_throw_rock",
+  "start_ms": 477400,
+  "end_ms": 477933,
+  "dur_ms": 533,
+  "start_f": 14322,
+  "end_f": 14338,
+  "dur_f": 16
+ },
+ {
+  "file": "spiderman",
+  "name": "bossvenom_bounded_loop",
+  "start_ms": 415467,
+  "end_ms": 417833,
+  "dur_ms": 2366,
+  "start_f": 12464,
+  "end_f": 12535,
+  "dur_f": 71
+ },
+ {
+  "file": "spiderman",
+  "name": "bossvenom_bounded_to_unbound",
+  "start_ms": 414300,
+  "end_ms": 415300,
+  "dur_ms": 1000,
+  "start_f": 12429,
+  "end_f": 12459,
+  "dur_f": 30
+ },
+ {
+  "file": "spiderman",
+  "name": "crouch_basic",
+  "start_ms": 0,
+  "end_ms": 1333,
+  "dur_ms": 1333,
+  "start_f": 0,
+  "end_f": 40,
+  "dur_f": 40
+ },
+ {
+  "file": "spiderman",
+  "name": "crouch_chopper_loop",
+  "start_ms": 527300,
+  "end_ms": 528633,
+  "dur_ms": 1333,
+  "start_f": 15819,
+  "end_f": 15859,
+  "dur_f": 40
+ },
+ {
+  "file": "spiderman",
+  "name": "crouch_idle_to_grapple_launch_left",
+  "start_ms": 1500,
+  "end_ms": 1700,
+  "dur_ms": 200,
+  "start_f": 45,
+  "end_f": 51,
+  "dur_f": 6
+ },
+ {
+  "file": "spiderman",
+  "name": "crouch_idle_to_grapple_launch_right",
+  "start_ms": 1867,
+  "end_ms": 2067,
+  "dur_ms": 200,
+  "start_f": 56,
+  "end_f": 62,
+  "dur_f": 6
+ },
+ {
+  "file": "spiderman",
+  "name": "crouch_idle_to_grapple_launch_twohands",
+  "start_ms": 2233,
+  "end_ms": 2433,
+  "dur_ms": 200,
+  "start_f": 67,
+  "end_f": 73,
+  "dur_f": 6
+ },
+ {
+  "file": "spiderman",
+  "name": "die",
+  "start_ms": 443133,
+  "end_ms": 445133,
+  "dur_ms": 2000,
+  "start_f": 13294,
+  "end_f": 13354,
+  "dur_f": 60
+ },
+ {
+  "file": "spiderman",
+  "name": "die_to_fight_idle",
+  "start_ms": 537900,
+  "end_ms": 540500,
+  "dur_ms": 2600,
+  "start_f": 16137,
+  "end_f": 16215,
+  "dur_f": 78
+ },
+ {
+  "file": "spiderman",
+  "name": "extra_web_pull",
+  "start_ms": 332667,
+  "end_ms": 333467,
+  "dur_ms": 800,
+  "start_f": 9980,
+  "end_f": 10004,
+  "dur_f": 24
+ },
+ {
+  "file": "spiderman",
+  "name": "extra_web_pull_fail",
+  "start_ms": 330900,
+  "end_ms": 331233,
+  "dur_ms": 333,
+  "start_f": 9927,
+  "end_f": 9937,
+  "dur_f": 10
+ },
+ {
+  "file": "spiderman",
+  "name": "extra_web_pull_loop",
+  "start_ms": 332167,
+  "end_ms": 332500,
+  "dur_ms": 333,
+  "start_f": 9965,
+  "end_f": 9975,
+  "dur_f": 10
+ },
+ {
+  "file": "spiderman",
+  "name": "extra_web_pull_success",
+  "start_ms": 376333,
+  "end_ms": 377533,
+  "dur_ms": 1200,
+  "start_f": 11290,
+  "end_f": 11326,
+  "dur_f": 36
+ },
+ {
+  "file": "spiderman",
+  "name": "far_attack",
+  "start_ms": 117233,
+  "end_ms": 118400,
+  "dur_ms": 1167,
+  "start_f": 3517,
+  "end_f": 3552,
+  "dur_f": 35
+ },
+ {
+  "file": "spiderman",
+  "name": "far_attack_to_idle",
+  "start_ms": 111467,
+  "end_ms": 111967,
+  "dur_ms": 500,
+  "start_f": 3344,
+  "end_f": 3359,
+  "dur_f": 15
+ },
+ {
+  "file": "spiderman",
+  "name": "float_dash",
+  "start_ms": 81367,
+  "end_ms": 82767,
+  "dur_ms": 1400,
+  "start_f": 2441,
+  "end_f": 2483,
+  "dur_f": 42
+ },
+ {
+  "file": "spiderman",
+  "name": "float_fight_counter01",
+  "start_ms": 231833,
+  "end_ms": 232833,
+  "dur_ms": 1000,
+  "start_f": 6955,
+  "end_f": 6985,
+  "dur_f": 30
+ },
+ {
+  "file": "spiderman",
+  "name": "float_fight_counter02",
+  "start_ms": 248400,
+  "end_ms": 249267,
+  "dur_ms": 867,
+  "start_f": 7452,
+  "end_f": 7478,
+  "dur_f": 26
+ },
+ {
+  "file": "spiderman",
+  "name": "float_fight_counter_back",
+  "start_ms": 200533,
+  "end_ms": 201700,
+  "dur_ms": 1167,
+  "start_f": 6016,
+  "end_f": 6051,
+  "dur_f": 35
+ },
+ {
+  "file": "spiderman",
+  "name": "float_fight_elbowing",
+  "start_ms": 90833,
+  "end_ms": 92800,
+  "dur_ms": 1967,
+  "start_f": 2725,
+  "end_f": 2784,
+  "dur_f": 59
+ },
+ {
+  "file": "spiderman",
+  "name": "float_fight_enter_kicking",
+  "start_ms": 372700,
+  "end_ms": 372967,
+  "dur_ms": 267,
+  "start_f": 11181,
+  "end_f": 11189,
+  "dur_f": 8
+ },
+ {
+  "file": "spiderman",
+  "name": "float_fight_enter_kicking_to_end",
+  "start_ms": 373133,
+  "end_ms": 374133,
+  "dur_ms": 1000,
+  "start_f": 11194,
+  "end_f": 11224,
+  "dur_f": 30
+ },
+ {
+  "file": "spiderman",
+  "name": "float_fight_enter_start",
+  "start_ms": 374300,
+  "end_ms": 374700,
+  "dur_ms": 400,
+  "start_f": 11229,
+  "end_f": 11241,
+  "dur_f": 12
+ },
+ {
+  "file": "spiderman",
+  "name": "float_fight_enter_start_to_kicking",
+  "start_ms": 374867,
+  "end_ms": 375267,
+  "dur_ms": 400,
+  "start_f": 11246,
+  "end_f": 11258,
+  "dur_f": 12
+ },
+ {
+  "file": "spiderman",
+  "name": "float_fight_fallon",
+  "start_ms": 140867,
+  "end_ms": 142067,
+  "dur_ms": 1200,
+  "start_f": 4226,
+  "end_f": 4262,
+  "dur_f": 36
+ },
+ {
+  "file": "spiderman",
+  "name": "float_fight_fallon_1",
+  "start_ms": 82933,
+  "end_ms": 85600,
+  "dur_ms": 2667,
+  "start_f": 2488,
+  "end_f": 2568,
+  "dur_f": 80
+ },
+ {
+  "file": "spiderman",
+  "name": "float_fight_fallon_2",
+  "start_ms": 85767,
+  "end_ms": 87033,
+  "dur_ms": 1266,
+  "start_f": 2573,
+  "end_f": 2611,
+  "dur_f": 38
+ },
+ {
+  "file": "spiderman",
+  "name": "float_fight_gyro",
+  "start_ms": 92967,
+  "end_ms": 95467,
+  "dur_ms": 2500,
+  "start_f": 2789,
+  "end_f": 2864,
+  "dur_f": 75
+ },
+ {
+  "file": "spiderman",
+  "name": "float_fight_handstand",
+  "start_ms": 95633,
+  "end_ms": 97133,
+  "dur_ms": 1500,
+  "start_f": 2869,
+  "end_f": 2914,
+  "dur_f": 45
+ },
+ {
+  "file": "spiderman",
+  "name": "float_fight_knee",
+  "start_ms": 97300,
+  "end_ms": 98600,
+  "dur_ms": 1300,
+  "start_f": 2919,
+  "end_f": 2958,
+  "dur_f": 39
+ },
+ {
+  "file": "spiderman",
+  "name": "float_fight_qt_to_float_loop2",
+  "start_ms": 216800,
+  "end_ms": 217433,
+  "dur_ms": 633,
+  "start_f": 6504,
+  "end_f": 6523,
+  "dur_f": 19
+ },
+ {
+  "file": "spiderman",
+  "name": "float_fight_spinkick",
+  "start_ms": 150767,
+  "end_ms": 151600,
+  "dur_ms": 833,
+  "start_f": 4523,
+  "end_f": 4548,
+  "dur_f": 25
+ },
+ {
+  "file": "spiderman",
+  "name": "float_fight_stormpunch",
+  "start_ms": 160367,
+  "end_ms": 161467,
+  "dur_ms": 1100,
+  "start_f": 4811,
+  "end_f": 4844,
+  "dur_f": 33
+ },
+ {
+  "file": "spiderman",
+  "name": "float_fight_stormpunch_end",
+  "start_ms": 164600,
+  "end_ms": 165600,
+  "dur_ms": 1000,
+  "start_f": 4938,
+  "end_f": 4968,
+  "dur_f": 30
+ },
+ {
+  "file": "spiderman",
+  "name": "float_fight_to_float2",
+  "start_ms": 193233,
+  "end_ms": 193933,
+  "dur_ms": 700,
+  "start_f": 5797,
+  "end_f": 5818,
+  "dur_f": 21
+ },
+ {
+  "file": "spiderman",
+  "name": "float_fight_to_float_loop2",
+  "start_ms": 179833,
+  "end_ms": 180167,
+  "dur_ms": 334,
+  "start_f": 5395,
+  "end_f": 5405,
+  "dur_f": 10
+ },
+ {
+  "file": "spiderman",
+  "name": "float_fight_to_float_loop2_to_end2_fa1",
+  "start_ms": 245167,
+  "end_ms": 246733,
+  "dur_ms": 1566,
+  "start_f": 7355,
+  "end_f": 7402,
+  "dur_f": 47
+ },
+ {
+  "file": "spiderman",
+  "name": "float_fight_to_float_loop2_to_end2_fb1",
+  "start_ms": 249433,
+  "end_ms": 250867,
+  "dur_ms": 1434,
+  "start_f": 7483,
+  "end_f": 7526,
+  "dur_f": 43
+ },
+ {
+  "file": "spiderman",
+  "name": "float_fight_twistattack_fa1tofa2",
+  "start_ms": 182067,
+  "end_ms": 184100,
+  "dur_ms": 2033,
+  "start_f": 5462,
+  "end_f": 5523,
+  "dur_f": 61
+ },
+ {
+  "file": "spiderman",
+  "name": "float_fight_twistattack_fa2tofa3",
+  "start_ms": 180333,
+  "end_ms": 182000,
+  "dur_ms": 1667,
+  "start_f": 5410,
+  "end_f": 5460,
+  "dur_f": 50
+ },
+ {
+  "file": "spiderman",
+  "name": "float_fight_twistattack_fa3tofa4",
+  "start_ms": 184433,
+  "end_ms": 187033,
+  "dur_ms": 2600,
+  "start_f": 5533,
+  "end_f": 5611,
+  "dur_f": 78
+ },
+ {
+  "file": "spiderman",
+  "name": "float_fight_twistattack_fa4tofa5",
+  "start_ms": 177167,
+  "end_ms": 179667,
+  "dur_ms": 2500,
+  "start_f": 5315,
+  "end_f": 5390,
+  "dur_f": 75
+ },
+ {
+  "file": "spiderman",
+  "name": "float_fight_twistattack_fb1tofb2",
+  "start_ms": 262133,
+  "end_ms": 263467,
+  "dur_ms": 1334,
+  "start_f": 7864,
+  "end_f": 7904,
+  "dur_f": 40
+ },
+ {
+  "file": "spiderman",
+  "name": "float_fight_twistattack_fb2tofb3",
+  "start_ms": 252133,
+  "end_ms": 253633,
+  "dur_ms": 1500,
+  "start_f": 7564,
+  "end_f": 7609,
+  "dur_f": 45
+ },
+ {
+  "file": "spiderman",
+  "name": "float_fight_twistattack_fb3tofb4",
+  "start_ms": 253800,
+  "end_ms": 255333,
+  "dur_ms": 1533,
+  "start_f": 7614,
+  "end_f": 7660,
+  "dur_f": 46
+ },
+ {
+  "file": "spiderman",
+  "name": "float_fight_twistattack_fb4tofb5",
+  "start_ms": 255633,
+  "end_ms": 257167,
+  "dur_ms": 1534,
+  "start_f": 7669,
+  "end_f": 7715,
+  "dur_f": 46
+ },
+ {
+  "file": "spiderman",
+  "name": "float_fight_twistattack_fb5tofb6_a",
+  "start_ms": 258133,
+  "end_ms": 259600,
+  "dur_ms": 1467,
+  "start_f": 7744,
+  "end_f": 7788,
+  "dur_f": 44
+ },
+ {
+  "file": "spiderman",
+  "name": "float_fight_twistattack_fb5tofb6_a_part2",
+  "start_ms": 550833,
+  "end_ms": 551300,
+  "dur_ms": 467,
+  "start_f": 16525,
+  "end_f": 16539,
+  "dur_f": 14
+ },
+ {
+  "file": "spiderman",
+  "name": "float_fight_twistattack_fb5tofb6_b",
+  "start_ms": 260300,
+  "end_ms": 261300,
+  "dur_ms": 1000,
+  "start_f": 7809,
+  "end_f": 7839,
+  "dur_f": 30
+ },
+ {
+  "file": "spiderman",
+  "name": "float_fight_twistattack_fb5tofb6_b_part2",
+  "start_ms": 551467,
+  "end_ms": 551933,
+  "dur_ms": 466,
+  "start_f": 16544,
+  "end_f": 16558,
+  "dur_f": 14
+ },
+ {
+  "file": "spiderman",
+  "name": "float_hurt",
+  "start_ms": 201867,
+  "end_ms": 202867,
+  "dur_ms": 1000,
+  "start_f": 6056,
+  "end_f": 6086,
+  "dur_f": 30
+ },
+ {
+  "file": "spiderman",
+  "name": "grapple_flying_idle_loop",
+  "start_ms": 2600,
+  "end_ms": 3267,
+  "dur_ms": 667,
+  "start_f": 78,
+  "end_f": 98,
+  "dur_f": 20
+ },
+ {
+  "file": "spiderman",
+  "name": "grapple_gyro_left",
+  "start_ms": 3433,
+  "end_ms": 4167,
+  "dur_ms": 734,
+  "start_f": 103,
+  "end_f": 125,
+  "dur_f": 22
+ },
+ {
+  "file": "spiderman",
+  "name": "grapple_gyro_right",
+  "start_ms": 4333,
+  "end_ms": 5067,
+  "dur_ms": 734,
+  "start_f": 130,
+  "end_f": 152,
+  "dur_f": 22
+ },
+ {
+  "file": "spiderman",
+  "name": "grapple_hand_over",
+  "start_ms": 5233,
+  "end_ms": 6933,
+  "dur_ms": 1700,
+  "start_f": 157,
+  "end_f": 208,
+  "dur_f": 51
+ },
+ {
+  "file": "spiderman",
+  "name": "grapple_roll",
+  "start_ms": 7100,
+  "end_ms": 7833,
+  "dur_ms": 733,
+  "start_f": 213,
+  "end_f": 235,
+  "dur_f": 22
+ },
+ {
+  "file": "spiderman",
+  "name": "grapple_rotate_left",
+  "start_ms": 8000,
+  "end_ms": 8733,
+  "dur_ms": 733,
+  "start_f": 240,
+  "end_f": 262,
+  "dur_f": 22
+ },
+ {
+  "file": "spiderman",
+  "name": "grapple_rotate_right",
+  "start_ms": 8900,
+  "end_ms": 9633,
+  "dur_ms": 733,
+  "start_f": 267,
+  "end_f": 289,
+  "dur_f": 22
+ },
+ {
+  "file": "spiderman",
+  "name": "grapple_step_over",
+  "start_ms": 9800,
+  "end_ms": 11933,
+  "dur_ms": 2133,
+  "start_f": 294,
+  "end_f": 358,
+  "dur_f": 64
+ },
+ {
+  "file": "spiderman",
+  "name": "grapple_to_crouch",
+  "start_ms": 12100,
+  "end_ms": 12967,
+  "dur_ms": 867,
+  "start_f": 363,
+  "end_f": 389,
+  "dur_f": 26
+ },
+ {
+  "file": "spiderman",
+  "name": "grapple_to_run",
+  "start_ms": 13133,
+  "end_ms": 14167,
+  "dur_ms": 1034,
+  "start_f": 394,
+  "end_f": 425,
+  "dur_f": 31
+ },
+ {
+  "file": "spiderman",
+  "name": "ground_fight_avoid",
+  "start_ms": 205200,
+  "end_ms": 206200,
+  "dur_ms": 1000,
+  "start_f": 6156,
+  "end_f": 6186,
+  "dur_f": 30
+ },
+ {
+  "file": "spiderman",
+  "name": "ground_fight_basic_attack_c1",
+  "start_ms": 464500,
+  "end_ms": 465433,
+  "dur_ms": 933,
+  "start_f": 13935,
+  "end_f": 13963,
+  "dur_f": 28
+ },
+ {
+  "file": "spiderman",
+  "name": "ground_fight_basic_attack_c2",
+  "start_ms": 458800,
+  "end_ms": 459767,
+  "dur_ms": 967,
+  "start_f": 13764,
+  "end_f": 13793,
+  "dur_f": 29
+ },
+ {
+  "file": "spiderman",
+  "name": "ground_fight_basic_attack_c3",
+  "start_ms": 450800,
+  "end_ms": 451533,
+  "dur_ms": 733,
+  "start_f": 13524,
+  "end_f": 13546,
+  "dur_f": 22
+ },
+ {
+  "file": "spiderman",
+  "name": "ground_fight_basic_attack_c4",
+  "start_ms": 459967,
+  "end_ms": 460867,
+  "dur_ms": 900,
+  "start_f": 13799,
+  "end_f": 13826,
+  "dur_f": 27
+ },
+ {
+  "file": "spiderman",
+  "name": "ground_fight_basic_attack_c5",
+  "start_ms": 461100,
+  "end_ms": 461800,
+  "dur_ms": 700,
+  "start_f": 13833,
+  "end_f": 13854,
+  "dur_f": 21
+ },
+ {
+  "file": "spiderman",
+  "name": "ground_fight_basic_attack_c6",
+  "start_ms": 462100,
+  "end_ms": 462933,
+  "dur_ms": 833,
+  "start_f": 13863,
+  "end_f": 13888,
+  "dur_f": 25
+ },
+ {
+  "file": "spiderman",
+  "name": "ground_fight_basic_attack_c7",
+  "start_ms": 463267,
+  "end_ms": 464433,
+  "dur_ms": 1166,
+  "start_f": 13898,
+  "end_f": 13933,
+  "dur_f": 35
+ },
+ {
+  "file": "spiderman",
+  "name": "ground_fight_counter_back",
+  "start_ms": 118433,
+  "end_ms": 121433,
+  "dur_ms": 3000,
+  "start_f": 3553,
+  "end_f": 3643,
+  "dur_f": 90
+ },
+ {
+  "file": "spiderman",
+  "name": "ground_fight_counter_back_front",
+  "start_ms": 229700,
+  "end_ms": 230967,
+  "dur_ms": 1267,
+  "start_f": 6891,
+  "end_f": 6929,
+  "dur_f": 38
+ },
+ {
+  "file": "spiderman",
+  "name": "ground_fight_counter_back_new",
+  "start_ms": 243833,
+  "end_ms": 245000,
+  "dur_ms": 1167,
+  "start_f": 7315,
+  "end_f": 7350,
+  "dur_f": 35
+ },
+ {
+  "file": "spiderman",
+  "name": "ground_fight_counter_back_range",
+  "start_ms": 441467,
+  "end_ms": 442967,
+  "dur_ms": 1500,
+  "start_f": 13244,
+  "end_f": 13289,
+  "dur_f": 45
+ },
+ {
+  "file": "spiderman",
+  "name": "ground_fight_counter_direct",
+  "start_ms": 528800,
+  "end_ms": 530467,
+  "dur_ms": 1667,
+  "start_f": 15864,
+  "end_f": 15914,
+  "dur_f": 50
+ },
+ {
+  "file": "spiderman",
+  "name": "ground_fight_counter_front",
+  "start_ms": 242467,
+  "end_ms": 243767,
+  "dur_ms": 1300,
+  "start_f": 7274,
+  "end_f": 7313,
+  "dur_f": 39
+ },
+ {
+  "file": "spiderman",
+  "name": "ground_fight_counter_front_range",
+  "start_ms": 436333,
+  "end_ms": 437967,
+  "dur_ms": 1634,
+  "start_f": 13090,
+  "end_f": 13139,
+  "dur_f": 49
+ },
+ {
+  "file": "spiderman",
+  "name": "ground_fight_counter_left",
+  "start_ms": 240000,
+  "end_ms": 241167,
+  "dur_ms": 1167,
+  "start_f": 7200,
+  "end_f": 7235,
+  "dur_f": 35
+ },
+ {
+  "file": "spiderman",
+  "name": "ground_fight_counter_left_range",
+  "start_ms": 438133,
+  "end_ms": 439633,
+  "dur_ms": 1500,
+  "start_f": 13144,
+  "end_f": 13189,
+  "dur_f": 45
+ },
+ {
+  "file": "spiderman",
+  "name": "ground_fight_counter_range_to_direct",
+  "start_ms": 524900,
+  "end_ms": 525233,
+  "dur_ms": 333,
+  "start_f": 15747,
+  "end_f": 15757,
+  "dur_f": 10
+ },
+ {
+  "file": "spiderman",
+  "name": "ground_fight_counter_right",
+  "start_ms": 241433,
+  "end_ms": 242300,
+  "dur_ms": 867,
+  "start_f": 7243,
+  "end_f": 7269,
+  "dur_f": 26
+ },
+ {
+  "file": "spiderman",
+  "name": "ground_fight_counter_right_range",
+  "start_ms": 439800,
+  "end_ms": 441300,
+  "dur_ms": 1500,
+  "start_f": 13194,
+  "end_f": 13239,
+  "dur_f": 45
+ },
+ {
+  "file": "spiderman",
+  "name": "ground_fight_crouch_heavy_webclap_a4toa5",
+  "start_ms": 14333,
+  "end_ms": 15433,
+  "dur_ms": 1100,
+  "start_f": 430,
+  "end_f": 463,
+  "dur_f": 33
+ },
+ {
+  "file": "spiderman",
+  "name": "ground_fight_crouch_heavy_webclap_a5toa6",
+  "start_ms": 107200,
+  "end_ms": 108567,
+  "dur_ms": 1367,
+  "start_f": 3216,
+  "end_f": 3257,
+  "dur_f": 41
+ },
+ {
+  "file": "spiderman",
+  "name": "ground_fight_dodge_back",
+  "start_ms": 397900,
+  "end_ms": 398767,
+  "dur_ms": 867,
+  "start_f": 11937,
+  "end_f": 11963,
+  "dur_f": 26
+ },
+ {
+  "file": "spiderman",
+  "name": "ground_fight_dodge_front",
+  "start_ms": 396867,
+  "end_ms": 397733,
+  "dur_ms": 866,
+  "start_f": 11906,
+  "end_f": 11932,
+  "dur_f": 26
+ },
+ {
+  "file": "spiderman",
+  "name": "ground_fight_dodge_left",
+  "start_ms": 394800,
+  "end_ms": 395667,
+  "dur_ms": 867,
+  "start_f": 11844,
+  "end_f": 11870,
+  "dur_f": 26
+ },
+ {
+  "file": "spiderman",
+  "name": "ground_fight_dodge_right",
+  "start_ms": 395833,
+  "end_ms": 396700,
+  "dur_ms": 867,
+  "start_f": 11875,
+  "end_f": 11901,
+  "dur_f": 26
+ },
+ {
+  "file": "spiderman",
+  "name": "ground_fight_energy_thomasattack_z1",
+  "start_ms": 154933,
+  "end_ms": 156067,
+  "dur_ms": 1134,
+  "start_f": 4648,
+  "end_f": 4682,
+  "dur_f": 34
+ },
+ {
+  "file": "spiderman",
+  "name": "ground_fight_energy_thomasattack_z1toz2",
+  "start_ms": 156233,
+  "end_ms": 157367,
+  "dur_ms": 1134,
+  "start_f": 4687,
+  "end_f": 4721,
+  "dur_f": 34
+ },
+ {
+  "file": "spiderman",
+  "name": "ground_fight_energy_thomasattack_z2toz3",
+  "start_ms": 157533,
+  "end_ms": 158667,
+  "dur_ms": 1134,
+  "start_f": 4726,
+  "end_f": 4760,
+  "dur_f": 34
+ },
+ {
+  "file": "spiderman",
+  "name": "ground_fight_energy_thomasattack_z3toz4",
+  "start_ms": 158833,
+  "end_ms": 160200,
+  "dur_ms": 1367,
+  "start_f": 4765,
+  "end_f": 4806,
+  "dur_f": 41
+ },
+ {
+  "file": "spiderman",
+  "name": "ground_fight_enter_kicking",
+  "start_ms": 161900,
+  "end_ms": 162167,
+  "dur_ms": 267,
+  "start_f": 4857,
+  "end_f": 4865,
+  "dur_f": 8
+ },
+ {
+  "file": "spiderman",
+  "name": "ground_fight_enter_kicking_to_end",
+  "start_ms": 162433,
+  "end_ms": 163433,
+  "dur_ms": 1000,
+  "start_f": 4873,
+  "end_f": 4903,
+  "dur_f": 30
+ },
+ {
+  "file": "spiderman",
+  "name": "ground_fight_enter_start",
+  "start_ms": 163700,
+  "end_ms": 164100,
+  "dur_ms": 400,
+  "start_f": 4911,
+  "end_f": 4923,
+  "dur_f": 12
+ },
+ {
+  "file": "spiderman",
+  "name": "ground_fight_enter_start_to_kicking",
+  "start_ms": 164167,
+  "end_ms": 164567,
+  "dur_ms": 400,
+  "start_f": 4925,
+  "end_f": 4937,
+  "dur_f": 12
+ },
+ {
+  "file": "spiderman",
+  "name": "ground_fight_final_attack01",
+  "start_ms": 131267,
+  "end_ms": 136167,
+  "dur_ms": 4900,
+  "start_f": 3938,
+  "end_f": 4085,
+  "dur_f": 147
+ },
+ {
+  "file": "spiderman",
+  "name": "ground_fight_finishmove01_a1",
+  "start_ms": 236567,
+  "end_ms": 239833,
+  "dur_ms": 3266,
+  "start_f": 7097,
+  "end_f": 7195,
+  "dur_f": 98
+ },
+ {
+  "file": "spiderman",
+  "name": "ground_fight_finishmove01_a1toa2",
+  "start_ms": 233000,
+  "end_ms": 236400,
+  "dur_ms": 3400,
+  "start_f": 6990,
+  "end_f": 7092,
+  "dur_f": 102
+ },
+ {
+  "file": "spiderman",
+  "name": "ground_fight_finishmove01_a2",
+  "start_ms": 272033,
+  "end_ms": 274200,
+  "dur_ms": 2167,
+  "start_f": 8161,
+  "end_f": 8226,
+  "dur_f": 65
+ },
+ {
+  "file": "spiderman",
+  "name": "ground_fight_finishmove01_a3",
+  "start_ms": 274367,
+  "end_ms": 276233,
+  "dur_ms": 1866,
+  "start_f": 8231,
+  "end_f": 8287,
+  "dur_f": 56
+ },
+ {
+  "file": "spiderman",
+  "name": "ground_fight_handstand_doublekick_a3toa4",
+  "start_ms": 16300,
+  "end_ms": 17300,
+  "dur_ms": 1000,
+  "start_f": 489,
+  "end_f": 519,
+  "dur_f": 30
+ },
+ {
+  "file": "spiderman",
+  "name": "ground_fight_handstand_kick_a2toa3",
+  "start_ms": 17833,
+  "end_ms": 19400,
+  "dur_ms": 1567,
+  "start_f": 535,
+  "end_f": 582,
+  "dur_f": 47
+ },
+ {
+  "file": "spiderman",
+  "name": "ground_fight_heavy_attack_a3toh1",
+  "start_ms": 99667,
+  "end_ms": 101933,
+  "dur_ms": 2266,
+  "start_f": 2990,
+  "end_f": 3058,
+  "dur_f": 68
+ },
+ {
+  "file": "spiderman",
+  "name": "ground_fight_heavy_attack_h1toh2",
+  "start_ms": 102100,
+  "end_ms": 103967,
+  "dur_ms": 1867,
+  "start_f": 3063,
+  "end_f": 3119,
+  "dur_f": 56
+ },
+ {
+  "file": "spiderman",
+  "name": "ground_fight_hold_h1",
+  "start_ms": 276400,
+  "end_ms": 278233,
+  "dur_ms": 1833,
+  "start_f": 8292,
+  "end_f": 8347,
+  "dur_f": 55
+ },
+ {
+  "file": "spiderman",
+  "name": "ground_fight_hold_h1_b",
+  "start_ms": 278400,
+  "end_ms": 280400,
+  "dur_ms": 2000,
+  "start_f": 8352,
+  "end_f": 8412,
+  "dur_f": 60
+ },
+ {
+  "file": "spiderman",
+  "name": "ground_fight_hook_punch_a1toa2",
+  "start_ms": 19967,
+  "end_ms": 20900,
+  "dur_ms": 933,
+  "start_f": 599,
+  "end_f": 627,
+  "dur_f": 28
+ },
+ {
+  "file": "spiderman",
+  "name": "ground_fight_idle",
+  "start_ms": 21200,
+  "end_ms": 22200,
+  "dur_ms": 1000,
+  "start_f": 636,
+  "end_f": 666,
+  "dur_f": 30
+ },
+ {
+  "file": "spiderman",
+  "name": "ground_fight_idle_to_idle",
+  "start_ms": 74533,
+  "end_ms": 75200,
+  "dur_ms": 667,
+  "start_f": 2236,
+  "end_f": 2256,
+  "dur_f": 20
+ },
+ {
+  "file": "spiderman",
+  "name": "ground_fight_idle_to_normalidle",
+  "start_ms": 226333,
+  "end_ms": 227000,
+  "dur_ms": 667,
+  "start_f": 6790,
+  "end_f": 6810,
+  "dur_f": 20
+ },
+ {
+  "file": "spiderman",
+  "name": "ground_fight_idle_to_run",
+  "start_ms": 165767,
+  "end_ms": 166267,
+  "dur_ms": 500,
+  "start_f": 4973,
+  "end_f": 4988,
+  "dur_f": 15
+ },
+ {
+  "file": "spiderman",
+  "name": "ground_fight_idle_tricky",
+  "start_ms": 22367,
+  "end_ms": 25367,
+  "dur_ms": 3000,
+  "start_f": 671,
+  "end_f": 761,
+  "dur_f": 90
+ },
+ {
+  "file": "spiderman",
+  "name": "ground_fight_launchers",
+  "start_ms": 87600,
+  "end_ms": 89100,
+  "dur_ms": 1500,
+  "start_f": 2628,
+  "end_f": 2673,
+  "dur_f": 45
+ },
+ {
+  "file": "spiderman",
+  "name": "ground_fight_launchers_start",
+  "start_ms": 168333,
+  "end_ms": 169467,
+  "dur_ms": 1134,
+  "start_f": 5050,
+  "end_f": 5084,
+  "dur_f": 34
+ },
+ {
+  "file": "spiderman",
+  "name": "ground_fight_normalattack02_b1",
+  "start_ms": 263633,
+  "end_ms": 264633,
+  "dur_ms": 1000,
+  "start_f": 7909,
+  "end_f": 7939,
+  "dur_f": 30
+ },
+ {
+  "file": "spiderman",
+  "name": "ground_fight_normalattack02_b1tob2",
+  "start_ms": 264800,
+  "end_ms": 265800,
+  "dur_ms": 1000,
+  "start_f": 7944,
+  "end_f": 7974,
+  "dur_f": 30
+ },
+ {
+  "file": "spiderman",
+  "name": "ground_fight_normalattack02_b2tob3",
+  "start_ms": 173667,
+  "end_ms": 174667,
+  "dur_ms": 1000,
+  "start_f": 5210,
+  "end_f": 5240,
+  "dur_f": 30
+ },
+ {
+  "file": "spiderman",
+  "name": "ground_fight_normalattack02_b3tob4",
+  "start_ms": 174733,
+  "end_ms": 175500,
+  "dur_ms": 767,
+  "start_f": 5242,
+  "end_f": 5265,
+  "dur_f": 23
+ },
+ {
+  "file": "spiderman",
+  "name": "ground_fight_normalattack02_b4tob5",
+  "start_ms": 175600,
+  "end_ms": 177100,
+  "dur_ms": 1500,
+  "start_f": 5268,
+  "end_f": 5313,
+  "dur_f": 45
+ },
+ {
+  "file": "spiderman",
+  "name": "ground_fight_normalattack03_b1",
+  "start_ms": 199367,
+  "end_ms": 200367,
+  "dur_ms": 1000,
+  "start_f": 5981,
+  "end_f": 6011,
+  "dur_f": 30
+ },
+ {
+  "file": "spiderman",
+  "name": "ground_fight_normalattack03_b1tob2",
+  "start_ms": 198400,
+  "end_ms": 199200,
+  "dur_ms": 800,
+  "start_f": 5952,
+  "end_f": 5976,
+  "dur_f": 24
+ },
+ {
+  "file": "spiderman",
+  "name": "ground_fight_normalattack03_b2tob3",
+  "start_ms": 197000,
+  "end_ms": 198233,
+  "dur_ms": 1233,
+  "start_f": 5910,
+  "end_f": 5947,
+  "dur_f": 37
+ },
+ {
+  "file": "spiderman",
+  "name": "ground_fight_normalattack03_b3tob4",
+  "start_ms": 195833,
+  "end_ms": 196833,
+  "dur_ms": 1000,
+  "start_f": 5875,
+  "end_f": 5905,
+  "dur_f": 30
+ },
+ {
+  "file": "spiderman",
+  "name": "ground_fight_normalattack03_b4tob5",
+  "start_ms": 194100,
+  "end_ms": 195667,
+  "dur_ms": 1567,
+  "start_f": 5823,
+  "end_f": 5870,
+  "dur_f": 47
+ },
+ {
+  "file": "spiderman",
+  "name": "ground_fight_normalattack04_b1",
+  "start_ms": 225067,
+  "end_ms": 225967,
+  "dur_ms": 900,
+  "start_f": 6752,
+  "end_f": 6779,
+  "dur_f": 27
+ },
+ {
+  "file": "spiderman",
+  "name": "ground_fight_normalattack04_b1tob2",
+  "start_ms": 223933,
+  "end_ms": 224833,
+  "dur_ms": 900,
+  "start_f": 6718,
+  "end_f": 6745,
+  "dur_f": 27
+ },
+ {
+  "file": "spiderman",
+  "name": "ground_fight_normalattack04_b2tob3",
+  "start_ms": 222333,
+  "end_ms": 223533,
+  "dur_ms": 1200,
+  "start_f": 6670,
+  "end_f": 6706,
+  "dur_f": 36
+ },
+ {
+  "file": "spiderman",
+  "name": "ground_fight_normalattack04_b3tob4",
+  "start_ms": 221000,
+  "end_ms": 221800,
+  "dur_ms": 800,
+  "start_f": 6630,
+  "end_f": 6654,
+  "dur_f": 24
+ },
+ {
+  "file": "spiderman",
+  "name": "ground_fight_normalattack04_b4tob5",
+  "start_ms": 219367,
+  "end_ms": 220533,
+  "dur_ms": 1166,
+  "start_f": 6581,
+  "end_f": 6616,
+  "dur_f": 35
+ },
+ {
+  "file": "spiderman",
+  "name": "ground_fight_pre_counter_back",
+  "start_ms": 167633,
+  "end_ms": 168167,
+  "dur_ms": 534,
+  "start_f": 5029,
+  "end_f": 5045,
+  "dur_f": 16
+ },
+ {
+  "file": "spiderman",
+  "name": "ground_fight_pre_counter_back_back",
+  "start_ms": 227167,
+  "end_ms": 227700,
+  "dur_ms": 533,
+  "start_f": 6815,
+  "end_f": 6831,
+  "dur_f": 16
+ },
+ {
+  "file": "spiderman",
+  "name": "ground_fight_pre_counter_back_front",
+  "start_ms": 231133,
+  "end_ms": 231667,
+  "dur_ms": 534,
+  "start_f": 6934,
+  "end_f": 6950,
+  "dur_f": 16
+ },
+ {
+  "file": "spiderman",
+  "name": "ground_fight_pre_counter_back_left",
+  "start_ms": 228300,
+  "end_ms": 228833,
+  "dur_ms": 533,
+  "start_f": 6849,
+  "end_f": 6865,
+  "dur_f": 16
+ },
+ {
+  "file": "spiderman",
+  "name": "ground_fight_pre_counter_back_right",
+  "start_ms": 229000,
+  "end_ms": 229533,
+  "dur_ms": 533,
+  "start_f": 6870,
+  "end_f": 6886,
+  "dur_f": 16
+ },
+ {
+  "file": "spiderman",
+  "name": "ground_fight_qt_roll_toa2",
+  "start_ms": 144567,
+  "end_ms": 145733,
+  "dur_ms": 1166,
+  "start_f": 4337,
+  "end_f": 4372,
+  "dur_f": 35
+ },
+ {
+  "file": "spiderman",
+  "name": "ground_fight_qt_roll_toa2_left",
+  "start_ms": 327567,
+  "end_ms": 328700,
+  "dur_ms": 1133,
+  "start_f": 9827,
+  "end_f": 9861,
+  "dur_f": 34
+ },
+ {
+  "file": "spiderman",
+  "name": "ground_fight_qt_roll_toa2_right",
+  "start_ms": 323900,
+  "end_ms": 325067,
+  "dur_ms": 1167,
+  "start_f": 9717,
+  "end_f": 9752,
+  "dur_f": 35
+ },
+ {
+  "file": "spiderman",
+  "name": "ground_fight_right_punch_a1",
+  "start_ms": 25533,
+  "end_ms": 26533,
+  "dur_ms": 1000,
+  "start_f": 766,
+  "end_f": 796,
+  "dur_f": 30
+ },
+ {
+  "file": "spiderman",
+  "name": "ground_fight_run",
+  "start_ms": 166433,
+  "end_ms": 167033,
+  "dur_ms": 600,
+  "start_f": 4993,
+  "end_f": 5011,
+  "dur_f": 18
+ },
+ {
+  "file": "spiderman",
+  "name": "ground_fight_run_to_idle",
+  "start_ms": 167133,
+  "end_ms": 167467,
+  "dur_ms": 334,
+  "start_f": 5014,
+  "end_f": 5024,
+  "dur_f": 10
+ },
+ {
+  "file": "spiderman",
+  "name": "ground_fight_seal_onground01_a1",
+  "start_ms": 344033,
+  "end_ms": 344533,
+  "dur_ms": 500,
+  "start_f": 10321,
+  "end_f": 10336,
+  "dur_f": 15
+ },
+ {
+  "file": "spiderman",
+  "name": "ground_fight_seal_onground01_a2",
+  "start_ms": 342933,
+  "end_ms": 343867,
+  "dur_ms": 934,
+  "start_f": 10288,
+  "end_f": 10316,
+  "dur_f": 28
+ },
+ {
+  "file": "spiderman",
+  "name": "ground_fight_seal_onground01_a3",
+  "start_ms": 344700,
+  "end_ms": 345533,
+  "dur_ms": 833,
+  "start_f": 10341,
+  "end_f": 10366,
+  "dur_f": 25
+ },
+ {
+  "file": "spiderman",
+  "name": "ground_fight_seal_onground_hold",
+  "start_ms": 525400,
+  "end_ms": 526767,
+  "dur_ms": 1367,
+  "start_f": 15762,
+  "end_f": 15803,
+  "dur_f": 41
+ },
+ {
+  "file": "spiderman",
+  "name": "ground_fight_seal_onwall01_a1",
+  "start_ms": 322967,
+  "end_ms": 323733,
+  "dur_ms": 766,
+  "start_f": 9689,
+  "end_f": 9712,
+  "dur_f": 23
+ },
+ {
+  "file": "spiderman",
+  "name": "ground_fight_seal_onwall01_a2",
+  "start_ms": 321733,
+  "end_ms": 322800,
+  "dur_ms": 1067,
+  "start_f": 9652,
+  "end_f": 9684,
+  "dur_f": 32
+ },
+ {
+  "file": "spiderman",
+  "name": "ground_fight_shoot_ball_loop",
+  "start_ms": 227867,
+  "end_ms": 228133,
+  "dur_ms": 266,
+  "start_f": 6836,
+  "end_f": 6844,
+  "dur_f": 8
+ },
+ {
+  "file": "spiderman",
+  "name": "ground_fight_skill_attack_float1_f6",
+  "start_ms": 535567,
+  "end_ms": 537733,
+  "dur_ms": 2166,
+  "start_f": 16067,
+  "end_f": 16132,
+  "dur_f": 65
+ },
+ {
+  "file": "spiderman",
+  "name": "ground_fight_skill_attack_heavy1_d6",
+  "start_ms": 451933,
+  "end_ms": 453667,
+  "dur_ms": 1734,
+  "start_f": 13558,
+  "end_f": 13610,
+  "dur_f": 52
+ },
+ {
+  "file": "spiderman",
+  "name": "ground_fight_skill_attack_range1_e5",
+  "start_ms": 475100,
+  "end_ms": 476067,
+  "dur_ms": 967,
+  "start_f": 14253,
+  "end_f": 14282,
+  "dur_f": 29
+ },
+ {
+  "file": "spiderman",
+  "name": "ground_fight_skill_attack_range2_e6",
+  "start_ms": 470133,
+  "end_ms": 471467,
+  "dur_ms": 1334,
+  "start_f": 14104,
+  "end_f": 14144,
+  "dur_f": 40
+ },
+ {
+  "file": "spiderman",
+  "name": "ground_fight_skill_attack_speed1_d4",
+  "start_ms": 457233,
+  "end_ms": 458433,
+  "dur_ms": 1200,
+  "start_f": 13717,
+  "end_f": 13753,
+  "dur_f": 36
+ },
+ {
+  "file": "spiderman",
+  "name": "ground_fight_skill_attack_speed2_d5",
+  "start_ms": 455133,
+  "end_ms": 457133,
+  "dur_ms": 2000,
+  "start_f": 13654,
+  "end_f": 13714,
+  "dur_f": 60
+ },
+ {
+  "file": "spiderman",
+  "name": "ground_fight_skill_attack_speed2_d5_2",
+  "start_ms": 455133,
+  "end_ms": 455500,
+  "dur_ms": 367,
+  "start_f": 13654,
+  "end_f": 13665,
+  "dur_f": 11
+ },
+ {
+  "file": "spiderman",
+  "name": "ground_fight_skill_attack_speed2_d5_3",
+  "start_ms": 455500,
+  "end_ms": 455800,
+  "dur_ms": 300,
+  "start_f": 13665,
+  "end_f": 13674,
+  "dur_f": 9
+ },
+ {
+  "file": "spiderman",
+  "name": "ground_fight_skill_attack_speed2_d5_4",
+  "start_ms": 455800,
+  "end_ms": 456467,
+  "dur_ms": 667,
+  "start_f": 13674,
+  "end_f": 13694,
+  "dur_f": 20
+ },
+ {
+  "file": "spiderman",
+  "name": "ground_fight_special_attack01_fist_enemy",
+  "start_ms": 338467,
+  "end_ms": 340767,
+  "dur_ms": 2300,
+  "start_f": 10154,
+  "end_f": 10223,
+  "dur_f": 69
+ },
+ {
+  "file": "spiderman",
+  "name": "ground_fight_special_attack01_shield_enemy",
+  "start_ms": 434867,
+  "end_ms": 436167,
+  "dur_ms": 1300,
+  "start_f": 13046,
+  "end_f": 13085,
+  "dur_f": 39
+ },
+ {
+  "file": "spiderman",
+  "name": "ground_fight_special_attack02_fist_enemy",
+  "start_ms": 410467,
+  "end_ms": 412800,
+  "dur_ms": 2333,
+  "start_f": 12314,
+  "end_f": 12384,
+  "dur_f": 70
+ },
+ {
+  "file": "spiderman",
+  "name": "ground_fight_special_skill_attack_blow1_f7",
+  "start_ms": 471633,
+  "end_ms": 473267,
+  "dur_ms": 1634,
+  "start_f": 14149,
+  "end_f": 14198,
+  "dur_f": 49
+ },
+ {
+  "file": "spiderman",
+  "name": "ground_fight_special_skill_attack_heavy1_d7",
+  "start_ms": 479633,
+  "end_ms": 481867,
+  "dur_ms": 2234,
+  "start_f": 14389,
+  "end_f": 14456,
+  "dur_f": 67
+ },
+ {
+  "file": "spiderman",
+  "name": "ground_fight_special_skill_attack_range1_e7",
+  "start_ms": 468167,
+  "end_ms": 469967,
+  "dur_ms": 1800,
+  "start_f": 14045,
+  "end_f": 14099,
+  "dur_f": 54
+ },
+ {
+  "file": "spiderman",
+  "name": "ground_fight_special_skill_attack_ultimate1_g7",
+  "start_ms": 482133,
+  "end_ms": 486967,
+  "dur_ms": 4834,
+  "start_f": 14464,
+  "end_f": 14609,
+  "dur_f": 145
+ },
+ {
+  "file": "spiderman",
+  "name": "ground_fight_special_skill_attack_ultimate1_g7_finalattack",
+  "start_ms": 484967,
+  "end_ms": 486967,
+  "dur_ms": 2000,
+  "start_f": 14549,
+  "end_f": 14609,
+  "dur_f": 60
+ },
+ {
+  "file": "spiderman",
+  "name": "ground_fight_special_skill_attack_ultimate1_g7_hit1",
+  "start_ms": 483133,
+  "end_ms": 483200,
+  "dur_ms": 67,
+  "start_f": 14494,
+  "end_f": 14496,
+  "dur_f": 2
+ },
+ {
+  "file": "spiderman",
+  "name": "ground_fight_special_skill_attack_ultimate1_g7_hit2",
+  "start_ms": 483467,
+  "end_ms": 483533,
+  "dur_ms": 66,
+  "start_f": 14504,
+  "end_f": 14506,
+  "dur_f": 2
+ },
+ {
+  "file": "spiderman",
+  "name": "ground_fight_special_skill_attack_ultimate1_g7_hit3",
+  "start_ms": 483800,
+  "end_ms": 483867,
+  "dur_ms": 67,
+  "start_f": 14514,
+  "end_f": 14516,
+  "dur_f": 2
+ },
+ {
+  "file": "spiderman",
+  "name": "ground_fight_special_skill_attack_ultimate1_g7_hit4",
+  "start_ms": 484133,
+  "end_ms": 484200,
+  "dur_ms": 67,
+  "start_f": 14524,
+  "end_f": 14526,
+  "dur_f": 2
+ },
+ {
+  "file": "spiderman",
+  "name": "ground_fight_special_skill_attack_ultimate1_g7_hit5",
+  "start_ms": 484467,
+  "end_ms": 484533,
+  "dur_ms": 66,
+  "start_f": 14534,
+  "end_f": 14536,
+  "dur_f": 2
+ },
+ {
+  "file": "spiderman",
+  "name": "ground_fight_special_skill_attack_ultimate1_g7_hit6",
+  "start_ms": 484800,
+  "end_ms": 484867,
+  "dur_ms": 67,
+  "start_f": 14544,
+  "end_f": 14546,
+  "dur_f": 2
+ },
+ {
+  "file": "spiderman",
+  "name": "ground_fight_special_skill_attack_ultimate1_g7_pre",
+  "start_ms": 482133,
+  "end_ms": 482800,
+  "dur_ms": 667,
+  "start_f": 14464,
+  "end_f": 14484,
+  "dur_f": 20
+ },
+ {
+  "file": "spiderman",
+  "name": "ground_fight_swith_to_attack_back",
+  "start_ms": 329433,
+  "end_ms": 330500,
+  "dur_ms": 1067,
+  "start_f": 9883,
+  "end_f": 9915,
+  "dur_f": 32
+ },
+ {
+  "file": "spiderman",
+  "name": "ground_fight_swith_to_attack_left",
+  "start_ms": 319400,
+  "end_ms": 320333,
+  "dur_ms": 933,
+  "start_f": 9582,
+  "end_f": 9610,
+  "dur_f": 28
+ },
+ {
+  "file": "spiderman",
+  "name": "ground_fight_swith_to_attack_righ",
+  "start_ms": 320567,
+  "end_ms": 321567,
+  "dur_ms": 1000,
+  "start_f": 9617,
+  "end_f": 9647,
+  "dur_f": 30
+ },
+ {
+  "file": "spiderman",
+  "name": "ground_fight_swith_to_attack_right",
+  "start_ms": 320567,
+  "end_ms": 321567,
+  "dur_ms": 1000,
+  "start_f": 9617,
+  "end_f": 9647,
+  "dur_f": 30
+ },
+ {
+  "file": "spiderman",
+  "name": "ground_fight_to_float_loop2_to_end2_fa1",
+  "start_ms": 187100,
+  "end_ms": 187800,
+  "dur_ms": 700,
+  "start_f": 5613,
+  "end_f": 5634,
+  "dur_f": 21
+ },
+ {
+  "file": "spiderman",
+  "name": "ground_fight_web_twist_attack_a3tot1",
+  "start_ms": 104133,
+  "end_ms": 105067,
+  "dur_ms": 934,
+  "start_f": 3124,
+  "end_f": 3152,
+  "dur_f": 28
+ },
+ {
+  "file": "spiderman",
+  "name": "ground_idle_to_grapple_launch_left",
+  "start_ms": 26867,
+  "end_ms": 27067,
+  "dur_ms": 200,
+  "start_f": 806,
+  "end_f": 812,
+  "dur_f": 6
+ },
+ {
+  "file": "spiderman",
+  "name": "ground_idle_to_grapple_launch_long",
+  "start_ms": 27233,
+  "end_ms": 28367,
+  "dur_ms": 1134,
+  "start_f": 817,
+  "end_f": 851,
+  "dur_f": 34
+ },
+ {
+  "file": "spiderman",
+  "name": "ground_idle_to_grapple_launch_right",
+  "start_ms": 28533,
+  "end_ms": 28733,
+  "dur_ms": 200,
+  "start_f": 856,
+  "end_f": 862,
+  "dur_f": 6
+ },
+ {
+  "file": "spiderman",
+  "name": "ground_idle_to_grapple_launch_short",
+  "start_ms": 28900,
+  "end_ms": 29633,
+  "dur_ms": 733,
+  "start_f": 867,
+  "end_f": 889,
+  "dur_f": 22
+ },
+ {
+  "file": "spiderman",
+  "name": "ground_idle_to_grapple_launch_twohands",
+  "start_ms": 29800,
+  "end_ms": 30000,
+  "dur_ms": 200,
+  "start_f": 894,
+  "end_f": 900,
+  "dur_f": 6
+ },
+ {
+  "file": "spiderman",
+  "name": "ground_to_float_dash",
+  "start_ms": 89267,
+  "end_ms": 90667,
+  "dur_ms": 1400,
+  "start_f": 2678,
+  "end_f": 2720,
+  "dur_f": 42
+ },
+ {
+  "file": "spiderman",
+  "name": "hurt",
+  "start_ms": 98767,
+  "end_ms": 99500,
+  "dur_ms": 733,
+  "start_f": 2963,
+  "end_f": 2985,
+  "dur_f": 22
+ },
+ {
+  "file": "spiderman",
+  "name": "idle",
+  "start_ms": 30167,
+  "end_ms": 31500,
+  "dur_ms": 1333,
+  "start_f": 905,
+  "end_f": 945,
+  "dur_f": 40
+ },
+ {
+  "file": "spiderman",
+  "name": "idle_to_far_attack",
+  "start_ms": 110800,
+  "end_ms": 111300,
+  "dur_ms": 500,
+  "start_f": 3324,
+  "end_f": 3339,
+  "dur_f": 15
+ },
+ {
+  "file": "spiderman",
+  "name": "idle_to_wall_idle",
+  "start_ms": 550333,
+  "end_ms": 550667,
+  "dur_ms": 334,
+  "start_f": 16510,
+  "end_f": 16520,
+  "dur_f": 10
+ },
+ {
+  "file": "spiderman",
+  "name": "jump_between_obstacles",
+  "start_ms": 31833,
+  "end_ms": 32833,
+  "dur_ms": 1000,
+  "start_f": 955,
+  "end_f": 985,
+  "dur_f": 30
+ },
+ {
+  "file": "spiderman",
+  "name": "jump_from_idle",
+  "start_ms": 33000,
+  "end_ms": 33200,
+  "dur_ms": 200,
+  "start_f": 990,
+  "end_f": 996,
+  "dur_f": 6
+ },
+ {
+  "file": "spiderman",
+  "name": "jump_from_idle_end",
+  "start_ms": 33367,
+  "end_ms": 34033,
+  "dur_ms": 666,
+  "start_f": 1001,
+  "end_f": 1021,
+  "dur_f": 20
+ },
+ {
+  "file": "spiderman",
+  "name": "jump_from_idle_high",
+  "start_ms": 34200,
+  "end_ms": 34867,
+  "dur_ms": 667,
+  "start_f": 1026,
+  "end_f": 1046,
+  "dur_f": 20
+ },
+ {
+  "file": "spiderman",
+  "name": "jump_from_idle_high_start",
+  "start_ms": 35033,
+  "end_ms": 35633,
+  "dur_ms": 600,
+  "start_f": 1051,
+  "end_f": 1069,
+  "dur_f": 18
+ },
+ {
+  "file": "spiderman",
+  "name": "jump_from_idle_high_to_dive",
+  "start_ms": 143733,
+  "end_ms": 144400,
+  "dur_ms": 667,
+  "start_f": 4312,
+  "end_f": 4332,
+  "dur_f": 20
+ },
+ {
+  "file": "spiderman",
+  "name": "jump_from_idle_hight_end",
+  "start_ms": 35800,
+  "end_ms": 36467,
+  "dur_ms": 667,
+  "start_f": 1074,
+  "end_f": 1094,
+  "dur_f": 20
+ },
+ {
+  "file": "spiderman",
+  "name": "jump_from_idle_start",
+  "start_ms": 36633,
+  "end_ms": 37033,
+  "dur_ms": 400,
+  "start_f": 1099,
+  "end_f": 1111,
+  "dur_f": 12
+ },
+ {
+  "file": "spiderman",
+  "name": "jump_from_run",
+  "start_ms": 37200,
+  "end_ms": 37400,
+  "dur_ms": 200,
+  "start_f": 1116,
+  "end_f": 1122,
+  "dur_f": 6
+ },
+ {
+  "file": "spiderman",
+  "name": "jump_from_run_end",
+  "start_ms": 37567,
+  "end_ms": 38433,
+  "dur_ms": 866,
+  "start_f": 1127,
+  "end_f": 1153,
+  "dur_f": 26
+ },
+ {
+  "file": "spiderman",
+  "name": "jump_from_run_start",
+  "start_ms": 38867,
+  "end_ms": 39433,
+  "dur_ms": 566,
+  "start_f": 1166,
+  "end_f": 1183,
+  "dur_f": 17
+ },
+ {
+  "file": "spiderman",
+  "name": "jump_from_run_start_deep",
+  "start_ms": 142233,
+  "end_ms": 143567,
+  "dur_ms": 1334,
+  "start_f": 4267,
+  "end_f": 4307,
+  "dur_f": 40
+ },
+ {
+  "file": "spiderman",
+  "name": "jump_over_obstacle1",
+  "start_ms": 39600,
+  "end_ms": 40733,
+  "dur_ms": 1133,
+  "start_f": 1188,
+  "end_f": 1222,
+  "dur_f": 34
+ },
+ {
+  "file": "spiderman",
+  "name": "jump_over_obstacle1_lefthand_support",
+  "start_ms": 40900,
+  "end_ms": 41933,
+  "dur_ms": 1033,
+  "start_f": 1227,
+  "end_f": 1258,
+  "dur_f": 31
+ },
+ {
+  "file": "spiderman",
+  "name": "jumptowall_out",
+  "start_ms": 552100,
+  "end_ms": 552867,
+  "dur_ms": 767,
+  "start_f": 16563,
+  "end_f": 16586,
+  "dur_f": 23
+ },
+ {
+  "file": "spiderman",
+  "name": "mc_bosselectro_air_dodge_left",
+  "start_ms": 393900,
+  "end_ms": 394633,
+  "dur_ms": 733,
+  "start_f": 11817,
+  "end_f": 11839,
+  "dur_f": 22
+ },
+ {
+  "file": "spiderman",
+  "name": "mc_bosselectro_air_dodge_right",
+  "start_ms": 393000,
+  "end_ms": 393733,
+  "dur_ms": 733,
+  "start_f": 11790,
+  "end_f": 11812,
+  "dur_f": 22
+ },
+ {
+  "file": "spiderman",
+  "name": "mc_quest_disarmbomb_loop",
+  "start_ms": 418000,
+  "end_ms": 420667,
+  "dur_ms": 2667,
+  "start_f": 12540,
+  "end_f": 12620,
+  "dur_f": 80
+ },
+ {
+  "file": "spiderman",
+  "name": "mc_quest_disarmbomb_to_idle",
+  "start_ms": 420833,
+  "end_ms": 421867,
+  "dur_ms": 1034,
+  "start_f": 12625,
+  "end_f": 12656,
+  "dur_f": 31
+ },
+ {
+  "file": "spiderman",
+  "name": "mc_quest_fail_sad",
+  "start_ms": 350000,
+  "end_ms": 354667,
+  "dur_ms": 4667,
+  "start_f": 10500,
+  "end_f": 10640,
+  "dur_f": 140
+ },
+ {
+  "file": "spiderman",
+  "name": "mc_quest_idle_to_disarmbomb",
+  "start_ms": 422033,
+  "end_ms": 422833,
+  "dur_ms": 800,
+  "start_f": 12661,
+  "end_f": 12685,
+  "dur_f": 24
+ },
+ {
+  "file": "spiderman",
+  "name": "mc_quest_save_air_take_up",
+  "start_ms": 366633,
+  "end_ms": 367800,
+  "dur_ms": 1167,
+  "start_f": 10999,
+  "end_f": 11034,
+  "dur_f": 35
+ },
+ {
+  "file": "spiderman",
+  "name": "mc_quest_save_put_down",
+  "start_ms": 361967,
+  "end_ms": 364300,
+  "dur_ms": 2333,
+  "start_f": 10859,
+  "end_f": 10929,
+  "dur_f": 70
+ },
+ {
+  "file": "spiderman",
+  "name": "mc_quest_save_take_up",
+  "start_ms": 364467,
+  "end_ms": 366467,
+  "dur_ms": 2000,
+  "start_f": 10934,
+  "end_f": 10994,
+  "dur_f": 60
+ },
+ {
+  "file": "spiderman",
+  "name": "mc_quest_thunderbolt_hit",
+  "start_ms": 465667,
+  "end_ms": 466500,
+  "dur_ms": 833,
+  "start_f": 13970,
+  "end_f": 13995,
+  "dur_f": 25
+ },
+ {
+  "file": "spiderman",
+  "name": "mcweakness_idle01",
+  "start_ms": 426200,
+  "end_ms": 427867,
+  "dur_ms": 1667,
+  "start_f": 12786,
+  "end_f": 12836,
+  "dur_f": 50
+ },
+ {
+  "file": "spiderman",
+  "name": "mcweakness_idle02",
+  "start_ms": 424700,
+  "end_ms": 426033,
+  "dur_ms": 1333,
+  "start_f": 12741,
+  "end_f": 12781,
+  "dur_f": 40
+ },
+ {
+  "file": "spiderman",
+  "name": "mcweakness_idle03",
+  "start_ms": 431867,
+  "end_ms": 433200,
+  "dur_ms": 1333,
+  "start_f": 12956,
+  "end_f": 12996,
+  "dur_f": 40
+ },
+ {
+  "file": "spiderman",
+  "name": "mcweakness_move01",
+  "start_ms": 429867,
+  "end_ms": 431700,
+  "dur_ms": 1833,
+  "start_f": 12896,
+  "end_f": 12951,
+  "dur_f": 55
+ },
+ {
+  "file": "spiderman",
+  "name": "mcweakness_move02",
+  "start_ms": 428033,
+  "end_ms": 429700,
+  "dur_ms": 1667,
+  "start_f": 12841,
+  "end_f": 12891,
+  "dur_f": 50
+ },
+ {
+  "file": "spiderman",
+  "name": "mcweakness_move03",
+  "start_ms": 433367,
+  "end_ms": 434700,
+  "dur_ms": 1333,
+  "start_f": 13001,
+  "end_f": 13041,
+  "dur_f": 40
+ },
+ {
+  "file": "spiderman",
+  "name": "mcwebshootingsave",
+  "start_ms": 341433,
+  "end_ms": 342767,
+  "dur_ms": 1334,
+  "start_f": 10243,
+  "end_f": 10283,
+  "dur_f": 40
+ },
+ {
+  "file": "spiderman",
+  "name": "onwall_idle_jump",
+  "start_ms": 553033,
+  "end_ms": 553700,
+  "dur_ms": 667,
+  "start_f": 16591,
+  "end_f": 16611,
+  "dur_f": 20
+ },
+ {
+  "file": "spiderman",
+  "name": "onwall_idle_jump_enter",
+  "start_ms": 553867,
+  "end_ms": 554133,
+  "dur_ms": 266,
+  "start_f": 16616,
+  "end_f": 16624,
+  "dur_f": 8
+ },
+ {
+  "file": "spiderman",
+  "name": "parkour_climbwall1",
+  "start_ms": 496033,
+  "end_ms": 496867,
+  "dur_ms": 834,
+  "start_f": 14881,
+  "end_f": 14906,
+  "dur_f": 25
+ },
+ {
+  "file": "spiderman",
+  "name": "parkour_climbwall2",
+  "start_ms": 497033,
+  "end_ms": 497833,
+  "dur_ms": 800,
+  "start_f": 14911,
+  "end_f": 14935,
+  "dur_f": 24
+ },
+ {
+  "file": "spiderman",
+  "name": "parkour_climbwall3_1",
+  "start_ms": 498000,
+  "end_ms": 498533,
+  "dur_ms": 533,
+  "start_f": 14940,
+  "end_f": 14956,
+  "dur_f": 16
+ },
+ {
+  "file": "spiderman",
+  "name": "parkour_climbwall3_2",
+  "start_ms": 498700,
+  "end_ms": 499333,
+  "dur_ms": 633,
+  "start_f": 14961,
+  "end_f": 14980,
+  "dur_f": 19
+ },
+ {
+  "file": "spiderman",
+  "name": "parkour_jump_baluster",
+  "start_ms": 499500,
+  "end_ms": 500267,
+  "dur_ms": 767,
+  "start_f": 14985,
+  "end_f": 15008,
+  "dur_f": 23
+ },
+ {
+  "file": "spiderman",
+  "name": "parkour_jump_car",
+  "start_ms": 500433,
+  "end_ms": 501333,
+  "dur_ms": 900,
+  "start_f": 15013,
+  "end_f": 15040,
+  "dur_f": 27
+ },
+ {
+  "file": "spiderman",
+  "name": "parkour_jump_car_1",
+  "start_ms": 500433,
+  "end_ms": 500600,
+  "dur_ms": 167,
+  "start_f": 15013,
+  "end_f": 15018,
+  "dur_f": 5
+ },
+ {
+  "file": "spiderman",
+  "name": "parkour_jump_car_2",
+  "start_ms": 500633,
+  "end_ms": 500733,
+  "dur_ms": 100,
+  "start_f": 15019,
+  "end_f": 15022,
+  "dur_f": 3
+ },
+ {
+  "file": "spiderman",
+  "name": "parkour_jump_car_3",
+  "start_ms": 500767,
+  "end_ms": 501333,
+  "dur_ms": 566,
+  "start_f": 15023,
+  "end_f": 15040,
+  "dur_f": 17
+ },
+ {
+  "file": "spiderman",
+  "name": "parkour_jump_roof",
+  "start_ms": 501500,
+  "end_ms": 504367,
+  "dur_ms": 2867,
+  "start_f": 15045,
+  "end_f": 15131,
+  "dur_f": 86
+ },
+ {
+  "file": "spiderman",
+  "name": "parkour_jump_roof_star",
+  "start_ms": 504533,
+  "end_ms": 504667,
+  "dur_ms": 134,
+  "start_f": 15136,
+  "end_f": 15140,
+  "dur_f": 4
+ },
+ {
+  "file": "spiderman",
+  "name": "parkour_land_big",
+  "start_ms": 504833,
+  "end_ms": 505567,
+  "dur_ms": 734,
+  "start_f": 15145,
+  "end_f": 15167,
+  "dur_f": 22
+ },
+ {
+  "file": "spiderman",
+  "name": "parkour_land_small",
+  "start_ms": 505733,
+  "end_ms": 506467,
+  "dur_ms": 734,
+  "start_f": 15172,
+  "end_f": 15194,
+  "dur_f": 22
+ },
+ {
+  "file": "spiderman",
+  "name": "parkour_run",
+  "start_ms": 506633,
+  "end_ms": 507100,
+  "dur_ms": 467,
+  "start_f": 15199,
+  "end_f": 15213,
+  "dur_f": 14
+ },
+ {
+  "file": "spiderman",
+  "name": "parkour_towall",
+  "start_ms": 507267,
+  "end_ms": 507900,
+  "dur_ms": 633,
+  "start_f": 15218,
+  "end_f": 15237,
+  "dur_f": 19
+ },
+ {
+  "file": "spiderman",
+  "name": "quest_chase_attack",
+  "start_ms": 354833,
+  "end_ms": 356033,
+  "dur_ms": 1200,
+  "start_f": 10645,
+  "end_f": 10681,
+  "dur_f": 36
+ },
+ {
+  "file": "spiderman",
+  "name": "quest_photo_fail",
+  "start_ms": 203033,
+  "end_ms": 205033,
+  "dur_ms": 2000,
+  "start_f": 6091,
+  "end_f": 6151,
+  "dur_f": 60
+ },
+ {
+  "file": "spiderman",
+  "name": "run",
+  "start_ms": 42100,
+  "end_ms": 42700,
+  "dur_ms": 600,
+  "start_f": 1263,
+  "end_f": 1281,
+  "dur_f": 18
+ },
+ {
+  "file": "spiderman",
+  "name": "run_climb_parkour_twohands",
+  "start_ms": 367967,
+  "end_ms": 368800,
+  "dur_ms": 833,
+  "start_f": 11039,
+  "end_f": 11064,
+  "dur_f": 25
+ },
+ {
+  "file": "spiderman",
+  "name": "run_hurdle_left",
+  "start_ms": 369900,
+  "end_ms": 370800,
+  "dur_ms": 900,
+  "start_f": 11097,
+  "end_f": 11124,
+  "dur_f": 27
+ },
+ {
+  "file": "spiderman",
+  "name": "run_hurdle_right",
+  "start_ms": 368967,
+  "end_ms": 369733,
+  "dur_ms": 766,
+  "start_f": 11069,
+  "end_f": 11092,
+  "dur_f": 23
+ },
+ {
+  "file": "spiderman",
+  "name": "run_parkour_twohands",
+  "start_ms": 370967,
+  "end_ms": 371967,
+  "dur_ms": 1000,
+  "start_f": 11129,
+  "end_f": 11159,
+  "dur_f": 30
+ },
+ {
+  "file": "spiderman",
+  "name": "run_stop",
+  "start_ms": 42933,
+  "end_ms": 43333,
+  "dur_ms": 400,
+  "start_f": 1288,
+  "end_f": 1300,
+  "dur_f": 12
+ },
+ {
+  "file": "spiderman",
+  "name": "s",
+  "start_ms": 48067,
+  "end_ms": 49233,
+  "dur_ms": 1166,
+  "start_f": 1442,
+  "end_f": 1477,
+  "dur_f": 35
+ },
+ {
+  "file": "spiderman",
+  "name": "shield",
+  "start_ms": 466667,
+  "end_ms": 468000,
+  "dur_ms": 1333,
+  "start_f": 14000,
+  "end_f": 14040,
+  "dur_f": 40
+ },
+ {
+  "file": "spiderman",
+  "name": "signature",
+  "start_ms": 447300,
+  "end_ms": 450633,
+  "dur_ms": 3333,
+  "start_f": 13419,
+  "end_f": 13519,
+  "dur_f": 100
+ },
+ {
+  "file": "spiderman",
+  "name": "spiderman_catapult_cance",
+  "start_ms": 487133,
+  "end_ms": 487800,
+  "dur_ms": 667,
+  "start_f": 14614,
+  "end_f": 14634,
+  "dur_f": 20
+ },
+ {
+  "file": "spiderman",
+  "name": "spiderman_catapult_get_ready",
+  "start_ms": 490033,
+  "end_ms": 492867,
+  "dur_ms": 2834,
+  "start_f": 14701,
+  "end_f": 14786,
+  "dur_f": 85
+ },
+ {
+  "file": "spiderman",
+  "name": "spiderman_catapult_ready_loop",
+  "start_ms": 487967,
+  "end_ms": 488367,
+  "dur_ms": 400,
+  "start_f": 14639,
+  "end_f": 14651,
+  "dur_f": 12
+ },
+ {
+  "file": "spiderman",
+  "name": "spiderman_catapult_shoot_in_air",
+  "start_ms": 488533,
+  "end_ms": 489200,
+  "dur_ms": 667,
+  "start_f": 14656,
+  "end_f": 14676,
+  "dur_f": 20
+ },
+ {
+  "file": "spiderman",
+  "name": "spiderman_catapult_shoot_in_air_to_jump_from_idle_high",
+  "start_ms": 554300,
+  "end_ms": 555967,
+  "dur_ms": 1667,
+  "start_f": 16629,
+  "end_f": 16679,
+  "dur_f": 50
+ },
+ {
+  "file": "spiderman",
+  "name": "spiderman_catapult_shoot_in_air_to_jump_from_idle_high02",
+  "start_ms": 493033,
+  "end_ms": 493700,
+  "dur_ms": 667,
+  "start_f": 14791,
+  "end_f": 14811,
+  "dur_f": 20
+ },
+ {
+  "file": "spiderman",
+  "name": "spiderman_catapult_shoot_start",
+  "start_ms": 489367,
+  "end_ms": 489867,
+  "dur_ms": 500,
+  "start_f": 14681,
+  "end_f": 14696,
+  "dur_f": 15
+ },
+ {
+  "file": "spiderman",
+  "name": "spiderman_quest_photo_pose_01",
+  "start_ms": 191033,
+  "end_ms": 192367,
+  "dur_ms": 1334,
+  "start_f": 5731,
+  "end_f": 5771,
+  "dur_f": 40
+ },
+ {
+  "file": "spiderman",
+  "name": "spiderman_quest_photo_pose_02",
+  "start_ms": 189533,
+  "end_ms": 190867,
+  "dur_ms": 1334,
+  "start_f": 5686,
+  "end_f": 5726,
+  "dur_f": 40
+ },
+ {
+  "file": "spiderman",
+  "name": "spiderman_quest_photo_pose_03",
+  "start_ms": 188033,
+  "end_ms": 189367,
+  "dur_ms": 1334,
+  "start_f": 5641,
+  "end_f": 5681,
+  "dur_f": 40
+ },
+ {
+  "file": "spiderman",
+  "name": "spiderman_rhino_chase_run_forward",
+  "start_ms": 508067,
+  "end_ms": 508733,
+  "dur_ms": 666,
+  "start_f": 15242,
+  "end_f": 15262,
+  "dur_f": 20
+ },
+ {
+  "file": "spiderman",
+  "name": "spiderman_rhino_chase_run_left",
+  "start_ms": 508900,
+  "end_ms": 509567,
+  "dur_ms": 667,
+  "start_f": 15267,
+  "end_f": 15287,
+  "dur_f": 20
+ },
+ {
+  "file": "spiderman",
+  "name": "spiderman_rhino_chase_run_left01_loop",
+  "start_ms": 512800,
+  "end_ms": 513467,
+  "dur_ms": 667,
+  "start_f": 15384,
+  "end_f": 15404,
+  "dur_f": 20
+ },
+ {
+  "file": "spiderman",
+  "name": "spiderman_rhino_chase_run_left01_pull",
+  "start_ms": 514467,
+  "end_ms": 514667,
+  "dur_ms": 200,
+  "start_f": 15434,
+  "end_f": 15440,
+  "dur_f": 6
+ },
+ {
+  "file": "spiderman",
+  "name": "spiderman_rhino_chase_run_left01_to_02",
+  "start_ms": 514833,
+  "end_ms": 515500,
+  "dur_ms": 667,
+  "start_f": 15445,
+  "end_f": 15465,
+  "dur_f": 20
+ },
+ {
+  "file": "spiderman",
+  "name": "spiderman_rhino_chase_run_left01_to_middle",
+  "start_ms": 513633,
+  "end_ms": 514300,
+  "dur_ms": 667,
+  "start_f": 15409,
+  "end_f": 15429,
+  "dur_f": 20
+ },
+ {
+  "file": "spiderman",
+  "name": "spiderman_rhino_chase_run_left02_loop",
+  "start_ms": 515667,
+  "end_ms": 516333,
+  "dur_ms": 666,
+  "start_f": 15470,
+  "end_f": 15490,
+  "dur_f": 20
+ },
+ {
+  "file": "spiderman",
+  "name": "spiderman_rhino_chase_run_left02_pull",
+  "start_ms": 517333,
+  "end_ms": 517533,
+  "dur_ms": 200,
+  "start_f": 15520,
+  "end_f": 15526,
+  "dur_f": 6
+ },
+ {
+  "file": "spiderman",
+  "name": "spiderman_rhino_chase_run_left02_to_01",
+  "start_ms": 516500,
+  "end_ms": 517167,
+  "dur_ms": 667,
+  "start_f": 15495,
+  "end_f": 15515,
+  "dur_f": 20
+ },
+ {
+  "file": "spiderman",
+  "name": "spiderman_rhino_chase_run_left_fail",
+  "start_ms": 511267,
+  "end_ms": 511800,
+  "dur_ms": 533,
+  "start_f": 15338,
+  "end_f": 15354,
+  "dur_f": 16
+ },
+ {
+  "file": "spiderman",
+  "name": "spiderman_rhino_chase_run_middle_to_left01",
+  "start_ms": 511967,
+  "end_ms": 512633,
+  "dur_ms": 666,
+  "start_f": 15359,
+  "end_f": 15379,
+  "dur_f": 20
+ },
+ {
+  "file": "spiderman",
+  "name": "spiderman_rhino_chase_run_middle_to_right01",
+  "start_ms": 517700,
+  "end_ms": 518367,
+  "dur_ms": 667,
+  "start_f": 15531,
+  "end_f": 15551,
+  "dur_f": 20
+ },
+ {
+  "file": "spiderman",
+  "name": "spiderman_rhino_chase_run_right",
+  "start_ms": 509733,
+  "end_ms": 510400,
+  "dur_ms": 667,
+  "start_f": 15292,
+  "end_f": 15312,
+  "dur_f": 20
+ },
+ {
+  "file": "spiderman",
+  "name": "spiderman_rhino_chase_run_right01_loop",
+  "start_ms": 518533,
+  "end_ms": 519200,
+  "dur_ms": 667,
+  "start_f": 15556,
+  "end_f": 15576,
+  "dur_f": 20
+ },
+ {
+  "file": "spiderman",
+  "name": "spiderman_rhino_chase_run_right01_pull",
+  "start_ms": 520200,
+  "end_ms": 520400,
+  "dur_ms": 200,
+  "start_f": 15606,
+  "end_f": 15612,
+  "dur_f": 6
+ },
+ {
+  "file": "spiderman",
+  "name": "spiderman_rhino_chase_run_right01_to_02",
+  "start_ms": 520567,
+  "end_ms": 521233,
+  "dur_ms": 666,
+  "start_f": 15617,
+  "end_f": 15637,
+  "dur_f": 20
+ },
+ {
+  "file": "spiderman",
+  "name": "spiderman_rhino_chase_run_right01_to_middle",
+  "start_ms": 519367,
+  "end_ms": 520033,
+  "dur_ms": 666,
+  "start_f": 15581,
+  "end_f": 15601,
+  "dur_f": 20
+ },
+ {
+  "file": "spiderman",
+  "name": "spiderman_rhino_chase_run_right02_loop",
+  "start_ms": 521400,
+  "end_ms": 522067,
+  "dur_ms": 667,
+  "start_f": 15642,
+  "end_f": 15662,
+  "dur_f": 20
+ },
+ {
+  "file": "spiderman",
+  "name": "spiderman_rhino_chase_run_right02_pull",
+  "start_ms": 523067,
+  "end_ms": 523267,
+  "dur_ms": 200,
+  "start_f": 15692,
+  "end_f": 15698,
+  "dur_f": 6
+ },
+ {
+  "file": "spiderman",
+  "name": "spiderman_rhino_chase_run_right02_to_01",
+  "start_ms": 522233,
+  "end_ms": 522900,
+  "dur_ms": 667,
+  "start_f": 15667,
+  "end_f": 15687,
+  "dur_f": 20
+ },
+ {
+  "file": "spiderman",
+  "name": "spiderman_rhino_chase_run_right_fail",
+  "start_ms": 510567,
+  "end_ms": 511100,
+  "dur_ms": 533,
+  "start_f": 15317,
+  "end_f": 15333,
+  "dur_f": 16
+ },
+ {
+  "file": "spiderman",
+  "name": "struggle_loop",
+  "start_ms": 540967,
+  "end_ms": 542967,
+  "dur_ms": 2000,
+  "start_f": 16229,
+  "end_f": 16289,
+  "dur_f": 60
+ },
+ {
+  "file": "spiderman",
+  "name": "struggle_stand_up",
+  "start_ms": 493867,
+  "end_ms": 495867,
+  "dur_ms": 2000,
+  "start_f": 14816,
+  "end_f": 14876,
+  "dur_f": 60
+ },
+ {
+  "file": "spiderman",
+  "name": "swing_air_jump",
+  "start_ms": 208300,
+  "end_ms": 209233,
+  "dur_ms": 933,
+  "start_f": 6249,
+  "end_f": 6277,
+  "dur_f": 28
+ },
+ {
+  "file": "spiderman",
+  "name": "swing_air_jump_to_dive",
+  "start_ms": 207667,
+  "end_ms": 208133,
+  "dur_ms": 466,
+  "start_f": 6230,
+  "end_f": 6244,
+  "dur_f": 14
+ },
+ {
+  "file": "spiderman",
+  "name": "swing_back_special",
+  "start_ms": 50233,
+  "end_ms": 52800,
+  "dur_ms": 2567,
+  "start_f": 1507,
+  "end_f": 1584,
+  "dur_f": 77
+ },
+ {
+  "file": "spiderman",
+  "name": "swing_basic_fail",
+  "start_ms": 534400,
+  "end_ms": 535400,
+  "dur_ms": 1000,
+  "start_f": 16032,
+  "end_f": 16062,
+  "dur_f": 30
+ },
+ {
+  "file": "spiderman",
+  "name": "swing_basic_headdown",
+  "start_ms": 333633,
+  "end_ms": 334633,
+  "dur_ms": 1000,
+  "start_f": 10009,
+  "end_f": 10039,
+  "dur_f": 30
+ },
+ {
+  "file": "spiderman",
+  "name": "swing_basic_headdown_to_headup",
+  "start_ms": 313533,
+  "end_ms": 314833,
+  "dur_ms": 1300,
+  "start_f": 9406,
+  "end_f": 9445,
+  "dur_f": 39
+ },
+ {
+  "file": "spiderman",
+  "name": "swing_basic_headup",
+  "start_ms": 312600,
+  "end_ms": 313267,
+  "dur_ms": 667,
+  "start_f": 9378,
+  "end_f": 9398,
+  "dur_f": 20
+ },
+ {
+  "file": "spiderman",
+  "name": "swing_basic_headup_to_swing_out",
+  "start_ms": 312167,
+  "end_ms": 312433,
+  "dur_ms": 266,
+  "start_f": 9365,
+  "end_f": 9373,
+  "dur_f": 8
+ },
+ {
+  "file": "spiderman",
+  "name": "swing_basic_hedgehop",
+  "start_ms": 121500,
+  "end_ms": 122833,
+  "dur_ms": 1333,
+  "start_f": 3645,
+  "end_f": 3685,
+  "dur_f": 40
+ },
+ {
+  "file": "spiderman",
+  "name": "swing_basic_idle",
+  "start_ms": 532400,
+  "end_ms": 533067,
+  "dur_ms": 667,
+  "start_f": 15972,
+  "end_f": 15992,
+  "dur_f": 20
+ },
+ {
+  "file": "spiderman",
+  "name": "swing_basic_idle_to_jump",
+  "start_ms": 531633,
+  "end_ms": 532233,
+  "dur_ms": 600,
+  "start_f": 15949,
+  "end_f": 15967,
+  "dur_f": 18
+ },
+ {
+  "file": "spiderman",
+  "name": "swing_basic_idle_to_movedown",
+  "start_ms": 530633,
+  "end_ms": 531467,
+  "dur_ms": 834,
+  "start_f": 15919,
+  "end_f": 15944,
+  "dur_f": 25
+ },
+ {
+  "file": "spiderman",
+  "name": "swing_basic_new",
+  "start_ms": 146000,
+  "end_ms": 147333,
+  "dur_ms": 1333,
+  "start_f": 4380,
+  "end_f": 4420,
+  "dur_f": 40
+ },
+ {
+  "file": "spiderman",
+  "name": "swing_basic_new_down",
+  "start_ms": 210567,
+  "end_ms": 210700,
+  "dur_ms": 133,
+  "start_f": 6317,
+  "end_f": 6321,
+  "dur_f": 4
+ },
+ {
+  "file": "spiderman",
+  "name": "swing_basic_new_up",
+  "start_ms": 209400,
+  "end_ms": 210400,
+  "dur_ms": 1000,
+  "start_f": 6282,
+  "end_f": 6312,
+  "dur_f": 30
+ },
+ {
+  "file": "spiderman",
+  "name": "swing_basic_start_to_headdown",
+  "start_ms": 315033,
+  "end_ms": 315300,
+  "dur_ms": 267,
+  "start_f": 9451,
+  "end_f": 9459,
+  "dur_f": 8
+ },
+ {
+  "file": "spiderman",
+  "name": "swing_basic_up",
+  "start_ms": 169633,
+  "end_ms": 170967,
+  "dur_ms": 1334,
+  "start_f": 5089,
+  "end_f": 5129,
+  "dur_f": 40
+ },
+ {
+  "file": "spiderman",
+  "name": "swing_dive",
+  "start_ms": 55467,
+  "end_ms": 56400,
+  "dur_ms": 933,
+  "start_f": 1664,
+  "end_f": 1692,
+  "dur_f": 28
+ },
+ {
+  "file": "spiderman",
+  "name": "swing_dive_to_ground_roll",
+  "start_ms": 56567,
+  "end_ms": 57567,
+  "dur_ms": 1000,
+  "start_f": 1697,
+  "end_f": 1727,
+  "dur_f": 30
+ },
+ {
+  "file": "spiderman",
+  "name": "swing_dive_to_ground_straight",
+  "start_ms": 57733,
+  "end_ms": 59400,
+  "dur_ms": 1667,
+  "start_f": 1732,
+  "end_f": 1782,
+  "dur_f": 50
+ },
+ {
+  "file": "spiderman",
+  "name": "swing_end_quit",
+  "start_ms": 115633,
+  "end_ms": 117067,
+  "dur_ms": 1434,
+  "start_f": 3469,
+  "end_f": 3512,
+  "dur_f": 43
+ },
+ {
+  "file": "spiderman",
+  "name": "swing_first_start",
+  "start_ms": 112133,
+  "end_ms": 113300,
+  "dur_ms": 1167,
+  "start_f": 3364,
+  "end_f": 3399,
+  "dur_f": 35
+ },
+ {
+  "file": "spiderman",
+  "name": "swing_movedown",
+  "start_ms": 359067,
+  "end_ms": 359733,
+  "dur_ms": 666,
+  "start_f": 10772,
+  "end_f": 10792,
+  "dur_f": 20
+ },
+ {
+  "file": "spiderman",
+  "name": "swing_movedown_to_swing_idle",
+  "start_ms": 533233,
+  "end_ms": 534233,
+  "dur_ms": 1000,
+  "start_f": 15997,
+  "end_f": 16027,
+  "dur_f": 30
+ },
+ {
+  "file": "spiderman",
+  "name": "swing_moveuptodown",
+  "start_ms": 359900,
+  "end_ms": 360567,
+  "dur_ms": 667,
+  "start_f": 10797,
+  "end_f": 10817,
+  "dur_f": 20
+ },
+ {
+  "file": "spiderman",
+  "name": "swing_out_backward",
+  "start_ms": 43433,
+  "end_ms": 43700,
+  "dur_ms": 267,
+  "start_f": 1303,
+  "end_f": 1311,
+  "dur_f": 8
+ },
+ {
+  "file": "spiderman",
+  "name": "swing_out_headdown1",
+  "start_ms": 543133,
+  "end_ms": 544467,
+  "dur_ms": 1334,
+  "start_f": 16294,
+  "end_f": 16334,
+  "dur_f": 40
+ },
+ {
+  "file": "spiderman",
+  "name": "swing_out_headdown1_to_parachute",
+  "start_ms": 348333,
+  "end_ms": 349000,
+  "dur_ms": 667,
+  "start_f": 10450,
+  "end_f": 10470,
+  "dur_f": 20
+ },
+ {
+  "file": "spiderman",
+  "name": "swing_out_headdown2",
+  "start_ms": 546667,
+  "end_ms": 548000,
+  "dur_ms": 1333,
+  "start_f": 16400,
+  "end_f": 16440,
+  "dur_f": 40
+ },
+ {
+  "file": "spiderman",
+  "name": "swing_out_headdown2_to_parachute",
+  "start_ms": 349167,
+  "end_ms": 349833,
+  "dur_ms": 666,
+  "start_f": 10475,
+  "end_f": 10495,
+  "dur_f": 20
+ },
+ {
+  "file": "spiderman",
+  "name": "swing_out_headdown3",
+  "start_ms": 544833,
+  "end_ms": 546167,
+  "dur_ms": 1334,
+  "start_f": 16345,
+  "end_f": 16385,
+  "dur_f": 40
+ },
+ {
+  "file": "spiderman",
+  "name": "swing_out_headdown3_to_parachute",
+  "start_ms": 347500,
+  "end_ms": 348167,
+  "dur_ms": 667,
+  "start_f": 10425,
+  "end_f": 10445,
+  "dur_f": 20
+ },
+ {
+  "file": "spiderman",
+  "name": "swing_out_headdown4",
+  "start_ms": 548500,
+  "end_ms": 549833,
+  "dur_ms": 1333,
+  "start_f": 16455,
+  "end_f": 16495,
+  "dur_f": 40
+ },
+ {
+  "file": "spiderman",
+  "name": "swing_out_headdown4_to_parachute",
+  "start_ms": 346667,
+  "end_ms": 347333,
+  "dur_ms": 666,
+  "start_f": 10400,
+  "end_f": 10420,
+  "dur_f": 20
+ },
+ {
+  "file": "spiderman",
+  "name": "swing_out_headdown_to_dive_new",
+  "start_ms": 59567,
+  "end_ms": 60433,
+  "dur_ms": 866,
+  "start_f": 1787,
+  "end_f": 1813,
+  "dur_f": 26
+ },
+ {
+  "file": "spiderman",
+  "name": "swing_out_headdown_to_dive_old",
+  "start_ms": 79867,
+  "end_ms": 81200,
+  "dur_ms": 1333,
+  "start_f": 2396,
+  "end_f": 2436,
+  "dur_f": 40
+ },
+ {
+  "file": "spiderman",
+  "name": "swing_out_parachute_to_dive",
+  "start_ms": 151767,
+  "end_ms": 152100,
+  "dur_ms": 333,
+  "start_f": 4553,
+  "end_f": 4563,
+  "dur_f": 10
+ },
+ {
+  "file": "spiderman",
+  "name": "swing_parachute",
+  "start_ms": 152267,
+  "end_ms": 152800,
+  "dur_ms": 533,
+  "start_f": 4568,
+  "end_f": 4584,
+  "dur_f": 16
+ },
+ {
+  "file": "spiderman",
+  "name": "swing_quit",
+  "start_ms": 60600,
+  "end_ms": 62033,
+  "dur_ms": 1433,
+  "start_f": 1818,
+  "end_f": 1861,
+  "dur_f": 43
+ },
+ {
+  "file": "spiderman",
+  "name": "swing_quit_flip_left_to_dive",
+  "start_ms": 62200,
+  "end_ms": 63533,
+  "dur_ms": 1333,
+  "start_f": 1866,
+  "end_f": 1906,
+  "dur_f": 40
+ },
+ {
+  "file": "spiderman",
+  "name": "swing_quit_flip_right_to_dive",
+  "start_ms": 63700,
+  "end_ms": 65033,
+  "dur_ms": 1333,
+  "start_f": 1911,
+  "end_f": 1951,
+  "dur_f": 40
+ },
+ {
+  "file": "spiderman",
+  "name": "swing_start_basic",
+  "start_ms": 46167,
+  "end_ms": 46900,
+  "dur_ms": 733,
+  "start_f": 1385,
+  "end_f": 1407,
+  "dur_f": 22
+ },
+ {
+  "file": "spiderman",
+  "name": "swing_start_bothhands",
+  "start_ms": 360733,
+  "end_ms": 361800,
+  "dur_ms": 1067,
+  "start_f": 10822,
+  "end_f": 10854,
+  "dur_f": 32
+ },
+ {
+  "file": "spiderman",
+  "name": "swing_start_front_parachute",
+  "start_ms": 154200,
+  "end_ms": 154867,
+  "dur_ms": 667,
+  "start_f": 4626,
+  "end_f": 4646,
+  "dur_f": 20
+ },
+ {
+  "file": "spiderman",
+  "name": "swing_start_front_righthand_1",
+  "start_ms": 268600,
+  "end_ms": 269267,
+  "dur_ms": 667,
+  "start_f": 8058,
+  "end_f": 8078,
+  "dur_f": 20
+ },
+ {
+  "file": "spiderman",
+  "name": "swing_start_front_righthand_2",
+  "start_ms": 267667,
+  "end_ms": 268333,
+  "dur_ms": 666,
+  "start_f": 8030,
+  "end_f": 8050,
+  "dur_f": 20
+ },
+ {
+  "file": "spiderman",
+  "name": "swing_start_front_righthand_3",
+  "start_ms": 266900,
+  "end_ms": 267567,
+  "dur_ms": 667,
+  "start_f": 8007,
+  "end_f": 8027,
+  "dur_f": 20
+ },
+ {
+  "file": "spiderman",
+  "name": "swing_start_front_righthand_4",
+  "start_ms": 265967,
+  "end_ms": 266633,
+  "dur_ms": 666,
+  "start_f": 7979,
+  "end_f": 7999,
+  "dur_f": 20
+ },
+ {
+  "file": "spiderman",
+  "name": "swing_start_front_righthand_old",
+  "start_ms": 47333,
+  "end_ms": 47900,
+  "dur_ms": 567,
+  "start_f": 1420,
+  "end_f": 1437,
+  "dur_f": 17
+ },
+ {
+  "file": "spiderman",
+  "name": "swing_start_ground_front_righthand",
+  "start_ms": 48067,
+  "end_ms": 49233,
+  "dur_ms": 1166,
+  "start_f": 1442,
+  "end_f": 1477,
+  "dur_f": 35
+ },
+ {
+  "file": "spiderman",
+  "name": "swing_start_ground_front_righthand_new",
+  "start_ms": 123000,
+  "end_ms": 123667,
+  "dur_ms": 667,
+  "start_f": 3690,
+  "end_f": 3710,
+  "dur_f": 20
+ },
+ {
+  "file": "spiderman",
+  "name": "swing_start_ground_up",
+  "start_ms": 138467,
+  "end_ms": 139667,
+  "dur_ms": 1200,
+  "start_f": 4154,
+  "end_f": 4190,
+  "dur_f": 36
+ },
+ {
+  "file": "spiderman",
+  "name": "swing_start_left_lefthand",
+  "start_ms": 325233,
+  "end_ms": 326233,
+  "dur_ms": 1000,
+  "start_f": 9757,
+  "end_f": 9787,
+  "dur_f": 30
+ },
+ {
+  "file": "spiderman",
+  "name": "swing_start_right_righthand",
+  "start_ms": 326400,
+  "end_ms": 327400,
+  "dur_ms": 1000,
+  "start_f": 9792,
+  "end_f": 9822,
+  "dur_f": 30
+ },
+ {
+  "file": "spiderman",
+  "name": "swing_straight_up1",
+  "start_ms": 358133,
+  "end_ms": 358900,
+  "dur_ms": 767,
+  "start_f": 10744,
+  "end_f": 10767,
+  "dur_f": 23
+ },
+ {
+  "file": "spiderman",
+  "name": "swing_straight_up2",
+  "start_ms": 357200,
+  "end_ms": 357967,
+  "dur_ms": 767,
+  "start_f": 10716,
+  "end_f": 10739,
+  "dur_f": 23
+ },
+ {
+  "file": "spiderman",
+  "name": "swing_wall_run_left",
+  "start_ms": 123833,
+  "end_ms": 124367,
+  "dur_ms": 534,
+  "start_f": 3715,
+  "end_f": 3731,
+  "dur_f": 16
+ },
+ {
+  "file": "spiderman",
+  "name": "swing_wall_run_right",
+  "start_ms": 124533,
+  "end_ms": 125067,
+  "dur_ms": 534,
+  "start_f": 3736,
+  "end_f": 3752,
+  "dur_f": 16
+ },
+ {
+  "file": "spiderman",
+  "name": "turnback_left",
+  "start_ms": 65200,
+  "end_ms": 65433,
+  "dur_ms": 233,
+  "start_f": 1956,
+  "end_f": 1963,
+  "dur_f": 7
+ },
+ {
+  "file": "spiderman",
+  "name": "turnback_right",
+  "start_ms": 65600,
+  "end_ms": 65833,
+  "dur_ms": 233,
+  "start_f": 1968,
+  "end_f": 1975,
+  "dur_f": 7
+ },
+ {
+  "file": "spiderman",
+  "name": "walk",
+  "start_ms": 66000,
+  "end_ms": 67067,
+  "dur_ms": 1067,
+  "start_f": 1980,
+  "end_f": 2012,
+  "dur_f": 32
+ },
+ {
+  "file": "spiderman",
+  "name": "wall_idle",
+  "start_ms": 67233,
+  "end_ms": 69233,
+  "dur_ms": 2000,
+  "start_f": 2017,
+  "end_f": 2077,
+  "dur_f": 60
+ },
+ {
+  "file": "spiderman",
+  "name": "wall_leave_hold",
+  "start_ms": 69400,
+  "end_ms": 70400,
+  "dur_ms": 1000,
+  "start_f": 2082,
+  "end_f": 2112,
+  "dur_f": 30
+ },
+ {
+  "file": "spiderman",
+  "name": "wall_leave_tap",
+  "start_ms": 70567,
+  "end_ms": 71333,
+  "dur_ms": 766,
+  "start_f": 2117,
+  "end_f": 2140,
+  "dur_f": 23
+ },
+ {
+  "file": "spiderman",
+  "name": "wall_move_to_ground",
+  "start_ms": 206900,
+  "end_ms": 207500,
+  "dur_ms": 600,
+  "start_f": 6207,
+  "end_f": 6225,
+  "dur_f": 18
+ },
+ {
+  "file": "spiderman",
+  "name": "wall_run",
+  "start_ms": 71500,
+  "end_ms": 72033,
+  "dur_ms": 533,
+  "start_f": 2145,
+  "end_f": 2161,
+  "dur_f": 16
+ },
+ {
+  "file": "spiderman",
+  "name": "wall_run_jump_over_obstacle_end",
+  "start_ms": 413333,
+  "end_ms": 413733,
+  "dur_ms": 400,
+  "start_f": 12400,
+  "end_f": 12412,
+  "dur_f": 12
+ },
+ {
+  "file": "spiderman",
+  "name": "wall_run_jump_over_obstacle_end_to_wall_run",
+  "start_ms": 412967,
+  "end_ms": 413167,
+  "dur_ms": 200,
+  "start_f": 12389,
+  "end_f": 12395,
+  "dur_f": 6
+ },
+ {
+  "file": "spiderman",
+  "name": "wall_run_jump_over_obstacle_start",
+  "start_ms": 413900,
+  "end_ms": 414133,
+  "dur_ms": 233,
+  "start_f": 12417,
+  "end_f": 12424,
+  "dur_f": 7
+ },
+ {
+  "file": "spiderman",
+  "name": "wall_run_to_roof_air",
+  "start_ms": 128533,
+  "end_ms": 129433,
+  "dur_ms": 900,
+  "start_f": 3856,
+  "end_f": 3883,
+  "dur_f": 27
+ },
+ {
+  "file": "spiderman",
+  "name": "wall_run_to_roof_down",
+  "start_ms": 218700,
+  "end_ms": 219200,
+  "dur_ms": 500,
+  "start_f": 6561,
+  "end_f": 6576,
+  "dur_f": 15
+ },
+ {
+  "file": "spiderman",
+  "name": "wall_run_to_roof_down_run",
+  "start_ms": 217600,
+  "end_ms": 218533,
+  "dur_ms": 933,
+  "start_f": 6528,
+  "end_f": 6556,
+  "dur_f": 28
+ },
+ {
+  "file": "spiderman",
+  "name": "wall_run_to_roof_land",
+  "start_ms": 136333,
+  "end_ms": 137100,
+  "dur_ms": 767,
+  "start_f": 4090,
+  "end_f": 4113,
+  "dur_f": 23
+ },
+ {
+  "file": "spiderman",
+  "name": "wall_run_to_walk",
+  "start_ms": 72200,
+  "end_ms": 72633,
+  "dur_ms": 433,
+  "start_f": 2166,
+  "end_f": 2179,
+  "dur_f": 13
+ },
+ {
+  "file": "spiderman",
+  "name": "wall_walk",
+  "start_ms": 72800,
+  "end_ms": 73600,
+  "dur_ms": 800,
+  "start_f": 2184,
+  "end_f": 2208,
+  "dur_f": 24
+ },
+ {
+  "file": "spiderman",
+  "name": "wall_walk_to_roof",
+  "start_ms": 129600,
+  "end_ms": 130733,
+  "dur_ms": 1133,
+  "start_f": 3888,
+  "end_f": 3922,
+  "dur_f": 34
+ },
+ {
+  "file": "spiderman",
+  "name": "wall_walk_to_run",
+  "start_ms": 73767,
+  "end_ms": 74367,
+  "dur_ms": 600,
+  "start_f": 2213,
+  "end_f": 2231,
+  "dur_f": 18
+ }
+]

@@ -183,12 +183,50 @@ Referencer search (u32 hits on state-name string offsets) found the
   the table is the game's master animation registry, present per file.
 - All `[range_start, range_end]` are ordered, non-overlapping-ish and
   within their file (79/79, 404/404) = per-clip byte sub-ranges.
-- **Open**: the bytes inside a named range are quantized/encoded
-  (arithmetic +256 u16 pattern, e.g. attack_box @476367..477233), not
-  raw f32 keys — a per-range transform layer remains to be reversed.
-  Until then, glTF animations keep offset-based names; the full name
-  registries ship as `analysis/{char}_clip_names.json` (copied to
-  download/native_block_library/).
+- **RESOLVED (P8.4, §7.5)**: [range_start, range_end] are NOT byte
+  sub-ranges — they are per-clip playback timings in **milliseconds**.
+  Registries ship as `analysis/{char}_clip_names.json` and (quantized)
+  in `download/native_block_library/named_clips_483.xlsx`.
 Also confirmed: the stride-8 table @0x82A8 binds per-track EVENT names
 (`attackmove`, `attack`, `movestart`, `moveend` = gameplay notifiers).
 Tests: scripts/test_p7_names.py — 11/11.
+
+### 7.5 Clip-range semantics RESOLVED + named-clip quantization (2026-12-26, P8.4)
+
+The §7.4 open item is closed: the master clip-name table's
+`[range_start, range_end]` are **per-clip playback timings (ms)**,
+quantized to frames at 30 fps (`frames = ms/1000*30`). The "+256 u16
+pattern" of §7.4 was an artifact of reading arbitrary file regions at
+those numeric offsets — the values are times, not pointers.
+
+Evidence (`scripts/p84_master_extract.py`, `p84_validate_sets.py`;
+Validation sheet of `named_clips_483.xlsx`):
+- all 483 durations are animation-sized: aleksei 33-5,333 ms (median
+  1,200), spiderman 66-5,534 ms (median 867);
+- aleksei's 79 clips tile a **138.8 s strip at 84.8% coverage with 0
+  adjacent overlaps**; spiderman's 404 clips tile 556.0 s at 77.0%
+  with 6/403 overlaps (multi-set interleaving);
+- the transition gap is universally **167 ms = 5 frames @30 fps**
+  (engine clip-blend padding) — the median positive gap in 19/21 sets;
+- `alert` = [0, 1400 ms] = exactly the 42-frame P6 native block;
+  27/29 aleksei and 40/40 spiderman P6 blocks have a duration-matching
+  named clip (±1 frame);
+- the table is name-sorted; the times form per-character-set strips
+  (spiderman's file packs several sets incl. `bosselectro_*`).
+
+Event annotation: the stride-8 `[string_off, 0]` tables are per-file
+event-instance lists in strip order — aleksei **117 instances**
+@0x82A8, spiderman **1,408** @0x133D0 (794 gameplay notifiers incl.
+`movestart`/`moveend`/`attack`/`attackmove`, 571 `S_audio-p-*` audio
+cues, 43 `E_*-spark` effects). Per-event times remain unresolved (not
+in the stride-8 rows; likely bound per-track via the meta
+descriptors).
+
+Deliverables: `download/native_block_library/`: named_clips_483.xlsx
+(Named Clips / Sets / Events / Validation sheets), named_clips_483.csv,
+events_483.csv, clips_manifest.json.
+
+Open (P8.5): per-block clip naming for the 69 exported glTF
+animations needs the track-grouping layer (the @0x70 dir pairs are
+per-TRACK descriptors: paired names X@name_off / meta@name_off+16,
+per-track data ranges in meta w3/w5); per-event times.
