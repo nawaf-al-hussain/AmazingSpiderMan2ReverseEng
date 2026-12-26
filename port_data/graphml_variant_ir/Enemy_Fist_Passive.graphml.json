@@ -1,0 +1,490 @@
+{
+ "file": "Enemy_Fist_Passive.graphml",
+ "digits": "78",
+ "header": [
+  76,
+  1,
+  0,
+  0
+ ],
+ "names": [
+  "unnamed35",
+  "enemy_appear_smog",
+  "unnamed36",
+  "ActiveEnemy",
+  "HurtState",
+  "unnamed6",
+  "unnamed3",
+  "FallingState",
+  "FallDeath",
+  "unnamed32",
+  "unnamed33",
+  "unnamed43",
+  "combat_hurt_fallen",
+  "EnemyDie",
+  "unnamed27",
+  "unnamed20",
+  "unnamed4",
+  "unnamed2",
+  "unnamed38",
+  "enemy_die_smog",
+  "unnamed37",
+  "unnamed39",
+  "unnamed25",
+  "unnamed47",
+  "unnamed40",
+  "unnamed48",
+  "unnamed41",
+  "unnamed42",
+  "unnamed0",
+  "unnamed26",
+  "unnamed1",
+  "unnamed16",
+  "combat_hurt_launched",
+  "unnamed15",
+  "unnamed14",
+  "unnamed11",
+  "unnamed12",
+  "HurtInAir",
+  "unnamed17",
+  "unnamed18",
+  "Falling",
+  "unnamed24",
+  "Land",
+  "combat_hurt_fall",
+  "unnamed23",
+  "unnamed10",
+  "GetUp",
+  "combat_hurt_liedown_up",
+  "unnamed13",
+  "unnamed5",
+  "StopAttack",
+  "PlaySFX",
+  "unnamed31",
+  "EV_VO_GANGSTER_01_DEFEAT",
+  "unnamed30",
+  "unnamed8",
+  "combat_hurt_liedown",
+  "Running_Secondary_Automat",
+  "BackToBornPos",
+  "unnamed9",
+  "GotoRunState",
+  "Run",
+  "unnamed45",
+  "unnamed44",
+  "unnamed46",
+  "unnamed34",
+  "unnamed7",
+  "unnamed28",
+  "WaitIdle",
+  "combat_idle_loop",
+  "RandWaitTime",
+  "PlayProvoke",
+  "combat_provoke_01",
+  "unnamed29",
+  "WaitMCRevive",
+  "combat_idle_loop",
+  "unnamed49",
+  "FallingFast",
+  "combat_hurt_fallen",
+  "unnamed21",
+  "unnamed22",
+  "unnamed19",
+  "combat_hurt_right"
+ ],
+ "nodes": [
+  {
+   "family": "F",
+   "at": 22
+  },
+  {
+   "family": "A",
+   "at": 50
+  },
+  {
+   "family": "B",
+   "at": 131
+  },
+  {
+   "family": "B",
+   "at": 245
+  },
+  {
+   "family": "C",
+   "at": 344
+  },
+  {
+   "family": "A",
+   "at": 441
+  },
+  {
+   "family": "A",
+   "at": 525
+  },
+  {
+   "family": "A",
+   "at": 609
+  },
+  {
+   "family": "C",
+   "at": 811
+  },
+  {
+   "family": "A",
+   "at": 908
+  },
+  {
+   "family": "A",
+   "at": 993
+  },
+  {
+   "family": "B",
+   "at": 1078
+  },
+  {
+   "family": "A",
+   "at": 1191
+  },
+  {
+   "family": "E",
+   "at": 1233
+  },
+  {
+   "family": "A",
+   "at": 1293
+  },
+  {
+   "family": "A",
+   "at": 1378
+  },
+  {
+   "family": "A",
+   "at": 1463
+  },
+  {
+   "family": "A",
+   "at": 1547
+  },
+  {
+   "family": "B",
+   "at": 1756
+  },
+  {
+   "family": "A",
+   "at": 1867
+  },
+  {
+   "family": "A",
+   "at": 1952
+  },
+  {
+   "family": "A",
+   "at": 2037
+  },
+  {
+   "family": "E",
+   "at": 2134
+  },
+  {
+   "family": "A",
+   "at": 2195
+  },
+  {
+   "family": "A",
+   "at": 2381
+  },
+  {
+   "family": "E",
+   "at": 2478
+  },
+  {
+   "family": "A",
+   "at": 2538
+  },
+  {
+   "family": "A",
+   "at": 2623
+  },
+  {
+   "family": "A",
+   "at": 2707
+  },
+  {
+   "family": "A",
+   "at": 2792
+  },
+  {
+   "family": "E",
+   "at": 2836
+  },
+  {
+   "family": "A",
+   "at": 2897
+  },
+  {
+   "family": "B",
+   "at": 2982
+  },
+  {
+   "family": "A",
+   "at": 3079
+  },
+  {
+   "family": "C",
+   "at": 3164
+  },
+  {
+   "family": "A",
+   "at": 3273
+  },
+  {
+   "family": "A",
+   "at": 3491
+  },
+  {
+   "family": "A",
+   "at": 3833
+  },
+  {
+   "family": "A",
+   "at": 3918
+  },
+  {
+   "family": "E",
+   "at": 4070
+  },
+  {
+   "family": "A",
+   "at": 4131
+  },
+  {
+   "family": "A",
+   "at": 4321
+  },
+  {
+   "family": "E",
+   "at": 4367
+  },
+  {
+   "family": "A",
+   "at": 4428
+  },
+  {
+   "family": "A",
+   "at": 4512
+  },
+  {
+   "family": "A",
+   "at": 4737
+  },
+  {
+   "family": "A",
+   "at": 4822
+  },
+  {
+   "family": "C",
+   "at": 4931
+  },
+  {
+   "family": "A",
+   "at": 5027
+  },
+  {
+   "family": "E",
+   "at": 5070
+  },
+  {
+   "family": "A",
+   "at": 5396
+  },
+  {
+   "family": "A",
+   "at": 5480
+  },
+  {
+   "family": "A",
+   "at": 5568
+  },
+  {
+   "family": "A",
+   "at": 5776
+  },
+  {
+   "family": "A",
+   "at": 5861
+  },
+  {
+   "family": "A",
+   "at": 5946
+  },
+  {
+   "family": "A",
+   "at": 6031
+  },
+  {
+   "family": "A",
+   "at": 6115
+  },
+  {
+   "family": "A",
+   "at": 6200
+  },
+  {
+   "family": "A",
+   "at": 6519
+  },
+  {
+   "family": "E",
+   "at": 6560
+  },
+  {
+   "family": "A",
+   "at": 6621
+  },
+  {
+   "family": "A",
+   "at": 6814
+  },
+  {
+   "family": "A",
+   "at": 6901
+  },
+  {
+   "family": "E",
+   "at": 6943
+  },
+  {
+   "family": "A",
+   "at": 7004
+  },
+  {
+   "family": "A",
+   "at": 7089
+  },
+  {
+   "family": "A",
+   "at": 7174
+  },
+  {
+   "family": "E",
+   "at": 7215
+  }
+ ],
+ "events": [
+  {
+   "k": 1,
+   "at": 220
+  },
+  {
+   "k": 1,
+   "at": 1842
+  },
+  {
+   "k": 0,
+   "at": 2122
+  },
+  {
+   "k": 0,
+   "at": 2466
+  },
+  {
+   "k": 1,
+   "at": 3248
+  },
+  {
+   "k": 1,
+   "at": 4906
+  }
+ ],
+ "nested": [
+  {
+   "at": 681
+  },
+  {
+   "at": 7263
+  }
+ ],
+ "opaque": [
+  {
+   "at": 1162,
+   "end": 1178,
+   "preview": "00000000 01000000 00000000 00000000"
+  },
+  {
+   "at": 1631,
+   "end": 1743,
+   "preview": "00000000 03000000 02000000 2e010000"
+  },
+  {
+   "at": 2280,
+   "end": 2368,
+   "preview": "00000000 01000000 06000000 02000000"
+  },
+  {
+   "at": 3358,
+   "end": 3478,
+   "preview": "00000000 02000000 0b000000 09000000"
+  },
+  {
+   "at": 3563,
+   "end": 3822,
+   "preview": "00000000 01000000 00000000 00000000"
+  },
+  {
+   "at": 3998,
+   "end": 4050,
+   "preview": "00000000 01000000 0a000000 06000000"
+  },
+  {
+   "at": 4216,
+   "end": 4312,
+   "preview": "00000000 02000000 05000000 0a000000"
+  },
+  {
+   "at": 4598,
+   "end": 4726,
+   "preview": "00000000 03000000 07000000 06000000"
+  },
+  {
+   "at": 5147,
+   "end": 5379,
+   "preview": "00000000 08000000 02000000 b5000000"
+  },
+  {
+   "at": 5640,
+   "end": 5648,
+   "preview": "00000000 00000000 03000000 52756e00"
+  },
+  {
+   "at": 5655,
+   "end": 5763,
+   "preview": "00000000 02000000 05000000 0b000000"
+  },
+  {
+   "at": 6284,
+   "end": 6328,
+   "preview": "00000000 02000000 05000000 0d000000"
+  },
+  {
+   "at": 6348,
+   "end": 6396,
+   "preview": "00000000 00000000 01000000 ffffffff"
+  },
+  {
+   "at": 6412,
+   "end": 6504,
+   "preview": "00000000 02000000 04000000 0b000000"
+  },
+  {
+   "at": 6709,
+   "end": 6733,
+   "preview": "00000000 01000000 03000000 05000000"
+  },
+  {
+   "at": 6753,
+   "end": 6801,
+   "preview": "00000000 00000000 01000000 00000000"
+  }
+ ],
+ "ok": true
+}

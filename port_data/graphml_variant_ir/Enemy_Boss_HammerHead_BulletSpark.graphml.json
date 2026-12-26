@@ -1,0 +1,42 @@
+{
+ "file": "Enemy_Boss_HammerHead_BulletSpark.graphml",
+ "digits": "5",
+ "header": [
+  3,
+  1,
+  0,
+  0
+ ],
+ "names": [
+  "unnamed1",
+  "hammerhead_strafe",
+  "unnamed2"
+ ],
+ "nodes": [
+  {
+   "family": "B",
+   "at": 21
+  },
+  {
+   "family": "A",
+   "at": 117
+  },
+  {
+   "family": "E",
+   "at": 230
+  }
+ ],
+ "events": [
+  {
+   "k": 1,
+   "at": 194
+  },
+  {
+   "k": 0,
+   "at": 218
+  }
+ ],
+ "nested": [],
+ "opaque": [],
+ "ok": true
+}

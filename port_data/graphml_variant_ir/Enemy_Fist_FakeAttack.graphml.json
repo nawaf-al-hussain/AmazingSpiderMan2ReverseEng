@@ -1,0 +1,88 @@
+{
+ "file": "Enemy_Fist_FakeAttack.graphml",
+ "digits": "11",
+ "header": [
+  9,
+  1,
+  0,
+  0
+ ],
+ "names": [
+  "SetToIdleState",
+  "AttackEnd",
+  "Exit",
+  "unnamed2",
+  "unnamed1",
+  "combat_walk_forward_loop",
+  "Walk",
+  "unnamed0",
+  "combat_run_loop",
+  "Run"
+ ],
+ "nodes": [
+  {
+   "family": "C",
+   "at": 22
+  },
+  {
+   "family": "A",
+   "at": 124
+  },
+  {
+   "family": "A",
+   "at": 209
+  },
+  {
+   "family": "E",
+   "at": 317
+  },
+  {
+   "family": "C",
+   "at": 377
+  },
+  {
+   "family": "A",
+   "at": 473
+  },
+  {
+   "family": "A",
+   "at": 705
+  }
+ ],
+ "events": [
+  {
+   "k": 0,
+   "at": 305
+  }
+ ],
+ "nested": [],
+ "opaque": [
+  {
+   "at": 281,
+   "end": 297,
+   "preview": "00000000 02000000 00000000 00000000"
+  },
+  {
+   "at": 521,
+   "end": 569,
+   "preview": "00000000 00000000 01000000 ffffffff"
+  },
+  {
+   "at": 577,
+   "end": 693,
+   "preview": "00000000 02000000 0a000000 07000000"
+  },
+  {
+   "at": 744,
+   "end": 792,
+   "preview": "00000000 00000000 01000000 01000000"
+  },
+  {
+   "at": 799,
+   "end": 895,
+   "tail": true,
+   "preview": "00000000 02000000 02000000 a7000000"
+  }
+ ],
+ "ok": true
+}

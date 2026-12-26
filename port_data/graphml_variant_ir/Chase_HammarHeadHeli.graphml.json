@@ -1,0 +1,437 @@
+{
+ "file": "Chase_HammarHeadHeli.graphml",
+ "digits": "3",
+ "header": [
+  62,
+  1,
+  0,
+  0
+ ],
+ "names": [
+  "Start",
+  "unnamed69",
+  "ev_sfx_chopper_loop||1|10000",
+  "Fly",
+  "combat_helicopter_idle_loop",
+  "unnamed35",
+  "unnamed34",
+  "Prepare1",
+  "combat_helicopter_idle_loop",
+  "unnamed38",
+  "AttackNoCamera1",
+  "combat_helicopter_shoot01",
+  "unnamed36",
+  "unnamed37",
+  "unnamed33",
+  "3000",
+  "BeginQTE",
+  "unnamed13",
+  "unnamed67",
+  "ev_sfx_dodge_hammerhead_bullet_success",
+  "unnamed4",
+  "Success",
+  "unnamed16",
+  "unnamed12",
+  "unnamed51",
+  "unnamed55",
+  "unnamed53",
+  "unnamed56",
+  "unnamed52",
+  "unnamed14",
+  "unnamed2",
+  "unnamed11",
+  "unnamed15",
+  "unnamed54",
+  "unnamed57",
+  "unnamed58",
+  "unnamed68",
+  "ev_sfx_dodge_hammerhead_bullet_fail",
+  "unnamed5",
+  "Fail",
+  "unnamed59",
+  "unnamed60",
+  "unnamed41",
+  "unnamed40",
+  "Prepare2",
+  "combat_helicopter_idle_loop",
+  "unnamed44",
+  "AttackNoCamera2",
+  "combat_helicopter_shoot02",
+  "unnamed42",
+  "unnamed43",
+  "unnamed39",
+  "3000",
+  "unnamed47",
+  "unnamed46",
+  "Prepare3",
+  "combat_helicopter_idle_loop",
+  "unnamed50",
+  "AttackNoCamera3",
+  "combat_helicopter_shoot03",
+  "unnamed48",
+  "unnamed49",
+  "unnamed45",
+  "3000",
+  "unnamed28",
+  "unnamed27",
+  "Prepare",
+  "combat_helicopter_idle_loop",
+  "unnamed32",
+  "Attack",
+  "combat_helicopter_shoot03",
+  "unnamed63",
+  "unnamed66",
+  "unnamed30",
+  "camera_boss_hammerhead_onhelicopter_Camera001",
+  "unnamed31",
+  "unnamed64",
+  "unnamed65",
+  "unnamed1",
+  "3000"
+ ],
+ "nodes": [
+  {
+   "family": "A",
+   "at": 21
+  },
+  {
+   "family": "A",
+   "at": 102
+  },
+  {
+   "family": "A",
+   "at": 187
+  },
+  {
+   "family": "A",
+   "at": 506
+  },
+  {
+   "family": "A",
+   "at": 591
+  },
+  {
+   "family": "B",
+   "at": 675
+  },
+  {
+   "family": "A",
+   "at": 815
+  },
+  {
+   "family": "A",
+   "at": 906
+  },
+  {
+   "family": "E",
+   "at": 955
+  },
+  {
+   "family": "B",
+   "at": 1016
+  },
+  {
+   "family": "A",
+   "at": 1113
+  },
+  {
+   "family": "A",
+   "at": 1198
+  },
+  {
+   "family": "A",
+   "at": 1286
+  },
+  {
+   "family": "C",
+   "at": 1371
+  },
+  {
+   "family": "A",
+   "at": 1468
+  },
+  {
+   "family": "A",
+   "at": 1590
+  },
+  {
+   "family": "A",
+   "at": 1682
+  },
+  {
+   "family": "B",
+   "at": 1779
+  },
+  {
+   "family": "A",
+   "at": 1876
+  },
+  {
+   "family": "B",
+   "at": 2094
+  },
+  {
+   "family": "B",
+   "at": 2191
+  },
+  {
+   "family": "B",
+   "at": 2288
+  },
+  {
+   "family": "A",
+   "at": 2385
+  },
+  {
+   "family": "A",
+   "at": 2469
+  },
+  {
+   "family": "A",
+   "at": 2554
+  },
+  {
+   "family": "B",
+   "at": 2639
+  },
+  {
+   "family": "B",
+   "at": 2736
+  },
+  {
+   "family": "B",
+   "at": 2833
+  },
+  {
+   "family": "B",
+   "at": 2930
+  },
+  {
+   "family": "A",
+   "at": 3027
+  },
+  {
+   "family": "A",
+   "at": 3146
+  },
+  {
+   "family": "A",
+   "at": 3235
+  },
+  {
+   "family": "A",
+   "at": 3320
+  },
+  {
+   "family": "A",
+   "at": 3405
+  },
+  {
+   "family": "A",
+   "at": 3490
+  },
+  {
+   "family": "B",
+   "at": 3574
+  },
+  {
+   "family": "A",
+   "at": 3714
+  },
+  {
+   "family": "A",
+   "at": 3805
+  },
+  {
+   "family": "E",
+   "at": 3854
+  },
+  {
+   "family": "B",
+   "at": 3915
+  },
+  {
+   "family": "A",
+   "at": 4012
+  },
+  {
+   "family": "A",
+   "at": 4097
+  },
+  {
+   "family": "A",
+   "at": 4186
+  },
+  {
+   "family": "A",
+   "at": 4271
+  },
+  {
+   "family": "B",
+   "at": 4355
+  },
+  {
+   "family": "A",
+   "at": 4495
+  },
+  {
+   "family": "A",
+   "at": 4586
+  },
+  {
+   "family": "E",
+   "at": 4635
+  },
+  {
+   "family": "B",
+   "at": 4696
+  },
+  {
+   "family": "A",
+   "at": 4793
+  },
+  {
+   "family": "A",
+   "at": 4878
+  },
+  {
+   "family": "A",
+   "at": 4967
+  },
+  {
+   "family": "A",
+   "at": 5052
+  },
+  {
+   "family": "B",
+   "at": 5135
+  },
+  {
+   "family": "A",
+   "at": 5275
+  },
+  {
+   "family": "A",
+   "at": 5357
+  },
+  {
+   "family": "E",
+   "at": 5406
+  },
+  {
+   "family": "A",
+   "at": 5467
+  },
+  {
+   "family": "A",
+   "at": 5552
+  },
+  {
+   "family": "B",
+   "at": 5637
+  },
+  {
+   "family": "A",
+   "at": 5779
+  },
+  {
+   "family": "A",
+   "at": 5864
+  },
+  {
+   "family": "A",
+   "at": 5949
+  },
+  {
+   "family": "A",
+   "at": 6033
+  }
+ ],
+ "events": [
+  {
+   "k": 66,
+   "at": 275
+  },
+  {
+   "k": 1,
+   "at": 1262
+  },
+  {
+   "k": 1,
+   "at": 1566
+  },
+  {
+   "k": 1,
+   "at": 1657
+  },
+  {
+   "k": 1,
+   "at": 1754
+  },
+  {
+   "k": 1,
+   "at": 3122
+  },
+  {
+   "k": 1,
+   "at": 3210
+  },
+  {
+   "k": 1,
+   "at": 4161
+  },
+  {
+   "k": 1,
+   "at": 4942
+  },
+  {
+   "k": 1,
+   "at": 5754
+  }
+ ],
+ "nested": [],
+ "opaque": [
+  {
+   "at": 294,
+   "end": 398,
+   "preview": "00000000 04000000 05000000 0d000000"
+  },
+  {
+   "at": 429,
+   "end": 493,
+   "preview": "00000000 00000000 01000000 ffffffff"
+  },
+  {
+   "at": 738,
+   "end": 802,
+   "preview": "00000000 00000000 01000000 ffffffff"
+  },
+  {
+   "at": 1961,
+   "end": 2081,
+   "preview": "00000000 03000000 05000000 0d000000"
+  },
+  {
+   "at": 3637,
+   "end": 3701,
+   "preview": "00000000 00000000 01000000 ffffffff"
+  },
+  {
+   "at": 4418,
+   "end": 4482,
+   "preview": "00000000 00000000 01000000 ffffffff"
+  },
+  {
+   "at": 5198,
+   "end": 5262,
+   "preview": "00000000 00000000 01000000 ffffffff"
+  },
+  {
+   "at": 6097,
+   "end": 6101,
+   "tail": true,
+   "preview": "00000000"
+  }
+ ],
+ "ok": true
+}

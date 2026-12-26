@@ -1,0 +1,436 @@
+{
+ "file": "Enemy_Handgun_Passive.graphml",
+ "digits": "78",
+ "header": [
+  68,
+  1,
+  0,
+  0
+ ],
+ "names": [
+  "unnamed34",
+  "enemy_appear_smog",
+  "unnamed35",
+  "ActiveEnemy",
+  "HurtState",
+  "unnamed6",
+  "unnamed3",
+  "FallingState",
+  "FallDeath",
+  "unnamed31",
+  "unnamed32",
+  "unnamed42",
+  "combat_hurt_fallen",
+  "EnemyDie",
+  "unnamed27",
+  "unnamed20",
+  "unnamed4",
+  "unnamed2",
+  "unnamed37",
+  "enemy_die_smog",
+  "unnamed36",
+  "unnamed38",
+  "unnamed25",
+  "unnamed46",
+  "unnamed39",
+  "unnamed47",
+  "unnamed40",
+  "unnamed41",
+  "unnamed0",
+  "unnamed26",
+  "unnamed1",
+  "unnamed16",
+  "combat_hurt_launched",
+  "unnamed15",
+  "unnamed14",
+  "unnamed11",
+  "unnamed12",
+  "HurtInAir",
+  "unnamed17",
+  "unnamed18",
+  "Falling",
+  "unnamed24",
+  "Land",
+  "combat_hurt_fall",
+  "unnamed23",
+  "unnamed10",
+  "GetUp",
+  "combat_hurt_liedown_up",
+  "unnamed13",
+  "unnamed5",
+  "StopAttack",
+  "PlaySFX",
+  "unnamed52",
+  "EV_VO_GANGSTER_01_DEFEAT",
+  "unnamed30",
+  "unnamed8",
+  "combat_hurt_liedown",
+  "Running_Secondary_Automat",
+  "StopChaseTarget",
+  "unnamed49",
+  "unnamed50",
+  "unnamed51",
+  "unnamed48",
+  "SetToIdleState",
+  "WaitMCRevive",
+  "combat_idle_loop",
+  "unnamed53",
+  "FallingFast",
+  "combat_hurt_fallen",
+  "unnamed21",
+  "unnamed22",
+  "unnamed19",
+  "combat_hurt_right"
+ ],
+ "nodes": [
+  {
+   "family": "F",
+   "at": 22
+  },
+  {
+   "family": "A",
+   "at": 50
+  },
+  {
+   "family": "B",
+   "at": 131
+  },
+  {
+   "family": "B",
+   "at": 245
+  },
+  {
+   "family": "C",
+   "at": 344
+  },
+  {
+   "family": "A",
+   "at": 441
+  },
+  {
+   "family": "A",
+   "at": 525
+  },
+  {
+   "family": "A",
+   "at": 609
+  },
+  {
+   "family": "C",
+   "at": 811
+  },
+  {
+   "family": "A",
+   "at": 908
+  },
+  {
+   "family": "A",
+   "at": 993
+  },
+  {
+   "family": "B",
+   "at": 1078
+  },
+  {
+   "family": "A",
+   "at": 1191
+  },
+  {
+   "family": "E",
+   "at": 1233
+  },
+  {
+   "family": "A",
+   "at": 1293
+  },
+  {
+   "family": "A",
+   "at": 1378
+  },
+  {
+   "family": "A",
+   "at": 1463
+  },
+  {
+   "family": "A",
+   "at": 1547
+  },
+  {
+   "family": "B",
+   "at": 1756
+  },
+  {
+   "family": "A",
+   "at": 1867
+  },
+  {
+   "family": "A",
+   "at": 1952
+  },
+  {
+   "family": "A",
+   "at": 2037
+  },
+  {
+   "family": "E",
+   "at": 2134
+  },
+  {
+   "family": "A",
+   "at": 2195
+  },
+  {
+   "family": "A",
+   "at": 2381
+  },
+  {
+   "family": "E",
+   "at": 2478
+  },
+  {
+   "family": "A",
+   "at": 2538
+  },
+  {
+   "family": "A",
+   "at": 2623
+  },
+  {
+   "family": "B",
+   "at": 2707
+  },
+  {
+   "family": "A",
+   "at": 2804
+  },
+  {
+   "family": "E",
+   "at": 2848
+  },
+  {
+   "family": "A",
+   "at": 2909
+  },
+  {
+   "family": "B",
+   "at": 2994
+  },
+  {
+   "family": "A",
+   "at": 3091
+  },
+  {
+   "family": "C",
+   "at": 3176
+  },
+  {
+   "family": "A",
+   "at": 3285
+  },
+  {
+   "family": "A",
+   "at": 3503
+  },
+  {
+   "family": "A",
+   "at": 3845
+  },
+  {
+   "family": "A",
+   "at": 3930
+  },
+  {
+   "family": "E",
+   "at": 4082
+  },
+  {
+   "family": "A",
+   "at": 4143
+  },
+  {
+   "family": "A",
+   "at": 4333
+  },
+  {
+   "family": "E",
+   "at": 4379
+  },
+  {
+   "family": "A",
+   "at": 4440
+  },
+  {
+   "family": "A",
+   "at": 4524
+  },
+  {
+   "family": "A",
+   "at": 4749
+  },
+  {
+   "family": "A",
+   "at": 4834
+  },
+  {
+   "family": "C",
+   "at": 4943
+  },
+  {
+   "family": "A",
+   "at": 5039
+  },
+  {
+   "family": "E",
+   "at": 5082
+  },
+  {
+   "family": "A",
+   "at": 5370
+  },
+  {
+   "family": "A",
+   "at": 5455
+  },
+  {
+   "family": "A",
+   "at": 5540
+  },
+  {
+   "family": "A",
+   "at": 5625
+  },
+  {
+   "family": "A",
+   "at": 5710
+  },
+  {
+   "family": "A",
+   "at": 5800
+  },
+  {
+   "family": "A",
+   "at": 6009
+  },
+  {
+   "family": "A",
+   "at": 6096
+  },
+  {
+   "family": "E",
+   "at": 6138
+  },
+  {
+   "family": "A",
+   "at": 6199
+  },
+  {
+   "family": "A",
+   "at": 6284
+  },
+  {
+   "family": "A",
+   "at": 6369
+  },
+  {
+   "family": "E",
+   "at": 6410
+  }
+ ],
+ "events": [
+  {
+   "k": 1,
+   "at": 220
+  },
+  {
+   "k": 1,
+   "at": 1842
+  },
+  {
+   "k": 0,
+   "at": 2122
+  },
+  {
+   "k": 0,
+   "at": 2466
+  },
+  {
+   "k": 1,
+   "at": 3260
+  },
+  {
+   "k": 1,
+   "at": 4918
+  }
+ ],
+ "nested": [
+  {
+   "at": 681
+  },
+  {
+   "at": 6458
+  }
+ ],
+ "opaque": [
+  {
+   "at": 1162,
+   "end": 1178,
+   "preview": "00000000 01000000 00000000 00000000"
+  },
+  {
+   "at": 1631,
+   "end": 1743,
+   "preview": "00000000 03000000 02000000 2e010000"
+  },
+  {
+   "at": 2280,
+   "end": 2368,
+   "preview": "00000000 01000000 06000000 02000000"
+  },
+  {
+   "at": 3370,
+   "end": 3490,
+   "preview": "00000000 02000000 0b000000 09000000"
+  },
+  {
+   "at": 3575,
+   "end": 3834,
+   "preview": "00000000 01000000 00000000 00000000"
+  },
+  {
+   "at": 4010,
+   "end": 4062,
+   "preview": "00000000 01000000 0a000000 06000000"
+  },
+  {
+   "at": 4228,
+   "end": 4324,
+   "preview": "00000000 02000000 05000000 0a000000"
+  },
+  {
+   "at": 4610,
+   "end": 4738,
+   "preview": "00000000 03000000 07000000 06000000"
+  },
+  {
+   "at": 5159,
+   "end": 5351,
+   "preview": "00000000 06000000 02000000 b5000000"
+  },
+  {
+   "at": 5872,
+   "end": 5888,
+   "preview": "00000000 01000000 00000000 00000000"
+  },
+  {
+   "at": 5904,
+   "end": 5928,
+   "preview": "00000000 01000000 03000000 05000000"
+  },
+  {
+   "at": 5948,
+   "end": 5996,
+   "preview": "00000000 00000000 01000000 00000000"
+  }
+ ],
+ "ok": true
+}

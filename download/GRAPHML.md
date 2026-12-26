@@ -188,10 +188,39 @@ variant78_recovery.json. Recovered content is real graph semantics
 "ev_sfx_goblin_oscorp_power_station_full_health_emitter||0|3000",
 include reference "RandomQuest_DisarmBomb.graphml").
 
-OPEN (variant grammar completion):
-- deterministic segmentation rules (when pins attach to which action
-  header; tail/link arity [0,link] vs [0,link,0,0]; the 1-2 zero pad
-  bytes before the stream)
-- header A (1..271) and the digit-string semantics (A ~= scan-name
-  count in several passives: 76/76, 36/36 — but not consistent)
-- numeric junk "names" ("3000", "111111...") need filtering rules.
+### 11.1 Grammar completed (P8.3 cont., 2026-12-26) — 27/27 deterministic
+
+Alexi-vs-Fist run-diff (88/89 runs byte-identical) + phase-tracked run
+table (scripts/runs_tracked.py) locked the record set:
+
+- Header zone EXACT: [16B A,1,0,0][u32 flag][ascii digits][stream from
+  20+len(digits)] — the first [0] separator IS the former "pad".
+- Records (byte-packed; names TRAIL their record):
+  NAME [len 3..96][ascii] (shifts phase by (4+len)%4)
+  BLOCK [0] + header + optional middle(r4+pins4+f32) + optional tail4
+    A: [1, 2, cls, inst]           lens 5|14|18   (485 found)
+    B: [1, 5, cls, inst, 4, N, M]  lens 8|17|21   (76)
+    C: [2, 2, cls, inst, ...]      lens 8|17|21   (32)
+    E: [0, 0] + params4 + f32 + tail4  lens 12     (75)
+    F: [2, 5, 6, 302, 5, 173]      lens 7          (4, lead-only)
+    Z: zero-run >=4 words                          (1)
+  EVENT [K, 0, 0] bare (K<=255; incl. [1,0,0], [3,0,0], [66,0,0])
+  NESTED [2][ascii-digit-word] + 2-shifted sub-stream (same
+    [flag][digits] pattern as the file header = embedded sub-graph)
+- Deterministic walker (scripts/parse_variant_v3.py): longest-candidate
+  lookahead + opaque fallback (consume to next validated name) =
+  27/27 EOF-exact. Typed-grammar byte coverage 85.2% (10.4KB opaque
+  residue of 70.4KB stream: the un-enumerated header families
+  [6,4,7,..], [1,7,9,2,..], [2,9,11,2,..] + nested sub-streams).
+- Digit string = TEMPLATE ID: all 5 *Passive share "78", all 8
+  Lighting/Chase graphs "3", all 3 *FakeAttack "11", QTEBomb+Rhino-
+  SmallStone "9", Goblin_Instrument+RandomQuest_Photo "13"; header A
+  varies within a template (76 Alexi/Fist vs 36 Air) = per-instance
+  field, still open.
+- IR emitted: port_data/graphml_variant_ir/*.json (27 files: names,
+  typed nodes with byte offsets, events, nested, opaque ranges).
+
+OPEN (P8.3b):
+- catalogue the opaque header families ([6,4,7,..] etc., 14.8% bytes)
+- nested sub-stream internal grammar (the "28"-style tables)
+- header A semantics; junk "names" ("3000", digit runs) filter.

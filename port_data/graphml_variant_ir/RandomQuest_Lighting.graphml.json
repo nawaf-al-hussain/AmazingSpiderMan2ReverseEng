@@ -1,0 +1,164 @@
+{
+ "file": "RandomQuest_Lighting.graphml",
+ "digits": "3",
+ "header": [
+  23,
+  1,
+  0,
+  0
+ ],
+ "names": [
+  "unnamed0",
+  "Ligting Template",
+  "unnamed16",
+  "unnamed1",
+  "unnamed14",
+  "unnamed18",
+  "unnamed19",
+  "unnamed4",
+  "3000",
+  "unnamed5",
+  "unnamed6",
+  "unnamed7",
+  "electro_thunderbolt",
+  "unnamed9",
+  "unnamed11",
+  "unnamed2",
+  "unnamed3",
+  "Exit",
+  "unnamed8",
+  "electro_thunderbolt",
+  "unnamed17",
+  "xxxxxxxxxxxxxxx",
+  "unnamed10",
+  "unnamed12",
+  "unnamed13"
+ ],
+ "nodes": [
+  {
+   "family": "A",
+   "at": 21
+  },
+  {
+   "family": "A",
+   "at": 226
+  },
+  {
+   "family": "A",
+   "at": 310
+  },
+  {
+   "family": "A",
+   "at": 395
+  },
+  {
+   "family": "A",
+   "at": 480
+  },
+  {
+   "family": "A",
+   "at": 565
+  },
+  {
+   "family": "A",
+   "at": 649
+  },
+  {
+   "family": "A",
+   "at": 737
+  },
+  {
+   "family": "B",
+   "at": 1133
+  },
+  {
+   "family": "A",
+   "at": 1248
+  },
+  {
+   "family": "A",
+   "at": 1333
+  },
+  {
+   "family": "A",
+   "at": 1417
+  },
+  {
+   "family": "A",
+   "at": 1509
+  },
+  {
+   "family": "E",
+   "at": 1601
+  },
+  {
+   "family": "A",
+   "at": 1661
+  },
+  {
+   "family": "B",
+   "at": 1765
+  },
+  {
+   "family": "A",
+   "at": 1877
+  },
+  {
+   "family": "A",
+   "at": 1962
+  },
+  {
+   "family": "E",
+   "at": 2059
+  }
+ ],
+ "events": [
+  {
+   "k": 1,
+   "at": 201
+  },
+  {
+   "k": 1,
+   "at": 713
+  },
+  {
+   "k": 1,
+   "at": 1224
+  },
+  {
+   "k": 0,
+   "at": 1589
+  },
+  {
+   "k": 1,
+   "at": 1740
+  },
+  {
+   "k": 1,
+   "at": 1852
+  },
+  {
+   "k": 0,
+   "at": 2047
+  }
+ ],
+ "nested": [],
+ "opaque": [
+  {
+   "at": 105,
+   "end": 181,
+   "preview": "00000000 01000000 07000000 09000000"
+  },
+  {
+   "at": 821,
+   "end": 1121,
+   "preview": "00000000 01000000 06000000 02000000"
+  },
+  {
+   "at": 1489,
+   "end": 1497,
+   "preview": "00000000 00000000 08000000 756e6e61"
+  }
+ ],
+ "ok": true
+}

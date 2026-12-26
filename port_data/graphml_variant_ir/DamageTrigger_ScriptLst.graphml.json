@@ -1,0 +1,26 @@
+{
+ "file": "DamageTrigger_ScriptLst.graphml",
+ "digits": "6",
+ "header": [
+  1,
+  1,
+  0,
+  0
+ ],
+ "names": [],
+ "nodes": [
+  {
+   "family": "E",
+   "at": 33
+  }
+ ],
+ "events": [
+  {
+   "k": 0,
+   "at": 21
+  }
+ ],
+ "nested": [],
+ "opaque": [],
+ "ok": true
+}

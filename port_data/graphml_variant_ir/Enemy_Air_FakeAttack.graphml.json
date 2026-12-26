@@ -1,0 +1,58 @@
+{
+ "file": "Enemy_Air_FakeAttack.graphml",
+ "digits": "11",
+ "header": [
+  5,
+  1,
+  0,
+  0
+ ],
+ "names": [
+  "unnamed0",
+  "combat_float01",
+  "SetToIdleState",
+  "AttackEnd",
+  "Exit"
+ ],
+ "nodes": [
+  {
+   "family": "A",
+   "at": 22
+  },
+  {
+   "family": "A",
+   "at": 106
+  },
+  {
+   "family": "E",
+   "at": 144
+  },
+  {
+   "family": "A",
+   "at": 210
+  },
+  {
+   "family": "A",
+   "at": 295
+  },
+  {
+   "family": "E",
+   "at": 396
+  }
+ ],
+ "events": [
+  {
+   "k": 0,
+   "at": 384
+  }
+ ],
+ "nested": [],
+ "opaque": [
+  {
+   "at": 367,
+   "end": 376,
+   "preview": "00000000 00000000 00040000 00457869"
+  }
+ ],
+ "ok": true
+}

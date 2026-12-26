@@ -1,0 +1,205 @@
+{
+ "file": "QuestLighting.graphml",
+ "digits": "3",
+ "header": [
+  25,
+  1,
+  0,
+  0
+ ],
+ "names": [
+  "unnamed0",
+  "Start Ligting ",
+  "unnamed1",
+  "unnamed22",
+  "tone",
+  "unnamed23",
+  "MAIN_QUEST|Chapter1_lightning_001_001_electro",
+  "unnamed26",
+  "unnamed2",
+  "unnamed19",
+  "3000",
+  "unnamed4",
+  "unnamed14",
+  "unnamed6",
+  "Success Ligting ",
+  "unnamed18",
+  "unnamed13",
+  "unnamed27",
+  "unnamed16",
+  "electro_thunderbolt",
+  "unnamed17",
+  "unnamed15",
+  "unnamed3",
+  "Exit",
+  "unnamed7",
+  "fail Ligting ",
+  "unnamed28",
+  "unnamed20",
+  "unnamed21",
+  "electro_thunderbolt",
+  "unnamed24",
+  "MAIN_QUEST|Chapter1_lightning_002_001_electro",
+  "unnamed25",
+  "MAIN_QUEST|Chapter1_lightning_003_001_electro"
+ ],
+ "nodes": [
+  {
+   "family": "A",
+   "at": 21
+  },
+  {
+   "family": "A",
+   "at": 105
+  },
+  {
+   "family": "A",
+   "at": 203
+  },
+  {
+   "family": "A",
+   "at": 413
+  },
+  {
+   "family": "B",
+   "at": 543
+  },
+  {
+   "family": "A",
+   "at": 639
+  },
+  {
+   "family": "A",
+   "at": 724
+  },
+  {
+   "family": "A",
+   "at": 812
+  },
+  {
+   "family": "C",
+   "at": 897
+  },
+  {
+   "family": "A",
+   "at": 993
+  },
+  {
+   "family": "A",
+   "at": 1094
+  },
+  {
+   "family": "B",
+   "at": 1191
+  },
+  {
+   "family": "A",
+   "at": 1288
+  },
+  {
+   "family": "A",
+   "at": 1373
+  },
+  {
+   "family": "B",
+   "at": 1477
+  },
+  {
+   "family": "A",
+   "at": 1574
+  },
+  {
+   "family": "A",
+   "at": 1658
+  },
+  {
+   "family": "E",
+   "at": 1750
+  },
+  {
+   "family": "A",
+   "at": 1810
+  },
+  {
+   "family": "A",
+   "at": 1908
+  },
+  {
+   "family": "A",
+   "at": 1993
+  },
+  {
+   "family": "A",
+   "at": 2078
+  },
+  {
+   "family": "A",
+   "at": 2182
+  },
+  {
+   "family": "A",
+   "at": 2312
+  }
+ ],
+ "events": [
+  {
+   "k": 1,
+   "at": 179
+  },
+  {
+   "k": 1,
+   "at": 388
+  },
+  {
+   "k": 1,
+   "at": 518
+  },
+  {
+   "k": 1,
+   "at": 788
+  },
+  {
+   "k": 1,
+   "at": 1069
+  },
+  {
+   "k": 1,
+   "at": 1166
+  },
+  {
+   "k": 1,
+   "at": 1452
+  },
+  {
+   "k": 0,
+   "at": 1738
+  },
+  {
+   "k": 1,
+   "at": 1883
+  },
+  {
+   "k": 1,
+   "at": 2157
+  },
+  {
+   "k": 1,
+   "at": 2287
+  }
+ ],
+ "nested": [],
+ "opaque": [
+  {
+   "at": 288,
+   "end": 380,
+   "preview": "00000000 03000000 05000000 09000000"
+  },
+  {
+   "at": 2417,
+   "end": 2421,
+   "tail": true,
+   "preview": "00000000"
+  }
+ ],
+ "ok": true
+}

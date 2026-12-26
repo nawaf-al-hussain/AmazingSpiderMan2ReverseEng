@@ -1,0 +1,144 @@
+{
+ "file": "Lighting_ChaseElectric.graphml",
+ "digits": "3",
+ "header": [
+  17,
+  1,
+  0,
+  0
+ ],
+ "names": [
+  "unnamed0",
+  "Start Ligting ",
+  "unnamed6",
+  "unnamed20",
+  "3000",
+  "unnamed4",
+  "unnamed17",
+  "unnamed8",
+  "Success Ligting ",
+  "unnamed21",
+  "unnamed16",
+  "unnamed19",
+  "electro_thunderbolt",
+  "unnamed18",
+  "unnamed1",
+  "unnamed15",
+  "Exit",
+  "unnamed9",
+  "fail Ligting ",
+  "unnamed22",
+  "unnamed23",
+  "electro_thunderbolt"
+ ],
+ "nodes": [
+  {
+   "family": "A",
+   "at": 21
+  },
+  {
+   "family": "B",
+   "at": 105
+  },
+  {
+   "family": "A",
+   "at": 215
+  },
+  {
+   "family": "A",
+   "at": 300
+  },
+  {
+   "family": "A",
+   "at": 388
+  },
+  {
+   "family": "C",
+   "at": 473
+  },
+  {
+   "family": "A",
+   "at": 569
+  },
+  {
+   "family": "A",
+   "at": 670
+  },
+  {
+   "family": "B",
+   "at": 767
+  },
+  {
+   "family": "B",
+   "at": 864
+  },
+  {
+   "family": "A",
+   "at": 980
+  },
+  {
+   "family": "A",
+   "at": 1064
+  },
+  {
+   "family": "A",
+   "at": 1149
+  },
+  {
+   "family": "E",
+   "at": 1241
+  },
+  {
+   "family": "A",
+   "at": 1301
+  },
+  {
+   "family": "A",
+   "at": 1399
+  },
+  {
+   "family": "A",
+   "at": 1484
+  }
+ ],
+ "events": [
+  {
+   "k": 1,
+   "at": 191
+  },
+  {
+   "k": 1,
+   "at": 364
+  },
+  {
+   "k": 1,
+   "at": 645
+  },
+  {
+   "k": 1,
+   "at": 742
+  },
+  {
+   "k": 1,
+   "at": 955
+  },
+  {
+   "k": 0,
+   "at": 1229
+  },
+  {
+   "k": 1,
+   "at": 1374
+  }
+ ],
+ "nested": [],
+ "opaque": [
+  {
+   "at": 1563,
+   "end": 1567,
+   "tail": true,
+   "preview": "00000000"
+  }
+ ],
+ "ok": true
+}

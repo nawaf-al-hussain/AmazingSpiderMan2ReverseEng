@@ -1,0 +1,82 @@
+{
+ "file": "Enemy_Missile_FakeAttack.graphml",
+ "digits": "11",
+ "header": [
+  8,
+  1,
+  0,
+  0
+ ],
+ "names": [
+  "SetToIdleState",
+  "AttackEnd",
+  "unnamed2",
+  "unnamed1",
+  "combat_walk_forward_loop",
+  "Walk",
+  "unnamed0",
+  "combat_run_loop",
+  "Run"
+ ],
+ "nodes": [
+  {
+   "family": "C",
+   "at": 22
+  },
+  {
+   "family": "A",
+   "at": 124
+  },
+  {
+   "family": "B",
+   "at": 209
+  },
+  {
+   "family": "C",
+   "at": 321
+  },
+  {
+   "family": "A",
+   "at": 417
+  },
+  {
+   "family": "A",
+   "at": 629
+  },
+  {
+   "family": "C",
+   "at": 723
+  }
+ ],
+ "events": [],
+ "nested": [],
+ "opaque": [
+  {
+   "at": 293,
+   "end": 309,
+   "preview": "00000000 01000000 00000000 00000000"
+  },
+  {
+   "at": 465,
+   "end": 513,
+   "preview": "00000000 00000000 01000000 ffffffff"
+  },
+  {
+   "at": 521,
+   "end": 617,
+   "preview": "00000000 02000000 05000000 0d000000"
+  },
+  {
+   "at": 668,
+   "end": 716,
+   "preview": "00000000 00000000 01000000 ffffffff"
+  },
+  {
+   "at": 791,
+   "end": 799,
+   "tail": true,
+   "preview": "00000000 00000000"
+  }
+ ],
+ "ok": true
+}

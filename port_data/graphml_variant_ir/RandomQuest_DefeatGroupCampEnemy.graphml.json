@@ -1,0 +1,55 @@
+{
+ "file": "RandomQuest_DefeatGroupCampEnemy.graphml",
+ "digits": "5",
+ "header": [
+  5,
+  1,
+  0,
+  0
+ ],
+ "names": [
+  "unnamed1",
+  "Random_DefeatCampEnemyWave_Tip",
+  "unnamed0",
+  "unnamed2",
+  "unnamed3"
+ ],
+ "nodes": [
+  {
+   "family": "A",
+   "at": 113
+  },
+  {
+   "family": "A",
+   "at": 331
+  },
+  {
+   "family": "E",
+   "at": 427
+  }
+ ],
+ "events": [
+  {
+   "k": 1,
+   "at": 203
+  },
+  {
+   "k": 0,
+   "at": 415
+  }
+ ],
+ "nested": [],
+ "opaque": [
+  {
+   "at": 21,
+   "end": 101,
+   "preview": "00000000 01000000 04000000 06000000"
+  },
+  {
+   "at": 227,
+   "end": 319,
+   "preview": "00000000 01000000 07000000 0b000000"
+  }
+ ],
+ "ok": true
+}

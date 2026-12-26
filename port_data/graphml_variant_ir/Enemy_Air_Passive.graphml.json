@@ -1,0 +1,243 @@
+{
+ "file": "Enemy_Air_Passive.graphml",
+ "digits": "78",
+ "header": [
+  36,
+  1,
+  0,
+  0
+ ],
+ "names": [
+  "unnamed22",
+  "enemy_missile_air_hurt01",
+  "unnamed24",
+  "enemy_missile_air_hurt01",
+  "unnamed23",
+  "ActiveEnemy",
+  "Running_Secondary_Automat",
+  "HurtState",
+  "unnamed6",
+  "unnamed4",
+  "unnamed13",
+  "unnamed10",
+  "unnamed20",
+  "ev_sfx_mc_drone_finisher",
+  "EnemyDie",
+  "unnamed26",
+  "unnamed17",
+  "unnamed5",
+  "unnamed3",
+  "unnamed2",
+  "unnamed0",
+  "unnamed1",
+  "unnamed25",
+  "unnamed11",
+  "combat_machine_explosive|dummy_hurtpoint_top",
+  "BackToBornPos",
+  "unnamed8",
+  "GotoRunState",
+  "combat_move_forward_loop",
+  "Run",
+  "unnamed21",
+  "unnamed7",
+  "unnamed18",
+  "unnamed9",
+  "unnamed19",
+  "WaitMCRevive",
+  "combat_idle_loop",
+  "unnamed27"
+ ],
+ "nodes": [
+  {
+   "family": "C",
+   "at": 22
+  },
+  {
+   "family": "B",
+   "at": 119
+  },
+  {
+   "family": "A",
+   "at": 240
+  },
+  {
+   "family": "B",
+   "at": 349
+  },
+  {
+   "family": "A",
+   "at": 448
+  },
+  {
+   "family": "A",
+   "at": 766
+  },
+  {
+   "family": "A",
+   "at": 850
+  },
+  {
+   "family": "A",
+   "at": 1043
+  },
+  {
+   "family": "Z",
+   "at": 1063
+  },
+  {
+   "family": "C",
+   "at": 1612
+  },
+  {
+   "family": "A",
+   "at": 1709
+  },
+  {
+   "family": "A",
+   "at": 1817
+  },
+  {
+   "family": "A",
+   "at": 1902
+  },
+  {
+   "family": "B",
+   "at": 1987
+  },
+  {
+   "family": "A",
+   "at": 2083
+  },
+  {
+   "family": "A",
+   "at": 2167
+  },
+  {
+   "family": "A",
+   "at": 2251
+  },
+  {
+   "family": "A",
+   "at": 2335
+  },
+  {
+   "family": "A",
+   "at": 2419
+  },
+  {
+   "family": "E",
+   "at": 2516
+  },
+  {
+   "family": "A",
+   "at": 2577
+  },
+  {
+   "family": "A",
+   "at": 2710
+  },
+  {
+   "family": "A",
+   "at": 2794
+  },
+  {
+   "family": "A",
+   "at": 2882
+  },
+  {
+   "family": "B",
+   "at": 2985
+  },
+  {
+   "family": "A",
+   "at": 3082
+  },
+  {
+   "family": "A",
+   "at": 3166
+  },
+  {
+   "family": "A",
+   "at": 3251
+  },
+  {
+   "family": "B",
+   "at": 3335
+  },
+  {
+   "family": "A",
+   "at": 3441
+  },
+  {
+   "family": "A",
+   "at": 3634
+  }
+ ],
+ "events": [
+  {
+   "k": 1,
+   "at": 215
+  },
+  {
+   "k": 1,
+   "at": 324
+  },
+  {
+   "k": 1,
+   "at": 1793
+  },
+  {
+   "k": 0,
+   "at": 2504
+  },
+  {
+   "k": 1,
+   "at": 2681
+  }
+ ],
+ "nested": [],
+ "opaque": [
+  {
+   "at": 549,
+   "end": 753,
+   "preview": "00000000 06000000 04000000 07000000"
+  },
+  {
+   "at": 934,
+   "end": 1030,
+   "preview": "00000000 02000000 05000000 0d000000"
+  },
+  {
+   "at": 1079,
+   "end": 1599,
+   "preview": "01000000 00000000 00000000 49000000"
+  },
+  {
+   "at": 2930,
+   "end": 2978,
+   "preview": "00000000 00000000 01000000 ffffffff"
+  },
+  {
+   "at": 3419,
+   "end": 3428,
+   "preview": "00000000 00000000 00090000 00756e6e"
+  },
+  {
+   "at": 3529,
+   "end": 3553,
+   "preview": "00000000 01000000 03000000 05000000"
+  },
+  {
+   "at": 3573,
+   "end": 3621,
+   "preview": "00000000 00000000 01000000 00000000"
+  },
+  {
+   "at": 3690,
+   "end": 3698,
+   "tail": true,
+   "preview": "00000000 00000000"
+  }
+ ],
+ "ok": true
+}

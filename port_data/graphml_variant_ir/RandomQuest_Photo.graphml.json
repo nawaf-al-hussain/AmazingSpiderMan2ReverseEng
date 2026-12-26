@@ -1,0 +1,26 @@
+{
+ "file": "RandomQuest_Photo.graphml",
+ "digits": "13",
+ "header": [
+  1,
+  1,
+  0,
+  0
+ ],
+ "names": [],
+ "nodes": [
+  {
+   "family": "E",
+   "at": 34
+  }
+ ],
+ "events": [
+  {
+   "k": 0,
+   "at": 22
+  }
+ ],
+ "nested": [],
+ "opaque": [],
+ "ok": true
+}

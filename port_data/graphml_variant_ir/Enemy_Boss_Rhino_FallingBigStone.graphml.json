@@ -1,0 +1,102 @@
+{
+ "file": "Enemy_Boss_Rhino_FallingBigStone.graphml",
+ "digits": "10",
+ "header": [
+  10,
+  1,
+  0,
+  0
+ ],
+ "names": [
+  "unnamed7",
+  "rhino_rockfall_hint",
+  "unnamed0",
+  "rock_fire_spark",
+  "unnamed1",
+  "rock_fire_spark",
+  "unnamed5",
+  "C_shake-400-3000-60",
+  "unnamed6",
+  "rhino_rockfall_hint",
+  "unnamed2",
+  "unnamed4",
+  "unnamed3"
+ ],
+ "nodes": [
+  {
+   "family": "A",
+   "at": 22
+  },
+  {
+   "family": "A",
+   "at": 196
+  },
+  {
+   "family": "B",
+   "at": 299
+  },
+  {
+   "family": "A",
+   "at": 410
+  },
+  {
+   "family": "A",
+   "at": 509
+  },
+  {
+   "family": "A",
+   "at": 612
+  },
+  {
+   "family": "B",
+   "at": 715
+  },
+  {
+   "family": "A",
+   "at": 821
+  },
+  {
+   "family": "E",
+   "at": 917
+  }
+ ],
+ "events": [
+  {
+   "k": 1,
+   "at": 275
+  },
+  {
+   "k": 1,
+   "at": 386
+  },
+  {
+   "k": 1,
+   "at": 485
+  },
+  {
+   "k": 1,
+   "at": 588
+  },
+  {
+   "k": 1,
+   "at": 691
+  },
+  {
+   "k": 0,
+   "at": 905
+  }
+ ],
+ "nested": [
+  {
+   "at": 94
+  }
+ ],
+ "opaque": [
+  {
+   "at": 799,
+   "end": 809,
+   "preview": "00000000 00000000 00000800 0000756e"
+  }
+ ],
+ "ok": true
+}

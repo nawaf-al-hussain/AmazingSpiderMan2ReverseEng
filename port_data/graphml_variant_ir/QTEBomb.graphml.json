@@ -1,0 +1,142 @@
+{
+ "file": "QTEBomb.graphml",
+ "digits": "9",
+ "header": [
+  18,
+  1,
+  0,
+  0
+ ],
+ "names": [
+  "unnamed0",
+  "BombDisarmed",
+  "unnamed1",
+  "Bomb Destory!",
+  "unnamed7",
+  "unnamed8",
+  "PlaySparkEffect_2",
+  "car_explosive",
+  "DoDamageToMC",
+  "unnamed6",
+  "SetMCControl",
+  "DisarmFail",
+  "unnamed4",
+  "Exit",
+  "PlaySparkEffect_4",
+  "car_explosive",
+  "unnamed2",
+  "unnamed3",
+  "unnamed5"
+ ],
+ "nodes": [
+  {
+   "family": "A",
+   "at": 21
+  },
+  {
+   "family": "A",
+   "at": 105
+  },
+  {
+   "family": "A",
+   "at": 391
+  },
+  {
+   "family": "B",
+   "at": 475
+  },
+  {
+   "family": "B",
+   "at": 584
+  },
+  {
+   "family": "E",
+   "at": 692
+  },
+  {
+   "family": "A",
+   "at": 761
+  },
+  {
+   "family": "A",
+   "at": 862
+  },
+  {
+   "family": "A",
+   "at": 946
+  },
+  {
+   "family": "A",
+   "at": 1034
+  },
+  {
+   "family": "B",
+   "at": 1120
+  },
+  {
+   "family": "A",
+   "at": 1216
+  },
+  {
+   "family": "E",
+   "at": 1308
+  },
+  {
+   "family": "A",
+   "at": 1514
+  },
+  {
+   "family": "B",
+   "at": 1598
+  },
+  {
+   "family": "A",
+   "at": 1694
+  }
+ ],
+ "events": [
+  {
+   "k": 1,
+   "at": 177
+  },
+  {
+   "k": 1,
+   "at": 560
+  },
+  {
+   "k": 0,
+   "at": 680
+  },
+  {
+   "k": 1,
+   "at": 834
+  },
+  {
+   "k": 0,
+   "at": 1296
+  },
+  {
+   "k": 1,
+   "at": 1490
+  }
+ ],
+ "nested": [
+  {
+   "at": 189
+  }
+ ],
+ "opaque": [
+  {
+   "at": 1377,
+   "end": 1473,
+   "preview": "00000000 02000000 09000000 09000000"
+  },
+  {
+   "at": 1750,
+   "end": 1758,
+   "tail": true,
+   "preview": "00000000 00000000"
+  }
+ ],
+ "ok": true
+}

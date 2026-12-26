@@ -1,0 +1,40 @@
+{
+ "file": "ClashmobRadar.graphml",
+ "digits": "5",
+ "header": [
+  4,
+  1,
+  0,
+  0
+ ],
+ "names": [
+  "unnamed0",
+  "unnamed1"
+ ],
+ "nodes": [
+  {
+   "family": "B",
+   "at": 210
+  },
+  {
+   "family": "B",
+   "at": 306
+  }
+ ],
+ "events": [],
+ "nested": [],
+ "opaque": [
+  {
+   "at": 21,
+   "end": 198,
+   "preview": "00000000 03000000 02000000 cd000000"
+  },
+  {
+   "at": 374,
+   "end": 382,
+   "tail": true,
+   "preview": "00000000 00000000"
+  }
+ ],
+ "ok": true
+}

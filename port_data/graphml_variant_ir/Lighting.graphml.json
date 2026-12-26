@@ -1,0 +1,200 @@
+{
+ "file": "Lighting.graphml",
+ "digits": "3",
+ "header": [
+  24,
+  1,
+  0,
+  0
+ ],
+ "names": [
+  "unnamed0",
+  "Start Ligting ",
+  "unnamed2",
+  "tone",
+  "unnamed22",
+  "MAIN_QUEST|Chapter1_lightning_001_001_electro",
+  "unnamed25",
+  "unnamed6",
+  "unnamed18",
+  "3000",
+  "unnamed4",
+  "unnamed16",
+  "unnamed8",
+  "Success Ligting ",
+  "unnamed19",
+  "unnamed15",
+  "unnamed29",
+  "unnamed27",
+  "electro_thunderbolt",
+  "unnamed17",
+  "unnamed1",
+  "unnamed14",
+  "Exit",
+  "unnamed9",
+  "fail Ligting ",
+  "unnamed30",
+  "unnamed20",
+  "unnamed26",
+  "electro_thunderbolt",
+  "unnamed23",
+  "MAIN_QUEST|Chapter1_lightning_002_001_electro",
+  "unnamed24",
+  "MAIN_QUEST|Chapter1_lightning_003_001_electro"
+ ],
+ "nodes": [
+  {
+   "family": "A",
+   "at": 21
+  },
+  {
+   "family": "B",
+   "at": 105
+  },
+  {
+   "family": "A",
+   "at": 340
+  },
+  {
+   "family": "B",
+   "at": 470
+  },
+  {
+   "family": "A",
+   "at": 566
+  },
+  {
+   "family": "A",
+   "at": 651
+  },
+  {
+   "family": "A",
+   "at": 739
+  },
+  {
+   "family": "C",
+   "at": 824
+  },
+  {
+   "family": "A",
+   "at": 920
+  },
+  {
+   "family": "A",
+   "at": 1021
+  },
+  {
+   "family": "A",
+   "at": 1118
+  },
+  {
+   "family": "B",
+   "at": 1203
+  },
+  {
+   "family": "B",
+   "at": 1300
+  },
+  {
+   "family": "A",
+   "at": 1416
+  },
+  {
+   "family": "A",
+   "at": 1500
+  },
+  {
+   "family": "A",
+   "at": 1585
+  },
+  {
+   "family": "E",
+   "at": 1677
+  },
+  {
+   "family": "A",
+   "at": 1737
+  },
+  {
+   "family": "A",
+   "at": 1835
+  },
+  {
+   "family": "A",
+   "at": 1920
+  },
+  {
+   "family": "A",
+   "at": 2005
+  },
+  {
+   "family": "A",
+   "at": 2109
+  },
+  {
+   "family": "A",
+   "at": 2239
+  }
+ ],
+ "events": [
+  {
+   "k": 1,
+   "at": 191
+  },
+  {
+   "k": 1,
+   "at": 315
+  },
+  {
+   "k": 1,
+   "at": 445
+  },
+  {
+   "k": 1,
+   "at": 715
+  },
+  {
+   "k": 1,
+   "at": 996
+  },
+  {
+   "k": 1,
+   "at": 1093
+  },
+  {
+   "k": 1,
+   "at": 1391
+  },
+  {
+   "k": 0,
+   "at": 1665
+  },
+  {
+   "k": 1,
+   "at": 1810
+  },
+  {
+   "k": 1,
+   "at": 2084
+  },
+  {
+   "k": 1,
+   "at": 2214
+  }
+ ],
+ "nested": [],
+ "opaque": [
+  {
+   "at": 215,
+   "end": 307,
+   "preview": "00000000 03000000 05000000 09000000"
+  },
+  {
+   "at": 2344,
+   "end": 2348,
+   "tail": true,
+   "preview": "00000000"
+  }
+ ],
+ "ok": true
+}

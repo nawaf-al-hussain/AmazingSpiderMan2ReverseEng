@@ -1,0 +1,182 @@
+{
+ "file": "GoThroughYPosition.graphml",
+ "digits": "3",
+ "header": [
+  24,
+  1,
+  0,
+  0
+ ],
+ "names": [
+  "unnamed0",
+  "gothrouh this pos ",
+  "unnamed5",
+  "over this pos ",
+  "unnamed6",
+  "unnamed3",
+  "unnamed1",
+  "unnamed7",
+  "unnamed4",
+  "unnamed8",
+  "unnamed19",
+  "mcweakness_move01",
+  "unnamed12",
+  "Sub_Quest_042_001_spiderman",
+  "unnamed13",
+  "Sub_Quest_042_002_spiderman",
+  "unnamed11",
+  "unnamed2",
+  "Exit",
+  "unnamed9",
+  "unnamed15",
+  "Sub_Quest_042_003_spiderman",
+  "unnamed16",
+  "Sub_Quest_042_004_spiderman",
+  "unnamed14",
+  "unnamed10",
+  "unnamed18",
+  "Sub_Quest_042_005_spiderman",
+  "unnamed17",
+  "SideMission042Struggle_GothroughSpePos"
+ ],
+ "nodes": [
+  {
+   "family": "A",
+   "at": 21
+  },
+  {
+   "family": "B",
+   "at": 105
+  },
+  {
+   "family": "A",
+   "at": 219
+  },
+  {
+   "family": "A",
+   "at": 317
+  },
+  {
+   "family": "B",
+   "at": 401
+  },
+  {
+   "family": "A",
+   "at": 575
+  },
+  {
+   "family": "A",
+   "at": 659
+  },
+  {
+   "family": "A",
+   "at": 947
+  },
+  {
+   "family": "B",
+   "at": 1032
+  },
+  {
+   "family": "A",
+   "at": 1146
+  },
+  {
+   "family": "A",
+   "at": 1258
+  },
+  {
+   "family": "A",
+   "at": 1370
+  },
+  {
+   "family": "A",
+   "at": 1454
+  },
+  {
+   "family": "E",
+   "at": 1546
+  },
+  {
+   "family": "A",
+   "at": 1606
+  },
+  {
+   "family": "A",
+   "at": 1691
+  },
+  {
+   "family": "A",
+   "at": 1803
+  },
+  {
+   "family": "A",
+   "at": 1915
+  },
+  {
+   "family": "A",
+   "at": 2000
+  },
+  {
+   "family": "A",
+   "at": 2085
+  },
+  {
+   "family": "A",
+   "at": 2197
+  }
+ ],
+ "events": [
+  {
+   "k": 1,
+   "at": 195
+  },
+  {
+   "k": 1,
+   "at": 293
+  },
+  {
+   "k": 1,
+   "at": 1121
+  },
+  {
+   "k": 1,
+   "at": 1233
+  },
+  {
+   "k": 1,
+   "at": 1345
+  },
+  {
+   "k": 0,
+   "at": 1534
+  },
+  {
+   "k": 1,
+   "at": 1778
+  },
+  {
+   "k": 1,
+   "at": 1890
+  },
+  {
+   "k": 1,
+   "at": 2172
+  }
+ ],
+ "nested": [
+  {
+   "at": 485
+  },
+  {
+   "at": 2269
+  }
+ ],
+ "opaque": [
+  {
+   "at": 743,
+   "end": 935,
+   "preview": "00000000 04000000 09000000 0d000000"
+  }
+ ],
+ "ok": true
+}

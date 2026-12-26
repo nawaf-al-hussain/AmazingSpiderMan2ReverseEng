@@ -1,0 +1,170 @@
+{
+ "file": "RandomQuest_DisarmBombPassive.graphml",
+ "digits": "3",
+ "header": [
+  22,
+  1,
+  0,
+  0
+ ],
+ "names": [
+  "unnamed6",
+  "Random_DisarmBomb_Tip",
+  "unnamed10",
+  "unnamed9",
+  "RandomQuest_DisarmBomb.graphml",
+  "unnamed0",
+  "unnamed1",
+  "unnamed13",
+  "mission_waypoint_short",
+  "unnamed11",
+  "unnamed8",
+  "HideQTE_1",
+  "unnamed3",
+  "BombExplode",
+  "unnamed7",
+  "ev_sfx_stereo_explosion",
+  "TimeOver",
+  "DisarmFail",
+  "unnamed4",
+  "unnamed12",
+  "unnamed2",
+  "QuestFail",
+  "Exit",
+  "unnamed5"
+ ],
+ "nodes": [
+  {
+   "family": "A",
+   "at": 21
+  },
+  {
+   "family": "A",
+   "at": 105
+  },
+  {
+   "family": "A",
+   "at": 211
+  },
+  {
+   "family": "A",
+   "at": 306
+  },
+  {
+   "family": "A",
+   "at": 420
+  },
+  {
+   "family": "A",
+   "at": 504
+  },
+  {
+   "family": "A",
+   "at": 589
+  },
+  {
+   "family": "A",
+   "at": 696
+  },
+  {
+   "family": "A",
+   "at": 791
+  },
+  {
+   "family": "A",
+   "at": 876
+  },
+  {
+   "family": "A",
+   "at": 960
+  },
+  {
+   "family": "A",
+   "at": 1047
+  },
+  {
+   "family": "A",
+   "at": 1131
+  },
+  {
+   "family": "C",
+   "at": 1352
+  },
+  {
+   "family": "A",
+   "at": 1526
+  },
+  {
+   "family": "A",
+   "at": 1611
+  },
+  {
+   "family": "A",
+   "at": 1695
+  },
+  {
+   "family": "A",
+   "at": 1780
+  },
+  {
+   "family": "E",
+   "at": 1872
+  },
+  {
+   "family": "A",
+   "at": 1932
+  }
+ ],
+ "events": [
+  {
+   "k": 1,
+   "at": 186
+  },
+  {
+   "k": 1,
+   "at": 671
+  },
+  {
+   "k": 1,
+   "at": 1214
+  },
+  {
+   "k": 0,
+   "at": 1860
+  }
+ ],
+ "nested": [
+  {
+   "at": 1436
+  }
+ ],
+ "opaque": [
+  {
+   "at": 283,
+   "end": 294,
+   "preview": "00000000 00000000 00000008 00000075"
+  },
+  {
+   "at": 362,
+   "end": 374,
+   "preview": "00000000 01000000 03000000 1e000000"
+  },
+  {
+   "at": 768,
+   "end": 779,
+   "preview": "00000000 00000000 00000008 00000075"
+  },
+  {
+   "at": 1238,
+   "end": 1338,
+   "preview": "00000000 01000000 09000000 0d000000"
+  },
+  {
+   "at": 1988,
+   "end": 1996,
+   "tail": true,
+   "preview": "00000000 00000000"
+  }
+ ],
+ "ok": true
+}

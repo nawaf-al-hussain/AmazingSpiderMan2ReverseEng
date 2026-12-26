@@ -1,0 +1,35 @@
+{
+ "file": "Chase_HeliFlyAroundMC.graphml",
+ "digits": "3",
+ "header": [
+  2,
+  1,
+  0,
+  0
+ ],
+ "names": [
+  "Fly"
+ ],
+ "nodes": [
+  {
+   "family": "A",
+   "at": 21
+  }
+ ],
+ "events": [
+  {
+   "k": 0,
+   "at": 100
+  }
+ ],
+ "nested": [],
+ "opaque": [
+  {
+   "at": 112,
+   "end": 168,
+   "tail": true,
+   "preview": "00000000 00000000 00000000 ffffffff"
+  }
+ ],
+ "ok": true
+}
