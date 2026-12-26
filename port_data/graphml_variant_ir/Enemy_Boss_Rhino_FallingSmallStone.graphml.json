@@ -7,79 +7,146 @@
   0,
   0
  ],
- "names": [
-  "unnamed6",
-  "rhino_rockfall_hint",
-  "unnamed0",
-  "rock_fire_spark",
-  "unnamed1",
-  "rock_fire_spark",
-  "unnamed5",
-  "rhino_rockfall_hint",
-  "unnamed3",
-  "spiderman_land_to_ground_dust",
-  "unnamed2"
- ],
- "nodes": [
-  {
-   "family": "A",
-   "at": 21
-  },
-  {
-   "family": "A",
-   "at": 195
-  },
-  {
-   "family": "B",
-   "at": 298
-  },
-  {
-   "family": "A",
-   "at": 409
-  },
-  {
-   "family": "A",
-   "at": 508
-  },
-  {
-   "family": "A",
-   "at": 611
-  },
-  {
-   "family": "E",
-   "at": 736
-  }
- ],
- "events": [
-  {
-   "k": 1,
-   "at": 274
-  },
-  {
-   "k": 1,
-   "at": 385
-  },
-  {
-   "k": 1,
-   "at": 484
-  },
-  {
-   "k": 1,
-   "at": 587
-  },
-  {
-   "k": 1,
-   "at": 700
-  },
-  {
-   "k": 0,
-   "at": 724
-  }
- ],
- "nested": [
-  {
-   "at": 93
-  }
+ "seq": [
+  [
+   "L",
+   {
+    "bytes": 162,
+    "len": 162
+   }
+  ],
+  [
+   "NAME",
+   "unnamed6"
+  ],
+  [
+   "A",
+   {
+    "cls": 15,
+    "inst": 3,
+    "len": 56
+   }
+  ],
+  [
+   "NAME",
+   "rhino_rockfall_hint"
+  ],
+  [
+   "EVENT",
+   {
+    "k": 1,
+    "len": 12
+   }
+  ],
+  [
+   "NAME",
+   "unnamed0"
+  ],
+  [
+   "B",
+   {
+    "cls": 13,
+    "inst": 100,
+    "len": 68
+   }
+  ],
+  [
+   "NAME",
+   "rock_fire_spark"
+  ],
+  [
+   "EVENT",
+   {
+    "k": 1,
+    "len": 12
+   }
+  ],
+  [
+   "NAME",
+   "unnamed1"
+  ],
+  [
+   "A",
+   {
+    "cls": 15,
+    "inst": 5,
+    "len": 56
+   }
+  ],
+  [
+   "NAME",
+   "rock_fire_spark"
+  ],
+  [
+   "EVENT",
+   {
+    "k": 1,
+    "len": 12
+   }
+  ],
+  [
+   "NAME",
+   "unnamed5"
+  ],
+  [
+   "A",
+   {
+    "cls": 15,
+    "inst": 6,
+    "len": 56
+   }
+  ],
+  [
+   "NAME",
+   "rhino_rockfall_hint"
+  ],
+  [
+   "EVENT",
+   {
+    "k": 1,
+    "len": 12
+   }
+  ],
+  [
+   "NAME",
+   "unnamed3"
+  ],
+  [
+   "A",
+   {
+    "cls": 15,
+    "inst": 7,
+    "len": 56
+   }
+  ],
+  [
+   "NAME",
+   "spiderman_land_to_ground_dust"
+  ],
+  [
+   "EVENT",
+   {
+    "k": 1,
+    "len": 12
+   }
+  ],
+  [
+   "NAME",
+   "unnamed2"
+  ],
+  [
+   "G",
+   {
+    "T": 0,
+    "K": 0,
+    "cls": 0,
+    "inst": 0,
+    "hlen": 4,
+    "mid": 0,
+    "tail": 1,
+    "len": 52
+   }
+  ]
  ],
  "opaque": [],
  "ok": true

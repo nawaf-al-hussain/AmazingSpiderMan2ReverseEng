@@ -7,158 +7,336 @@
   0,
   0
  ],
- "names": [
-  "unnamed0",
-  "Ligting Template",
-  "unnamed16",
-  "unnamed1",
-  "unnamed14",
-  "unnamed18",
-  "unnamed19",
-  "unnamed4",
-  "3000",
-  "unnamed5",
-  "unnamed6",
-  "unnamed7",
-  "electro_thunderbolt",
-  "unnamed9",
-  "unnamed11",
-  "unnamed2",
-  "unnamed3",
-  "Exit",
-  "unnamed8",
-  "electro_thunderbolt",
-  "unnamed17",
-  "xxxxxxxxxxxxxxx",
-  "unnamed10",
-  "unnamed12",
-  "unnamed13"
+ "seq": [
+  [
+   "A",
+   {
+    "cls": 15,
+    "inst": 1,
+    "len": 72
+   }
+  ],
+  [
+   "NAME",
+   "unnamed0"
+  ],
+  [
+   "L",
+   {
+    "bytes": 76,
+    "len": 76
+   }
+  ],
+  [
+   "NAME",
+   "Ligting Template"
+  ],
+  [
+   "EVENT",
+   {
+    "k": 1,
+    "len": 12
+   }
+  ],
+  [
+   "NAME",
+   "unnamed16"
+  ],
+  [
+   "A",
+   {
+    "cls": 15,
+    "inst": 3,
+    "len": 72
+   }
+  ],
+  [
+   "NAME",
+   "unnamed1"
+  ],
+  [
+   "A",
+   {
+    "cls": 15,
+    "inst": 4,
+    "len": 72
+   }
+  ],
+  [
+   "NAME",
+   "unnamed14"
+  ],
+  [
+   "A",
+   {
+    "cls": 15,
+    "inst": 5,
+    "len": 72
+   }
+  ],
+  [
+   "NAME",
+   "unnamed18"
+  ],
+  [
+   "A",
+   {
+    "cls": 15,
+    "inst": 6,
+    "len": 72
+   }
+  ],
+  [
+   "NAME",
+   "unnamed19"
+  ],
+  [
+   "A",
+   {
+    "cls": 15,
+    "inst": 7,
+    "len": 72
+   }
+  ],
+  [
+   "NAME",
+   "unnamed4"
+  ],
+  [
+   "A",
+   {
+    "cls": 15,
+    "inst": 8,
+    "len": 56
+   }
+  ],
+  [
+   "NAME",
+   "3000"
+  ],
+  [
+   "EVENT",
+   {
+    "k": 1,
+    "len": 12
+   }
+  ],
+  [
+   "NAME",
+   "unnamed5"
+  ],
+  [
+   "A",
+   {
+    "cls": 15,
+    "inst": 9,
+    "len": 72
+   }
+  ],
+  [
+   "NAME",
+   "unnamed6"
+  ],
+  [
+   "G",
+   {
+    "T": 1,
+    "K": 6,
+    "cls": 2,
+    "inst": 207,
+    "hlen": 56,
+    "mid": 8,
+    "tail": 1,
+    "len": 300
+   }
+  ],
+  [
+   "NAME",
+   "unnamed7"
+  ],
+  [
+   "B",
+   {
+    "cls": 11,
+    "inst": 18,
+    "len": 68
+   }
+  ],
+  [
+   "NAME",
+   "electro_thunderbolt"
+  ],
+  [
+   "EVENT",
+   {
+    "k": 1,
+    "len": 12
+   }
+  ],
+  [
+   "NAME",
+   "unnamed9"
+  ],
+  [
+   "A",
+   {
+    "cls": 15,
+    "inst": 14,
+    "len": 72
+   }
+  ],
+  [
+   "NAME",
+   "unnamed11"
+  ],
+  [
+   "A",
+   {
+    "cls": 15,
+    "inst": 15,
+    "len": 72
+   }
+  ],
+  [
+   "NAME",
+   "unnamed2"
+  ],
+  [
+   "A",
+   {
+    "cls": 15,
+    "inst": 16,
+    "len": 56
+   }
+  ],
+  [
+   "NAME",
+   "Lighting"
+  ],
+  [
+   "EVENT",
+   {
+    "k": 1,
+    "len": 12
+   }
+  ],
+  [
+   "NAME",
+   "unnamed3"
+  ],
+  [
+   "A",
+   {
+    "cls": 15,
+    "inst": 17,
+    "len": 72
+   }
+  ],
+  [
+   "NAME",
+   "Exit"
+  ],
+  [
+   "G",
+   {
+    "T": 0,
+    "K": 0,
+    "cls": 0,
+    "inst": 0,
+    "hlen": 9,
+    "mid": 0,
+    "tail": 1,
+    "len": 60
+   }
+  ],
+  [
+   "NAME",
+   "unnamed8"
+  ],
+  [
+   "A",
+   {
+    "cls": 15,
+    "inst": 19,
+    "len": 56
+   }
+  ],
+  [
+   "NAME",
+   "electro_thunderbolt"
+  ],
+  [
+   "EVENT",
+   {
+    "k": 1,
+    "len": 12
+   }
+  ],
+  [
+   "NAME",
+   "unnamed17"
+  ],
+  [
+   "B",
+   {
+    "cls": 11,
+    "inst": 18,
+    "len": 68
+   }
+  ],
+  [
+   "NAME",
+   "xxxxxxxxxxxxxxx"
+  ],
+  [
+   "EVENT",
+   {
+    "k": 1,
+    "len": 12
+   }
+  ],
+  [
+   "NAME",
+   "unnamed10"
+  ],
+  [
+   "A",
+   {
+    "cls": 15,
+    "inst": 21,
+    "len": 72
+   }
+  ],
+  [
+   "NAME",
+   "unnamed12"
+  ],
+  [
+   "A",
+   {
+    "cls": 15,
+    "inst": 22,
+    "len": 72
+   }
+  ],
+  [
+   "NAME",
+   "unnamed13"
+  ],
+  [
+   "G",
+   {
+    "T": 0,
+    "K": 0,
+    "cls": 0,
+    "inst": 0,
+    "hlen": 4,
+    "mid": 0,
+    "tail": 1,
+    "len": 52
+   }
+  ]
  ],
- "nodes": [
-  {
-   "family": "A",
-   "at": 21
-  },
-  {
-   "family": "A",
-   "at": 226
-  },
-  {
-   "family": "A",
-   "at": 310
-  },
-  {
-   "family": "A",
-   "at": 395
-  },
-  {
-   "family": "A",
-   "at": 480
-  },
-  {
-   "family": "A",
-   "at": 565
-  },
-  {
-   "family": "A",
-   "at": 649
-  },
-  {
-   "family": "A",
-   "at": 737
-  },
-  {
-   "family": "B",
-   "at": 1133
-  },
-  {
-   "family": "A",
-   "at": 1248
-  },
-  {
-   "family": "A",
-   "at": 1333
-  },
-  {
-   "family": "A",
-   "at": 1417
-  },
-  {
-   "family": "A",
-   "at": 1509
-  },
-  {
-   "family": "E",
-   "at": 1601
-  },
-  {
-   "family": "A",
-   "at": 1661
-  },
-  {
-   "family": "B",
-   "at": 1765
-  },
-  {
-   "family": "A",
-   "at": 1877
-  },
-  {
-   "family": "A",
-   "at": 1962
-  },
-  {
-   "family": "E",
-   "at": 2059
-  }
- ],
- "events": [
-  {
-   "k": 1,
-   "at": 201
-  },
-  {
-   "k": 1,
-   "at": 713
-  },
-  {
-   "k": 1,
-   "at": 1224
-  },
-  {
-   "k": 0,
-   "at": 1589
-  },
-  {
-   "k": 1,
-   "at": 1740
-  },
-  {
-   "k": 1,
-   "at": 1852
-  },
-  {
-   "k": 0,
-   "at": 2047
-  }
- ],
- "nested": [],
- "opaque": [
-  {
-   "at": 105,
-   "end": 181,
-   "preview": "00000000 01000000 07000000 09000000"
-  },
-  {
-   "at": 821,
-   "end": 1121,
-   "preview": "00000000 01000000 06000000 02000000"
-  },
-  {
-   "at": 1489,
-   "end": 1497,
-   "preview": "00000000 00000000 08000000 756e6e61"
-  }
- ],
+ "opaque": [],
  "ok": true
 }

@@ -7,138 +7,290 @@
   0,
   0
  ],
- "names": [
-  "unnamed0",
-  "Start Ligting ",
-  "unnamed6",
-  "unnamed20",
-  "3000",
-  "unnamed4",
-  "unnamed17",
-  "unnamed8",
-  "Success Ligting ",
-  "unnamed21",
-  "unnamed16",
-  "unnamed19",
-  "electro_thunderbolt",
-  "unnamed18",
-  "unnamed1",
-  "unnamed15",
-  "Exit",
-  "unnamed9",
-  "fail Ligting ",
-  "unnamed22",
-  "unnamed23",
-  "electro_thunderbolt"
+ "seq": [
+  [
+   "A",
+   {
+    "cls": 15,
+    "inst": 1,
+    "len": 72
+   }
+  ],
+  [
+   "NAME",
+   "unnamed0"
+  ],
+  [
+   "B",
+   {
+    "cls": 11,
+    "inst": 18,
+    "len": 68
+   }
+  ],
+  [
+   "NAME",
+   "Start Ligting "
+  ],
+  [
+   "EVENT",
+   {
+    "k": 1,
+    "len": 12
+   }
+  ],
+  [
+   "NAME",
+   "unnamed6"
+  ],
+  [
+   "A",
+   {
+    "cls": 15,
+    "inst": 3,
+    "len": 72
+   }
+  ],
+  [
+   "NAME",
+   "unnamed20"
+  ],
+  [
+   "A",
+   {
+    "cls": 15,
+    "inst": 4,
+    "len": 56
+   }
+  ],
+  [
+   "NAME",
+   "3000"
+  ],
+  [
+   "EVENT",
+   {
+    "k": 1,
+    "len": 12
+   }
+  ],
+  [
+   "NAME",
+   "unnamed4"
+  ],
+  [
+   "A",
+   {
+    "cls": 199,
+    "inst": 5,
+    "len": 72
+   }
+  ],
+  [
+   "NAME",
+   "unnamed17"
+  ],
+  [
+   "C",
+   {
+    "cls": 214,
+    "inst": 6,
+    "len": 84
+   }
+  ],
+  [
+   "NAME",
+   "unnamed8"
+  ],
+  [
+   "A",
+   {
+    "cls": 15,
+    "inst": 7,
+    "len": 56
+   }
+  ],
+  [
+   "NAME",
+   "Success Ligting "
+  ],
+  [
+   "EVENT",
+   {
+    "k": 1,
+    "len": 12
+   }
+  ],
+  [
+   "NAME",
+   "unnamed21"
+  ],
+  [
+   "A",
+   {
+    "cls": 15,
+    "inst": 8,
+    "len": 56
+   }
+  ],
+  [
+   "NAME",
+   "AvoidThunder"
+  ],
+  [
+   "EVENT",
+   {
+    "k": 1,
+    "len": 12
+   }
+  ],
+  [
+   "NAME",
+   "unnamed16"
+  ],
+  [
+   "B",
+   {
+    "cls": 11,
+    "inst": 18,
+    "len": 84
+   }
+  ],
+  [
+   "NAME",
+   "unnamed19"
+  ],
+  [
+   "B",
+   {
+    "cls": 13,
+    "inst": 373,
+    "len": 68
+   }
+  ],
+  [
+   "NAME",
+   "electro_thunderbolt"
+  ],
+  [
+   "EVENT",
+   {
+    "k": 1,
+    "len": 12
+   }
+  ],
+  [
+   "NAME",
+   "unnamed18"
+  ],
+  [
+   "A",
+   {
+    "cls": 15,
+    "inst": 11,
+    "len": 72
+   }
+  ],
+  [
+   "NAME",
+   "unnamed1"
+  ],
+  [
+   "A",
+   {
+    "cls": 15,
+    "inst": 12,
+    "len": 72
+   }
+  ],
+  [
+   "NAME",
+   "unnamed15"
+  ],
+  [
+   "A",
+   {
+    "cls": 15,
+    "inst": 13,
+    "len": 72
+   }
+  ],
+  [
+   "NAME",
+   "Exit"
+  ],
+  [
+   "G",
+   {
+    "T": 0,
+    "K": 0,
+    "cls": 0,
+    "inst": 0,
+    "hlen": 9,
+    "mid": 0,
+    "tail": 1,
+    "len": 60
+   }
+  ],
+  [
+   "NAME",
+   "unnamed9"
+  ],
+  [
+   "A",
+   {
+    "cls": 15,
+    "inst": 15,
+    "len": 56
+   }
+  ],
+  [
+   "NAME",
+   "fail Ligting "
+  ],
+  [
+   "EVENT",
+   {
+    "k": 1,
+    "len": 12
+   }
+  ],
+  [
+   "NAME",
+   "unnamed22"
+  ],
+  [
+   "A",
+   {
+    "cls": 15,
+    "inst": 16,
+    "len": 72
+   }
+  ],
+  [
+   "NAME",
+   "unnamed23"
+  ],
+  [
+   "A",
+   {
+    "cls": 15,
+    "inst": 11,
+    "len": 56
+   }
+  ],
+  [
+   "NAME",
+   "electro_thunderbolt"
+  ],
+  [
+   "L",
+   {
+    "bytes": 4,
+    "len": 4
+   }
+  ]
  ],
- "nodes": [
-  {
-   "family": "A",
-   "at": 21
-  },
-  {
-   "family": "B",
-   "at": 105
-  },
-  {
-   "family": "A",
-   "at": 215
-  },
-  {
-   "family": "A",
-   "at": 300
-  },
-  {
-   "family": "A",
-   "at": 388
-  },
-  {
-   "family": "C",
-   "at": 473
-  },
-  {
-   "family": "A",
-   "at": 569
-  },
-  {
-   "family": "A",
-   "at": 670
-  },
-  {
-   "family": "B",
-   "at": 767
-  },
-  {
-   "family": "B",
-   "at": 864
-  },
-  {
-   "family": "A",
-   "at": 980
-  },
-  {
-   "family": "A",
-   "at": 1064
-  },
-  {
-   "family": "A",
-   "at": 1149
-  },
-  {
-   "family": "E",
-   "at": 1241
-  },
-  {
-   "family": "A",
-   "at": 1301
-  },
-  {
-   "family": "A",
-   "at": 1399
-  },
-  {
-   "family": "A",
-   "at": 1484
-  }
- ],
- "events": [
-  {
-   "k": 1,
-   "at": 191
-  },
-  {
-   "k": 1,
-   "at": 364
-  },
-  {
-   "k": 1,
-   "at": 645
-  },
-  {
-   "k": 1,
-   "at": 742
-  },
-  {
-   "k": 1,
-   "at": 955
-  },
-  {
-   "k": 0,
-   "at": 1229
-  },
-  {
-   "k": 1,
-   "at": 1374
-  }
- ],
- "nested": [],
- "opaque": [
-  {
-   "at": 1563,
-   "end": 1567,
-   "tail": true,
-   "preview": "00000000"
-  }
- ],
+ "opaque": [],
  "ok": true
 }

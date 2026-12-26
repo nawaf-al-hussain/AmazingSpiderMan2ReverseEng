@@ -7,20 +7,21 @@
   0,
   0
  ],
- "names": [],
- "nodes": [
-  {
-   "family": "E",
-   "at": 34
-  }
+ "seq": [
+  [
+   "G",
+   {
+    "T": 0,
+    "K": 0,
+    "cls": 0,
+    "inst": 0,
+    "hlen": 4,
+    "mid": 0,
+    "tail": 1,
+    "len": 52
+   }
+  ]
  ],
- "events": [
-  {
-   "k": 0,
-   "at": 22
-  }
- ],
- "nested": [],
  "opaque": [],
  "ok": true
 }

@@ -7,36 +7,56 @@
   0,
   0
  ],
- "names": [
-  "unnamed1",
-  "hammerhead_strafe",
-  "unnamed2"
+ "seq": [
+  [
+   "B",
+   {
+    "cls": 11,
+    "inst": 18,
+    "len": 84
+   }
+  ],
+  [
+   "NAME",
+   "unnamed1"
+  ],
+  [
+   "A",
+   {
+    "cls": 15,
+    "inst": 2,
+    "len": 56
+   }
+  ],
+  [
+   "NAME",
+   "hammerhead_strafe"
+  ],
+  [
+   "EVENT",
+   {
+    "k": 1,
+    "len": 12
+   }
+  ],
+  [
+   "NAME",
+   "unnamed2"
+  ],
+  [
+   "G",
+   {
+    "T": 0,
+    "K": 0,
+    "cls": 0,
+    "inst": 0,
+    "hlen": 4,
+    "mid": 0,
+    "tail": 1,
+    "len": 52
+   }
+  ]
  ],
- "nodes": [
-  {
-   "family": "B",
-   "at": 21
-  },
-  {
-   "family": "A",
-   "at": 117
-  },
-  {
-   "family": "E",
-   "at": 230
-  }
- ],
- "events": [
-  {
-   "k": 1,
-   "at": 194
-  },
-  {
-   "k": 0,
-   "at": 218
-  }
- ],
- "nested": [],
  "opaque": [],
  "ok": true
 }

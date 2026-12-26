@@ -7,96 +7,182 @@
   0,
   0
  ],
- "names": [
-  "unnamed7",
-  "rhino_rockfall_hint",
-  "unnamed0",
-  "rock_fire_spark",
-  "unnamed1",
-  "rock_fire_spark",
-  "unnamed5",
-  "C_shake-400-3000-60",
-  "unnamed6",
-  "rhino_rockfall_hint",
-  "unnamed2",
-  "unnamed4",
-  "unnamed3"
+ "seq": [
+  [
+   "L",
+   {
+    "bytes": 162,
+    "len": 162
+   }
+  ],
+  [
+   "NAME",
+   "unnamed7"
+  ],
+  [
+   "A",
+   {
+    "cls": 15,
+    "inst": 3,
+    "len": 56
+   }
+  ],
+  [
+   "NAME",
+   "rhino_rockfall_hint"
+  ],
+  [
+   "EVENT",
+   {
+    "k": 1,
+    "len": 12
+   }
+  ],
+  [
+   "NAME",
+   "unnamed0"
+  ],
+  [
+   "B",
+   {
+    "cls": 13,
+    "inst": 100,
+    "len": 68
+   }
+  ],
+  [
+   "NAME",
+   "rock_fire_spark"
+  ],
+  [
+   "EVENT",
+   {
+    "k": 1,
+    "len": 12
+   }
+  ],
+  [
+   "NAME",
+   "unnamed1"
+  ],
+  [
+   "A",
+   {
+    "cls": 15,
+    "inst": 5,
+    "len": 56
+   }
+  ],
+  [
+   "NAME",
+   "rock_fire_spark"
+  ],
+  [
+   "EVENT",
+   {
+    "k": 1,
+    "len": 12
+   }
+  ],
+  [
+   "NAME",
+   "unnamed5"
+  ],
+  [
+   "A",
+   {
+    "cls": 15,
+    "inst": 6,
+    "len": 56
+   }
+  ],
+  [
+   "NAME",
+   "C_shake-400-3000-60"
+  ],
+  [
+   "EVENT",
+   {
+    "k": 1,
+    "len": 12
+   }
+  ],
+  [
+   "NAME",
+   "unnamed6"
+  ],
+  [
+   "A",
+   {
+    "cls": 15,
+    "inst": 7,
+    "len": 56
+   }
+  ],
+  [
+   "NAME",
+   "rhino_rockfall_hint"
+  ],
+  [
+   "EVENT",
+   {
+    "k": 1,
+    "len": 12
+   }
+  ],
+  [
+   "NAME",
+   "unnamed2"
+  ],
+  [
+   "B",
+   {
+    "cls": 12,
+    "inst": 18,
+    "len": 68
+   }
+  ],
+  [
+   "NAME",
+   "rock_smoke"
+  ],
+  [
+   "EVENT",
+   {
+    "k": 1,
+    "len": 12
+   }
+  ],
+  [
+   "NAME",
+   "unnamed4"
+  ],
+  [
+   "A",
+   {
+    "cls": 15,
+    "inst": 9,
+    "len": 72
+   }
+  ],
+  [
+   "NAME",
+   "unnamed3"
+  ],
+  [
+   "G",
+   {
+    "T": 0,
+    "K": 0,
+    "cls": 0,
+    "inst": 0,
+    "hlen": 5,
+    "mid": 0,
+    "tail": 1,
+    "len": 52
+   }
+  ]
  ],
- "nodes": [
-  {
-   "family": "A",
-   "at": 22
-  },
-  {
-   "family": "A",
-   "at": 196
-  },
-  {
-   "family": "B",
-   "at": 299
-  },
-  {
-   "family": "A",
-   "at": 410
-  },
-  {
-   "family": "A",
-   "at": 509
-  },
-  {
-   "family": "A",
-   "at": 612
-  },
-  {
-   "family": "B",
-   "at": 715
-  },
-  {
-   "family": "A",
-   "at": 821
-  },
-  {
-   "family": "E",
-   "at": 917
-  }
- ],
- "events": [
-  {
-   "k": 1,
-   "at": 275
-  },
-  {
-   "k": 1,
-   "at": 386
-  },
-  {
-   "k": 1,
-   "at": 485
-  },
-  {
-   "k": 1,
-   "at": 588
-  },
-  {
-   "k": 1,
-   "at": 691
-  },
-  {
-   "k": 0,
-   "at": 905
-  }
- ],
- "nested": [
-  {
-   "at": 94
-  }
- ],
- "opaque": [
-  {
-   "at": 799,
-   "end": 809,
-   "preview": "00000000 00000000 00000800 0000756e"
-  }
- ],
+ "opaque": [],
  "ok": true
 }

@@ -7,140 +7,326 @@
   0,
   0
  ],
- "names": [
-  "unnamed5",
-  "unnamed29",
-  "unnamed6",
-  "unnamed11",
-  "unnamed22",
-  "unnamed26",
-  "unnamed8",
-  "unnamed9",
-  "unnamed7",
-  "unnamed21",
-  "ShootMovingCar",
-  "unnamed17",
-  "unnamed13",
-  "unnamed16",
-  "unnamed14",
-  "unnamed15",
-  "unnamed30",
-  "unnamed12",
-  "unnamed19",
-  "unnamed20",
-  "unnamed18",
-  "unnamed24"
+ "seq": [
+  [
+   "A",
+   {
+    "cls": 15,
+    "inst": 1,
+    "len": 72
+   }
+  ],
+  [
+   "NAME",
+   "unnamed5"
+  ],
+  [
+   "G",
+   {
+    "T": 2,
+    "K": 9,
+    "cls": 11,
+    "inst": 2,
+    "hlen": 16,
+    "mid": 8,
+    "tail": 1,
+    "len": 140
+   }
+  ],
+  [
+   "NAME",
+   "unnamed29"
+  ],
+  [
+   "A",
+   {
+    "cls": 15,
+    "inst": 3,
+    "len": 72
+   }
+  ],
+  [
+   "NAME",
+   "unnamed6"
+  ],
+  [
+   "A",
+   {
+    "cls": 15,
+    "inst": 4,
+    "len": 72
+   }
+  ],
+  [
+   "NAME",
+   "unnamed11"
+  ],
+  [
+   "A",
+   {
+    "cls": 15,
+    "inst": 5,
+    "len": 72
+   }
+  ],
+  [
+   "NAME",
+   "unnamed22"
+  ],
+  [
+   "A",
+   {
+    "cls": 15,
+    "inst": 6,
+    "len": 72
+   }
+  ],
+  [
+   "NAME",
+   "unnamed26"
+  ],
+  [
+   "G",
+   {
+    "T": 0,
+    "K": 0,
+    "cls": 0,
+    "inst": 0,
+    "hlen": 9,
+    "mid": 0,
+    "tail": 1,
+    "len": 60
+   }
+  ],
+  [
+   "NAME",
+   "unnamed8"
+  ],
+  [
+   "A",
+   {
+    "cls": 15,
+    "inst": 8,
+    "len": 72
+   }
+  ],
+  [
+   "NAME",
+   "unnamed9"
+  ],
+  [
+   "A",
+   {
+    "cls": 15,
+    "inst": 9,
+    "len": 72
+   }
+  ],
+  [
+   "NAME",
+   "unnamed7"
+  ],
+  [
+   "A",
+   {
+    "cls": 15,
+    "inst": 10,
+    "len": 72
+   }
+  ],
+  [
+   "NAME",
+   "unnamed21"
+  ],
+  [
+   "A",
+   {
+    "cls": 15,
+    "inst": 11,
+    "len": 56
+   }
+  ],
+  [
+   "NAME",
+   "ShootMovingCar"
+  ],
+  [
+   "EVENT",
+   {
+    "k": 1,
+    "len": 12
+   }
+  ],
+  [
+   "NAME",
+   "unnamed17"
+  ],
+  [
+   "A",
+   {
+    "cls": 15,
+    "inst": 12,
+    "len": 72
+   }
+  ],
+  [
+   "NAME",
+   "unnamed13"
+  ],
+  [
+   "A",
+   {
+    "cls": 15,
+    "inst": 13,
+    "len": 72
+   }
+  ],
+  [
+   "NAME",
+   "unnamed16"
+  ],
+  [
+   "G",
+   {
+    "T": 1,
+    "K": 6,
+    "cls": 2,
+    "inst": 207,
+    "hlen": 5,
+    "mid": 8,
+    "tail": 1,
+    "len": 88
+   }
+  ],
+  [
+   "NAME",
+   "unnamed14"
+  ],
+  [
+   "A",
+   {
+    "cls": 15,
+    "inst": 15,
+    "len": 72
+   }
+  ],
+  [
+   "NAME",
+   "unnamed15"
+  ],
+  [
+   "G",
+   {
+    "T": 2,
+    "K": 6,
+    "cls": 2,
+    "inst": 209,
+    "hlen": 10,
+    "mid": 8,
+    "tail": 1,
+    "len": 116
+   }
+  ],
+  [
+   "NAME",
+   "unnamed30"
+  ],
+  [
+   "A",
+   {
+    "cls": 15,
+    "inst": 17,
+    "len": 72
+   }
+  ],
+  [
+   "NAME",
+   "unnamed12"
+  ],
+  [
+   "G",
+   {
+    "T": 1,
+    "K": 9,
+    "cls": 11,
+    "inst": 2,
+    "hlen": 6,
+    "mid": 8,
+    "tail": 1,
+    "len": 100
+   }
+  ],
+  [
+   "NAME",
+   "idle"
+  ],
+  [
+   "G",
+   {
+    "T": 3,
+    "K": 9,
+    "cls": 11,
+    "inst": 2,
+    "hlen": 19,
+    "mid": 8,
+    "tail": 1,
+    "len": 152
+   }
+  ],
+  [
+   "NAME",
+   "unnamed19"
+  ],
+  [
+   "A",
+   {
+    "cls": 15,
+    "inst": 20,
+    "len": 72
+   }
+  ],
+  [
+   "NAME",
+   "unnamed20"
+  ],
+  [
+   "A",
+   {
+    "cls": 15,
+    "inst": 21,
+    "len": 72
+   }
+  ],
+  [
+   "NAME",
+   "unnamed18"
+  ],
+  [
+   "B",
+   {
+    "cls": 11,
+    "inst": 18,
+    "len": 84
+   }
+  ],
+  [
+   "NAME",
+   "unnamed24"
+  ],
+  [
+   "G",
+   {
+    "T": 0,
+    "K": 0,
+    "cls": 0,
+    "inst": 0,
+    "hlen": 4,
+    "mid": 0,
+    "tail": 1,
+    "len": 52
+   }
+  ]
  ],
- "nodes": [
-  {
-   "family": "A",
-   "at": 22
-  },
-  {
-   "family": "A",
-   "at": 259
-  },
-  {
-   "family": "A",
-   "at": 343
-  },
-  {
-   "family": "A",
-   "at": 428
-  },
-  {
-   "family": "A",
-   "at": 513
-  },
-  {
-   "family": "E",
-   "at": 610
-  },
-  {
-   "family": "A",
-   "at": 670
-  },
-  {
-   "family": "A",
-   "at": 754
-  },
-  {
-   "family": "A",
-   "at": 838
-  },
-  {
-   "family": "A",
-   "at": 923
-  },
-  {
-   "family": "A",
-   "at": 1022
-  },
-  {
-   "family": "A",
-   "at": 1107
-  },
-  {
-   "family": "A",
-   "at": 1293
-  },
-  {
-   "family": "A",
-   "at": 1507
-  },
-  {
-   "family": "A",
-   "at": 1865
-  },
-  {
-   "family": "A",
-   "at": 1950
-  },
-  {
-   "family": "B",
-   "at": 2035
-  },
-  {
-   "family": "E",
-   "at": 2144
-  }
- ],
- "events": [
-  {
-   "k": 0,
-   "at": 598
-  },
-  {
-   "k": 1,
-   "at": 997
-  },
-  {
-   "k": 0,
-   "at": 2132
-  }
- ],
- "nested": [],
- "opaque": [
-  {
-   "at": 106,
-   "end": 246,
-   "preview": "00000000 02000000 09000000 0b000000"
-  },
-  {
-   "at": 1192,
-   "end": 1280,
-   "preview": "00000000 01000000 06000000 02000000"
-  },
-  {
-   "at": 1378,
-   "end": 1494,
-   "preview": "00000000 02000000 06000000 02000000"
-  },
-  {
-   "at": 1592,
-   "end": 1852,
-   "preview": "00000000 01000000 09000000 0b000000"
-  }
- ],
+ "opaque": [],
  "ok": true
 }

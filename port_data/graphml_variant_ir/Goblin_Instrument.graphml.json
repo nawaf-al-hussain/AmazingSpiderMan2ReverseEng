@@ -7,269 +7,599 @@
   0,
   0
  ],
- "names": [
-  "unnamed0",
-  "fall",
-  "SysStart",
-  "float",
-  "unnamed11",
-  "ev_sfx_goblin_oscorp_power_station_full_health_emitter||0|3000",
-  "unnamed4",
-  "goblin_satellite_laser|Bone002",
-  "unnamed21",
-  "goblin_instrument_connect|Particle_View_001",
-  "111111111111111111111",
-  "unnamed1",
-  "unnamed13",
-  "ev_sfx_goblin_oscorp_power_station_full_health_emitter",
-  "unnamed15",
-  "ev_sfx_goblin_oscorp_device_destroyed",
-  "unnamed12",
-  "ev_sfx_goblin_oscorp_power_station_low_health_emitter||0|3000",
-  "unnamed8",
-  "unnamed6",
-  "goblin_satellite_laser",
-  "unnamed22",
-  "goblin_instrument_connect",
-  "11111111111111111",
-  "unnamed5",
-  "electro_concentrated|Bone002",
-  "unnamed2",
-  "unnamed3",
-  "unnamed14",
-  "ev_sfx_goblin_oscorp_power_station_low_health_emitter",
-  "unnamed18",
-  "ev_sfx_goblin_recharge|outro",
-  "unnamed7",
-  "electro_concentrated",
-  "unnamed17",
-  "ev_sfx_goblin_oscorp_power_station_low_health_emitter",
-  "unnamed16",
-  "ev_sfx_goblin_recharge||0|3000",
-  "PullGoblinDown",
-  "unnamed19",
-  "ev_sfx_goblin_oscorp_power_station_low_health_emitter",
-  "unnamed20",
-  "ev_sfx_goblin_recharge|outro",
-  "unnamed10",
-  "electro_concentrated",
-  "unnamed9",
-  "electro_spark|Bone002",
-  "unnamed23"
+ "seq": [
+  [
+   "B",
+   {
+    "cls": 11,
+    "inst": 18,
+    "len": 84
+   }
+  ],
+  [
+   "NAME",
+   "unnamed0"
+  ],
+  [
+   "A",
+   {
+    "cls": 38,
+    "inst": 2,
+    "len": 20
+   }
+  ],
+  [
+   "NAME",
+   "fall"
+  ],
+  [
+   "E",
+   {
+    "k": 0,
+    "params": [
+     4294967295,
+     4294967295,
+     4294967295,
+     4294967295
+    ],
+    "len": 48
+   }
+  ],
+  [
+   "NAME",
+   "SysStart"
+  ],
+  [
+   "A",
+   {
+    "cls": 15,
+    "inst": 3,
+    "len": 20
+   }
+  ],
+  [
+   "NAME",
+   "float"
+  ],
+  [
+   "E",
+   {
+    "k": 1,
+    "params": [
+     4294967295,
+     4294967295,
+     4294967295,
+     4294967295
+    ],
+    "len": 48
+   }
+  ],
+  [
+   "NAME",
+   "unnamed11"
+  ],
+  [
+   "A",
+   {
+    "cls": 15,
+    "inst": 4,
+    "len": 56
+   }
+  ],
+  [
+   "NAME",
+   "ev_sfx_goblin_oscorp_power_station_full_health_emitter||0|3000"
+  ],
+  [
+   "EVENT",
+   {
+    "k": 1,
+    "len": 12
+   }
+  ],
+  [
+   "NAME",
+   "unnamed4"
+  ],
+  [
+   "A",
+   {
+    "cls": 15,
+    "inst": 5,
+    "len": 56
+   }
+  ],
+  [
+   "NAME",
+   "goblin_satellite_laser|Bone002"
+  ],
+  [
+   "EVENT",
+   {
+    "k": 1,
+    "len": 12
+   }
+  ],
+  [
+   "NAME",
+   "unnamed21"
+  ],
+  [
+   "A",
+   {
+    "cls": 15,
+    "inst": 6,
+    "len": 56
+   }
+  ],
+  [
+   "NAME",
+   "goblin_instrument_connect|Particle_View_001"
+  ],
+  [
+   "EVENT",
+   {
+    "k": 1,
+    "len": 12
+   }
+  ],
+  [
+   "NAME",
+   "111111111111111111111"
+  ],
+  [
+   "A",
+   {
+    "cls": 15,
+    "inst": 7,
+    "len": 72
+   }
+  ],
+  [
+   "NAME",
+   "unnamed1"
+  ],
+  [
+   "B",
+   {
+    "cls": 10,
+    "inst": 297,
+    "len": 84
+   }
+  ],
+  [
+   "NAME",
+   "unnamed13"
+  ],
+  [
+   "A",
+   {
+    "cls": 15,
+    "inst": 9,
+    "len": 56
+   }
+  ],
+  [
+   "NAME",
+   "ev_sfx_goblin_oscorp_power_station_full_health_emitter"
+  ],
+  [
+   "EVENT",
+   {
+    "k": 1,
+    "len": 12
+   }
+  ],
+  [
+   "NAME",
+   "unnamed15"
+  ],
+  [
+   "A",
+   {
+    "cls": 15,
+    "inst": 10,
+    "len": 56
+   }
+  ],
+  [
+   "NAME",
+   "ev_sfx_goblin_oscorp_device_destroyed"
+  ],
+  [
+   "EVENT",
+   {
+    "k": 1,
+    "len": 12
+   }
+  ],
+  [
+   "NAME",
+   "unnamed12"
+  ],
+  [
+   "A",
+   {
+    "cls": 15,
+    "inst": 11,
+    "len": 56
+   }
+  ],
+  [
+   "NAME",
+   "ev_sfx_goblin_oscorp_power_station_low_health_emitter||0|3000"
+  ],
+  [
+   "EVENT",
+   {
+    "k": 1,
+    "len": 12
+   }
+  ],
+  [
+   "NAME",
+   "unnamed8"
+  ],
+  [
+   "A",
+   {
+    "cls": 15,
+    "inst": 12,
+    "len": 72
+   }
+  ],
+  [
+   "NAME",
+   "unnamed6"
+  ],
+  [
+   "A",
+   {
+    "cls": 15,
+    "inst": 13,
+    "len": 56
+   }
+  ],
+  [
+   "NAME",
+   "goblin_satellite_laser"
+  ],
+  [
+   "EVENT",
+   {
+    "k": 1,
+    "len": 12
+   }
+  ],
+  [
+   "NAME",
+   "unnamed22"
+  ],
+  [
+   "A",
+   {
+    "cls": 15,
+    "inst": 14,
+    "len": 56
+   }
+  ],
+  [
+   "NAME",
+   "goblin_instrument_connect"
+  ],
+  [
+   "EVENT",
+   {
+    "k": 1,
+    "len": 12
+   }
+  ],
+  [
+   "NAME",
+   "11111111111111111"
+  ],
+  [
+   "A",
+   {
+    "cls": 15,
+    "inst": 15,
+    "len": 72
+   }
+  ],
+  [
+   "NAME",
+   "unnamed5"
+  ],
+  [
+   "A",
+   {
+    "cls": 15,
+    "inst": 16,
+    "len": 56
+   }
+  ],
+  [
+   "NAME",
+   "electro_concentrated|Bone002"
+  ],
+  [
+   "EVENT",
+   {
+    "k": 1,
+    "len": 12
+   }
+  ],
+  [
+   "NAME",
+   "unnamed2"
+  ],
+  [
+   "G",
+   {
+    "T": 2,
+    "K": 2,
+    "cls": 49,
+    "inst": 17,
+    "hlen": 6,
+    "mid": 8,
+    "tail": 1,
+    "len": 100
+   }
+  ],
+  [
+   "NAME",
+   "unnamed3"
+  ],
+  [
+   "A",
+   {
+    "cls": 15,
+    "inst": 18,
+    "len": 72
+   }
+  ],
+  [
+   "NAME",
+   "unnamed14"
+  ],
+  [
+   "A",
+   {
+    "cls": 15,
+    "inst": 19,
+    "len": 56
+   }
+  ],
+  [
+   "NAME",
+   "ev_sfx_goblin_oscorp_power_station_low_health_emitter"
+  ],
+  [
+   "EVENT",
+   {
+    "k": 1,
+    "len": 12
+   }
+  ],
+  [
+   "NAME",
+   "unnamed18"
+  ],
+  [
+   "A",
+   {
+    "cls": 15,
+    "inst": 20,
+    "len": 56
+   }
+  ],
+  [
+   "NAME",
+   "ev_sfx_goblin_recharge|outro"
+  ],
+  [
+   "EVENT",
+   {
+    "k": 1,
+    "len": 12
+   }
+  ],
+  [
+   "NAME",
+   "unnamed7"
+  ],
+  [
+   "A",
+   {
+    "cls": 15,
+    "inst": 2,
+    "len": 56
+   }
+  ],
+  [
+   "NAME",
+   "electro_concentrated"
+  ],
+  [
+   "EVENT",
+   {
+    "k": 1,
+    "len": 12
+   }
+  ],
+  [
+   "NAME",
+   "unnamed17"
+  ],
+  [
+   "A",
+   {
+    "cls": 15,
+    "inst": 22,
+    "len": 56
+   }
+  ],
+  [
+   "NAME",
+   "ev_sfx_goblin_oscorp_power_station_low_health_emitter"
+  ],
+  [
+   "EVENT",
+   {
+    "k": 1,
+    "len": 12
+   }
+  ],
+  [
+   "NAME",
+   "unnamed16"
+  ],
+  [
+   "A",
+   {
+    "cls": 15,
+    "inst": 23,
+    "len": 56
+   }
+  ],
+  [
+   "NAME",
+   "ev_sfx_goblin_recharge||0|3000"
+  ],
+  [
+   "EVENT",
+   {
+    "k": 1,
+    "len": 12
+   }
+  ],
+  [
+   "NAME",
+   "PullGoblinDown"
+  ],
+  [
+   "G",
+   {
+    "T": 2,
+    "K": 6,
+    "cls": 2,
+    "inst": 51,
+    "hlen": 10,
+    "mid": 8,
+    "tail": 1,
+    "len": 116
+   }
+  ],
+  [
+   "NAME",
+   "unnamed19"
+  ],
+  [
+   "A",
+   {
+    "cls": 15,
+    "inst": 25,
+    "len": 56
+   }
+  ],
+  [
+   "NAME",
+   "ev_sfx_goblin_oscorp_power_station_low_health_emitter"
+  ],
+  [
+   "EVENT",
+   {
+    "k": 1,
+    "len": 12
+   }
+  ],
+  [
+   "NAME",
+   "unnamed20"
+  ],
+  [
+   "A",
+   {
+    "cls": 15,
+    "inst": 26,
+    "len": 56
+   }
+  ],
+  [
+   "NAME",
+   "ev_sfx_goblin_recharge|outro"
+  ],
+  [
+   "EVENT",
+   {
+    "k": 1,
+    "len": 12
+   }
+  ],
+  [
+   "NAME",
+   "unnamed10"
+  ],
+  [
+   "A",
+   {
+    "cls": 15,
+    "inst": 27,
+    "len": 56
+   }
+  ],
+  [
+   "NAME",
+   "electro_concentrated"
+  ],
+  [
+   "EVENT",
+   {
+    "k": 1,
+    "len": 12
+   }
+  ],
+  [
+   "NAME",
+   "unnamed9"
+  ],
+  [
+   "A",
+   {
+    "cls": 15,
+    "inst": 28,
+    "len": 56
+   }
+  ],
+  [
+   "NAME",
+   "electro_spark|Bone002"
+  ],
+  [
+   "EVENT",
+   {
+    "k": 1,
+    "len": 12
+   }
+  ],
+  [
+   "NAME",
+   "unnamed23"
+  ],
+  [
+   "G",
+   {
+    "T": 0,
+    "K": 0,
+    "cls": 0,
+    "inst": 0,
+    "hlen": 6,
+    "mid": 0,
+    "tail": 1,
+    "len": 52
+   }
+  ]
  ],
- "nodes": [
-  {
-   "family": "B",
-   "at": 22
-  },
-  {
-   "family": "A",
-   "at": 118
-  },
-  {
-   "family": "E",
-   "at": 146
-  },
-  {
-   "family": "A",
-   "at": 206
-  },
-  {
-   "family": "A",
-   "at": 296
-  },
-  {
-   "family": "A",
-   "at": 442
-  },
-  {
-   "family": "A",
-   "at": 557
-  },
-  {
-   "family": "A",
-   "at": 697
-  },
-  {
-   "family": "B",
-   "at": 781
-  },
-  {
-   "family": "A",
-   "at": 878
-  },
-  {
-   "family": "A",
-   "at": 1017
-  },
-  {
-   "family": "A",
-   "at": 1139
-  },
-  {
-   "family": "A",
-   "at": 1284
-  },
-  {
-   "family": "A",
-   "at": 1368
-  },
-  {
-   "family": "A",
-   "at": 1475
-  },
-  {
-   "family": "A",
-   "at": 1593
-  },
-  {
-   "family": "A",
-   "at": 1677
-  },
-  {
-   "family": "C",
-   "at": 1789
-  },
-  {
-   "family": "A",
-   "at": 1901
-  },
-  {
-   "family": "A",
-   "at": 1986
-  },
-  {
-   "family": "A",
-   "at": 2124
-  },
-  {
-   "family": "A",
-   "at": 2236
-  },
-  {
-   "family": "A",
-   "at": 2341
-  },
-  {
-   "family": "A",
-   "at": 2479
-  },
-  {
-   "family": "A",
-   "at": 2728
-  },
-  {
-   "family": "A",
-   "at": 2866
-  },
-  {
-   "family": "A",
-   "at": 2979
-  },
-  {
-   "family": "A",
-   "at": 3083
-  },
-  {
-   "family": "E",
-   "at": 3201
-  }
- ],
- "events": [
-  {
-   "k": 1,
-   "at": 418
-  },
-  {
-   "k": 1,
-   "at": 532
-  },
-  {
-   "k": 1,
-   "at": 660
-  },
-  {
-   "k": 1,
-   "at": 992
-  },
-  {
-   "k": 1,
-   "at": 1114
-  },
-  {
-   "k": 1,
-   "at": 1260
-  },
-  {
-   "k": 1,
-   "at": 1450
-  },
-  {
-   "k": 1,
-   "at": 1560
-  },
-  {
-   "k": 1,
-   "at": 1765
-  },
-  {
-   "k": 1,
-   "at": 2099
-  },
-  {
-   "k": 1,
-   "at": 2212
-  },
-  {
-   "k": 1,
-   "at": 2316
-  },
-  {
-   "k": 1,
-   "at": 2454
-  },
-  {
-   "k": 1,
-   "at": 2569
-  },
-  {
-   "k": 1,
-   "at": 2841
-  },
-  {
-   "k": 1,
-   "at": 2954
-  },
-  {
-   "k": 1,
-   "at": 3059
-  },
-  {
-   "k": 1,
-   "at": 3164
-  },
-  {
-   "k": 0,
-   "at": 3189
-  }
- ],
- "nested": [],
- "opaque": [
-  {
-   "at": 235,
-   "end": 283,
-   "preview": "00000000 00000000 01000000 ffffffff"
-  },
-  {
-   "at": 1873,
-   "end": 1889,
-   "preview": "00000000 01000000 00000000 00000000"
-  },
-  {
-   "at": 2599,
-   "end": 2715,
-   "preview": "00000000 02000000 06000000 02000000"
-  }
- ],
+ "opaque": [],
  "ok": true
 }

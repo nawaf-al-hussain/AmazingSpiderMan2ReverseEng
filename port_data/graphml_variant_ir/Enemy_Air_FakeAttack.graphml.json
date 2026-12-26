@@ -7,52 +7,103 @@
   0,
   0
  ],
- "names": [
-  "unnamed0",
-  "combat_float01",
-  "SetToIdleState",
-  "AttackEnd",
-  "Exit"
+ "seq": [
+  [
+   "A",
+   {
+    "cls": 15,
+    "inst": 1,
+    "len": 72
+   }
+  ],
+  [
+   "NAME",
+   "unnamed0"
+  ],
+  [
+   "A",
+   {
+    "cls": 38,
+    "inst": 2,
+    "len": 20
+   }
+  ],
+  [
+   "NAME",
+   "combat_float01"
+  ],
+  [
+   "E",
+   {
+    "k": 0,
+    "params": [
+     4294967295,
+     4294967295,
+     4294967295,
+     4294967295
+    ],
+    "len": 48
+   }
+  ],
+  [
+   "NAME",
+   "SetToIdleState"
+  ],
+  [
+   "A",
+   {
+    "cls": 15,
+    "inst": 3,
+    "len": 72
+   }
+  ],
+  [
+   "NAME",
+   "AttackEnd"
+  ],
+  [
+   "A",
+   {
+    "cls": 15,
+    "inst": 4,
+    "len": 20
+   }
+  ],
+  [
+   "NAME",
+   "idle_loop"
+  ],
+  [
+   "E",
+   {
+    "k": 1,
+    "params": [
+     4294967295,
+     4294967295,
+     4294967295,
+     173
+    ],
+    "len": 48
+   }
+  ],
+  [
+   "NAME",
+   "Exit"
+  ],
+  [
+   "G",
+   {
+    "T": 0,
+    "K": 0,
+    "cls": 0,
+    "inst": 0,
+    "hlen": 4,
+    "mid": 0,
+    "tail": 1,
+    "len": 52
+   }
+  ]
  ],
- "nodes": [
-  {
-   "family": "A",
-   "at": 22
-  },
-  {
-   "family": "A",
-   "at": 106
-  },
-  {
-   "family": "E",
-   "at": 144
-  },
-  {
-   "family": "A",
-   "at": 210
-  },
-  {
-   "family": "A",
-   "at": 295
-  },
-  {
-   "family": "E",
-   "at": 396
-  }
- ],
- "events": [
-  {
-   "k": 0,
-   "at": 384
-  }
- ],
- "nested": [],
- "opaque": [
-  {
-   "at": 367,
-   "end": 376,
-   "preview": "00000000 00000000 00040000 00457869"
-  }
- ],
+ "opaque": [],
  "ok": true
 }

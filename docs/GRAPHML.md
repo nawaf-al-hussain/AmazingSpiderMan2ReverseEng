@@ -220,7 +220,44 @@ table (scripts/runs_tracked.py) locked the record set:
 - IR emitted: port_data/graphml_variant_ir/*.json (27 files: names,
   typed nodes with byte offsets, events, nested, opaque ranges).
 
-OPEN (P8.3b):
-- catalogue the opaque header families ([6,4,7,..] etc., 14.8% bytes)
-- nested sub-stream internal grammar (the "28"-style tables)
+### 11.2 Grammar CLOSED (P8.3b, 2026-12-26) — name-anchored v5
+
+Method: opaque-run catalog (82 unique shapes, deduped by template +
+bytes, scripts/opaque_catalog.py) -> same-template cross-diff -> v4
+f32-anchor experiments -> v5 walker whose invariant is locked from the
+89/89 manual run table: EVERY record is followed by its trailing NAME
+(variable tails [0, ...pairs..., 0, 0] also end at the name). All name
+positions are precomputed byte-stepped; each record candidate is
+accepted only if it ends EXACTLY on a name start (or chains through
+records that do) — mis-segmentation is structurally impossible, and
+G-anchor scans are bounded by the next name. Validator: the decoded
+Alexi-vs-Fist record sequences match 88/89 positions; the one diff is
+the REAL template difference (Fist carries +12B [2,181,9] at run#75).
+
+Family inventory (bytes / share of the 70,427B record stream):
+  A  28,356B 40.3%  [0]+[1,2,cls,inst] (+r4+pins4+f32) (+tail)  full
+  B   5,188B  7.4%  [0]+[1,5,cls,inst,4,N,M] variants           full
+  E   3,888B  5.5%  [0]+[0,K]+params4+f32+tail4 (K any)         full
+  C   2,100B  3.0%  [0]+[2,2,cls,inst,...] variants             full
+  EV  1,488B  2.1%  [K,0,0] bare or after-sep, optional [x,f32] full
+  G  10,332B 14.7%  generic [T,...] block: f32-anchor split
+                    (header/middle/f32/tail; anchors scored by the
+                    canonical middle signature, r-words zero);
+                    interior extras semantics approximate
+  L   4,296B  6.1%  list/table stretch ((cls,inst) pair-lists;
+                    (181,9) = FallDeath refs): boundaries exact,
+                    interior hex-logged in the IR
+  NAM 14,711B 20.9% trailing name records
+  OPQ     68B  0.1%  the single name-less EOF record
+                    (Chase_HeliFlyAroundMC)
+
+Totals: 99.9% segmented, 58.2% full-semantic, 20.8% structure-typed
+(G+L), 0.1% black-box. IR re-emitted: port_data/graphml_variant_ir/
+(v5 seq per file: family, relative len, G/L interiors; v3 files
+preserved in git history). Scripts: opaque_catalog.py,
+parse_variant_v4.py, parse_variant_v5.py, finalize_v5.py.
+
+OPEN (P8.3c — diminishing returns):
+- G header-extras semantics (T,K vocabulary {1,2,3,6}x{2,4,5,6,7,9})
+- L pair-list interiors (transition/target tables?)
 - header A semantics; junk "names" ("3000", digit runs) filter.

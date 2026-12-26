@@ -1,0 +1,459 @@
+{
+ "walker": "v5 name-anchored (parse_variant_v5.py)",
+ "validation": {
+  "eof_exact": "27/27",
+  "alexi_fist_stretches": "89/89",
+  "alexi_fist_seq_equal": "88/89 (diff = real template difference at run#75: Fist +12B [2,181,9])"
+ },
+ "stream_bytes": 70427,
+ "bytes": {
+  "A": 28356,
+  "B": 5188,
+  "C": 2100,
+  "E": 3888,
+  "F": 0,
+  "EVENT": 1488,
+  "NESTED": 0,
+  "G": 10332,
+  "L": 4296,
+  "NAMES": 14711,
+  "OPAQUE": 68
+ },
+ "coverage": {
+  "segmented_pct": 99.9,
+  "full_semantic_pct": 58.2,
+  "g_structure_pct": 14.7,
+  "l_boundary_pct": 6.1,
+  "opaque_pct": 0.1
+ },
+ "per_file": [
+  {
+   "file": "BossElectricMan_Fight.graphml",
+   "digits": "85",
+   "header_A": 78,
+   "stream_bytes": 8237,
+   "names": 124,
+   "family_bytes": {
+    "A": 3360,
+    "E": 1200,
+    "EVENT": 228,
+    "L": 76,
+    "C": 252,
+    "B": 180,
+    "G": 244
+   },
+   "opaque_bytes": 0,
+   "records": 125
+  },
+  {
+   "file": "ChaseVehicleForSideMission033.graphml",
+   "digits": "14",
+   "header_A": 23,
+   "stream_bytes": 2162,
+   "names": 23,
+   "family_bytes": {
+    "A": 1064,
+    "G": 708,
+    "EVENT": 12,
+    "B": 84
+   },
+   "opaque_bytes": 0,
+   "records": 24
+  },
+  {
+   "file": "Chase_HammarHeadHeli.graphml",
+   "digits": "3",
+   "header_A": 62,
+   "stream_bytes": 6080,
+   "names": 81,
+   "family_bytes": {
+    "A": 2728,
+    "L": 120,
+    "G": 440,
+    "B": 1120,
+    "E": 192,
+    "EVENT": 108,
+    "C": 84
+   },
+   "opaque_bytes": 0,
+   "records": 82
+  },
+  {
+   "file": "Chase_HeliFlyAroundMC.graphml",
+   "digits": "3",
+   "header_A": 2,
+   "stream_bytes": 147,
+   "names": 1,
+   "family_bytes": {
+    "A": 72,
+    "L": 68
+   },
+   "opaque_bytes": 68,
+   "records": 2
+  },
+  {
+   "file": "ClashmobRadar.graphml",
+   "digits": "5",
+   "header_A": 4,
+   "stream_bytes": 361,
+   "names": 2,
+   "family_bytes": {
+    "L": 177,
+    "B": 84,
+    "G": 76
+   },
+   "opaque_bytes": 0,
+   "records": 3
+  },
+  {
+   "file": "DamageTrigger_ScriptLst.graphml",
+   "digits": "6",
+   "header_A": 1,
+   "stream_bytes": 52,
+   "names": 0,
+   "family_bytes": {
+    "G": 52
+   },
+   "opaque_bytes": 0,
+   "records": 1
+  },
+  {
+   "file": "Enemy_Air_FakeAttack.graphml",
+   "digits": "11",
+   "header_A": 5,
+   "stream_bytes": 414,
+   "names": 6,
+   "family_bytes": {
+    "A": 184,
+    "E": 96,
+    "G": 52
+   },
+   "opaque_bytes": 0,
+   "records": 7
+  },
+  {
+   "file": "Enemy_Air_Passive.graphml",
+   "digits": "78",
+   "header_A": 36,
+   "stream_bytes": 3676,
+   "names": 41,
+   "family_bytes": {
+    "C": 168,
+    "B": 352,
+    "EVENT": 48,
+    "A": 1340,
+    "G": 688,
+    "L": 287,
+    "E": 144
+   },
+   "opaque_bytes": 0,
+   "records": 42
+  },
+  {
+   "file": "Enemy_Alexi_Passive.graphml",
+   "digits": "78",
+   "header_A": 76,
+   "stream_bytes": 7430,
+   "names": 88,
+   "family_bytes": {
+    "G": 1540,
+    "B": 336,
+    "EVENT": 36,
+    "C": 252,
+    "A": 2900,
+    "L": 558,
+    "E": 528
+   },
+   "opaque_bytes": 0,
+   "records": 89
+  },
+  {
+   "file": "Enemy_Boss_HammerHead_BulletSpark.graphml",
+   "digits": "5",
+   "header_A": 3,
+   "stream_bytes": 249,
+   "names": 3,
+   "family_bytes": {
+    "B": 84,
+    "A": 56,
+    "EVENT": 12,
+    "G": 52
+   },
+   "opaque_bytes": 0,
+   "records": 4
+  },
+  {
+   "file": "Enemy_Boss_Rhino_FallingBigStone.graphml",
+   "digits": "10",
+   "header_A": 10,
+   "stream_bytes": 935,
+   "names": 14,
+   "family_bytes": {
+    "L": 162,
+    "A": 296,
+    "EVENT": 72,
+    "B": 136,
+    "G": 52
+   },
+   "opaque_bytes": 0,
+   "records": 15
+  },
+  {
+   "file": "Enemy_Boss_Rhino_FallingSmallStone.graphml",
+   "digits": "9",
+   "header_A": 8,
+   "stream_bytes": 755,
+   "names": 11,
+   "family_bytes": {
+    "L": 162,
+    "A": 224,
+    "EVENT": 60,
+    "B": 68,
+    "G": 52
+   },
+   "opaque_bytes": 0,
+   "records": 12
+  },
+  {
+   "file": "Enemy_Fist_FakeAttack.graphml",
+   "digits": "11",
+   "header_A": 9,
+   "stream_bytes": 873,
+   "names": 11,
+   "family_bytes": {
+    "C": 168,
+    "A": 132,
+    "E": 144,
+    "G": 272
+   },
+   "opaque_bytes": 0,
+   "records": 12
+  },
+  {
+   "file": "Enemy_Fist_Passive.graphml",
+   "digits": "78",
+   "header_A": 76,
+   "stream_bytes": 7442,
+   "names": 88,
+   "family_bytes": {
+    "G": 1552,
+    "B": 336,
+    "EVENT": 36,
+    "C": 252,
+    "A": 2900,
+    "L": 558,
+    "E": 528
+   },
+   "opaque_bytes": 0,
+   "records": 89
+  },
+  {
+   "file": "Enemy_Handgun_Passive.graphml",
+   "digits": "78",
+   "header_A": 68,
+   "stream_bytes": 6637,
+   "names": 78,
+   "family_bytes": {
+    "G": 1312,
+    "B": 420,
+    "EVENT": 36,
+    "C": 252,
+    "A": 2520,
+    "L": 514,
+    "E": 432
+   },
+   "opaque_bytes": 0,
+   "records": 79
+  },
+  {
+   "file": "Enemy_Missile_FakeAttack.graphml",
+   "digits": "11",
+   "header_A": 8,
+   "stream_bytes": 777,
+   "names": 10,
+   "family_bytes": {
+    "C": 168,
+    "A": 112,
+    "B": 32,
+    "E": 144,
+    "G": 172
+   },
+   "opaque_bytes": 0,
+   "records": 11
+  },
+  {
+   "file": "Enemy_Sniper_Passive.graphml",
+   "digits": "78",
+   "header_A": 62,
+   "stream_bytes": 6060,
+   "names": 71,
+   "family_bytes": {
+    "G": 1272,
+    "B": 420,
+    "EVENT": 36,
+    "C": 252,
+    "A": 2140,
+    "L": 514,
+    "E": 384
+   },
+   "opaque_bytes": 0,
+   "records": 72
+  },
+  {
+   "file": "GoThroughYPosition.graphml",
+   "digits": "3",
+   "header_A": 24,
+   "stream_bytes": 2360,
+   "names": 30,
+   "family_bytes": {
+    "A": 1056,
+    "B": 136,
+    "EVENT": 96,
+    "L": 304,
+    "G": 252
+   },
+   "opaque_bytes": 0,
+   "records": 30
+  },
+  {
+   "file": "Goblin_Instrument.graphml",
+   "digits": "13",
+   "header_A": 29,
+   "stream_bytes": 3219,
+   "names": 48,
+   "family_bytes": {
+    "B": 168,
+    "A": 1336,
+    "E": 96,
+    "EVENT": 216,
+    "G": 268
+   },
+   "opaque_bytes": 0,
+   "records": 49
+  },
+  {
+   "file": "Lighting.graphml",
+   "digits": "3",
+   "header_A": 24,
+   "stream_bytes": 2327,
+   "names": 34,
+   "family_bytes": {
+    "A": 1096,
+    "B": 304,
+    "EVENT": 120,
+    "L": 96,
+    "C": 84,
+    "G": 60
+   },
+   "opaque_bytes": 0,
+   "records": 35
+  },
+  {
+   "file": "Lighting_ChaseElectric.graphml",
+   "digits": "3",
+   "header_A": 17,
+   "stream_bytes": 1546,
+   "names": 23,
+   "family_bytes": {
+    "A": 784,
+    "B": 220,
+    "EVENT": 72,
+    "C": 84,
+    "G": 60,
+    "L": 4
+   },
+   "opaque_bytes": 0,
+   "records": 24
+  },
+  {
+   "file": "QTEBomb.graphml",
+   "digits": "9",
+   "header_A": 18,
+   "stream_bytes": 1737,
+   "names": 20,
+   "family_bytes": {
+    "A": 616,
+    "L": 294,
+    "B": 320,
+    "EVENT": 36,
+    "G": 184
+   },
+   "opaque_bytes": 0,
+   "records": 21
+  },
+  {
+   "file": "QuestLighting.graphml",
+   "digits": "3",
+   "header_A": 25,
+   "stream_bytes": 2400,
+   "names": 35,
+   "family_bytes": {
+    "A": 1208,
+    "EVENT": 120,
+    "L": 96,
+    "B": 252,
+    "C": 84,
+    "G": 60
+   },
+   "opaque_bytes": 0,
+   "records": 36
+  },
+  {
+   "file": "RandomQuest_DefeatGroupCampEnemy.graphml",
+   "digits": "5",
+   "header_A": 5,
+   "stream_bytes": 446,
+   "names": 5,
+   "family_bytes": {
+    "G": 224,
+    "A": 128,
+    "EVENT": 12
+   },
+   "opaque_bytes": 0,
+   "records": 6
+  },
+  {
+   "file": "RandomQuest_DisarmBombPassive.graphml",
+   "digits": "3",
+   "header_A": 22,
+   "stream_bytes": 1975,
+   "names": 26,
+   "family_bytes": {
+    "A": 1072,
+    "EVENT": 60,
+    "L": 230,
+    "G": 224
+   },
+   "opaque_bytes": 0,
+   "records": 26
+  },
+  {
+   "file": "RandomQuest_Lighting.graphml",
+   "digits": "3",
+   "header_A": 23,
+   "stream_bytes": 2078,
+   "names": 26,
+   "family_bytes": {
+    "A": 1032,
+    "L": 76,
+    "EVENT": 72,
+    "G": 412,
+    "B": 136
+   },
+   "opaque_bytes": 0,
+   "records": 27
+  },
+  {
+   "file": "RandomQuest_Photo.graphml",
+   "digits": "13",
+   "header_A": 1,
+   "stream_bytes": 52,
+   "names": 0,
+   "family_bytes": {
+    "G": 52
+   },
+   "opaque_bytes": 0,
+   "records": 1
+  }
+ ]
+}

@@ -7,164 +7,328 @@
   0,
   0
  ],
- "names": [
-  "unnamed6",
-  "Random_DisarmBomb_Tip",
-  "unnamed10",
-  "unnamed9",
-  "RandomQuest_DisarmBomb.graphml",
-  "unnamed0",
-  "unnamed1",
-  "unnamed13",
-  "mission_waypoint_short",
-  "unnamed11",
-  "unnamed8",
-  "HideQTE_1",
-  "unnamed3",
-  "BombExplode",
-  "unnamed7",
-  "ev_sfx_stereo_explosion",
-  "TimeOver",
-  "DisarmFail",
-  "unnamed4",
-  "unnamed12",
-  "unnamed2",
-  "QuestFail",
-  "Exit",
-  "unnamed5"
+ "seq": [
+  [
+   "A",
+   {
+    "cls": 15,
+    "inst": 1,
+    "len": 72
+   }
+  ],
+  [
+   "NAME",
+   "unnamed6"
+  ],
+  [
+   "A",
+   {
+    "cls": 15,
+    "inst": 2,
+    "len": 56
+   }
+  ],
+  [
+   "NAME",
+   "Random_DisarmBomb_Tip"
+  ],
+  [
+   "EVENT",
+   {
+    "k": 1,
+    "len": 12
+   }
+  ],
+  [
+   "NAME",
+   "unnamed10"
+  ],
+  [
+   "A",
+   {
+    "cls": 15,
+    "inst": 3,
+    "len": 56
+   }
+  ],
+  [
+   "NAME",
+   "m_countdown"
+  ],
+  [
+   "EVENT",
+   {
+    "k": 1,
+    "len": 12
+   }
+  ],
+  [
+   "NAME",
+   "unnamed9"
+  ],
+  [
+   "L",
+   {
+    "bytes": 68,
+    "len": 68
+   }
+  ],
+  [
+   "NAME",
+   "RandomQuest_DisarmBomb.graphml"
+  ],
+  [
+   "NAME",
+   "unnamed0"
+  ],
+  [
+   "A",
+   {
+    "cls": 239,
+    "inst": 5,
+    "len": 72
+   }
+  ],
+  [
+   "NAME",
+   "unnamed1"
+  ],
+  [
+   "A",
+   {
+    "cls": 15,
+    "inst": 6,
+    "len": 72
+   }
+  ],
+  [
+   "NAME",
+   "unnamed13"
+  ],
+  [
+   "A",
+   {
+    "cls": 15,
+    "inst": 7,
+    "len": 56
+   }
+  ],
+  [
+   "NAME",
+   "mission_waypoint_short"
+  ],
+  [
+   "EVENT",
+   {
+    "k": 1,
+    "len": 12
+   }
+  ],
+  [
+   "NAME",
+   "unnamed11"
+  ],
+  [
+   "A",
+   {
+    "cls": 15,
+    "inst": 8,
+    "len": 56
+   }
+  ],
+  [
+   "NAME",
+   "m_countdown"
+  ],
+  [
+   "EVENT",
+   {
+    "k": 1,
+    "len": 12
+   }
+  ],
+  [
+   "NAME",
+   "unnamed8"
+  ],
+  [
+   "A",
+   {
+    "cls": 15,
+    "inst": 9,
+    "len": 72
+   }
+  ],
+  [
+   "NAME",
+   "HideQTE_1"
+  ],
+  [
+   "A",
+   {
+    "cls": 15,
+    "inst": 10,
+    "len": 72
+   }
+  ],
+  [
+   "NAME",
+   "unnamed3"
+  ],
+  [
+   "A",
+   {
+    "cls": 15,
+    "inst": 11,
+    "len": 72
+   }
+  ],
+  [
+   "NAME",
+   "BombExplode"
+  ],
+  [
+   "A",
+   {
+    "cls": 15,
+    "inst": 12,
+    "len": 72
+   }
+  ],
+  [
+   "NAME",
+   "unnamed7"
+  ],
+  [
+   "A",
+   {
+    "cls": 15,
+    "inst": 13,
+    "len": 56
+   }
+  ],
+  [
+   "NAME",
+   "ev_sfx_stereo_explosion"
+  ],
+  [
+   "EVENT",
+   {
+    "k": 1,
+    "len": 12
+   }
+  ],
+  [
+   "NAME",
+   "TimeOver"
+  ],
+  [
+   "G",
+   {
+    "T": 1,
+    "K": 9,
+    "cls": 13,
+    "inst": 2,
+    "hlen": 6,
+    "mid": 8,
+    "tail": 1,
+    "len": 100
+   }
+  ],
+  [
+   "NAME",
+   "DisarmFail"
+  ],
+  [
+   "L",
+   {
+    "bytes": 162,
+    "len": 162
+   }
+  ],
+  [
+   "NAME",
+   "unnamed4"
+  ],
+  [
+   "A",
+   {
+    "cls": 15,
+    "inst": 17,
+    "len": 72
+   }
+  ],
+  [
+   "NAME",
+   "unnamed12"
+  ],
+  [
+   "A",
+   {
+    "cls": 15,
+    "inst": 18,
+    "len": 72
+   }
+  ],
+  [
+   "NAME",
+   "unnamed2"
+  ],
+  [
+   "A",
+   {
+    "cls": 15,
+    "inst": 19,
+    "len": 72
+   }
+  ],
+  [
+   "NAME",
+   "QuestFail"
+  ],
+  [
+   "A",
+   {
+    "cls": 15,
+    "inst": 20,
+    "len": 72
+   }
+  ],
+  [
+   "NAME",
+   "Exit"
+  ],
+  [
+   "G",
+   {
+    "T": 0,
+    "K": 0,
+    "cls": 0,
+    "inst": 0,
+    "hlen": 9,
+    "mid": 0,
+    "tail": 1,
+    "len": 60
+   }
+  ],
+  [
+   "NAME",
+   "unnamed5"
+  ],
+  [
+   "G",
+   {
+    "T": 1,
+    "K": 2,
+    "cls": 15,
+    "inst": 16,
+    "hlen": 7,
+    "mid": 0,
+    "tail": 1,
+    "len": 64
+   }
+  ]
  ],
- "nodes": [
-  {
-   "family": "A",
-   "at": 21
-  },
-  {
-   "family": "A",
-   "at": 105
-  },
-  {
-   "family": "A",
-   "at": 211
-  },
-  {
-   "family": "A",
-   "at": 306
-  },
-  {
-   "family": "A",
-   "at": 420
-  },
-  {
-   "family": "A",
-   "at": 504
-  },
-  {
-   "family": "A",
-   "at": 589
-  },
-  {
-   "family": "A",
-   "at": 696
-  },
-  {
-   "family": "A",
-   "at": 791
-  },
-  {
-   "family": "A",
-   "at": 876
-  },
-  {
-   "family": "A",
-   "at": 960
-  },
-  {
-   "family": "A",
-   "at": 1047
-  },
-  {
-   "family": "A",
-   "at": 1131
-  },
-  {
-   "family": "C",
-   "at": 1352
-  },
-  {
-   "family": "A",
-   "at": 1526
-  },
-  {
-   "family": "A",
-   "at": 1611
-  },
-  {
-   "family": "A",
-   "at": 1695
-  },
-  {
-   "family": "A",
-   "at": 1780
-  },
-  {
-   "family": "E",
-   "at": 1872
-  },
-  {
-   "family": "A",
-   "at": 1932
-  }
- ],
- "events": [
-  {
-   "k": 1,
-   "at": 186
-  },
-  {
-   "k": 1,
-   "at": 671
-  },
-  {
-   "k": 1,
-   "at": 1214
-  },
-  {
-   "k": 0,
-   "at": 1860
-  }
- ],
- "nested": [
-  {
-   "at": 1436
-  }
- ],
- "opaque": [
-  {
-   "at": 283,
-   "end": 294,
-   "preview": "00000000 00000000 00000008 00000075"
-  },
-  {
-   "at": 362,
-   "end": 374,
-   "preview": "00000000 01000000 03000000 1e000000"
-  },
-  {
-   "at": 768,
-   "end": 779,
-   "preview": "00000000 00000000 00000008 00000075"
-  },
-  {
-   "at": 1238,
-   "end": 1338,
-   "preview": "00000000 01000000 09000000 0d000000"
-  },
-  {
-   "at": 1988,
-   "end": 1996,
-   "tail": true,
-   "preview": "00000000 00000000"
-  }
- ],
+ "opaque": [],
  "ok": true
 }

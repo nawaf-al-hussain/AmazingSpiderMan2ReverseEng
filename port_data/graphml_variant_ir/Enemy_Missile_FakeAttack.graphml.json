@@ -7,76 +7,161 @@
   0,
   0
  ],
- "names": [
-  "SetToIdleState",
-  "AttackEnd",
-  "unnamed2",
-  "unnamed1",
-  "combat_walk_forward_loop",
-  "Walk",
-  "unnamed0",
-  "combat_run_loop",
-  "Run"
+ "seq": [
+  [
+   "C",
+   {
+    "cls": 152,
+    "inst": 1,
+    "len": 84
+   }
+  ],
+  [
+   "NAME",
+   "SetToIdleState"
+  ],
+  [
+   "A",
+   {
+    "cls": 15,
+    "inst": 2,
+    "len": 72
+   }
+  ],
+  [
+   "NAME",
+   "AttackEnd"
+  ],
+  [
+   "B",
+   {
+    "cls": 11,
+    "inst": 18,
+    "len": 32
+   }
+  ],
+  [
+   "NAME",
+   "combat_idle_loop"
+  ],
+  [
+   "E",
+   {
+    "k": 1,
+    "params": [
+     4294967295,
+     4294967295,
+     4294967295,
+     173
+    ],
+    "len": 48
+   }
+  ],
+  [
+   "NAME",
+   "unnamed2"
+  ],
+  [
+   "C",
+   {
+    "cls": 167,
+    "inst": 4,
+    "len": 84
+   }
+  ],
+  [
+   "NAME",
+   "unnamed1"
+  ],
+  [
+   "A",
+   {
+    "cls": 15,
+    "inst": 5,
+    "len": 20
+   }
+  ],
+  [
+   "NAME",
+   "combat_walk_forward_loop"
+  ],
+  [
+   "E",
+   {
+    "k": 1,
+    "params": [
+     4294967295,
+     4294967295,
+     4294967295,
+     4294967295
+    ],
+    "len": 48
+   }
+  ],
+  [
+   "NAME",
+   "Walk"
+  ],
+  [
+   "G",
+   {
+    "T": 2,
+    "K": 5,
+    "cls": 13,
+    "inst": 96,
+    "hlen": 6,
+    "mid": 8,
+    "tail": 1,
+    "len": 96
+   }
+  ],
+  [
+   "NAME",
+   "unnamed0"
+  ],
+  [
+   "A",
+   {
+    "cls": 15,
+    "inst": 7,
+    "len": 20
+   }
+  ],
+  [
+   "NAME",
+   "combat_run_loop"
+  ],
+  [
+   "E",
+   {
+    "k": 1,
+    "params": [
+     4294967295,
+     4294967295,
+     4294967295,
+     4294967295
+    ],
+    "len": 48
+   }
+  ],
+  [
+   "NAME",
+   "Run"
+  ],
+  [
+   "G",
+   {
+    "T": 2,
+    "K": 2,
+    "cls": 167,
+    "inst": 4,
+    "hlen": 10,
+    "mid": 0,
+    "tail": 1,
+    "len": 76
+   }
+  ]
  ],
- "nodes": [
-  {
-   "family": "C",
-   "at": 22
-  },
-  {
-   "family": "A",
-   "at": 124
-  },
-  {
-   "family": "B",
-   "at": 209
-  },
-  {
-   "family": "C",
-   "at": 321
-  },
-  {
-   "family": "A",
-   "at": 417
-  },
-  {
-   "family": "A",
-   "at": 629
-  },
-  {
-   "family": "C",
-   "at": 723
-  }
- ],
- "events": [],
- "nested": [],
- "opaque": [
-  {
-   "at": 293,
-   "end": 309,
-   "preview": "00000000 01000000 00000000 00000000"
-  },
-  {
-   "at": 465,
-   "end": 513,
-   "preview": "00000000 00000000 01000000 ffffffff"
-  },
-  {
-   "at": 521,
-   "end": 617,
-   "preview": "00000000 02000000 05000000 0d000000"
-  },
-  {
-   "at": 668,
-   "end": 716,
-   "preview": "00000000 00000000 01000000 ffffffff"
-  },
-  {
-   "at": 791,
-   "end": 799,
-   "tail": true,
-   "preview": "00000000 00000000"
-  }
- ],
+ "opaque": [],
  "ok": true
 }

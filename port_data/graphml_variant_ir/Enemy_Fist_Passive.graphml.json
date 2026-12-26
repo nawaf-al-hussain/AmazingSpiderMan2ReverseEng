@@ -7,484 +7,1188 @@
   0,
   0
  ],
- "names": [
-  "unnamed35",
-  "enemy_appear_smog",
-  "unnamed36",
-  "ActiveEnemy",
-  "HurtState",
-  "unnamed6",
-  "unnamed3",
-  "FallingState",
-  "FallDeath",
-  "unnamed32",
-  "unnamed33",
-  "unnamed43",
-  "combat_hurt_fallen",
-  "EnemyDie",
-  "unnamed27",
-  "unnamed20",
-  "unnamed4",
-  "unnamed2",
-  "unnamed38",
-  "enemy_die_smog",
-  "unnamed37",
-  "unnamed39",
-  "unnamed25",
-  "unnamed47",
-  "unnamed40",
-  "unnamed48",
-  "unnamed41",
-  "unnamed42",
-  "unnamed0",
-  "unnamed26",
-  "unnamed1",
-  "unnamed16",
-  "combat_hurt_launched",
-  "unnamed15",
-  "unnamed14",
-  "unnamed11",
-  "unnamed12",
-  "HurtInAir",
-  "unnamed17",
-  "unnamed18",
-  "Falling",
-  "unnamed24",
-  "Land",
-  "combat_hurt_fall",
-  "unnamed23",
-  "unnamed10",
-  "GetUp",
-  "combat_hurt_liedown_up",
-  "unnamed13",
-  "unnamed5",
-  "StopAttack",
-  "PlaySFX",
-  "unnamed31",
-  "EV_VO_GANGSTER_01_DEFEAT",
-  "unnamed30",
-  "unnamed8",
-  "combat_hurt_liedown",
-  "Running_Secondary_Automat",
-  "BackToBornPos",
-  "unnamed9",
-  "GotoRunState",
-  "Run",
-  "unnamed45",
-  "unnamed44",
-  "unnamed46",
-  "unnamed34",
-  "unnamed7",
-  "unnamed28",
-  "WaitIdle",
-  "combat_idle_loop",
-  "RandWaitTime",
-  "PlayProvoke",
-  "combat_provoke_01",
-  "unnamed29",
-  "WaitMCRevive",
-  "combat_idle_loop",
-  "unnamed49",
-  "FallingFast",
-  "combat_hurt_fallen",
-  "unnamed21",
-  "unnamed22",
-  "unnamed19",
-  "combat_hurt_right"
+ "seq": [
+  [
+   "G",
+   {
+    "T": 2,
+    "K": 5,
+    "cls": 6,
+    "inst": 302,
+    "hlen": 5,
+    "mid": 8,
+    "tail": 1,
+    "len": 96
+   }
+  ],
+  [
+   "NAME",
+   "unnamed35"
+  ],
+  [
+   "B",
+   {
+    "cls": 11,
+    "inst": 18,
+    "len": 68
+   }
+  ],
+  [
+   "NAME",
+   "enemy_appear_smog"
+  ],
+  [
+   "EVENT",
+   {
+    "k": 1,
+    "len": 12
+   }
+  ],
+  [
+   "NAME",
+   "unnamed36"
+  ],
+  [
+   "B",
+   {
+    "cls": 11,
+    "inst": 18,
+    "len": 84
+   }
+  ],
+  [
+   "NAME",
+   "ActiveEnemy"
+  ],
+  [
+   "C",
+   {
+    "cls": 295,
+    "inst": 4,
+    "len": 84
+   }
+  ],
+  [
+   "NAME",
+   "HurtState"
+  ],
+  [
+   "A",
+   {
+    "cls": 15,
+    "inst": 5,
+    "len": 72
+   }
+  ],
+  [
+   "NAME",
+   "unnamed6"
+  ],
+  [
+   "A",
+   {
+    "cls": 15,
+    "inst": 6,
+    "len": 72
+   }
+  ],
+  [
+   "NAME",
+   "unnamed3"
+  ],
+  [
+   "L",
+   {
+    "bytes": 186,
+    "len": 186
+   }
+  ],
+  [
+   "NAME",
+   "FallingState"
+  ],
+  [
+   "C",
+   {
+    "cls": 181,
+    "inst": 9,
+    "len": 84
+   }
+  ],
+  [
+   "NAME",
+   "FallDeath"
+  ],
+  [
+   "A",
+   {
+    "cls": 15,
+    "inst": 10,
+    "len": 72
+   }
+  ],
+  [
+   "NAME",
+   "unnamed32"
+  ],
+  [
+   "A",
+   {
+    "cls": 15,
+    "inst": 11,
+    "len": 72
+   }
+  ],
+  [
+   "NAME",
+   "unnamed33"
+  ],
+  [
+   "B",
+   {
+    "cls": 10,
+    "inst": 102,
+    "len": 32
+   }
+  ],
+  [
+   "NAME",
+   "combat_hurt_fall"
+  ],
+  [
+   "E",
+   {
+    "k": 0,
+    "params": [
+     6,
+     4294967295,
+     4294967295,
+     207
+    ],
+    "len": 48
+   }
+  ],
+  [
+   "NAME",
+   "unnamed43"
+  ],
+  [
+   "A",
+   {
+    "cls": 15,
+    "inst": 13,
+    "len": 20
+   }
+  ],
+  [
+   "NAME",
+   "combat_hurt_fallen"
+  ],
+  [
+   "E",
+   {
+    "k": 0,
+    "params": [
+     4294967295,
+     1,
+     4294967295,
+     223
+    ],
+    "len": 48
+   }
+  ],
+  [
+   "NAME",
+   "EnemyDie"
+  ],
+  [
+   "A",
+   {
+    "cls": 15,
+    "inst": 14,
+    "len": 72
+   }
+  ],
+  [
+   "NAME",
+   "unnamed27"
+  ],
+  [
+   "A",
+   {
+    "cls": 15,
+    "inst": 15,
+    "len": 72
+   }
+  ],
+  [
+   "NAME",
+   "unnamed20"
+  ],
+  [
+   "A",
+   {
+    "cls": 15,
+    "inst": 16,
+    "len": 72
+   }
+  ],
+  [
+   "NAME",
+   "unnamed4"
+  ],
+  [
+   "A",
+   {
+    "cls": 15,
+    "inst": 17,
+    "len": 72
+   }
+  ],
+  [
+   "NAME",
+   "unnamed2"
+  ],
+  [
+   "G",
+   {
+    "T": 3,
+    "K": 2,
+    "cls": 302,
+    "inst": 18,
+    "hlen": 9,
+    "mid": 8,
+    "tail": 1,
+    "len": 112
+   }
+  ],
+  [
+   "NAME",
+   "unnamed38"
+  ],
+  [
+   "B",
+   {
+    "cls": 11,
+    "inst": 18,
+    "len": 68
+   }
+  ],
+  [
+   "NAME",
+   "enemy_die_smog"
+  ],
+  [
+   "EVENT",
+   {
+    "k": 1,
+    "len": 12
+   }
+  ],
+  [
+   "NAME",
+   "unnamed37"
+  ],
+  [
+   "A",
+   {
+    "cls": 15,
+    "inst": 20,
+    "len": 72
+   }
+  ],
+  [
+   "NAME",
+   "unnamed39"
+  ],
+  [
+   "A",
+   {
+    "cls": 15,
+    "inst": 21,
+    "len": 72
+   }
+  ],
+  [
+   "NAME",
+   "unnamed25"
+  ],
+  [
+   "A",
+   {
+    "cls": 15,
+    "inst": 22,
+    "len": 72
+   }
+  ],
+  [
+   "NAME",
+   "unnamed47"
+  ],
+  [
+   "G",
+   {
+    "T": 0,
+    "K": 0,
+    "cls": 0,
+    "inst": 0,
+    "hlen": 9,
+    "mid": 0,
+    "tail": 1,
+    "len": 60
+   }
+  ],
+  [
+   "NAME",
+   "unnamed40"
+  ],
+  [
+   "A",
+   {
+    "cls": 15,
+    "inst": 24,
+    "len": 72
+   }
+  ],
+  [
+   "NAME",
+   "unnamed48"
+  ],
+  [
+   "G",
+   {
+    "T": 1,
+    "K": 6,
+    "cls": 2,
+    "inst": 303,
+    "hlen": 16,
+    "mid": 0,
+    "tail": 1,
+    "len": 88
+   }
+  ],
+  [
+   "NAME",
+   "unnamed41"
+  ],
+  [
+   "A",
+   {
+    "cls": 15,
+    "inst": 26,
+    "len": 72
+   }
+  ],
+  [
+   "NAME",
+   "unnamed42"
+  ],
+  [
+   "G",
+   {
+    "T": 0,
+    "K": 0,
+    "cls": 0,
+    "inst": 0,
+    "hlen": 9,
+    "mid": 0,
+    "tail": 1,
+    "len": 60
+   }
+  ],
+  [
+   "NAME",
+   "unnamed0"
+  ],
+  [
+   "A",
+   {
+    "cls": 15,
+    "inst": 28,
+    "len": 72
+   }
+  ],
+  [
+   "NAME",
+   "unnamed26"
+  ],
+  [
+   "A",
+   {
+    "cls": 15,
+    "inst": 29,
+    "len": 72
+   }
+  ],
+  [
+   "NAME",
+   "unnamed1"
+  ],
+  [
+   "A",
+   {
+    "cls": 15,
+    "inst": 21,
+    "len": 72
+   }
+  ],
+  [
+   "NAME",
+   "unnamed16"
+  ],
+  [
+   "A",
+   {
+    "cls": 15,
+    "inst": 31,
+    "len": 20
+   }
+  ],
+  [
+   "NAME",
+   "combat_hurt_launched"
+  ],
+  [
+   "E",
+   {
+    "k": 0,
+    "params": [
+     4294967295,
+     4294967295,
+     4294967295,
+     4294967295
+    ],
+    "len": 48
+   }
+  ],
+  [
+   "NAME",
+   "unnamed15"
+  ],
+  [
+   "A",
+   {
+    "cls": 15,
+    "inst": 32,
+    "len": 72
+   }
+  ],
+  [
+   "NAME",
+   "unnamed14"
+  ],
+  [
+   "B",
+   {
+    "cls": 11,
+    "inst": 18,
+    "len": 84
+   }
+  ],
+  [
+   "NAME",
+   "unnamed11"
+  ],
+  [
+   "A",
+   {
+    "cls": 15,
+    "inst": 34,
+    "len": 72
+   }
+  ],
+  [
+   "NAME",
+   "unnamed12"
+  ],
+  [
+   "G",
+   {
+    "T": 2,
+    "K": 2,
+    "cls": 295,
+    "inst": 35,
+    "hlen": 6,
+    "mid": 8,
+    "tail": 1,
+    "len": 96
+   }
+  ],
+  [
+   "NAME",
+   "HurtInAir"
+  ],
+  [
+   "A",
+   {
+    "cls": 15,
+    "inst": 36,
+    "len": 72
+   }
+  ],
+  [
+   "NAME",
+   "unnamed17"
+  ],
+  [
+   "G",
+   {
+    "T": 2,
+    "K": 11,
+    "cls": 9,
+    "inst": 2,
+    "hlen": 13,
+    "mid": 8,
+    "tail": 1,
+    "len": 120
+   }
+  ],
+  [
+   "NAME",
+   "unnamed18"
+  ],
+  [
+   "A",
+   {
+    "cls": 15,
+    "inst": 38,
+    "len": 20
+   }
+  ],
+  [
+   "NAME",
+   "combat_hurt_left"
+  ],
+  [
+   "L",
+   {
+    "bytes": 126,
+    "len": 126
+   }
+  ],
+  [
+   "NAME",
+   "IdleInAir"
+  ],
+  [
+   "G",
+   {
+    "T": 4,
+    "K": 2,
+    "cls": 295,
+    "inst": 35,
+    "hlen": 19,
+    "mid": 8,
+    "tail": 1,
+    "len": 152
+   }
+  ],
+  [
+   "NAME",
+   "Falling"
+  ],
+  [
+   "A",
+   {
+    "cls": 15,
+    "inst": 41,
+    "len": 72
+   }
+  ],
+  [
+   "NAME",
+   "unnamed24"
+  ],
+  [
+   "A",
+   {
+    "cls": 15,
+    "inst": 42,
+    "len": 72
+   }
+  ],
+  [
+   "NAME",
+   "Land"
+  ],
+  [
+   "L",
+   {
+    "bytes": 52,
+    "len": 52
+   }
+  ],
+  [
+   "NAME",
+   "combat_hurt_fall"
+  ],
+  [
+   "E",
+   {
+    "k": 0,
+    "params": [
+     4294967295,
+     1,
+     4294967295,
+     223
+    ],
+    "len": 48
+   }
+  ],
+  [
+   "NAME",
+   "unnamed23"
+  ],
+  [
+   "A",
+   {
+    "cls": 15,
+    "inst": 44,
+    "len": 72
+   }
+  ],
+  [
+   "NAME",
+   "unnamed10"
+  ],
+  [
+   "G",
+   {
+    "T": 2,
+    "K": 5,
+    "cls": 10,
+    "inst": 297,
+    "hlen": 5,
+    "mid": 8,
+    "tail": 1,
+    "len": 96
+   }
+  ],
+  [
+   "NAME",
+   "GetUp"
+  ],
+  [
+   "A",
+   {
+    "cls": 38,
+    "inst": 46,
+    "len": 20
+   }
+  ],
+  [
+   "NAME",
+   "combat_hurt_liedown_up"
+  ],
+  [
+   "E",
+   {
+    "k": 0,
+    "params": [
+     4294967295,
+     4294967295,
+     4294967295,
+     4294967295
+    ],
+    "len": 48
+   }
+  ],
+  [
+   "NAME",
+   "unnamed13"
+  ],
+  [
+   "A",
+   {
+    "cls": 15,
+    "inst": 47,
+    "len": 72
+   }
+  ],
+  [
+   "NAME",
+   "unnamed5"
+  ],
+  [
+   "A",
+   {
+    "cls": 15,
+    "inst": 48,
+    "len": 72
+   }
+  ],
+  [
+   "NAME",
+   "StopAttack"
+  ],
+  [
+   "G",
+   {
+    "T": 3,
+    "K": 7,
+    "cls": 6,
+    "inst": 10,
+    "hlen": 13,
+    "mid": 8,
+    "tail": 1,
+    "len": 128
+   }
+  ],
+  [
+   "NAME",
+   "PlaySFX"
+  ],
+  [
+   "A",
+   {
+    "cls": 15,
+    "inst": 50,
+    "len": 72
+   }
+  ],
+  [
+   "NAME",
+   "unnamed31"
+  ],
+  [
+   "A",
+   {
+    "cls": 15,
+    "inst": 51,
+    "len": 56
+   }
+  ],
+  [
+   "NAME",
+   "EV_VO_GANGSTER_01_DEFEAT"
+  ],
+  [
+   "EVENT",
+   {
+    "k": 1,
+    "len": 12
+   }
+  ],
+  [
+   "NAME",
+   "unnamed30"
+  ],
+  [
+   "C",
+   {
+    "cls": 165,
+    "inst": 13,
+    "len": 84
+   }
+  ],
+  [
+   "NAME",
+   "unnamed8"
+  ],
+  [
+   "A",
+   {
+    "cls": 38,
+    "inst": 13,
+    "len": 20
+   }
+  ],
+  [
+   "NAME",
+   "combat_hurt_liedown"
+  ],
+  [
+   "E",
+   {
+    "k": 0,
+    "params": [
+     4294967295,
+     1,
+     4294967295,
+     223
+    ],
+    "len": 48
+   }
+  ],
+  [
+   "NAME",
+   "Running_Secondary_Automat"
+  ],
+  [
+   "G",
+   {
+    "T": 8,
+    "K": 2,
+    "cls": 181,
+    "inst": 9,
+    "hlen": 39,
+    "mid": 8,
+    "tail": 1,
+    "len": 232
+   }
+  ],
+  [
+   "NAME",
+   "BackToBornPos"
+  ],
+  [
+   "A",
+   {
+    "cls": 15,
+    "inst": 55,
+    "len": 72
+   }
+  ],
+  [
+   "NAME",
+   "unnamed9"
+  ],
+  [
+   "A",
+   {
+    "cls": 15,
+    "inst": 56,
+    "len": 72
+   }
+  ],
+  [
+   "NAME",
+   "GotoRunState"
+  ],
+  [
+   "A",
+   {
+    "cls": 15,
+    "inst": 57,
+    "len": 20
+   }
+  ],
+  [
+   "NAME",
+   "run_loop"
+  ],
+  [
+   "E",
+   {
+    "k": 1,
+    "params": [
+     4294967295,
+     4294967295,
+     4294967295,
+     212
+    ],
+    "len": 48
+   }
+  ],
+  [
+   "NAME",
+   "Run"
+  ],
+  [
+   "G",
+   {
+    "T": 2,
+    "K": 5,
+    "cls": 11,
+    "inst": 18,
+    "hlen": 8,
+    "mid": 8,
+    "tail": 1,
+    "len": 108
+   }
+  ],
+  [
+   "NAME",
+   "unnamed45"
+  ],
+  [
+   "A",
+   {
+    "cls": 15,
+    "inst": 59,
+    "len": 72
+   }
+  ],
+  [
+   "NAME",
+   "unnamed44"
+  ],
+  [
+   "A",
+   {
+    "cls": 15,
+    "inst": 60,
+    "len": 72
+   }
+  ],
+  [
+   "NAME",
+   "unnamed46"
+  ],
+  [
+   "A",
+   {
+    "cls": 15,
+    "inst": 61,
+    "len": 72
+   }
+  ],
+  [
+   "NAME",
+   "unnamed34"
+  ],
+  [
+   "A",
+   {
+    "cls": 15,
+    "inst": 62,
+    "len": 72
+   }
+  ],
+  [
+   "NAME",
+   "unnamed7"
+  ],
+  [
+   "A",
+   {
+    "cls": 15,
+    "inst": 63,
+    "len": 72
+   }
+  ],
+  [
+   "NAME",
+   "unnamed28"
+  ],
+  [
+   "A",
+   {
+    "cls": 15,
+    "inst": 48,
+    "len": 72
+   }
+  ],
+  [
+   "NAME",
+   "WaitIdle"
+  ],
+  [
+   "L",
+   {
+    "bytes": 44,
+    "len": 44
+   }
+  ],
+  [
+   "NAME",
+   "combat_idle_loop"
+  ],
+  [
+   "E",
+   {
+    "k": 1,
+    "params": [
+     4294967295,
+     4294967295,
+     4294967295,
+     4294967295
+    ],
+    "len": 48
+   }
+  ],
+  [
+   "NAME",
+   "RandWaitTime"
+  ],
+  [
+   "G",
+   {
+    "T": 2,
+    "K": 4,
+    "cls": 11,
+    "inst": 18,
+    "hlen": 4,
+    "mid": 8,
+    "tail": 1,
+    "len": 92
+   }
+  ],
+  [
+   "NAME",
+   "PlayProvoke"
+  ],
+  [
+   "A",
+   {
+    "cls": 38,
+    "inst": 64,
+    "len": 20
+   }
+  ],
+  [
+   "NAME",
+   "combat_provoke_01"
+  ],
+  [
+   "E",
+   {
+    "k": 0,
+    "params": [
+     4294967295,
+     4294967295,
+     4294967295,
+     4294967295
+    ],
+    "len": 48
+   }
+  ],
+  [
+   "NAME",
+   "unnamed29"
+  ],
+  [
+   "A",
+   {
+    "cls": 15,
+    "inst": 53,
+    "len": 72
+   }
+  ],
+  [
+   "NAME",
+   "WaitMCRevive"
+  ],
+  [
+   "L",
+   {
+    "bytes": 24,
+    "len": 24
+   }
+  ],
+  [
+   "NAME",
+   "combat_idle_loop"
+  ],
+  [
+   "E",
+   {
+    "k": 1,
+    "params": [
+     0,
+     4294967295,
+     4294967295,
+     109
+    ],
+    "len": 48
+   }
+  ],
+  [
+   "NAME",
+   "unnamed49"
+  ],
+  [
+   "A",
+   {
+    "cls": 15,
+    "inst": 53,
+    "len": 72
+   }
+  ],
+  [
+   "NAME",
+   "FallingFast"
+  ],
+  [
+   "A",
+   {
+    "cls": 15,
+    "inst": 42,
+    "len": 20
+   }
+  ],
+  [
+   "NAME",
+   "combat_hurt_fallen"
+  ],
+  [
+   "E",
+   {
+    "k": 0,
+    "params": [
+     1200,
+     0,
+     4294967295,
+     160
+    ],
+    "len": 48
+   }
+  ],
+  [
+   "NAME",
+   "unnamed21"
+  ],
+  [
+   "A",
+   {
+    "cls": 15,
+    "inst": 72,
+    "len": 72
+   }
+  ],
+  [
+   "NAME",
+   "unnamed22"
+  ],
+  [
+   "A",
+   {
+    "cls": 15,
+    "inst": 42,
+    "len": 72
+   }
+  ],
+  [
+   "NAME",
+   "unnamed19"
+  ],
+  [
+   "A",
+   {
+    "cls": 15,
+    "inst": 38,
+    "len": 20
+   }
+  ],
+  [
+   "NAME",
+   "combat_hurt_right"
+  ],
+  [
+   "L",
+   {
+    "bytes": 126,
+    "len": 126
+   }
+  ],
+  [
+   "NAME",
+   "HurtEnd"
+  ],
+  [
+   "G",
+   {
+    "T": 3,
+    "K": 5,
+    "cls": 13,
+    "inst": 149,
+    "hlen": 11,
+    "mid": 8,
+    "tail": 1,
+    "len": 112
+   }
+  ]
  ],
- "nodes": [
-  {
-   "family": "F",
-   "at": 22
-  },
-  {
-   "family": "A",
-   "at": 50
-  },
-  {
-   "family": "B",
-   "at": 131
-  },
-  {
-   "family": "B",
-   "at": 245
-  },
-  {
-   "family": "C",
-   "at": 344
-  },
-  {
-   "family": "A",
-   "at": 441
-  },
-  {
-   "family": "A",
-   "at": 525
-  },
-  {
-   "family": "A",
-   "at": 609
-  },
-  {
-   "family": "C",
-   "at": 811
-  },
-  {
-   "family": "A",
-   "at": 908
-  },
-  {
-   "family": "A",
-   "at": 993
-  },
-  {
-   "family": "B",
-   "at": 1078
-  },
-  {
-   "family": "A",
-   "at": 1191
-  },
-  {
-   "family": "E",
-   "at": 1233
-  },
-  {
-   "family": "A",
-   "at": 1293
-  },
-  {
-   "family": "A",
-   "at": 1378
-  },
-  {
-   "family": "A",
-   "at": 1463
-  },
-  {
-   "family": "A",
-   "at": 1547
-  },
-  {
-   "family": "B",
-   "at": 1756
-  },
-  {
-   "family": "A",
-   "at": 1867
-  },
-  {
-   "family": "A",
-   "at": 1952
-  },
-  {
-   "family": "A",
-   "at": 2037
-  },
-  {
-   "family": "E",
-   "at": 2134
-  },
-  {
-   "family": "A",
-   "at": 2195
-  },
-  {
-   "family": "A",
-   "at": 2381
-  },
-  {
-   "family": "E",
-   "at": 2478
-  },
-  {
-   "family": "A",
-   "at": 2538
-  },
-  {
-   "family": "A",
-   "at": 2623
-  },
-  {
-   "family": "A",
-   "at": 2707
-  },
-  {
-   "family": "A",
-   "at": 2792
-  },
-  {
-   "family": "E",
-   "at": 2836
-  },
-  {
-   "family": "A",
-   "at": 2897
-  },
-  {
-   "family": "B",
-   "at": 2982
-  },
-  {
-   "family": "A",
-   "at": 3079
-  },
-  {
-   "family": "C",
-   "at": 3164
-  },
-  {
-   "family": "A",
-   "at": 3273
-  },
-  {
-   "family": "A",
-   "at": 3491
-  },
-  {
-   "family": "A",
-   "at": 3833
-  },
-  {
-   "family": "A",
-   "at": 3918
-  },
-  {
-   "family": "E",
-   "at": 4070
-  },
-  {
-   "family": "A",
-   "at": 4131
-  },
-  {
-   "family": "A",
-   "at": 4321
-  },
-  {
-   "family": "E",
-   "at": 4367
-  },
-  {
-   "family": "A",
-   "at": 4428
-  },
-  {
-   "family": "A",
-   "at": 4512
-  },
-  {
-   "family": "A",
-   "at": 4737
-  },
-  {
-   "family": "A",
-   "at": 4822
-  },
-  {
-   "family": "C",
-   "at": 4931
-  },
-  {
-   "family": "A",
-   "at": 5027
-  },
-  {
-   "family": "E",
-   "at": 5070
-  },
-  {
-   "family": "A",
-   "at": 5396
-  },
-  {
-   "family": "A",
-   "at": 5480
-  },
-  {
-   "family": "A",
-   "at": 5568
-  },
-  {
-   "family": "A",
-   "at": 5776
-  },
-  {
-   "family": "A",
-   "at": 5861
-  },
-  {
-   "family": "A",
-   "at": 5946
-  },
-  {
-   "family": "A",
-   "at": 6031
-  },
-  {
-   "family": "A",
-   "at": 6115
-  },
-  {
-   "family": "A",
-   "at": 6200
-  },
-  {
-   "family": "A",
-   "at": 6519
-  },
-  {
-   "family": "E",
-   "at": 6560
-  },
-  {
-   "family": "A",
-   "at": 6621
-  },
-  {
-   "family": "A",
-   "at": 6814
-  },
-  {
-   "family": "A",
-   "at": 6901
-  },
-  {
-   "family": "E",
-   "at": 6943
-  },
-  {
-   "family": "A",
-   "at": 7004
-  },
-  {
-   "family": "A",
-   "at": 7089
-  },
-  {
-   "family": "A",
-   "at": 7174
-  },
-  {
-   "family": "E",
-   "at": 7215
-  }
- ],
- "events": [
-  {
-   "k": 1,
-   "at": 220
-  },
-  {
-   "k": 1,
-   "at": 1842
-  },
-  {
-   "k": 0,
-   "at": 2122
-  },
-  {
-   "k": 0,
-   "at": 2466
-  },
-  {
-   "k": 1,
-   "at": 3248
-  },
-  {
-   "k": 1,
-   "at": 4906
-  }
- ],
- "nested": [
-  {
-   "at": 681
-  },
-  {
-   "at": 7263
-  }
- ],
- "opaque": [
-  {
-   "at": 1162,
-   "end": 1178,
-   "preview": "00000000 01000000 00000000 00000000"
-  },
-  {
-   "at": 1631,
-   "end": 1743,
-   "preview": "00000000 03000000 02000000 2e010000"
-  },
-  {
-   "at": 2280,
-   "end": 2368,
-   "preview": "00000000 01000000 06000000 02000000"
-  },
-  {
-   "at": 3358,
-   "end": 3478,
-   "preview": "00000000 02000000 0b000000 09000000"
-  },
-  {
-   "at": 3563,
-   "end": 3822,
-   "preview": "00000000 01000000 00000000 00000000"
-  },
-  {
-   "at": 3998,
-   "end": 4050,
-   "preview": "00000000 01000000 0a000000 06000000"
-  },
-  {
-   "at": 4216,
-   "end": 4312,
-   "preview": "00000000 02000000 05000000 0a000000"
-  },
-  {
-   "at": 4598,
-   "end": 4726,
-   "preview": "00000000 03000000 07000000 06000000"
-  },
-  {
-   "at": 5147,
-   "end": 5379,
-   "preview": "00000000 08000000 02000000 b5000000"
-  },
-  {
-   "at": 5640,
-   "end": 5648,
-   "preview": "00000000 00000000 03000000 52756e00"
-  },
-  {
-   "at": 5655,
-   "end": 5763,
-   "preview": "00000000 02000000 05000000 0b000000"
-  },
-  {
-   "at": 6284,
-   "end": 6328,
-   "preview": "00000000 02000000 05000000 0d000000"
-  },
-  {
-   "at": 6348,
-   "end": 6396,
-   "preview": "00000000 00000000 01000000 ffffffff"
-  },
-  {
-   "at": 6412,
-   "end": 6504,
-   "preview": "00000000 02000000 04000000 0b000000"
-  },
-  {
-   "at": 6709,
-   "end": 6733,
-   "preview": "00000000 01000000 03000000 05000000"
-  },
-  {
-   "at": 6753,
-   "end": 6801,
-   "preview": "00000000 00000000 01000000 00000000"
-  }
- ],
+ "opaque": [],
  "ok": true
 }

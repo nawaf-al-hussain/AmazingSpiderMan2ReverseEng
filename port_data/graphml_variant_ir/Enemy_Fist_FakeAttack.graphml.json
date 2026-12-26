@@ -7,82 +7,178 @@
   0,
   0
  ],
- "names": [
-  "SetToIdleState",
-  "AttackEnd",
-  "Exit",
-  "unnamed2",
-  "unnamed1",
-  "combat_walk_forward_loop",
-  "Walk",
-  "unnamed0",
-  "combat_run_loop",
-  "Run"
+ "seq": [
+  [
+   "C",
+   {
+    "cls": 152,
+    "inst": 1,
+    "len": 84
+   }
+  ],
+  [
+   "NAME",
+   "SetToIdleState"
+  ],
+  [
+   "A",
+   {
+    "cls": 15,
+    "inst": 2,
+    "len": 72
+   }
+  ],
+  [
+   "NAME",
+   "AttackEnd"
+  ],
+  [
+   "A",
+   {
+    "cls": 15,
+    "inst": 3,
+    "len": 20
+   }
+  ],
+  [
+   "NAME",
+   "combat_idle_loop"
+  ],
+  [
+   "E",
+   {
+    "k": 1,
+    "params": [
+     4294967295,
+     4294967295,
+     4294967295,
+     173
+    ],
+    "len": 48
+   }
+  ],
+  [
+   "NAME",
+   "Exit"
+  ],
+  [
+   "G",
+   {
+    "T": 0,
+    "K": 0,
+    "cls": 0,
+    "inst": 0,
+    "hlen": 9,
+    "mid": 0,
+    "tail": 1,
+    "len": 60
+   }
+  ],
+  [
+   "NAME",
+   "unnamed2"
+  ],
+  [
+   "C",
+   {
+    "cls": 167,
+    "inst": 5,
+    "len": 84
+   }
+  ],
+  [
+   "NAME",
+   "unnamed1"
+  ],
+  [
+   "A",
+   {
+    "cls": 15,
+    "inst": 6,
+    "len": 20
+   }
+  ],
+  [
+   "NAME",
+   "combat_walk_forward_loop"
+  ],
+  [
+   "E",
+   {
+    "k": 1,
+    "params": [
+     4294967295,
+     4294967295,
+     4294967295,
+     4294967295
+    ],
+    "len": 48
+   }
+  ],
+  [
+   "NAME",
+   "Walk"
+  ],
+  [
+   "G",
+   {
+    "T": 2,
+    "K": 10,
+    "cls": 7,
+    "inst": 13,
+    "hlen": 11,
+    "mid": 8,
+    "tail": 1,
+    "len": 116
+   }
+  ],
+  [
+   "NAME",
+   "unnamed0"
+  ],
+  [
+   "A",
+   {
+    "cls": 15,
+    "inst": 8,
+    "len": 20
+   }
+  ],
+  [
+   "NAME",
+   "combat_run_loop"
+  ],
+  [
+   "E",
+   {
+    "k": 1,
+    "params": [
+     1,
+     4294967295,
+     4294967295,
+     207
+    ],
+    "len": 48
+   }
+  ],
+  [
+   "NAME",
+   "Run"
+  ],
+  [
+   "G",
+   {
+    "T": 2,
+    "K": 2,
+    "cls": 167,
+    "inst": 5,
+    "hlen": 7,
+    "mid": 8,
+    "tail": 1,
+    "len": 96
+   }
+  ]
  ],
- "nodes": [
-  {
-   "family": "C",
-   "at": 22
-  },
-  {
-   "family": "A",
-   "at": 124
-  },
-  {
-   "family": "A",
-   "at": 209
-  },
-  {
-   "family": "E",
-   "at": 317
-  },
-  {
-   "family": "C",
-   "at": 377
-  },
-  {
-   "family": "A",
-   "at": 473
-  },
-  {
-   "family": "A",
-   "at": 705
-  }
- ],
- "events": [
-  {
-   "k": 0,
-   "at": 305
-  }
- ],
- "nested": [],
- "opaque": [
-  {
-   "at": 281,
-   "end": 297,
-   "preview": "00000000 02000000 00000000 00000000"
-  },
-  {
-   "at": 521,
-   "end": 569,
-   "preview": "00000000 00000000 01000000 ffffffff"
-  },
-  {
-   "at": 577,
-   "end": 693,
-   "preview": "00000000 02000000 0a000000 07000000"
-  },
-  {
-   "at": 744,
-   "end": 792,
-   "preview": "00000000 00000000 01000000 01000000"
-  },
-  {
-   "at": 799,
-   "end": 895,
-   "tail": true,
-   "preview": "00000000 02000000 02000000 a7000000"
-  }
- ],
+ "opaque": [],
  "ok": true
 }

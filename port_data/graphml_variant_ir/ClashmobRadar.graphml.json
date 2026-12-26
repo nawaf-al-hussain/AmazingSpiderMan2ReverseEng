@@ -7,34 +7,44 @@
   0,
   0
  ],
- "names": [
-  "unnamed0",
-  "unnamed1"
+ "seq": [
+  [
+   "L",
+   {
+    "bytes": 177,
+    "len": 177
+   }
+  ],
+  [
+   "NAME",
+   "unnamed0"
+  ],
+  [
+   "B",
+   {
+    "cls": 11,
+    "inst": 18,
+    "len": 84
+   }
+  ],
+  [
+   "NAME",
+   "unnamed1"
+  ],
+  [
+   "G",
+   {
+    "T": 1,
+    "K": 5,
+    "cls": 11,
+    "inst": 18,
+    "hlen": 11,
+    "mid": 0,
+    "tail": 1,
+    "len": 76
+   }
+  ]
  ],
- "nodes": [
-  {
-   "family": "B",
-   "at": 210
-  },
-  {
-   "family": "B",
-   "at": 306
-  }
- ],
- "events": [],
- "nested": [],
- "opaque": [
-  {
-   "at": 21,
-   "end": 198,
-   "preview": "00000000 03000000 02000000 cd000000"
-  },
-  {
-   "at": 374,
-   "end": 382,
-   "tail": true,
-   "preview": "00000000 00000000"
-  }
- ],
+ "opaque": [],
  "ok": true
 }

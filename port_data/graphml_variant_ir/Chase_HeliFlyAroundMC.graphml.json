@@ -7,28 +7,32 @@
   0,
   0
  ],
- "names": [
-  "Fly"
+ "seq": [
+  [
+   "A",
+   {
+    "cls": 15,
+    "inst": 1,
+    "len": 72
+   }
+  ],
+  [
+   "NAME",
+   "Fly"
+  ],
+  [
+   "L",
+   {
+    "bytes": 68,
+    "len": 68
+   }
+  ]
  ],
- "nodes": [
-  {
-   "family": "A",
-   "at": 21
-  }
- ],
- "events": [
-  {
-   "k": 0,
-   "at": 100
-  }
- ],
- "nested": [],
  "opaque": [
   {
-   "at": 112,
+   "at": 100,
    "end": 168,
-   "tail": true,
-   "preview": "00000000 00000000 00000000 ffffffff"
+   "preview": "00000000 00000000 00000000 00000000"
   }
  ],
  "ok": true

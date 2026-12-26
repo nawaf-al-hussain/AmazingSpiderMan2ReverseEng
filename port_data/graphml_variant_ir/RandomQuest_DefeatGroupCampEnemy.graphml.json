@@ -7,49 +7,90 @@
   0,
   0
  ],
- "names": [
-  "unnamed1",
-  "Random_DefeatCampEnemyWave_Tip",
-  "unnamed0",
-  "unnamed2",
-  "unnamed3"
+ "seq": [
+  [
+   "G",
+   {
+    "T": 1,
+    "K": 4,
+    "cls": 6,
+    "inst": 270,
+    "hlen": 14,
+    "mid": 0,
+    "tail": 1,
+    "len": 80
+   }
+  ],
+  [
+   "NAME",
+   "unnamed1"
+  ],
+  [
+   "A",
+   {
+    "cls": 15,
+    "inst": 2,
+    "len": 56
+   }
+  ],
+  [
+   "NAME",
+   "Random_DefeatCampEnemyWave_Tip"
+  ],
+  [
+   "EVENT",
+   {
+    "k": 1,
+    "len": 12
+   }
+  ],
+  [
+   "NAME",
+   "unnamed0"
+  ],
+  [
+   "G",
+   {
+    "T": 1,
+    "K": 7,
+    "cls": 11,
+    "inst": 2,
+    "hlen": 4,
+    "mid": 8,
+    "tail": 1,
+    "len": 92
+   }
+  ],
+  [
+   "NAME",
+   "unnamed2"
+  ],
+  [
+   "A",
+   {
+    "cls": 15,
+    "inst": 4,
+    "len": 72
+   }
+  ],
+  [
+   "NAME",
+   "unnamed3"
+  ],
+  [
+   "G",
+   {
+    "T": 0,
+    "K": 0,
+    "cls": 0,
+    "inst": 0,
+    "hlen": 4,
+    "mid": 0,
+    "tail": 1,
+    "len": 52
+   }
+  ]
  ],
- "nodes": [
-  {
-   "family": "A",
-   "at": 113
-  },
-  {
-   "family": "A",
-   "at": 331
-  },
-  {
-   "family": "E",
-   "at": 427
-  }
- ],
- "events": [
-  {
-   "k": 1,
-   "at": 203
-  },
-  {
-   "k": 0,
-   "at": 415
-  }
- ],
- "nested": [],
- "opaque": [
-  {
-   "at": 21,
-   "end": 101,
-   "preview": "00000000 01000000 04000000 06000000"
-  },
-  {
-   "at": 227,
-   "end": 319,
-   "preview": "00000000 01000000 07000000 0b000000"
-  }
- ],
+ "opaque": [],
  "ok": true
 }
