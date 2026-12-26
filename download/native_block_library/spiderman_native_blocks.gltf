@@ -42106,7 +42106,7 @@
  ],
  "animations": [
   {
-   "name": "block_00_0x16B7A",
+   "name": "crouch_basic",
    "channels": [
     {
      "sampler": 0,
@@ -42302,7 +42302,16 @@
      "output": 31,
      "interpolation": "LINEAR"
     }
-   ]
+   ],
+   "extras": {
+    "strip_role": "opening",
+    "clip": "crouch_basic",
+    "window_ms": [
+     0,
+     1333
+    ],
+    "evidence": "strip position 0 + window duration 1333ms + key table 0..40"
+   }
   },
   {
    "name": "block_01_0x42C9A",
@@ -42501,7 +42510,11 @@
      "output": 63,
      "interpolation": "LINEAR"
     }
-   ]
+   ],
+   "extras": {
+    "strip_role": "curve_segment",
+    "note": "storage segment of the animation-set strip; per-clip naming pending P8.6 strip reconstruction"
+   }
   },
   {
    "name": "block_02_0xB2F6A",
@@ -42700,7 +42713,11 @@
      "output": 95,
      "interpolation": "LINEAR"
     }
-   ]
+   ],
+   "extras": {
+    "strip_role": "curve_segment",
+    "note": "storage segment of the animation-set strip; per-clip naming pending P8.6 strip reconstruction"
+   }
   },
   {
    "name": "block_03_0x13E0DA",
@@ -42899,7 +42916,11 @@
      "output": 127,
      "interpolation": "LINEAR"
     }
-   ]
+   ],
+   "extras": {
+    "strip_role": "curve_segment",
+    "note": "storage segment of the animation-set strip; per-clip naming pending P8.6 strip reconstruction"
+   }
   },
   {
    "name": "block_04_0x26B21A",
@@ -43242,7 +43263,11 @@
      "output": 183,
      "interpolation": "LINEAR"
     }
-   ]
+   ],
+   "extras": {
+    "strip_role": "curve_segment",
+    "note": "storage segment of the animation-set strip; per-clip naming pending P8.6 strip reconstruction"
+   }
   },
   {
    "name": "block_05_0x2A4712",
@@ -43585,7 +43610,11 @@
      "output": 239,
      "interpolation": "LINEAR"
     }
-   ]
+   ],
+   "extras": {
+    "strip_role": "curve_segment",
+    "note": "storage segment of the animation-set strip; per-clip naming pending P8.6 strip reconstruction"
+   }
   },
   {
    "name": "block_06_0x2DD3F2",
@@ -43928,7 +43957,11 @@
      "output": 295,
      "interpolation": "LINEAR"
     }
-   ]
+   ],
+   "extras": {
+    "strip_role": "curve_segment",
+    "note": "storage segment of the animation-set strip; per-clip naming pending P8.6 strip reconstruction"
+   }
   },
   {
    "name": "block_07_0x3145F2",
@@ -44271,7 +44304,11 @@
      "output": 351,
      "interpolation": "LINEAR"
     }
-   ]
+   ],
+   "extras": {
+    "strip_role": "curve_segment",
+    "note": "storage segment of the animation-set strip; per-clip naming pending P8.6 strip reconstruction"
+   }
   },
   {
    "name": "block_08_0x343B5A",
@@ -44614,7 +44651,11 @@
      "output": 407,
      "interpolation": "LINEAR"
     }
-   ]
+   ],
+   "extras": {
+    "strip_role": "curve_segment",
+    "note": "storage segment of the animation-set strip; per-clip naming pending P8.6 strip reconstruction"
+   }
   },
   {
    "name": "block_09_0x372DF2",
@@ -44957,7 +44998,11 @@
      "output": 463,
      "interpolation": "LINEAR"
     }
-   ]
+   ],
+   "extras": {
+    "strip_role": "curve_segment",
+    "note": "storage segment of the animation-set strip; per-clip naming pending P8.6 strip reconstruction"
+   }
   },
   {
    "name": "block_10_0x39B952",
@@ -45300,7 +45345,11 @@
      "output": 519,
      "interpolation": "LINEAR"
     }
-   ]
+   ],
+   "extras": {
+    "strip_role": "curve_segment",
+    "note": "storage segment of the animation-set strip; per-clip naming pending P8.6 strip reconstruction"
+   }
   },
   {
    "name": "block_11_0x3CAEAA",
@@ -45643,7 +45692,11 @@
      "output": 575,
      "interpolation": "LINEAR"
     }
-   ]
+   ],
+   "extras": {
+    "strip_role": "curve_segment",
+    "note": "storage segment of the animation-set strip; per-clip naming pending P8.6 strip reconstruction"
+   }
   },
   {
    "name": "block_12_0x3FA66A",
@@ -45986,7 +46039,11 @@
      "output": 631,
      "interpolation": "LINEAR"
     }
-   ]
+   ],
+   "extras": {
+    "strip_role": "curve_segment",
+    "note": "storage segment of the animation-set strip; per-clip naming pending P8.6 strip reconstruction"
+   }
   },
   {
    "name": "block_13_0x423722",
@@ -46329,7 +46386,11 @@
      "output": 687,
      "interpolation": "LINEAR"
     }
-   ]
+   ],
+   "extras": {
+    "strip_role": "curve_segment",
+    "note": "storage segment of the animation-set strip; per-clip naming pending P8.6 strip reconstruction"
+   }
   },
   {
    "name": "block_14_0x452072",
@@ -46672,7 +46733,11 @@
      "output": 743,
      "interpolation": "LINEAR"
     }
-   ]
+   ],
+   "extras": {
+    "strip_role": "curve_segment",
+    "note": "storage segment of the animation-set strip; per-clip naming pending P8.6 strip reconstruction"
+   }
   },
   {
    "name": "block_15_0x480782",
@@ -47015,7 +47080,11 @@
      "output": 799,
      "interpolation": "LINEAR"
     }
-   ]
+   ],
+   "extras": {
+    "strip_role": "curve_segment",
+    "note": "storage segment of the animation-set strip; per-clip naming pending P8.6 strip reconstruction"
+   }
   },
   {
    "name": "block_16_0x4A8AD2",
@@ -47358,7 +47427,11 @@
      "output": 855,
      "interpolation": "LINEAR"
     }
-   ]
+   ],
+   "extras": {
+    "strip_role": "curve_segment",
+    "note": "storage segment of the animation-set strip; per-clip naming pending P8.6 strip reconstruction"
+   }
   },
   {
    "name": "block_17_0x4D7AC2",
@@ -47701,7 +47774,11 @@
      "output": 911,
      "interpolation": "LINEAR"
     }
-   ]
+   ],
+   "extras": {
+    "strip_role": "curve_segment",
+    "note": "storage segment of the animation-set strip; per-clip naming pending P8.6 strip reconstruction"
+   }
   },
   {
    "name": "block_18_0x5065EA",
@@ -48044,7 +48121,11 @@
      "output": 967,
      "interpolation": "LINEAR"
     }
-   ]
+   ],
+   "extras": {
+    "strip_role": "curve_segment",
+    "note": "storage segment of the animation-set strip; per-clip naming pending P8.6 strip reconstruction"
+   }
   },
   {
    "name": "block_19_0x52E802",
@@ -48387,7 +48468,11 @@
      "output": 1023,
      "interpolation": "LINEAR"
     }
-   ]
+   ],
+   "extras": {
+    "strip_role": "curve_segment",
+    "note": "storage segment of the animation-set strip; per-clip naming pending P8.6 strip reconstruction"
+   }
   },
   {
    "name": "block_20_0x55E01A",
@@ -48730,7 +48815,11 @@
      "output": 1079,
      "interpolation": "LINEAR"
     }
-   ]
+   ],
+   "extras": {
+    "strip_role": "curve_segment",
+    "note": "storage segment of the animation-set strip; per-clip naming pending P8.6 strip reconstruction"
+   }
   },
   {
    "name": "block_21_0x58D8D2",
@@ -49073,7 +49162,11 @@
      "output": 1135,
      "interpolation": "LINEAR"
     }
-   ]
+   ],
+   "extras": {
+    "strip_role": "curve_segment",
+    "note": "storage segment of the animation-set strip; per-clip naming pending P8.6 strip reconstruction"
+   }
   },
   {
    "name": "block_22_0x5B6662",
@@ -49416,7 +49509,11 @@
      "output": 1191,
      "interpolation": "LINEAR"
     }
-   ]
+   ],
+   "extras": {
+    "strip_role": "curve_segment",
+    "note": "storage segment of the animation-set strip; per-clip naming pending P8.6 strip reconstruction"
+   }
   },
   {
    "name": "block_23_0x5EFBFA",
@@ -49759,7 +49856,11 @@
      "output": 1247,
      "interpolation": "LINEAR"
     }
-   ]
+   ],
+   "extras": {
+    "strip_role": "curve_segment",
+    "note": "storage segment of the animation-set strip; per-clip naming pending P8.6 strip reconstruction"
+   }
   },
   {
    "name": "block_24_0x65F7DA",
@@ -50102,7 +50203,11 @@
      "output": 1303,
      "interpolation": "LINEAR"
     }
-   ]
+   ],
+   "extras": {
+    "strip_role": "curve_segment",
+    "note": "storage segment of the animation-set strip; per-clip naming pending P8.6 strip reconstruction"
+   }
   },
   {
    "name": "block_25_0x69719A",
@@ -50445,7 +50550,11 @@
      "output": 1359,
      "interpolation": "LINEAR"
     }
-   ]
+   ],
+   "extras": {
+    "strip_role": "curve_segment",
+    "note": "storage segment of the animation-set strip; per-clip naming pending P8.6 strip reconstruction"
+   }
   },
   {
    "name": "block_26_0x6CF2AA",
@@ -50788,7 +50897,11 @@
      "output": 1415,
      "interpolation": "LINEAR"
     }
-   ]
+   ],
+   "extras": {
+    "strip_role": "curve_segment",
+    "note": "storage segment of the animation-set strip; per-clip naming pending P8.6 strip reconstruction"
+   }
   },
   {
    "name": "block_27_0x732E4A",
@@ -51131,7 +51244,11 @@
      "output": 1471,
      "interpolation": "LINEAR"
     }
-   ]
+   ],
+   "extras": {
+    "strip_role": "curve_segment",
+    "note": "storage segment of the animation-set strip; per-clip naming pending P8.6 strip reconstruction"
+   }
   },
   {
    "name": "block_28_0x7C8282",
@@ -51474,7 +51591,11 @@
      "output": 1527,
      "interpolation": "LINEAR"
     }
-   ]
+   ],
+   "extras": {
+    "strip_role": "curve_segment",
+    "note": "storage segment of the animation-set strip; per-clip naming pending P8.6 strip reconstruction"
+   }
   },
   {
    "name": "block_29_0xAD392A",
@@ -51817,7 +51938,11 @@
      "output": 1583,
      "interpolation": "LINEAR"
     }
-   ]
+   ],
+   "extras": {
+    "strip_role": "curve_segment",
+    "note": "storage segment of the animation-set strip; per-clip naming pending P8.6 strip reconstruction"
+   }
   },
   {
    "name": "block_30_0xB0D092",
@@ -52160,7 +52285,11 @@
      "output": 1639,
      "interpolation": "LINEAR"
     }
-   ]
+   ],
+   "extras": {
+    "strip_role": "curve_segment",
+    "note": "storage segment of the animation-set strip; per-clip naming pending P8.6 strip reconstruction"
+   }
   },
   {
    "name": "block_31_0xB461BA",
@@ -52503,7 +52632,11 @@
      "output": 1695,
      "interpolation": "LINEAR"
     }
-   ]
+   ],
+   "extras": {
+    "strip_role": "curve_segment",
+    "note": "storage segment of the animation-set strip; per-clip naming pending P8.6 strip reconstruction"
+   }
   },
   {
    "name": "block_32_0xB7CB4A",
@@ -52846,7 +52979,11 @@
      "output": 1751,
      "interpolation": "LINEAR"
     }
-   ]
+   ],
+   "extras": {
+    "strip_role": "curve_segment",
+    "note": "storage segment of the animation-set strip; per-clip naming pending P8.6 strip reconstruction"
+   }
   },
   {
    "name": "block_33_0xBB42CA",
@@ -53189,7 +53326,11 @@
      "output": 1807,
      "interpolation": "LINEAR"
     }
-   ]
+   ],
+   "extras": {
+    "strip_role": "curve_segment",
+    "note": "storage segment of the animation-set strip; per-clip naming pending P8.6 strip reconstruction"
+   }
   },
   {
    "name": "block_34_0xBEC022",
@@ -53532,7 +53673,11 @@
      "output": 1863,
      "interpolation": "LINEAR"
     }
-   ]
+   ],
+   "extras": {
+    "strip_role": "curve_segment",
+    "note": "storage segment of the animation-set strip; per-clip naming pending P8.6 strip reconstruction"
+   }
   },
   {
    "name": "block_35_0xC25A72",
@@ -53875,7 +54020,11 @@
      "output": 1919,
      "interpolation": "LINEAR"
     }
-   ]
+   ],
+   "extras": {
+    "strip_role": "curve_segment",
+    "note": "storage segment of the animation-set strip; per-clip naming pending P8.6 strip reconstruction"
+   }
   },
   {
    "name": "block_36_0xC4FFEA",
@@ -54218,7 +54367,11 @@
      "output": 1975,
      "interpolation": "LINEAR"
     }
-   ]
+   ],
+   "extras": {
+    "strip_role": "curve_segment",
+    "note": "storage segment of the animation-set strip; per-clip naming pending P8.6 strip reconstruction"
+   }
   },
   {
    "name": "block_37_0xC89A6A",
@@ -54561,7 +54714,11 @@
      "output": 2031,
      "interpolation": "LINEAR"
     }
-   ]
+   ],
+   "extras": {
+    "strip_role": "curve_segment",
+    "note": "storage segment of the animation-set strip; per-clip naming pending P8.6 strip reconstruction"
+   }
   },
   {
    "name": "block_38_0xCC1732",
@@ -54904,7 +55061,11 @@
      "output": 2087,
      "interpolation": "LINEAR"
     }
-   ]
+   ],
+   "extras": {
+    "strip_role": "curve_segment",
+    "note": "storage segment of the animation-set strip; per-clip naming pending P8.6 strip reconstruction"
+   }
   },
   {
    "name": "block_39_0xCF9EBA",
@@ -55247,7 +55408,14 @@
      "output": 2143,
      "interpolation": "LINEAR"
     }
-   ]
+   ],
+   "extras": {
+    "strip_role": "curve_segment",
+    "note": "storage segment of the animation-set strip; per-clip naming pending P8.6 strip reconstruction"
+   }
   }
- ]
+ ],
+ "extras": {
+  "p8_5_reinterpretation": "scripts/p85_finalize.py 2026-12-26 \u2014 P8.5: the 69 exported 'native blocks' reinterpreted. Probes p85_probe1..10 (work/asm2/scripts/): (1) the @0x70 dir pairs are per-(node,channel) SKELETON BINDING records, not clips; (2) the key region holds exactly 29/40 local key-index tables (0..42-43), each followed by ~90-channel pose samples \u2014 self-contained strip segments, not per-clip data; (3) a GLOBAL strip key-time table exists at the first segment (aleksei 0x9168, spiderman 0x16b78): its ascending runs match the master windows' frame ranges (starts +-1 frame; end drift = held poses); (4) master windows = playback ranges (with loops/holds) over the assembled strip; no window->segment index array exists anywhere in either file (u8/u16/u32 scans). CONCLUSION: blocks 1..N are strip curve segments and CANNOT be named per clip; only block_00 is pinned (= the strip's opening window, proven by position 0 + exact duration + table range). Per-clip named exports require the P8.6 strip reconstruction (decode segment->global key mapping, re-emitt the strip, slice at master windows)."
+ }
 }

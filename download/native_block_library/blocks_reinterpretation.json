@@ -1,0 +1,17 @@
+{
+ "_provenance": "scripts/p85_finalize.py 2026-12-26 \u2014 P8.5: the 69 exported 'native blocks' reinterpreted. Probes p85_probe1..10 (work/asm2/scripts/): (1) the @0x70 dir pairs are per-(node,channel) SKELETON BINDING records, not clips; (2) the key region holds exactly 29/40 local key-index tables (0..42-43), each followed by ~90-channel pose samples \u2014 self-contained strip segments, not per-clip data; (3) a GLOBAL strip key-time table exists at the first segment (aleksei 0x9168, spiderman 0x16b78): its ascending runs match the master windows' frame ranges (starts +-1 frame; end drift = held poses); (4) master windows = playback ranges (with loops/holds) over the assembled strip; no window->segment index array exists anywhere in either file (u8/u16/u32 scans). CONCLUSION: blocks 1..N are strip curve segments and CANNOT be named per clip; only block_00 is pinned (= the strip's opening window, proven by position 0 + exact duration + table range). Per-clip named exports require the P8.6 strip reconstruction (decode segment->global key mapping, re-emitt the strip, slice at master windows).",
+ "files": {
+  "aleksei": {
+   "gltf": "/home/z/my-project/download/native_block_library/aleksei_native_blocks.gltf",
+   "animations": 29,
+   "opening": "alert",
+   "segments": 28
+  },
+  "spiderman": {
+   "gltf": "/home/z/my-project/download/native_block_library/spiderman_native_blocks.gltf",
+   "animations": 40,
+   "opening": "crouch_basic",
+   "segments": 39
+  }
+ }
+}

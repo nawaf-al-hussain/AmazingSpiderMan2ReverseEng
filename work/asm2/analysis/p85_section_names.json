@@ -1,0 +1,525 @@
+{
+ "aleksei": [
+  {
+   "sec": 0,
+   "tof": "0x916a",
+   "keys": 43,
+   "win": 0,
+   "start_ms": 0,
+   "name": "alert"
+  },
+  {
+   "sec": 1,
+   "tof": "0x14cfa",
+   "keys": 44,
+   "win": 76,
+   "start_ms": 133400,
+   "name": "combat_hurt_bind02_off"
+  },
+  {
+   "sec": 2,
+   "tof": "0x20f12",
+   "keys": 43,
+   "name": null,
+   "note": "no native window ahead"
+  },
+  {
+   "sec": 3,
+   "tof": "0x2999a",
+   "keys": 43,
+   "name": null,
+   "note": "no native window ahead"
+  },
+  {
+   "sec": 4,
+   "tof": "0x3b142",
+   "keys": 43,
+   "name": null,
+   "note": "no native window ahead"
+  },
+  {
+   "sec": 5,
+   "tof": "0x43c4a",
+   "keys": 43,
+   "name": null,
+   "note": "no native window ahead"
+  },
+  {
+   "sec": 6,
+   "tof": "0x59f82",
+   "keys": 11,
+   "name": null,
+   "note": "no native window ahead"
+  },
+  {
+   "sec": 7,
+   "tof": "0x6cfc2",
+   "keys": 43,
+   "name": null,
+   "note": "no native window ahead"
+  },
+  {
+   "sec": 8,
+   "tof": "0x7ba0a",
+   "keys": 43,
+   "name": null,
+   "note": "no native window ahead"
+  },
+  {
+   "sec": 9,
+   "tof": "0x8a452",
+   "keys": 43,
+   "name": null,
+   "note": "no native window ahead"
+  },
+  {
+   "sec": 10,
+   "tof": "0x99732",
+   "keys": 43,
+   "name": null,
+   "note": "no native window ahead"
+  },
+  {
+   "sec": 11,
+   "tof": "0xa8982",
+   "keys": 43,
+   "name": null,
+   "note": "no native window ahead"
+  },
+  {
+   "sec": 12,
+   "tof": "0xdeb52",
+   "keys": 43,
+   "name": null,
+   "note": "no native window ahead"
+  },
+  {
+   "sec": 13,
+   "tof": "0xedee2",
+   "keys": 43,
+   "name": null,
+   "note": "no native window ahead"
+  },
+  {
+   "sec": 14,
+   "tof": "0xfd06a",
+   "keys": 43,
+   "name": null,
+   "note": "no native window ahead"
+  },
+  {
+   "sec": 15,
+   "tof": "0x10b692",
+   "keys": 43,
+   "name": null,
+   "note": "no native window ahead"
+  },
+  {
+   "sec": 16,
+   "tof": "0x124f7a",
+   "keys": 43,
+   "name": null,
+   "note": "no native window ahead"
+  },
+  {
+   "sec": 17,
+   "tof": "0x13426a",
+   "keys": 43,
+   "name": null,
+   "note": "no native window ahead"
+  },
+  {
+   "sec": 18,
+   "tof": "0x1478ba",
+   "keys": 43,
+   "name": null,
+   "note": "no native window ahead"
+  },
+  {
+   "sec": 19,
+   "tof": "0x156c62",
+   "keys": 43,
+   "name": null,
+   "note": "no native window ahead"
+  },
+  {
+   "sec": 20,
+   "tof": "0x182272",
+   "keys": 43,
+   "name": null,
+   "note": "no native window ahead"
+  },
+  {
+   "sec": 21,
+   "tof": "0x1915d2",
+   "keys": 43,
+   "name": null,
+   "note": "no native window ahead"
+  },
+  {
+   "sec": 22,
+   "tof": "0x1a03fa",
+   "keys": 43,
+   "name": null,
+   "note": "no native window ahead"
+  },
+  {
+   "sec": 23,
+   "tof": "0x1ae28a",
+   "keys": 43,
+   "name": null,
+   "note": "no native window ahead"
+  },
+  {
+   "sec": 24,
+   "tof": "0x1bd5a2",
+   "keys": 8,
+   "name": null,
+   "note": "no native window ahead"
+  },
+  {
+   "sec": 25,
+   "tof": "0x1c83e2",
+   "keys": 43,
+   "name": null,
+   "note": "no native window ahead"
+  },
+  {
+   "sec": 26,
+   "tof": "0x1d76fa",
+   "keys": 43,
+   "name": null,
+   "note": "no native window ahead"
+  },
+  {
+   "sec": 27,
+   "tof": "0x1e696a",
+   "keys": 43,
+   "name": null,
+   "note": "no native window ahead"
+  },
+  {
+   "sec": 28,
+   "tof": "0x1f5bba",
+   "keys": 43,
+   "name": null,
+   "note": "no native window ahead"
+  }
+ ],
+ "spiderman": [
+  {
+   "sec": 0,
+   "tof": "0x16b7a",
+   "keys": 41,
+   "win": 0,
+   "start_ms": 0,
+   "name": "crouch_basic"
+  },
+  {
+   "sec": 1,
+   "tof": "0x42c9a",
+   "keys": 42,
+   "win": 51,
+   "start_ms": 60600,
+   "name": "swing_quit"
+  },
+  {
+   "sec": 2,
+   "tof": "0xb2f6a",
+   "keys": 41,
+   "win": 52,
+   "start_ms": 62200,
+   "name": "swing_quit_flip_left_to_dive"
+  },
+  {
+   "sec": 3,
+   "tof": "0x13e0da",
+   "keys": 41,
+   "win": 53,
+   "start_ms": 63700,
+   "name": "swing_quit_flip_right_to_dive"
+  },
+  {
+   "sec": 4,
+   "tof": "0x26b21a",
+   "keys": 41,
+   "win": 65,
+   "start_ms": 79867,
+   "name": "swing_out_headdown_to_dive_old"
+  },
+  {
+   "sec": 5,
+   "tof": "0x2a4712",
+   "keys": 41,
+   "win": 66,
+   "start_ms": 81367,
+   "name": "float_dash"
+  },
+  {
+   "sec": 6,
+   "tof": "0x2dd3f2",
+   "keys": 41,
+   "win": 70,
+   "start_ms": 89267,
+   "name": "ground_to_float_dash"
+  },
+  {
+   "sec": 7,
+   "tof": "0x3145f2",
+   "keys": 41,
+   "win": 79,
+   "start_ms": 107200,
+   "name": "ground_fight_crouch_heavy_webclap_a5toa6"
+  },
+  {
+   "sec": 8,
+   "tof": "0x343b5a",
+   "keys": 41,
+   "win": 86,
+   "start_ms": 121500,
+   "name": "swing_basic_hedgehop"
+  },
+  {
+   "sec": 9,
+   "tof": "0x372df2",
+   "keys": 41,
+   "win": 96,
+   "start_ms": 142233,
+   "name": "jump_from_run_start_deep"
+  },
+  {
+   "sec": 10,
+   "tof": "0x39b952",
+   "keys": 41,
+   "win": 99,
+   "start_ms": 146000,
+   "name": "swing_basic_new"
+  },
+  {
+   "sec": 11,
+   "tof": "0x3caeaa",
+   "keys": 41,
+   "win": 107,
+   "start_ms": 158833,
+   "name": "ground_fight_energy_thomasattack_z3toz4"
+  },
+  {
+   "sec": 12,
+   "tof": "0x3fa66a",
+   "keys": 41,
+   "win": 119,
+   "start_ms": 169633,
+   "name": "swing_basic_up"
+  },
+  {
+   "sec": 13,
+   "tof": "0x423722",
+   "keys": 41,
+   "win": 129,
+   "start_ms": 188033,
+   "name": "spiderman_quest_photo_pose_03"
+  },
+  {
+   "sec": 14,
+   "tof": "0x452072",
+   "keys": 41,
+   "win": 130,
+   "start_ms": 189533,
+   "name": "spiderman_quest_photo_pose_02"
+  },
+  {
+   "sec": 15,
+   "tof": "0x480782",
+   "keys": 41,
+   "win": 131,
+   "start_ms": 191033,
+   "name": "spiderman_quest_photo_pose_01"
+  },
+  {
+   "sec": 16,
+   "tof": "0x4a8ad2",
+   "keys": 41,
+   "win": 177,
+   "start_ms": 262133,
+   "name": "float_fight_twistattack_fb1tofb2"
+  },
+  {
+   "sec": 17,
+   "tof": "0x4d7ac2",
+   "keys": 41,
+   "win": 223,
+   "start_ms": 335367,
+   "name": "bosselectro_idle"
+  },
+  {
+   "sec": 18,
+   "tof": "0x5065ea",
+   "keys": 41,
+   "win": 225,
+   "start_ms": 341433,
+   "name": "mcwebshootingsave"
+  },
+  {
+   "sec": 19,
+   "tof": "0x52e802",
+   "keys": 41,
+   "win": 260,
+   "start_ms": 387933,
+   "name": "bosselectro_p2_attack_idle"
+  },
+  {
+   "sec": 20,
+   "tof": "0x55e01a",
+   "keys": 41,
+   "win": 268,
+   "start_ms": 398933,
+   "name": "bosselectro_p2_final"
+  },
+  {
+   "sec": 21,
+   "tof": "0x58d8d2",
+   "keys": 41,
+   "win": 292,
+   "start_ms": 424700,
+   "name": "mcweakness_idle02"
+  },
+  {
+   "sec": 22,
+   "tof": "0x5b6662",
+   "keys": 41,
+   "win": 296,
+   "start_ms": 431867,
+   "name": "mcweakness_idle03"
+  },
+  {
+   "sec": 23,
+   "tof": "0x5efbfa",
+   "keys": 41,
+   "win": 297,
+   "start_ms": 433367,
+   "name": "mcweakness_move03"
+  },
+  {
+   "sec": 24,
+   "tof": "0x65f7da",
+   "keys": 41,
+   "win": 320,
+   "start_ms": 466667,
+   "name": "shield"
+  },
+  {
+   "sec": 25,
+   "tof": "0x69719a",
+   "keys": 41,
+   "win": 322,
+   "start_ms": 470133,
+   "name": "ground_fight_skill_attack_range2_e6"
+  },
+  {
+   "sec": 26,
+   "tof": "0x6cf2aa",
+   "keys": 41,
+   "win": 327,
+   "start_ms": 478100,
+   "name": "bossrhino_hang_rock"
+  },
+  {
+   "sec": 27,
+   "tof": "0x732e4a",
+   "keys": 41,
+   "win": 382,
+   "start_ms": 525400,
+   "name": "ground_fight_seal_onground_hold"
+  },
+  {
+   "sec": 28,
+   "tof": "0x7c8282",
+   "keys": 41,
+   "win": 383,
+   "start_ms": 527300,
+   "name": "crouch_chopper_loop"
+  },
+  {
+   "sec": 29,
+   "tof": "0xad392a",
+   "keys": 41,
+   "win": 393,
+   "start_ms": 543133,
+   "name": "swing_out_headdown1"
+  },
+  {
+   "sec": 30,
+   "tof": "0xb0d092",
+   "keys": 41,
+   "win": 394,
+   "start_ms": 544833,
+   "name": "swing_out_headdown3"
+  },
+  {
+   "sec": 31,
+   "tof": "0xb461ba",
+   "keys": 41,
+   "win": 395,
+   "start_ms": 546667,
+   "name": "swing_out_headdown2"
+  },
+  {
+   "sec": 32,
+   "tof": "0xb7cb4a",
+   "keys": 41,
+   "win": 396,
+   "start_ms": 548500,
+   "name": "swing_out_headdown4"
+  },
+  {
+   "sec": 33,
+   "tof": "0xbb42ca",
+   "keys": 41,
+   "name": null,
+   "note": "no native window ahead"
+  },
+  {
+   "sec": 34,
+   "tof": "0xbec022",
+   "keys": 41,
+   "name": null,
+   "note": "no native window ahead"
+  },
+  {
+   "sec": 35,
+   "tof": "0xc25a72",
+   "keys": 21,
+   "win": 401,
+   "start_ms": 553033,
+   "name": "onwall_idle_jump"
+  },
+  {
+   "sec": 36,
+   "tof": "0xc4ffea",
+   "keys": 41,
+   "name": null,
+   "note": "no native window ahead"
+  },
+  {
+   "sec": 37,
+   "tof": "0xc89a6a",
+   "keys": 41,
+   "name": null,
+   "note": "no native window ahead"
+  },
+  {
+   "sec": 38,
+   "tof": "0xcc1732",
+   "keys": 41,
+   "name": null,
+   "note": "no native window ahead"
+  },
+  {
+   "sec": 39,
+   "tof": "0xcf9eba",
+   "keys": 41,
+   "name": null,
+   "note": "no native window ahead"
+  }
+ ]
+}

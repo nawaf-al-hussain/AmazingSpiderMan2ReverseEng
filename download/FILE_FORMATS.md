@@ -230,3 +230,38 @@ Open (P8.5): per-block clip naming for the 69 exported glTF
 animations needs the track-grouping layer (the @0x70 dir pairs are
 per-TRACK descriptors: paired names X@name_off / meta@name_off+16,
 per-track data ranges in meta w3/w5); per-event times.
+
+### 7.6 The 69 exported "native blocks" reinterpreted (2026-12-26, P8.5)
+
+Task "name the 69 glTF animations per clip" closed as INVALID-AS-FRAMED
+after a 10-probe sweep (`scripts/p85_probe1..10.py`). Evidence chain:
+- The @0x70 dir pairs (173/182) are per-(node, channel) SKELETON
+  BINDING records: X w0 = raw bone-node name, meta w0 = next channel
+  name, meta w3/w5 = 16-24 B bind-pose stubs. Not clips.
+- The key region holds EXACTLY 29 (aleksei) / 40 (spiderman) local
+  key-index tables (u16 0..42/43, v0=0, any-alignment scan — no hidden
+  tables), each followed by 35-221 KB of ~90-channel pose samples:
+  self-contained strip segments. Segment count != window count
+  (79/404), so segments are not clips.
+- A GLOBAL strip key-time table precedes the segments (aleksei @0x9168,
+  spiderman @0x16b78): ascending u16 runs whose ranges match the
+  master windows' frame ranges (starts +-1 frame; end drift = held
+  poses, e.g. combat_attack01 keys end 11 frames before its window
+  closes).
+- Master-table windows = playback ranges (with holds/loops) over the
+  assembled strip; durations 33-5,534 ms exceed any single 1.4 s
+  segment, confirming ranges-over-strip, not 1:1 clip data.
+- No window->segment index array exists (u8/u16/u32 scans, value < 29
+  / 40, all lengths): the binding is computed at runtime.
+Consequently the 69 glTF animations = strip curve segments; only
+block_00 is pinned: the strip's OPENING window (position 0, exact
+duration, key-table range match) = `alert` (aleksei, [0, 1400] ms,
+43 keys) and `crouch_basic` (spiderman, [0, 1333] ms, 41 keys) —
+renamed in the glTFs with per-animation `extras` provenance; all other
+animations tagged `strip_role: curve_segment`
+(`blocks_reinterpretation.json`).
+P8.6 (the correct path to per-clip named exports): decode the
+segment->global key-time mapping (unexamined regions 0x3B98..0x48A8 /
+0x57F8..0x9168 in aleksei), reconstruct the continuous per-track strip
+curves, then slice at the 483 master windows and emit 483 named
+animations.
