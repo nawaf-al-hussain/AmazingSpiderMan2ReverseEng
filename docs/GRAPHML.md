@@ -154,3 +154,44 @@ data (key-data layout = P1-1.D anchors: u16 @30 fps times, f32 keys).
   decoded layer of the same graphs. Artifact:
   port_data/graphml_corpus_p8.json (strict-grammar trial), regenerated
   port_data/graphml_graph_ir/ + analysis censuses.
+
+## 11. Variant graphs: layout decoded, segmentation partial (P8.3, 2026-12-25)
+
+The 27 coverage-failed graphs are NOT the 16-byte-header + aligned
+grammar of §2-§3. Hex-level probes (work/asm2/scripts/
+probe_variant78*.py) proved a byte-packed layout:
+
+- Header zone: [u32 A][u32 1,0,0][u32 flag 1|2][ascii digit string
+  NUL-padded to 4 bytes ("85", "11", "3", ...)][1-2 zero bytes]
+- Then an UNALIGNED record stream (no u32 padding between records;
+  records drift across the u32 grid — why the §2 scanner's 4-byte-step
+  name search finds nothing at offset 16).
+- Record types identified:
+  - name: [u32 len 3..96][ascii]            (evidence: 6 "Attack"@94 in
+    BossElectricMan_Fight, 8 "unnamed0"@94 in Enemy_Air_FakeAttack)
+  - action header: [1, 2, class_id, instance_id]  (16 B; the doc §4
+    "nodes with word0 = 1" hint confirmed)
+  - pins/default: [p0..p3][f32] (20 B; leading records use -1,-1,-1,-1)
+  - event: [k,0,0] k in 1..3; anonymous: [0]; link: [0, link]
+  - records INTERLEAVE freely (action header can be followed directly
+    by a name record: [1,2,38,2][14 "combat_float"] in
+    Enemy_Air_FakeAttack@110).
+- The doc's "bitpacked 65536/131072/983040 first block" = the SAME
+  [1,2,15,1] values read on the wrong (4-aligned) grid — a misaligned
+  view of the byte-packed stream, not a separate table.
+
+Recovery scan (scripts/scan_variant78.py, heuristic, 1-byte resync):
+27/27 files scanned, 372 name records + 24 action headers recovered,
+avg byte-coverage 0.695; artifact: work/asm2/analysis/
+variant78_recovery.json. Recovered content is real graph semantics
+(e.g. "Start Ligting ", "Bomb Disarm!", "Bomb Destory!",
+"ev_sfx_goblin_oscorp_power_station_full_health_emitter||0|3000",
+include reference "RandomQuest_DisarmBomb.graphml").
+
+OPEN (variant grammar completion):
+- deterministic segmentation rules (when pins attach to which action
+  header; tail/link arity [0,link] vs [0,link,0,0]; the 1-2 zero pad
+  bytes before the stream)
+- header A (1..271) and the digit-string semantics (A ~= scan-name
+  count in several passives: 76/76, 36/36 — but not consistent)
+- numeric junk "names" ("3000", "111111...") need filtering rules.
